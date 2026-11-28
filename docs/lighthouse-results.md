@@ -5,9 +5,9 @@ layout: page
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-11-28 18:13 UTC — last scan: 2026-11-28_
+_Stats as of 2026-11-28 19:31 UTC — last scan: 2026-11-28_
 
-**2,088** scan batches run
+**2,091** scan batches run
 
 **87,690** of **87,696** available pages audited (**100.0%** coverage)
 **75,590** successful audits (**86.2%** of audited)
@@ -34,7 +34,7 @@ _Stats as of 2026-11-28 18:13 UTC — last scan: 2026-11-28_
 | Estonia | 401 | 401 | 91 | 87 | 86 | 86 | 2026-11-25 |
 | Finland | 199 | 199 | 87 | 94 | 96 | 87 | 2026-11-24 |
 | France | 10,009 | 10,009 | 91 | 90 | 92 | 90 | 2026-11-28 |
-| Germany | 6,599 | 6,599 | 87 | 90 | 95 | 88 | 2026-11-28 |
+| Germany | 6,599 | 6,599 | 88 | 90 | 95 | 88 | 2026-11-28 |
 | Greece | 1,752 | 1,752 | 87 | 86 | 90 | 88 | 2026-11-26 |
 | Hungary | 392 | 392 | 89 | 77 | 83 | 86 | 2026-11-27 |
 | Iceland | 145 | 145 | 91 | 92 | 91 | 91 | 2026-11-24 |
