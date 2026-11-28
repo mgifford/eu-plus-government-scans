@@ -4,14 +4,14 @@
     "total_source_domains": 21,
     "file": "iceland.json"
   },
-  "SWEDEN": {
-    "total_relationships": 6208,
-    "total_source_domains": 246,
-    "file": "sweden.json"
+  "IRELAND": {
+    "total_relationships": 2205,
+    "total_source_domains": 109,
+    "file": "ireland.json"
   },
-  "CANADA": {
-    "total_relationships": 325717,
-    "total_source_domains": 9525,
-    "file": "canada.json"
+  "SPAIN": {
+    "total_relationships": 16709,
+    "total_source_domains": 241,
+    "file": "spain.json"
   }
 }

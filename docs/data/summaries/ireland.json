@@ -1,6 +1,6 @@
 {
   "country_code": "IRELAND",
-  "total_relationships": 2217,
+  "total_relationships": 2205,
   "total_source_domains": 109,
   "top_source_domains": [
     {
@@ -160,10 +160,6 @@
       "count": 205
     },
     {
-      "domain": "ipo.gov.ie",
-      "count": 184
-    },
-    {
       "domain": "president.ie",
       "count": 174
     },
@@ -202,6 +198,10 @@
     {
       "domain": "buyerzone.gov.ie",
       "count": 150
+    },
+    {
+      "domain": "yourcouncil.ie",
+      "count": 150
     }
   ],
   "top_target_domains": [
@@ -211,7 +211,7 @@
     },
     {
       "domain": "googleapis.com",
-      "count": 1002
+      "count": 996
     },
     {
       "domain": "instagram.com",
@@ -227,7 +227,7 @@
     },
     {
       "domain": "linkedin.com",
-      "count": 736
+      "count": 737
     },
     {
       "domain": "hse.ie",
@@ -242,12 +242,12 @@
       "count": 467
     },
     {
-      "domain": "google.com",
-      "count": 444
-    },
-    {
       "domain": "googletagmanager.com",
       "count": 439
+    },
+    {
+      "domain": "google.com",
+      "count": 436
     },
     {
       "domain": "kilkennycoco.ie",
@@ -291,7 +291,7 @@
     },
     {
       "domain": "gstatic.com",
-      "count": 267
+      "count": 268
     },
     {
       "domain": "cookiebot.com",
@@ -342,12 +342,12 @@
       "count": 195
     },
     {
-      "domain": "www.gov.ie",
-      "count": 191
-    },
-    {
       "domain": "oireachtas.ie",
       "count": 190
+    },
+    {
+      "domain": "www.gov.ie",
+      "count": 187
     },
     {
       "domain": "jquery.com",
@@ -407,12 +407,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 1073,
-    "form_destination": 144,
-    "script_dependency": 425,
-    "stylesheet_dependency": 308,
-    "image_or_media_dependency": 201,
-    "font_or_preload_dependency": 66
+    "editorial_link": 1067,
+    "form_destination": 142,
+    "script_dependency": 423,
+    "stylesheet_dependency": 306,
+    "image_or_media_dependency": 200,
+    "font_or_preload_dependency": 67
   },
-  "generated_at": "2026-11-21T23:36:20.934891+00:00"
+  "generated_at": "2026-11-28T15:55:26.671827+00:00"
 }

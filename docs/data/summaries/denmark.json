@@ -165,7 +165,7 @@
     },
     {
       "domain": "aalborg.dk",
-      "count": 266
+      "count": 275
     },
     {
       "domain": "odense.dk",
@@ -231,7 +231,7 @@
     },
     {
       "domain": "cookieinformation.com",
-      "count": 2185
+      "count": 2186
     },
     {
       "domain": "linkedin.com",
@@ -287,7 +287,7 @@
     },
     {
       "domain": "googleapis.com",
-      "count": 927
+      "count": 928
     },
     {
       "domain": "gentofte.dk",
@@ -414,5 +414,5 @@
     "stylesheet_dependency": 579,
     "font_or_preload_dependency": 124
   },
-  "generated_at": "2026-11-21T15:05:34.216455+00:00"
+  "generated_at": "2026-11-28T01:57:43.423514+00:00"
 }

@@ -1,6 +1,6 @@
 {
   "country_code": "SPAIN",
-  "total_relationships": 16715,
+  "total_relationships": 16709,
   "total_source_domains": 241,
   "top_source_domains": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "domain": "castillalamancha.es",
-      "count": 40337
+      "count": 43218
     },
     {
       "domain": "gva.es",
@@ -17,7 +17,7 @@
     },
     {
       "domain": "navarra.es",
-      "count": 6832
+      "count": 6914
     },
     {
       "domain": "aragon.es",
@@ -211,43 +211,43 @@
     },
     {
       "domain": "castillalamancha.es",
-      "count": 20091
+      "count": 21468
     },
     {
       "domain": "gva.es",
-      "count": 11587
+      "count": 11588
     },
     {
       "domain": "facebook.com",
-      "count": 5486
+      "count": 5602
     },
     {
       "domain": "twitter.com",
-      "count": 4998
+      "count": 5103
     },
     {
       "domain": "youtube.com",
-      "count": 4652
+      "count": 4748
     },
     {
       "domain": "googleapis.com",
-      "count": 4352
+      "count": 4485
     },
     {
       "domain": "google.com",
-      "count": 4331
+      "count": 4421
     },
     {
       "domain": "jccm.es",
-      "count": 4171
+      "count": 4359
     },
     {
       "domain": "instagram.com",
-      "count": 4032
+      "count": 4113
     },
     {
       "domain": "navarra.es",
-      "count": 3332
+      "count": 3369
     },
     {
       "domain": "aragon.es",
@@ -259,15 +259,15 @@
     },
     {
       "domain": "w3.org",
-      "count": 2061
-    },
-    {
-      "domain": "googletagmanager.com",
-      "count": 1953
+      "count": 2080
     },
     {
       "domain": "linkedin.com",
-      "count": 1909
+      "count": 1960
+    },
+    {
+      "domain": "googletagmanager.com",
+      "count": 1956
     },
     {
       "domain": "juntaex.es",
@@ -287,7 +287,7 @@
     },
     {
       "domain": "gstatic.com",
-      "count": 1390
+      "count": 1449
     },
     {
       "domain": "redsara.es",
@@ -295,59 +295,59 @@
     },
     {
       "domain": "x.com",
-      "count": 1194
+      "count": 1204
     },
     {
       "domain": "hacienda.gob.es",
-      "count": 1189
+      "count": 1191
     },
     {
       "domain": "blogspot.com",
-      "count": 1148
+      "count": 1170
     },
     {
       "domain": "europa.eu",
-      "count": 1054
-    },
-    {
-      "domain": "cloudflare.com",
-      "count": 1012
+      "count": 1067
     },
     {
       "domain": "google.es",
-      "count": 1004
+      "count": 1030
+    },
+    {
+      "domain": "flickr.com",
+      "count": 1029
+    },
+    {
+      "domain": "cloudflare.com",
+      "count": 1016
     },
     {
       "domain": "carm.es",
       "count": 995
     },
     {
-      "domain": "flickr.com",
-      "count": 980
-    },
-    {
       "domain": "sanidad.gob.es",
       "count": 943
     },
     {
-      "domain": "boe.es",
-      "count": 930
+      "domain": "fontawesome.com",
+      "count": 940
     },
     {
-      "domain": "fontawesome.com",
-      "count": 870
+      "domain": "boe.es",
+      "count": 936
     },
     {
       "domain": "insuit.net",
-      "count": 835
+      "count": 889
+    },
+    {
+      "domain": "jsdelivr.net",
+      "count": 817
     },
     {
       "domain": "aemet.es",
       "count": 812
-    },
-    {
-      "domain": "jsdelivr.net",
-      "count": 810
     },
     {
       "domain": "defensa.gob.es",
@@ -378,28 +378,28 @@
       "count": 579
     },
     {
+      "domain": "vimeo.com",
+      "count": 557
+    },
+    {
       "domain": "transparencia.gob.es",
-      "count": 544
+      "count": 547
     },
     {
       "domain": "bootstrapcdn.com",
-      "count": 539
-    },
-    {
-      "domain": "vimeo.com",
-      "count": 539
+      "count": 547
     },
     {
       "domain": "blogspot.com.es",
-      "count": 533
+      "count": 543
+    },
+    {
+      "domain": "sharethis.com",
+      "count": 538
     },
     {
       "domain": "seg-social.es",
       "count": 522
-    },
-    {
-      "domain": "sharethis.com",
-      "count": 519
     },
     {
       "domain": "ilunionaccede.es",
@@ -407,12 +407,12 @@
     }
   ],
   "relationship_types": {
-    "script_dependency": 2406,
+    "script_dependency": 2405,
     "image_or_media_dependency": 2040,
-    "stylesheet_dependency": 2057,
-    "editorial_link": 8540,
-    "form_destination": 1517,
-    "font_or_preload_dependency": 155
+    "stylesheet_dependency": 2058,
+    "editorial_link": 8532,
+    "form_destination": 1518,
+    "font_or_preload_dependency": 156
   },
-  "generated_at": "2026-11-25T02:46:13.293433+00:00"
+  "generated_at": "2026-11-28T15:55:26.779428+00:00"
 }
