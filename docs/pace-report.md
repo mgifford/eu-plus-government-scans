@@ -3,7 +3,7 @@ title: Scanner Cycle Pace Report
 layout: page
 ---
 
-_Generated: 2026-11-29 06:56 UTC_
+_Generated: 2026-11-29 07:55 UTC_
 
 Whether each scanner is on pace to complete its target cycle (30 days for most
 covered in the last 7 days projected forward against the full eligible corpus.
@@ -14,13 +14,13 @@ Section 11 for the methodology.
 
 | Scanner | Target cycle | Eligible URLs | Corpus covered | Covered (window) | Daily throughput | Projected cycle | Status |
 |---|---|---|---|---|---|---|---|
-| accessibility | 30d | 87,696 | 100.0% (87,690) | 15,036 (last 7d) | 2,148.0/day | 40.8d | 🟢 Caught up |
-| social_media | 30d | 87,696 | 100.0% (87,690) | 12,997 (last 7d) | 1,856.7/day | 47.2d | 🟢 Caught up |
-| technology | 30d | 87,696 | 100.0% (87,690) | 16,074 (last 7d) | 2,296.3/day | 38.2d | 🟡 Marginal |
-| third_party_js | 30d | 87,696 | 100.0% (87,690) | 17,562 (last 7d) | 2,508.9/day | 35.0d | 🟡 Marginal |
+| accessibility | 30d | 87,696 | 100.0% (87,690) | 14,270 (last 7d) | 2,038.6/day | 43.0d | 🟢 Caught up |
+| social_media | 30d | 87,696 | 100.0% (87,690) | 14,081 (last 7d) | 2,011.6/day | 43.6d | 🟢 Caught up |
+| technology | 30d | 87,696 | 100.0% (87,690) | 16,021 (last 7d) | 2,288.7/day | 38.3d | 🟡 Marginal |
+| third_party_js | 30d | 87,696 | 100.0% (87,690) | 16,740 (last 7d) | 2,391.4/day | 36.7d | 🟡 Marginal |
 | overlays | 30d | 87,696 | 1.7% (1,523) | 0 (last 7d) | 0.0/day | —d | ⚪ No data |
 | preferences | 90d | 87,696 | 11.8% (10,343) | 1,592 (last 7d) | 227.4/day | 385.6d | 🔴 Behind |
-| relationships | 60d | 87,696 | 94.6% (82,967) | 15,213 (last 7d) | 2,173.3/day | 40.4d | 🟢 Ahead |
+| relationships | 60d | 87,696 | 94.6% (82,998) | 15,771 (last 7d) | 2,253.0/day | 38.9d | 🟢 Ahead |
 | lighthouse | 60d | 87,696 | 100.0% (87,690) | 13,139 (last 7d) | 1,877.0/day | 46.7d | 🟢 Ahead |
 
 _Projection method: `effective daily throughput = distinct URLs covered in the last 7 days ÷ 7`;
