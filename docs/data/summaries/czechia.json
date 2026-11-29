@@ -1,19 +1,19 @@
 {
   "country_code": "CZECHIA",
-  "total_relationships": 2598,
-  "total_source_domains": 54,
+  "total_relationships": 2608,
+  "total_source_domains": 55,
   "top_source_domains": [
     {
       "domain": "ostrava.cz",
-      "count": 10379
+      "count": 10438
     },
     {
       "domain": "brno.cz",
-      "count": 4009
+      "count": 4418
     },
     {
       "domain": "justice.cz",
-      "count": 1926
+      "count": 2392
     },
     {
       "domain": "mf.gov.cz",
@@ -21,55 +21,59 @@
     },
     {
       "domain": "kraj-lbc.cz",
-      "count": 785
+      "count": 890
     },
     {
       "domain": "plzensky-kraj.cz",
-      "count": 722
+      "count": 845
     },
     {
       "domain": "msmt.cz",
-      "count": 544
-    },
-    {
-      "domain": "pardubickykraj.cz",
-      "count": 522
+      "count": 582
     },
     {
       "domain": "mpsv.cz",
-      "count": 492
-    },
-    {
-      "domain": "mzp.cz",
-      "count": 455
-    },
-    {
-      "domain": "liberec.cz",
-      "count": 450
+      "count": 560
     },
     {
       "domain": "psp.cz",
-      "count": 448
+      "count": 540
     },
     {
-      "domain": "khk.cz",
-      "count": 418
+      "domain": "mzp.cz",
+      "count": 537
+    },
+    {
+      "domain": "pardubickykraj.cz",
+      "count": 534
+    },
+    {
+      "domain": "liberec.cz",
+      "count": 496
     },
     {
       "domain": "mzcr.cz",
-      "count": 403
+      "count": 432
+    },
+    {
+      "domain": "khk.cz",
+      "count": 424
     },
     {
       "domain": "msp.gov.cz",
-      "count": 397
+      "count": 409
     },
     {
       "domain": "cnb.cz",
-      "count": 360
+      "count": 385
     },
     {
       "domain": "md.gov.cz",
-      "count": 332
+      "count": 346
+    },
+    {
+      "domain": "financnigramotnost.gov.cz",
+      "count": 310
     },
     {
       "domain": "usti.cz",
@@ -80,16 +84,12 @@
       "count": 281
     },
     {
-      "domain": "financnigramotnost.gov.cz",
-      "count": 248
-    },
-    {
       "domain": "csu.cz",
       "count": 204
     },
     {
       "domain": "uzis.cz",
-      "count": 190
+      "count": 193
     },
     {
       "domain": "mpo.gov.cz",
@@ -104,16 +104,16 @@
       "count": 165
     },
     {
+      "domain": "vlada.cz",
+      "count": 165
+    },
+    {
       "domain": "uradprace.cz",
       "count": 156
     },
     {
       "domain": "mpsv.gov.cz",
       "count": 148
-    },
-    {
-      "domain": "vlada.cz",
-      "count": 132
     },
     {
       "domain": "vlada.gov.cz",
@@ -128,6 +128,10 @@
       "count": 117
     },
     {
+      "domain": "lkod.cz",
+      "count": 110
+    },
+    {
       "domain": "mzp.gov.cz",
       "count": 106
     },
@@ -140,28 +144,32 @@
       "count": 97
     },
     {
-      "domain": "lkod.cz",
-      "count": 88
+      "domain": "csu.gov.cz",
+      "count": 90
     },
     {
       "domain": "mk.gov.cz",
       "count": 84
     },
     {
+      "domain": "eru.gov.cz",
+      "count": 78
+    },
+    {
+      "domain": "mdcr.cz",
+      "count": 78
+    },
+    {
       "domain": "mmr.gov.cz",
       "count": 73
     },
     {
-      "domain": "csu.gov.cz",
-      "count": 72
-    },
-    {
-      "domain": "mdcr.cz",
-      "count": 72
-    },
-    {
       "domain": "mv.gov.cz",
       "count": 72
+    },
+    {
+      "domain": "mfcr.cz",
+      "count": 68
     },
     {
       "domain": "mo.gov.cz",
@@ -176,24 +184,16 @@
       "count": 64
     },
     {
-      "domain": "eru.gov.cz",
-      "count": 62
+      "domain": "gacr.cz",
+      "count": 55
     },
     {
-      "domain": "mfcr.cz",
-      "count": 56
+      "domain": "gibs.gov.cz",
+      "count": 50
     },
     {
       "domain": "usoud.cz",
       "count": 48
-    },
-    {
-      "domain": "gacr.cz",
-      "count": 44
-    },
-    {
-      "domain": "gibs.gov.cz",
-      "count": 40
     },
     {
       "domain": "vytopnadolnilipka.cz",
@@ -207,59 +207,63 @@
   "top_target_domains": [
     {
       "domain": "ostrava.cz",
-      "count": 5154
+      "count": 5179
     },
     {
       "domain": "brno.cz",
-      "count": 1950
+      "count": 2140
     },
     {
       "domain": "justice.cz",
-      "count": 1368
+      "count": 1616
     },
     {
       "domain": "facebook.com",
-      "count": 839
+      "count": 893
     },
     {
       "domain": "googleapis.com",
-      "count": 819
-    },
-    {
-      "domain": "instagram.com",
-      "count": 432
+      "count": 885
     },
     {
       "domain": "plzensky-kraj.cz",
-      "count": 409
+      "count": 469
+    },
+    {
+      "domain": "instagram.com",
+      "count": 449
     },
     {
       "domain": "kraj-lbc.cz",
-      "count": 382
-    },
-    {
-      "domain": "twitter.com",
-      "count": 369
+      "count": 446
     },
     {
       "domain": "mpsv.cz",
-      "count": 366
+      "count": 413
     },
     {
-      "domain": "youtube.com",
-      "count": 363
+      "domain": "twitter.com",
+      "count": 408
     },
     {
       "domain": "psp.cz",
-      "count": 332
+      "count": 407
     },
     {
-      "domain": "mzcr.cz",
-      "count": 324
+      "domain": "youtube.com",
+      "count": 380
     },
     {
       "domain": "googletagmanager.com",
-      "count": 313
+      "count": 355
+    },
+    {
+      "domain": "mzcr.cz",
+      "count": 346
+    },
+    {
+      "domain": "mzp.cz",
+      "count": 345
     },
     {
       "domain": "npmcdn.com",
@@ -267,83 +271,83 @@
     },
     {
       "domain": "cloudflare.com",
-      "count": 292
-    },
-    {
-      "domain": "mzp.cz",
-      "count": 291
+      "count": 303
     },
     {
       "domain": "google.com",
-      "count": 261
-    },
-    {
-      "domain": "pardubickykraj.cz",
-      "count": 256
+      "count": 274
     },
     {
       "domain": "linkedin.com",
+      "count": 274
+    },
+    {
+      "domain": "pardubickykraj.cz",
+      "count": 268
+    },
+    {
+      "domain": "msmt.cz",
+      "count": 248
+    },
+    {
+      "domain": "liberec.cz",
       "count": 247
     },
     {
       "domain": "ovanet.cz",
-      "count": 238
-    },
-    {
-      "domain": "liberec.cz",
-      "count": 233
-    },
-    {
-      "domain": "msmt.cz",
-      "count": 231
-    },
-    {
-      "domain": "mf.gov.cz",
-      "count": 212
-    },
-    {
-      "domain": "ostravainfo.cz",
-      "count": 208
+      "count": 239
     },
     {
       "domain": "cnb.cz",
-      "count": 196
+      "count": 215
     },
     {
-      "domain": "uzis.cz",
-      "count": 196
+      "domain": "mf.gov.cz",
+      "count": 214
+    },
+    {
+      "domain": "ostravainfo.cz",
+      "count": 209
     },
     {
       "domain": "mfcr.cz",
-      "count": 185
+      "count": 207
     },
     {
-      "domain": "cookiedatabase.org",
-      "count": 183
+      "domain": "uzis.cz",
+      "count": 199
     },
     {
       "domain": "gstatic.com",
-      "count": 182
+      "count": 193
     },
     {
       "domain": "jsdelivr.net",
-      "count": 179
+      "count": 187
+    },
+    {
+      "domain": "cookiedatabase.org",
+      "count": 185
     },
     {
       "domain": "md.gov.cz",
+      "count": 184
+    },
+    {
+      "domain": "jquery.com",
       "count": 174
     },
     {
       "domain": "portal.gov.cz",
-      "count": 169
+      "count": 170
     },
     {
       "domain": "smlouvy.gov.cz",
-      "count": 167
+      "count": 168
     },
     {
       "domain": "khk.cz",
-      "count": 162
+      "count": 168
     },
     {
       "domain": "usti.cz",
@@ -354,65 +358,61 @@
       "count": 149
     },
     {
-      "domain": "jquery.com",
-      "count": 143
+      "domain": "europa.eu",
+      "count": 137
     },
     {
       "domain": "nzip.cz",
       "count": 128
     },
     {
-      "domain": "europa.eu",
-      "count": 120
-    },
-    {
       "domain": "bezstavy.cz",
-      "count": 120
+      "count": 122
     },
     {
       "domain": "fajnova.cz",
-      "count": 119
+      "count": 120
+    },
+    {
+      "domain": "arcgis.com",
+      "count": 114
     },
     {
       "domain": "tenderarena.cz",
       "count": 110
     },
     {
-      "domain": "arcgis.com",
-      "count": 102
-    },
-    {
-      "domain": "zdravaova.cz",
-      "count": 100
+      "domain": "mvcr.cz",
+      "count": 106
     },
     {
       "domain": "x.com",
-      "count": 97
+      "count": 101
+    },
+    {
+      "domain": "zdravaova.cz",
+      "count": 101
     },
     {
       "domain": "uradprace.cz",
       "count": 97
     },
     {
-      "domain": "mvcr.cz",
-      "count": 86
-    },
-    {
       "domain": "mapbox.com",
       "count": 86
     },
     {
-      "domain": "cityvizor.cz",
-      "count": 80
+      "domain": "fajnarodina.cz",
+      "count": 81
     }
   ],
   "relationship_types": {
-    "editorial_link": 1539,
-    "script_dependency": 319,
-    "stylesheet_dependency": 273,
-    "form_destination": 163,
-    "image_or_media_dependency": 235,
-    "font_or_preload_dependency": 69
+    "editorial_link": 1544,
+    "script_dependency": 322,
+    "stylesheet_dependency": 272,
+    "form_destination": 161,
+    "image_or_media_dependency": 236,
+    "font_or_preload_dependency": 73
   },
-  "generated_at": "2026-11-26T17:16:54.278619+00:00"
+  "generated_at": "2026-11-29T15:56:08.673622+00:00"
 }

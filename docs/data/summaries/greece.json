@@ -1,11 +1,11 @@
 {
   "country_code": "GREECE",
-  "total_relationships": 8871,
-  "total_source_domains": 375,
+  "total_relationships": 8893,
+  "total_source_domains": 376,
   "top_source_domains": [
     {
       "domain": "minedu.gov.gr",
-      "count": 2888
+      "count": 2916
     },
     {
       "domain": "pdm.gov.gr",
@@ -29,7 +29,7 @@
     },
     {
       "domain": "culture.gov.gr",
-      "count": 1091
+      "count": 1129
     },
     {
       "domain": "pde.gov.gr",
@@ -41,7 +41,7 @@
     },
     {
       "domain": "minagric.gr",
-      "count": 1014
+      "count": 1017
     },
     {
       "domain": "services.gov.gr",
@@ -88,6 +88,10 @@
       "count": 735
     },
     {
+      "domain": "pnai.gov.gr",
+      "count": 733
+    },
+    {
       "domain": "lamia.gr",
       "count": 679
     },
@@ -102,10 +106,6 @@
     {
       "domain": "ypen.gov.gr",
       "count": 654
-    },
-    {
-      "domain": "pnai.gov.gr",
-      "count": 634
     },
     {
       "domain": "apdattikis.gov.gr",
@@ -140,6 +140,10 @@
       "count": 545
     },
     {
+      "domain": "ypes.gr",
+      "count": 542
+    },
+    {
       "domain": "gsis.gr",
       "count": 540
     },
@@ -149,10 +153,6 @@
     },
     {
       "domain": "pste.gov.gr",
-      "count": 539
-    },
-    {
-      "domain": "ypes.gr",
       "count": 539
     },
     {
@@ -207,39 +207,39 @@
   "top_target_domains": [
     {
       "domain": "googleapis.com",
-      "count": 4850
+      "count": 4861
     },
     {
       "domain": "facebook.com",
-      "count": 2748
+      "count": 2753
     },
     {
       "domain": "diavgeia.gov.gr",
-      "count": 2178
+      "count": 2181
     },
     {
       "domain": "googletagmanager.com",
-      "count": 1994
+      "count": 2002
     },
     {
       "domain": "youtube.com",
-      "count": 1829
+      "count": 1832
     },
     {
       "domain": "minedu.gov.gr",
-      "count": 1728
+      "count": 1745
     },
     {
       "domain": "google.com",
-      "count": 1634
+      "count": 1636
     },
     {
       "domain": "europa.eu",
-      "count": 1428
+      "count": 1429
     },
     {
       "domain": "gstatic.com",
-      "count": 1402
+      "count": 1405
     },
     {
       "domain": "www.gov.gr",
@@ -247,15 +247,15 @@
     },
     {
       "domain": "twitter.com",
-      "count": 1187
+      "count": 1190
     },
     {
       "domain": "instagram.com",
-      "count": 1136
+      "count": 1138
     },
     {
       "domain": "userway.org",
-      "count": 1101
+      "count": 1104
     },
     {
       "domain": "jsdelivr.net",
@@ -279,7 +279,7 @@
     },
     {
       "domain": "mindev.gov.gr",
-      "count": 709
+      "count": 711
     },
     {
       "domain": "linkedin.com",
@@ -306,20 +306,20 @@
       "count": 489
     },
     {
+      "domain": "culture.gov.gr",
+      "count": 488
+    },
+    {
       "domain": "eopyy.gov.gr",
       "count": 481
     },
     {
       "domain": "minagric.gr",
-      "count": 468
-    },
-    {
-      "domain": "culture.gov.gr",
-      "count": 462
+      "count": 471
     },
     {
       "domain": "ypes.gr",
-      "count": 461
+      "count": 465
     },
     {
       "domain": "cityofathens.gr",
@@ -370,20 +370,20 @@
       "count": 343
     },
     {
+      "domain": "moh.gov.gr",
+      "count": 318
+    },
+    {
       "domain": "ppel.gov.gr",
       "count": 308
     },
     {
       "domain": "x.com",
-      "count": 305
+      "count": 306
     },
     {
       "domain": "vvv.gov.gr",
       "count": 305
-    },
-    {
-      "domain": "moh.gov.gr",
-      "count": 295
     },
     {
       "domain": "pde.gov.gr",
@@ -402,17 +402,17 @@
       "count": 275
     },
     {
-      "domain": "wp.com",
-      "count": 263
+      "domain": "pnai.gov.gr",
+      "count": 270
     }
   ],
   "relationship_types": {
-    "editorial_link": 5130,
-    "form_destination": 382,
-    "image_or_media_dependency": 668,
-    "script_dependency": 1303,
-    "stylesheet_dependency": 1069,
+    "editorial_link": 5135,
+    "form_destination": 384,
+    "image_or_media_dependency": 673,
+    "script_dependency": 1307,
+    "stylesheet_dependency": 1075,
     "font_or_preload_dependency": 319
   },
-  "generated_at": "2026-11-26T17:16:53.801180+00:00"
+  "generated_at": "2026-11-29T06:35:11.273145+00:00"
 }

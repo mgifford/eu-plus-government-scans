@@ -1,11 +1,11 @@
 {
   "country_code": "AUSTRIA",
-  "total_relationships": 2996,
+  "total_relationships": 2998,
   "total_source_domains": 37,
   "top_source_domains": [
     {
       "domain": "steiermark.at",
-      "count": 19624
+      "count": 19703
     },
     {
       "domain": "ooe.gv.at",
@@ -155,7 +155,7 @@
   "top_target_domains": [
     {
       "domain": "steiermark.at",
-      "count": 10662
+      "count": 10721
     },
     {
       "domain": "ooe.gv.at",
@@ -227,7 +227,7 @@
     },
     {
       "domain": "uwz.at",
-      "count": 306
+      "count": 312
     },
     {
       "domain": "kaernten.at",
@@ -283,19 +283,19 @@
     },
     {
       "domain": "bfvfb.at",
-      "count": 189
+      "count": 192
     },
     {
       "domain": "bfvff.at",
-      "count": 189
+      "count": 192
+    },
+    {
+      "domain": "flickr.com",
+      "count": 181
     },
     {
       "domain": "dioezese-linz.at",
       "count": 180
-    },
-    {
-      "domain": "flickr.com",
-      "count": 178
     },
     {
       "domain": "altstoffsammelzentrum.at",
@@ -318,16 +318,16 @@
       "count": 135
     },
     {
+      "domain": "fdisk.at",
+      "count": 132
+    },
+    {
       "domain": "polizei.gv.at",
       "count": 130
     },
     {
       "domain": "standortooe.at",
       "count": 130
-    },
-    {
-      "domain": "fdisk.at",
-      "count": 129
     },
     {
       "domain": "gem2go.info",
@@ -356,11 +356,11 @@
   ],
   "relationship_types": {
     "editorial_link": 1572,
-    "form_destination": 293,
+    "form_destination": 294,
     "image_or_media_dependency": 342,
     "script_dependency": 389,
-    "stylesheet_dependency": 357,
+    "stylesheet_dependency": 358,
     "font_or_preload_dependency": 43
   },
-  "generated_at": "2026-11-26T17:16:53.990939+00:00"
+  "generated_at": "2026-11-29T15:56:08.251241+00:00"
 }

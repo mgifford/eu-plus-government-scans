@@ -1,7 +1,7 @@
 {
   "country_code": "PORTUGAL",
-  "total_relationships": 13637,
-  "total_source_domains": 389,
+  "total_relationships": 13679,
+  "total_source_domains": 390,
   "top_source_domains": [
     {
       "domain": "madeira.gov.pt",
@@ -17,7 +17,7 @@
     },
     {
       "domain": "cm-porto.pt",
-      "count": 2597
+      "count": 2655
     },
     {
       "domain": "ipdj.gov.pt",
@@ -72,12 +72,12 @@
       "count": 1113
     },
     {
-      "domain": "cm-portimao.pt",
-      "count": 1047
+      "domain": "parlamento.pt",
+      "count": 1087
     },
     {
-      "domain": "parlamento.pt",
-      "count": 1046
+      "domain": "cm-portimao.pt",
+      "count": 1047
     },
     {
       "domain": "cm-almada.pt",
@@ -207,27 +207,27 @@
   "top_target_domains": [
     {
       "domain": "googleapis.com",
-      "count": 4539
+      "count": 4544
     },
     {
       "domain": "facebook.com",
-      "count": 4218
+      "count": 4221
     },
     {
       "domain": "youtube.com",
-      "count": 3424
+      "count": 3427
     },
     {
       "domain": "instagram.com",
-      "count": 3281
+      "count": 3284
     },
     {
       "domain": "googletagmanager.com",
-      "count": 2986
+      "count": 2992
     },
     {
       "domain": "google.com",
-      "count": 2857
+      "count": 2860
     },
     {
       "domain": "madeira.gov.pt",
@@ -235,7 +235,7 @@
     },
     {
       "domain": "livroreclamacoes.pt",
-      "count": 1812
+      "count": 1815
     },
     {
       "domain": "justica.gov.pt",
@@ -247,7 +247,7 @@
     },
     {
       "domain": "portugal.gov.pt",
-      "count": 1599
+      "count": 1601
     },
     {
       "domain": "wiremaze.com",
@@ -255,7 +255,7 @@
     },
     {
       "domain": "parlamento.pt",
-      "count": 1497
+      "count": 1522
     },
     {
       "domain": "azores.gov.pt",
@@ -267,7 +267,7 @@
     },
     {
       "domain": "twitter.com",
-      "count": 1430
+      "count": 1431
     },
     {
       "domain": "presidencia.pt",
@@ -275,11 +275,11 @@
     },
     {
       "domain": "cm-porto.pt",
-      "count": 1205
+      "count": 1223
     },
     {
       "domain": "gstatic.com",
-      "count": 1186
+      "count": 1189
     },
     {
       "domain": "linkedin.com",
@@ -347,11 +347,11 @@
     },
     {
       "domain": "bootstrapcdn.com",
-      "count": 594
+      "count": 599
     },
     {
       "domain": "jquery.com",
-      "count": 574
+      "count": 576
     },
     {
       "domain": "cm-camaradelobos.pt",
@@ -407,12 +407,12 @@
     }
   ],
   "relationship_types": {
-    "font_or_preload_dependency": 448,
-    "script_dependency": 2137,
-    "editorial_link": 7605,
-    "stylesheet_dependency": 1562,
-    "form_destination": 746,
-    "image_or_media_dependency": 1139
+    "font_or_preload_dependency": 449,
+    "script_dependency": 2146,
+    "editorial_link": 7621,
+    "stylesheet_dependency": 1570,
+    "form_destination": 749,
+    "image_or_media_dependency": 1144
   },
-  "generated_at": "2026-11-26T17:16:54.379311+00:00"
+  "generated_at": "2026-11-29T06:35:12.177944+00:00"
 }

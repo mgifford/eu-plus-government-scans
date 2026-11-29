@@ -29,7 +29,7 @@
     },
     {
       "domain": "iem.gov.lv",
-      "count": 726
+      "count": 736
     },
     {
       "domain": "kem.gov.lv",
@@ -44,16 +44,16 @@
       "count": 510
     },
     {
+      "domain": "vid.gov.lv",
+      "count": 505
+    },
+    {
       "domain": "lnkc.gov.lv",
       "count": 495
     },
     {
       "domain": "daba.gov.lv",
       "count": 492
-    },
-    {
-      "domain": "vid.gov.lv",
-      "count": 490
     },
     {
       "domain": "fid.gov.lv",
@@ -76,6 +76,10 @@
       "count": 428
     },
     {
+      "domain": "lgia.gov.lv",
+      "count": 425
+    },
+    {
       "domain": "pmlp.gov.lv",
       "count": 421
     },
@@ -86,10 +90,6 @@
     {
       "domain": "stars.gov.lv",
       "count": 408
-    },
-    {
-      "domain": "lgia.gov.lv",
-      "count": 407
     },
     {
       "domain": "mod.gov.lv",
@@ -211,27 +211,27 @@
     },
     {
       "domain": "facebook.com",
-      "count": 2316
+      "count": 2318
     },
     {
       "domain": "youtube.com",
-      "count": 1631
+      "count": 1633
     },
     {
       "domain": "latvija.gov.lv",
-      "count": 1517
+      "count": 1518
     },
     {
       "domain": "twitter.com",
-      "count": 1360
+      "count": 1362
     },
     {
       "domain": "instagram.com",
-      "count": 1327
+      "count": 1329
     },
     {
       "domain": "linkedin.com",
-      "count": 986
+      "count": 987
     },
     {
       "domain": "googleapis.com",
@@ -247,7 +247,7 @@
     },
     {
       "domain": "flickr.com",
-      "count": 581
+      "count": 582
     },
     {
       "domain": "jelgava.lv",
@@ -271,7 +271,7 @@
     },
     {
       "domain": "iem.gov.lv",
-      "count": 389
+      "count": 399
     },
     {
       "domain": "jsdelivr.net",
@@ -295,7 +295,7 @@
     },
     {
       "domain": "vid.gov.lv",
-      "count": 273
+      "count": 280
     },
     {
       "domain": "europa.eu",
@@ -323,7 +323,7 @@
     },
     {
       "domain": "lgia.gov.lv",
-      "count": 231
+      "count": 235
     },
     {
       "domain": "viaa.gov.lv",
@@ -374,12 +374,12 @@
       "count": 182
     },
     {
-      "domain": "siva.gov.lv",
+      "domain": "varam.gov.lv",
       "count": 180
     },
     {
-      "domain": "varam.gov.lv",
-      "count": 179
+      "domain": "siva.gov.lv",
+      "count": 180
     },
     {
       "domain": "dreamapply.com",
@@ -390,16 +390,16 @@
       "count": 176
     },
     {
+      "domain": "mod.gov.lv",
+      "count": 175
+    },
+    {
       "domain": "ldc.gov.lv",
       "count": 175
     },
     {
       "domain": "rs.gov.lv",
       "count": 175
-    },
-    {
-      "domain": "mod.gov.lv",
-      "count": 174
     },
     {
       "domain": "spkc.gov.lv",
@@ -414,5 +414,5 @@
     "font_or_preload_dependency": 142,
     "form_destination": 202
   },
-  "generated_at": "2026-11-22T06:04:41.797579+00:00"
+  "generated_at": "2026-11-29T00:13:27.249662+00:00"
 }
