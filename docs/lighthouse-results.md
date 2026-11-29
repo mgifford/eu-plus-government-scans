@@ -5,12 +5,12 @@ layout: page
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-11-29 09:04 UTC — last scan: 2026-11-29_
+_Stats as of 2026-11-29 16:13 UTC — last scan: 2026-11-29_
 
-**2,115** scan batches run
+**2,129** scan batches run
 
 **87,690** of **87,696** available pages audited (**100.0%** coverage)
-**75,614** successful audits (**86.2%** of audited)
+**75,631** successful audits (**86.2%** of audited)
 
 **Overall average Lighthouse scores** (0–100 scale):
 
