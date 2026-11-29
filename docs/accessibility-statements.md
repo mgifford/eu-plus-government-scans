@@ -5,7 +5,7 @@ layout: page
 
 <!-- ACCESSIBILITY_STATS_START -->
 
-_Stats as of 2026-11-29 00:41 UTC — last scan: 2026-11-28_
+_Stats as of 2026-11-29 06:26 UTC — last scan: 2026-11-28_
 
 **596** scan batches run
 
