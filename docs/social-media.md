@@ -24,11 +24,11 @@ layout: page
 <div id="sm-tier-pie-container" style="float:right;margin:0 0 1rem 1.5rem;width:260px;max-width:45%;">
 <svg role="img" aria-labelledby="pie-title pie-desc" viewBox="0 0 240 314" width="240" height="314" xmlns="http://www.w3.org/2000/svg">
 <title id="pie-title">Social media tier distribution</title>
-<desc id="pie-desc">Pie chart: social media tier distribution across 87,696 scanned pages. Legacy only: 32,821 (37.4%), Modern only: 140 (0.2%), Mixed: 1,138 (1.3%), No Social: 48,452 (55.2%)</desc>
-<path d="M 120,110 L 120.000,20.000 A 90,90 0 0,1 174.000,182.000 Z" fill="#1a8cd8" stroke="#fff" stroke-width="1"><title>Twitter/X only: 32,821 (39.8%)</title></path>
-<path d="M 120,110 L 174.000,182.000 A 90,90 0 0,1 173.229,182.572 Z" fill="#0085ff" stroke="#fff" stroke-width="1"><title>Modern only: 140 (0.2%)</title></path>
-<path d="M 120,110 L 173.229,182.572 A 90,90 0 0,1 166.752,186.904 Z" fill="#7856ff" stroke="#fff" stroke-width="1"><title>Mixed: 1,138 (1.4%)</title></path>
-<path d="M 120,110 L 166.752,186.904 A 90,90 0 1,1 120.000,20.000 Z" fill="#cccccc" stroke="#fff" stroke-width="1"><title>No Social: 48,452 (58.7%)</title></path>
+<desc id="pie-desc">Pie chart: social media tier distribution across 87,696 scanned pages. Legacy only: 32,865 (37.5%), Modern only: 140 (0.2%), Mixed: 1,138 (1.3%), No Social: 48,435 (55.2%)</desc>
+<path d="M 120,110 L 120.000,20.000 A 90,90 0 0,1 173.817,182.137 Z" fill="#1a8cd8" stroke="#fff" stroke-width="1"><title>Twitter/X only: 32,865 (39.8%)</title></path>
+<path d="M 120,110 L 173.817,182.137 A 90,90 0 0,1 173.046,182.706 Z" fill="#0085ff" stroke="#fff" stroke-width="1"><title>Modern only: 140 (0.2%)</title></path>
+<path d="M 120,110 L 173.046,182.706 A 90,90 0 0,1 166.559,187.021 Z" fill="#7856ff" stroke="#fff" stroke-width="1"><title>Mixed: 1,138 (1.4%)</title></path>
+<path d="M 120,110 L 166.559,187.021 A 90,90 0 1,1 120.000,20.000 Z" fill="#cccccc" stroke="#fff" stroke-width="1"><title>No Social: 48,435 (58.7%)</title></path>
 <rect x="20" y="216" width="14" height="14" fill="#1a8cd8"/>
 <text x="40" y="227" font-size="11" font-family="sans-serif" fill="#333">Twitter/X only (39.8%)</text>
 <rect x="20" y="238" width="14" height="14" fill="#0085ff"/>
@@ -41,23 +41,23 @@ layout: page
 <p style="text-align:center;font-size:0.75em;margin:0.3rem 0 0;color:#555;font-style:italic;">Social media tier distribution</p>
 </div>
 
-_Stats as of 2026-11-30 19:32 UTC — last scan: 2026-11-30_
+_Stats as of 2026-11-30 21:55 UTC — last scan: 2026-11-30_
 
-**455** scan batches run
+**456** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
-**82,545** of **87,690** scanned pages were reachable (**94.1%**)
+**82,572** of **87,690** scanned pages were reachable (**94.2%**)
 
 **Legacy social media** (older, centralised platforms):
 
 | Platform | Pages with link | % of scanned | % of reachable |
 |----------|----------------|:------------:|:--------------:|
-| 🐦 Twitter | **13,722** | 15.6% | 16.6% |
-| ✖ X | **3,905** | 4.5% | 4.7% |
-| 👍 Facebook | **29,635** | 33.8% | 35.9% |
-| 💼 LinkedIn | **10,837** | 12.4% | 13.1% |
-| TikTok | **1,670** | 1.9% | 2.0% |
-| YouTube | **11,371** | 13.0% | 13.8% |
+| 🐦 Twitter | **13,737** | 15.7% | 16.6% |
+| ✖ X | **3,908** | 4.5% | 4.7% |
+| 👍 Facebook | **29,650** | 33.8% | 35.9% |
+| 💼 LinkedIn | **10,842** | 12.4% | 13.1% |
+| TikTok | **1,673** | 1.9% | 2.0% |
+| YouTube | **11,568** | 13.2% | 14.0% |
 
 **Modern / open social media** (decentralised or open platforms):
 
@@ -103,7 +103,7 @@ Countries ranked by **Digital Sovereignty Score**: the percentage of reachable p
 | 21 | Belgium | 58.5% | 722 | 4 | 41.5% | 🥉 Growing |
 | 22 | Hungary | 57.5% | 220 | 2 | 42.5% | 🥉 Growing |
 | 23 | Bulgaria | 56.7% | 173 | 0 | 43.3% | 🥉 Growing |
-| 24 | Spain | 53.9% | 2,988 | 2 | 46.1% | 🥉 Growing |
+| 24 | Spain | 53.3% | 2,971 | 2 | 46.7% | 🥉 Growing |
 | 25 | Austria | 52.2% | 412 | 0 | 47.8% | 🥉 Growing |
 | 26 | Estonia | 50.3% | 193 | 0 | 49.7% | 🥉 Growing |
 | 27 | Cyprus | 48.3% | 14 | 0 | 51.7% | 🥉 Growing |
@@ -149,11 +149,11 @@ Countries ranked by **Digital Sovereignty Score**: the percentage of reachable p
 | Romania | 807 | 807 | 352 | 60.8% | 211 | 138 | 43 | 8 | 136 | 16 | 5 | 46 | 3 | 0 | 0 | 0 | 0 | 3 | Aug 2026 – Nov 2026 |
 | Slovakia | 442 | 442 | 418 | 61.2% | 256 | 161 | 19 | 12 | 154 | 62 | 10 | 77 | 0 | 1 | 1 | 0 | 0 | 0 | Aug 2026 – Nov 2026 |
 | Slovenia | 214 | 214 | 208 | 62.5% | 130 | 77 | 24 | 7 | 68 | 12 | 6 | 47 | 0 | 1 | 1 | 0 | 0 | 0 | Aug 2026 – Nov 2026 |
-| Spain | 6,091 | 6,091 | 5,551 | 53.9% | 2,988 | 2,478 | 1,662 | 528 | 1,840 | 558 | 169 | 1,123 | 2 | 83 | 75 | 0 | 0 | 10 | Aug 2026 – Nov 2026 |
+| Spain | 6,091 | 6,091 | 5,578 | 53.3% | 2,971 | 2,522 | 1,677 | 531 | 1,855 | 563 | 172 | 1,320 | 2 | 83 | 75 | 0 | 0 | 10 | Aug 2026 – Nov 2026 |
 | Sweden | 1,702 | 1,702 | 1,633 | 61.6% | 1,005 | 609 | 82 | 22 | 507 | 419 | 27 | 214 | 1 | 18 | 18 | 0 | 0 | 1 | Aug 2026 – Nov 2026 |
 | Switzerland | 2,123 | 2,123 | 2,085 | 62.9% | 1,302 | 696 | 197 | 232 | 228 | 555 | 12 | 423 | 9 | 78 | 56 | 0 | 0 | 33 | Aug 2026 – Nov 2026 |
 | United Kingdom | 19,511 | 19,511 | 18,749 | 62.4% | 11,696 | 6,917 | 3,642 | 1,032 | 6,217 | 2,495 | 233 | 1,175 | 7 | 129 | 131 | 0 | 0 | 5 | Aug 2026 – Nov 2026 |
-| **Total** | **87,696** | **87,696** | **82,551** | **58.9%** | **48,452** | **32,821** | **13,728** | **3,911** | **29,641** | **10,837** | **1,670** | **11,377** | **140** | **1,138** | **881** | **0** | **0** | **499** | — |
+| **Total** | **87,696** | **87,696** | **82,578** | **58.8%** | **48,435** | **32,865** | **13,743** | **3,914** | **29,656** | **10,842** | **1,673** | **11,574** | **140** | **1,138** | **881** | **0** | **0** | **499** | — |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open. Full machine-readable data is available as the [social-media-data.json artifact (machine-readable JSON)](https://github.com/mgifford/eu-plus-government-scans/actions/workflows/generate-scan-progress.yml).
 
