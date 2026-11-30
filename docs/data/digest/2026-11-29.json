@@ -1,0 +1,5046 @@
+{
+ "schema": 1,
+ "week": {
+  "first_day": "2026-11-23",
+  "last_day": "2026-11-29"
+ },
+ "generated_at": "2026-11-30T20:29:51.350686+00:00",
+ "notes": {
+  "pages_rechecked": "pages whose latest reachable scan falls in the week and that have enough earlier comparable scans to compare against",
+  "gained": "pages whose latest scan found the item while every earlier comparable scan did not, per group",
+  "lost": "pages whose latest scan did not find the item while every earlier comparable scan did, per group",
+  "earlier_checks": "number of earlier comparable scans of the page",
+  "links": "links found by the latest scan; credential parameters masked",
+  "host": "page host without a leading www., used to count websites"
+ },
+ "sections": {
+  "open_social_platforms": {
+   "status": "skipped",
+   "reason": "only 1 pages could be compared with earlier scans this week; at least 500 are needed",
+   "source": {
+    "artifact": "social-media-metadata",
+    "table": "url_social_media_results",
+    "min_platforms_version": 3,
+    "newest_scan": "2026-11-29T17:43:49.977311+00:00"
+   }
+  },
+  "accessibility_statements": {
+   "status": "drafted",
+   "source": {
+    "artifact": "accessibility-metadata",
+    "table": "url_accessibility_results",
+    "newest_scan": "2026-11-29T18:01:27.276698+00:00"
+   },
+   "rule": "A page gained a statement when its latest successful scan (reachable and parsed without error) found an accessibility statement link and at least 2 earlier successful scans all found none; it lost one when all of those earlier scans found one and the latest does not.",
+   "pages_rechecked": 13558,
+   "countries_rechecked": 28,
+   "by_country": [
+    {
+     "country_code": "AUSTRIA",
+     "country": "Austria",
+     "pages_rechecked": 231,
+     "gained": {
+      "statement": 1
+     },
+     "lost": {
+      "statement": 2
+     }
+    },
+    {
+     "country_code": "BELGIUM",
+     "country": "Belgium",
+     "pages_rechecked": 111,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 1
+     }
+    },
+    {
+     "country_code": "BULGARIA",
+     "country": "Bulgaria",
+     "pages_rechecked": 109,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 2
+     }
+    },
+    {
+     "country_code": "CANADA",
+     "country": "Canada",
+     "pages_rechecked": 838,
+     "gained": {
+      "statement": 5
+     },
+     "lost": {
+      "statement": 8
+     }
+    },
+    {
+     "country_code": "CROATIA",
+     "country": "Croatia",
+     "pages_rechecked": 240,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 9
+     }
+    },
+    {
+     "country_code": "CZECHIA",
+     "country": "Czechia",
+     "pages_rechecked": 98,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 0
+     }
+    },
+    {
+     "country_code": "DENMARK",
+     "country": "Denmark",
+     "pages_rechecked": 1179,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 4
+     }
+    },
+    {
+     "country_code": "ESTONIA",
+     "country": "Estonia",
+     "pages_rechecked": 380,
+     "gained": {
+      "statement": 1
+     },
+     "lost": {
+      "statement": 0
+     }
+    },
+    {
+     "country_code": "FINLAND",
+     "country": "Finland",
+     "pages_rechecked": 187,
+     "gained": {
+      "statement": 1
+     },
+     "lost": {
+      "statement": 0
+     }
+    },
+    {
+     "country_code": "FRANCE",
+     "country": "France",
+     "pages_rechecked": 1056,
+     "gained": {
+      "statement": 4
+     },
+     "lost": {
+      "statement": 6
+     }
+    },
+    {
+     "country_code": "GERMANY",
+     "country": "Germany",
+     "pages_rechecked": 613,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 2
+     }
+    },
+    {
+     "country_code": "GREECE",
+     "country": "Greece",
+     "pages_rechecked": 630,
+     "gained": {
+      "statement": 10
+     },
+     "lost": {
+      "statement": 11
+     }
+    },
+    {
+     "country_code": "HUNGARY",
+     "country": "Hungary",
+     "pages_rechecked": 282,
+     "gained": {
+      "statement": 4
+     },
+     "lost": {
+      "statement": 0
+     }
+    },
+    {
+     "country_code": "ICELAND",
+     "country": "Iceland",
+     "pages_rechecked": 140,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 0
+     }
+    },
+    {
+     "country_code": "IRELAND",
+     "country": "Ireland",
+     "pages_rechecked": 492,
+     "gained": {
+      "statement": 7
+     },
+     "lost": {
+      "statement": 5
+     }
+    },
+    {
+     "country_code": "ITALY",
+     "country": "Italy",
+     "pages_rechecked": 228,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 0
+     }
+    },
+    {
+     "country_code": "LATVIA",
+     "country": "Latvia",
+     "pages_rechecked": 212,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 3
+     }
+    },
+    {
+     "country_code": "LITHUANIA",
+     "country": "Lithuania",
+     "pages_rechecked": 110,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 0
+     }
+    },
+    {
+     "country_code": "LUXEMBOURG",
+     "country": "Luxembourg",
+     "pages_rechecked": 10,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 0
+     }
+    },
+    {
+     "country_code": "MALTA",
+     "country": "Malta",
+     "pages_rechecked": 590,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 319
+     }
+    },
+    {
+     "country_code": "NETHERLANDS",
+     "country": "Netherlands",
+     "pages_rechecked": 199,
+     "gained": {
+      "statement": 1
+     },
+     "lost": {
+      "statement": 1
+     }
+    },
+    {
+     "country_code": "POLAND",
+     "country": "Poland",
+     "pages_rechecked": 284,
+     "gained": {
+      "statement": 3
+     },
+     "lost": {
+      "statement": 0
+     }
+    },
+    {
+     "country_code": "PORTUGAL",
+     "country": "Portugal",
+     "pages_rechecked": 1015,
+     "gained": {
+      "statement": 14
+     },
+     "lost": {
+      "statement": 7
+     }
+    },
+    {
+     "country_code": "ROMANIA",
+     "country": "Romania",
+     "pages_rechecked": 33,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 0
+     }
+    },
+    {
+     "country_code": "SPAIN",
+     "country": "Spain",
+     "pages_rechecked": 470,
+     "gained": {
+      "statement": 5
+     },
+     "lost": {
+      "statement": 6
+     }
+    },
+    {
+     "country_code": "SWEDEN",
+     "country": "Sweden",
+     "pages_rechecked": 736,
+     "gained": {
+      "statement": 1
+     },
+     "lost": {
+      "statement": 7
+     }
+    },
+    {
+     "country_code": "SWITZERLAND",
+     "country": "Switzerland",
+     "pages_rechecked": 1940,
+     "gained": {
+      "statement": 4
+     },
+     "lost": {
+      "statement": 41
+     }
+    },
+    {
+     "country_code": "UNITED_KINGDOM_UK",
+     "country": "United Kingdom",
+     "pages_rechecked": 1145,
+     "gained": {
+      "statement": 32
+     },
+     "lost": {
+      "statement": 24
+     }
+    }
+   ],
+   "gained": {
+    "statement": [
+     {
+      "url": "http://filmotecaextremadura.juntaex.es/",
+      "host": "filmotecaextremadura.juntaex.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-11-26T09:13:13.662103+00:00",
+      "earlier_checks": 3,
+      "links": [
+       "https://www.juntaex.es/accesibilidad"
+      ]
+     },
+     {
+      "url": "http://filmotecaextremadura.juntaex.es/web/1256",
+      "host": "filmotecaextremadura.juntaex.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-11-26T09:13:16.227134+00:00",
+      "earlier_checks": 3,
+      "links": [
+       "https://www.juntaex.es/accesibilidad"
+      ]
+     },
+     {
+      "url": "https://active.lambeth.gov.uk/",
+      "host": "active.lambeth.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T00:48:24.273477+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://active.lambeth.gov.uk/website-accessibility/"
+      ]
+     },
+     {
+      "url": "https://active.lambeth.gov.uk/memberships/",
+      "host": "active.lambeth.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T00:48:25.832610+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://active.lambeth.gov.uk/website-accessibility/"
+      ]
+     },
+     {
+      "url": "https://active.lambeth.gov.uk/more-than-a-gym/",
+      "host": "active.lambeth.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T00:48:27.049941+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://active.lambeth.gov.uk/website-accessibility/"
+      ]
+     },
+     {
+      "url": "https://agenciatributaria.carm.es/contribuyentes",
+      "host": "agenciatributaria.carm.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-11-26T08:59:22.205479+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://agenciatributaria.carm.es/accesibilidad"
+      ]
+     },
+     {
+      "url": "https://agenciatributaria.carm.es/web/guest/oficina-virtual",
+      "host": "agenciatributaria.carm.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-11-26T08:59:24.036889+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://agenciatributaria.carm.es/accesibilidad"
+      ]
+     },
+     {
+      "url": "https://agenda.cm-pontadosol.pt/",
+      "host": "agenda.cm-pontadosol.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-23T21:23:29.673485+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://accessmonitor.acessibilidade.gov.pt/results/https:%2F%2Fagenda.cm-pontadosol.pt%2F",
+       "https://www.cm-pontadosol.pt/viver/informacoes-uteis/acessibilidade-e-navegabilidade"
+      ]
+     },
+     {
+      "url": "https://agenda.cm-pontadosol.pt/menu/detalhe-evento?50.%C2%AA_Volta_%C3%A0_Madeira_em_Bicicleta_%E2%80%93_FACCO&name=NjA3XzUwLsKqX1ZvbHRhX8OgX01hZGVpcmFfZW1fQmljaWNsZXRhX+KAk19GQUNDTw==",
+      "host": "agenda.cm-pontadosol.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-23T21:23:35.573197+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://accessmonitor.acessibilidade.gov.pt/results/https:%2F%2Fagenda.cm-pontadosol.pt%2F",
+       "https://www.cm-pontadosol.pt/viver/informacoes-uteis/acessibilidade-e-navegabilidade"
+      ]
+     },
+     {
+      "url": "https://aide.france-identite.gouv.fr/",
+      "host": "aide.france-identite.gouv.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-24T10:32:07.686931+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://france-identite.gouv.fr/accessibilite/"
+      ]
+     },
+     {
+      "url": "https://aide.france-identite.gouv.fr/kb/fr/creer-mon-identite-numerique-248748",
+      "host": "aide.france-identite.gouv.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-24T10:32:09.984459+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://france-identite.gouv.fr/accessibilite/"
+      ]
+     },
+     {
+      "url": "https://aide.france-identite.gouv.fr/kb/fr/utiliser-mon-identite-numerique-248749",
+      "host": "aide.france-identite.gouv.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-24T10:32:11.234463+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://france-identite.gouv.fr/accessibilite/"
+      ]
+     },
+     {
+      "url": "https://airliemedicalpracticeleven.scot.nhs.uk/clinics-services/",
+      "host": "airliemedicalpracticeleven.scot.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T00:51:09.516000+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://airliemedicalpracticeleven.scot.nhs.uk/accessibility-statement/"
+      ]
+     },
+     {
+      "url": "https://airliemedicalpracticeleven.scot.nhs.uk/privacy-policy-new",
+      "host": "airliemedicalpracticeleven.scot.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T00:51:11.103871+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://airliemedicalpracticeleven.scot.nhs.uk/accessibility-statement/"
+      ]
+     },
+     {
+      "url": "https://airport.wroclaw.pl/",
+      "host": "airport.wroclaw.pl",
+      "country_code": "POLAND",
+      "country": "Poland",
+      "scanned_at": "2026-11-27T01:35:35.857271+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://airport.wroclaw.pl/deklaracja-dostepnosci/"
+      ]
+     },
+     {
+      "url": "https://airport.wroclaw.pl/pasazer/odlatuje/executive-lounge-i-fast-track/",
+      "host": "airport.wroclaw.pl",
+      "country_code": "POLAND",
+      "country": "Poland",
+      "scanned_at": "2026-11-27T01:35:37.848925+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://airport.wroclaw.pl/deklaracja-dostepnosci/"
+      ]
+     },
+     {
+      "url": "https://airport.wroclaw.pl/pasazer/przylatuje/sprawdz-status-lotu/",
+      "host": "airport.wroclaw.pl",
+      "country_code": "POLAND",
+      "country": "Poland",
+      "scanned_at": "2026-11-27T01:35:39.635256+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://airport.wroclaw.pl/deklaracja-dostepnosci/"
+      ]
+     },
+     {
+      "url": "https://alkoreg.agri.ee/",
+      "host": "alkoreg.agri.ee",
+      "country_code": "ESTONIA",
+      "country": "Estonia",
+      "scanned_at": "2026-11-28T17:30:01.731208+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://alkoreg.agri.ee/juurdepaasetavus"
+      ]
+     },
+     {
+      "url": "https://amersham-tc.gov.uk/",
+      "host": "amersham-tc.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T00:52:22.717514+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://amersham-tc.gov.uk/accessibility-statement/"
+      ]
+     },
+     {
+      "url": "https://amersham-tc.gov.uk/old-amersham-market-saturday-8th-march-2025/",
+      "host": "amersham-tc.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T00:52:26.286804+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://amersham-tc.gov.uk/accessibility-statement/"
+      ]
+     },
+     {
+      "url": "https://amersham-tc.gov.uk/privacy-policy/",
+      "host": "amersham-tc.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T00:52:29.849339+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://amersham-tc.gov.uk/accessibility-statement/"
+      ]
+     },
+     {
+      "url": "https://answers.lbbd.gov.uk/",
+      "host": "answers.lbbd.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T00:53:11.387646+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://answers.lbbd.gov.uk/accessibility?returnTo=%2F"
+      ]
+     },
+     {
+      "url": "https://apps.northlincs.gov.uk/",
+      "host": "apps.northlincs.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T00:56:31.304733+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://apps.northlincs.gov.uk/accessibility"
+      ]
+     },
+     {
+      "url": "https://apps.northlincs.gov.uk/application/pa-2025-869",
+      "host": "apps.northlincs.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T00:56:33.344477+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://apps.northlincs.gov.uk/accessibility"
+      ]
+     },
+     {
+      "url": "https://apps.northlincs.gov.uk/application/pa-scr-2025-898",
+      "host": "apps.northlincs.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T00:56:35.088195+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://apps.northlincs.gov.uk/accessibility"
+      ]
+     },
+     {
+      "url": "https://atendimento.cm-amadora.pt/",
+      "host": "atendimento.cm-amadora.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:18:35.240908+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://atendimento.cm-amadora.pt/acessibilidade"
+      ]
+     },
+     {
+      "url": "https://atendimento.cm-amadora.pt/pages/721",
+      "host": "atendimento.cm-amadora.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:18:39.808979+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://atendimento.cm-amadora.pt/acessibilidade"
+      ]
+     },
+     {
+      "url": "https://auth.identify.crowncommercial.gov.uk/",
+      "host": "auth.identify.crowncommercial.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:00:26.731787+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://auth.identify.crowncommercial.gov.uk/accessibility-statement"
+      ]
+     },
+     {
+      "url": "https://balaamstreetsurgery.nhs.uk/",
+      "host": "balaamstreetsurgery.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:01:07.169865+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://balaamstreetsurgery.nhs.uk/accessibility/"
+      ]
+     },
+     {
+      "url": "https://balaamstreetsurgery.nhs.uk/self-refer/",
+      "host": "balaamstreetsurgery.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:01:08.470306+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://balaamstreetsurgery.nhs.uk/accessibility/"
+      ]
+     },
+     {
+      "url": "https://baldocksurgery.nhs.uk/",
+      "host": "baldocksurgery.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:01:09.998620+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://baldocksurgery.nhs.uk/about-section/practice-policies/accessibility/"
+      ]
+     },
+     {
+      "url": "https://baldocksurgery.nhs.uk/cookie-information/",
+      "host": "baldocksurgery.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:01:11.263999+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://baldocksurgery.nhs.uk/about-section/practice-policies/accessibility/"
+      ]
+     },
+     {
+      "url": "https://baldocksurgery.nhs.uk/services/appointments/",
+      "host": "baldocksurgery.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:01:12.868787+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://baldocksurgery.nhs.uk/about-section/practice-policies/accessibility/"
+      ]
+     },
+     {
+      "url": "https://beauchiefmedicalpractice.nhs.uk/",
+      "host": "beauchiefmedicalpractice.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:02:52.253568+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://beauchiefmedicalpractice.nhs.uk/about/practice-policies/accessibility/"
+      ]
+     },
+     {
+      "url": "https://beauchiefmedicalpractice.nhs.uk/appointments/",
+      "host": "beauchiefmedicalpractice.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:02:53.583835+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://beauchiefmedicalpractice.nhs.uk/about/practice-policies/accessibility/"
+      ]
+     },
+     {
+      "url": "https://behaviourchange.hee.nhs.uk/",
+      "host": "behaviourchange.hee.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:03:41.391771+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://www.hee.nhs.uk/accessibility-statement"
+      ]
+     },
+     {
+      "url": "https://behaviourchange.hee.nhs.uk/privacy",
+      "host": "behaviourchange.hee.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:03:42.731342+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://www.hee.nhs.uk/accessibility-statement"
+      ]
+     },
+     {
+      "url": "https://bradfordresearch.nhs.uk/",
+      "host": "bradfordresearch.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:09:08.372942+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://bradfordresearch.nhs.uk//accessibility-statement/"
+      ]
+     },
+     {
+      "url": "https://bradfordresearch.nhs.uk/first-newborn-babies-tested-for-over-200-genetic-conditions-as-world-leading-study-begins-at-bradford-teaching-hospitals-and-other-nhs-hospitals-across-the-country/",
+      "host": "bradfordresearch.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:09:09.570731+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://bradfordresearch.nhs.uk//accessibility-statement/"
+      ]
+     },
+     {
+      "url": "https://bradfordresearch.nhs.uk/researchers-hub/",
+      "host": "bradfordresearch.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:09:11.729194+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://bradfordresearch.nhs.uk//accessibility-statement/"
+      ]
+     },
+     {
+      "url": "https://branchalwoodmedicalpractice.scot.nhs.uk/",
+      "host": "branchalwoodmedicalpractice.scot.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:09:29.030559+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://branchalwoodmedicalpractice.scot.nhs.uk/accessibility/"
+      ]
+     },
+     {
+      "url": "https://branchalwoodmedicalpractice.scot.nhs.uk/alerts/36-wasted-appointments-in-september/",
+      "host": "branchalwoodmedicalpractice.scot.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:09:30.828169+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://branchalwoodmedicalpractice.scot.nhs.uk/accessibility/"
+      ]
+     },
+     {
+      "url": "https://bsw.icb.nhs.uk/",
+      "host": "bsw.icb.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:13:11.800160+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://bsw.icb.nhs.uk/accessibility/"
+      ]
+     },
+     {
+      "url": "https://bsw.icb.nhs.uk/your-health/which-nhs-service-should-i-use/",
+      "host": "bsw.icb.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:13:13.047997+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://bsw.icb.nhs.uk/accessibility/"
+      ]
+     },
+     {
+      "url": "https://bsw.icb.nhs.uk/your-health/which-nhs-service-should-i-use/mental-health-and-coronavirus/",
+      "host": "bsw.icb.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:13:14.367286+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://bsw.icb.nhs.uk/accessibility/"
+      ]
+     },
+     {
+      "url": "https://burnhamoncrouchtowncouncil.gov.uk/",
+      "host": "burnhamoncrouchtowncouncil.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:14:33.837282+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://burnhamoncrouchtowncouncil.gov.uk/accessibility/"
+      ]
+     },
+     {
+      "url": "https://burnhamoncrouchtowncouncil.gov.uk/notices/councillors-available-to-residents-at-the-tuesday-market/",
+      "host": "burnhamoncrouchtowncouncil.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:14:36.945865+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://burnhamoncrouchtowncouncil.gov.uk/accessibility/"
+      ]
+     },
+     {
+      "url": "https://caaj.justica.gov.pt/",
+      "host": "caaj.justica.gov.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:31:25.586255+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://caaj.justica.gov.pt/Acessibilidade"
+      ]
+     },
+     {
+      "url": "https://caaj.justica.gov.pt/Comiss%C3%A3o-de-Fiscaliza%C3%A7%C3%A3o-CFAJ",
+      "host": "caaj.justica.gov.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:31:27.536138+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://caaj.justica.gov.pt/Acessibilidade"
+      ]
+     },
+     {
+      "url": "https://cej.justica.gov.pt/",
+      "host": "cej.justica.gov.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:35:39.513894+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://cej.justica.gov.pt/Acessibilidade"
+      ]
+     },
+     {
+      "url": "https://cej.justica.gov.pt/Noticias/EJTN-Concurso-THEMIS-2025-1",
+      "host": "cej.justica.gov.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:35:41.501681+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://cej.justica.gov.pt/Acessibilidade"
+      ]
+     },
+     {
+      "url": "https://csslaval.gouv.qc.ca/",
+      "host": "csslaval.gouv.qc.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-11-25T01:39:24.820029+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://csslaval.gouv.qc.ca/accessibilite-universelle/"
+      ]
+     },
+     {
+      "url": "https://csslaval.gouv.qc.ca/nous-joindre/",
+      "host": "csslaval.gouv.qc.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-11-25T01:39:26.026666+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://csslaval.gouv.qc.ca/accessibilite-universelle/"
+      ]
+     },
+     {
+      "url": "https://csslaval.gouv.qc.ca/plaintes/",
+      "host": "csslaval.gouv.qc.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-11-25T01:39:27.987464+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://csslaval.gouv.qc.ca/accessibilite-universelle/"
+      ]
+     },
+     {
+      "url": "https://decouvrez.parl.ca/",
+      "host": "decouvrez.parl.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-11-25T01:42:30.983805+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://lop.parl.ca/sites/PublicWebsite/default/fr_CA/About/Accessibility"
+      ]
+     },
+     {
+      "url": "https://decouvrez.parl.ca/sites/Learn/default/fr_CA/VR",
+      "host": "decouvrez.parl.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-11-25T01:42:32.289108+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://lop.parl.ca/sites/PublicWebsite/default/fr_CA/About/Accessibility"
+      ]
+     },
+     {
+      "url": "https://dgaj.justica.gov.pt/",
+      "host": "dgaj.justica.gov.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:53:16.213290+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://dgaj.justica.gov.pt/Acessibilidade"
+      ]
+     },
+     {
+      "url": "https://dgaj.justica.gov.pt/Tribunais/Cooperacao-Judiciaria-Internacional/Rapto-internacional-de-criancas-e-direito-de-visitas/Pedir-regresso-de-crianca-retida-ilicitamente-no-estrangeiro",
+      "host": "dgaj.justica.gov.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:53:18.404798+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://dgaj.justica.gov.pt/Acessibilidade"
+      ]
+     },
+     {
+      "url": "https://dgpj.justica.gov.pt/",
+      "host": "dgpj.justica.gov.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:53:31.169758+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://dgpj.justica.gov.pt/Acessibilidade"
+      ]
+     },
+     {
+      "url": "https://dgpj.justica.gov.pt/Instrumentos-de-Gestao/Reposicionamento-remuneratorio-carreira-de-tecnico-superior",
+      "host": "dgpj.justica.gov.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:53:33.380641+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://dgpj.justica.gov.pt/Acessibilidade"
+      ]
+     },
+     {
+      "url": "https://ebupi.justica.gov.pt/",
+      "host": "ebupi.justica.gov.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:56:21.485967+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://ebupi.justica.gov.pt/Acessibilidade"
+      ]
+     },
+     {
+      "url": "https://ebupi.justica.gov.pt/Sobre-a-eBUPi/Quem-Somos",
+      "host": "ebupi.justica.gov.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:56:23.252646+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://ebupi.justica.gov.pt/Acessibilidade"
+      ]
+     },
+     {
+      "url": "https://energiedashboard.admin.ch/strom",
+      "host": "energiedashboard.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-23T08:24:16.426130+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://energiedashboard.admin.ch/ax-statement"
+      ]
+     },
+     {
+      "url": "https://gobiernoabierto.ayto-fuenlabrada.es/vp",
+      "host": "gobiernoabierto.ayto-fuenlabrada.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-11-26T09:24:58.104880+00:00",
+      "earlier_checks": 3,
+      "links": [
+       "https://www.ayto-fuenlabrada.es/web/portal/accesibilidad"
+      ]
+     },
+     {
+      "url": "https://lecture.sarthe.fr/",
+      "host": "lecture.sarthe.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-24T10:58:46.526387+00:00",
+      "earlier_checks": 3,
+      "links": [
+       "https://lecture.sarthe.fr/accessibilite-partiellement-conforme"
+      ]
+     },
+     {
+      "url": "https://psr.ie/",
+      "host": "psr.ie",
+      "country_code": "IRELAND",
+      "country": "Ireland",
+      "scanned_at": "2026-11-28T09:11:03.163353+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://www.psr.ie/accessibility/"
+      ]
+     },
+     {
+      "url": "https://pste.gov.gr/ilektronika-aithmata/",
+      "host": "pste.gov.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-23T20:44:44.698793+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://pste.gov.gr/voithitikes/dilosi-prosvasimotitas/"
+      ]
+     },
+     {
+      "url": "https://redenwiruebergeld.fma.gv.at/blitzueberweisung-fast/",
+      "host": "redenwiruebergeld.fma.gv.at",
+      "country_code": "AUSTRIA",
+      "country": "Austria",
+      "scanned_at": "2026-11-27T18:45:13.637958+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://redenwiruebergeld.fma.gv.at/erklaerung-zur-barrierefreiheit/"
+      ]
+     },
+     {
+      "url": "https://sfakia.gov.gr/",
+      "host": "sfakia.gov.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-23T20:46:47.730629+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://achecks.org/achecker"
+      ]
+     },
+     {
+      "url": "https://sfakia.gov.gr/municipality/announcements/636-anakoinosi-sox-1-gia-tin-proslipsi-prosopikoy-me-synapsi-idox",
+      "host": "sfakia.gov.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-23T20:46:51.147000+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://achecks.org/achecker"
+      ]
+     },
+     {
+      "url": "https://szentmargit.sopron.hu/",
+      "host": "szentmargit.sopron.hu",
+      "country_code": "HUNGARY",
+      "country": "Hungary",
+      "scanned_at": "2026-11-28T08:40:09.192234+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://szentmargit.sopron.hu/akadalymentesseg"
+      ]
+     },
+     {
+      "url": "https://szentmargit.sopron.hu/harangszo",
+      "host": "szentmargit.sopron.hu",
+      "country_code": "HUNGARY",
+      "country": "Hungary",
+      "scanned_at": "2026-11-28T08:40:12.002674+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://szentmargit.sopron.hu/akadalymentesseg"
+      ]
+     },
+     {
+      "url": "https://tipperarycoco.ie/",
+      "host": "tipperarycoco.ie",
+      "country_code": "IRELAND",
+      "country": "Ireland",
+      "scanned_at": "2026-11-28T09:03:47.730166+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://tipperarycoco.ie/governance-and-administration/data-access-request/accessibility-statement"
+      ]
+     },
+     {
+      "url": "https://tipperarycoco.ie/governance-and-administration/service-design/out-hours-contact-details",
+      "host": "tipperarycoco.ie",
+      "country_code": "IRELAND",
+      "country": "Ireland",
+      "scanned_at": "2026-11-28T09:03:49.013517+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://tipperarycoco.ie/governance-and-administration/data-access-request/accessibility-statement"
+      ]
+     },
+     {
+      "url": "https://tipperarycoco.ie/news-centre",
+      "host": "tipperarycoco.ie",
+      "country_code": "IRELAND",
+      "country": "Ireland",
+      "scanned_at": "2026-11-28T09:03:50.128630+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://tipperarycoco.ie/governance-and-administration/data-access-request/accessibility-statement"
+      ]
+     },
+     {
+      "url": "https://um.fi/ajankohtaista/-/asset_publisher/gc654PySnjTX/content/yk-n-kestavan-kehityksen-seurantakokous-alkaa-maanantaina-suomi-esittelee-agenda2030-maaraporttinsa-paaministeri-orpon-johdolla",
+      "host": "um.fi",
+      "country_code": "FINLAND",
+      "country": "Finland",
+      "scanned_at": "2026-11-28T08:26:42.391455+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://um.fi/saavutettavuusseloste"
+      ]
+     },
+     {
+      "url": "https://vvv.gov.gr/",
+      "host": "vvv.gov.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-29T08:31:35.951086+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://userway.org"
+      ]
+     },
+     {
+      "url": "https://www.aktiovonitsa.gov.gr/",
+      "host": "aktiovonitsa.gov.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-29T08:33:13.652951+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://aktiovonitsa.gov.gr/%ce%b4%ce%ae%ce%bb%cf%89%cf%83%ce%b7-%cf%80%cf%81%ce%bf%cf%83%ce%b2%ce%b1%cf%83%ce%b9%ce%bc%cf%8c%cf%84%ce%b7%cf%84%ce%b1%cf%82/"
+      ]
+     },
+     {
+      "url": "https://www.aktiovonitsa.gov.gr/%cf%84%cf%85%cf%80%ce%bf%cf%83/",
+      "host": "aktiovonitsa.gov.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-29T08:33:16.839446+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://aktiovonitsa.gov.gr/%ce%b4%ce%ae%ce%bb%cf%89%cf%83%ce%b7-%cf%80%cf%81%ce%bf%cf%83%ce%b2%ce%b1%cf%83%ce%b9%ce%bc%cf%8c%cf%84%ce%b7%cf%84%ce%b1%cf%82/"
+      ]
+     },
+     {
+      "url": "https://www.aktiovonitsa.gov.gr/2025/06/12/simantiki-imera-gia-tin-d-e-palairou-xekina-to-ergo-gia-tin-apokatastasi-zimion-paraliakou-metopou-ochthion-palairou-kai-esoterikou-odikou-diktyou/",
+      "host": "aktiovonitsa.gov.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-29T08:33:21.321993+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://aktiovonitsa.gov.gr/%ce%b4%ce%ae%ce%bb%cf%89%cf%83%ce%b7-%cf%80%cf%81%ce%bf%cf%83%ce%b2%ce%b1%cf%83%ce%b9%ce%bc%cf%8c%cf%84%ce%b7%cf%84%ce%b1%cf%82/"
+      ]
+     },
+     {
+      "url": "https://www.apps.baspo.admin.ch/",
+      "host": "apps.baspo.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:49:38.354747+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://www.vbs.admin.ch/de/barrierefreiheit-in-der-bundesverwaltung"
+      ]
+     },
+     {
+      "url": "https://www.bfs.admin.ch/",
+      "host": "bfs.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:51:30.573056+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://www.bfs.admin.ch/de/barrierefreiheit-in-der-bundesverwaltung"
+      ]
+     },
+     {
+      "url": "https://www.borlange.se/inte-vilken-stad-som-helst",
+      "host": "borlange.se",
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "scanned_at": "2026-11-27T19:14:28.684928+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://www.borlange.se/om-borlange.se/tillganglighetsredogorelse"
+      ]
+     },
+     {
+      "url": "https://www.kalamata.gr/",
+      "host": "kalamata.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-29T08:42:06.229422+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://www.kalamata.gr/el/dilosi-prosvasimotitas/"
+      ]
+     },
+     {
+      "url": "https://www.kalamata.gr/el/enimerosi/espa-21-27",
+      "host": "kalamata.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-29T08:42:08.531080+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://www.kalamata.gr/el/dilosi-prosvasimotitas/"
+      ]
+     },
+     {
+      "url": "https://www.kalamata.gr/el/enimerosi/news/28356-dorea-pros-to-dimotiko-pantopoleio",
+      "host": "kalamata.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-29T08:42:10.572536+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://www.kalamata.gr/el/dilosi-prosvasimotitas/"
+      ]
+     },
+     {
+      "url": "https://www.nccs.admin.ch/",
+      "host": "nccs.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T18:00:28.089034+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://www.meteoschweiz.admin.ch/ueber-uns/barrierefreiheit-in-der-bundesverwaltung.html"
+      ]
+     },
+     {
+      "url": "https://www.raadvanstate.nl/",
+      "host": "raadvanstate.nl",
+      "country_code": "NETHERLANDS",
+      "country": "Netherlands",
+      "scanned_at": "2026-11-25T01:20:57.493983+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://www.raadvanstate.nl/toegankelijkheid/"
+      ]
+     },
+     {
+      "url": "https://www.szentmargit.sopron.hu/",
+      "host": "szentmargit.sopron.hu",
+      "country_code": "HUNGARY",
+      "country": "Hungary",
+      "scanned_at": "2026-11-28T08:45:14.488026+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://szentmargit.sopron.hu/akadalymentesseg"
+      ]
+     },
+     {
+      "url": "https://www.szentmargit.sopron.hu/harangszo",
+      "host": "szentmargit.sopron.hu",
+      "country_code": "HUNGARY",
+      "country": "Hungary",
+      "scanned_at": "2026-11-28T08:45:19.487071+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://szentmargit.sopron.hu/akadalymentesseg"
+      ]
+     },
+     {
+      "url": "https://www.tipperarycoco.ie/",
+      "host": "tipperarycoco.ie",
+      "country_code": "IRELAND",
+      "country": "Ireland",
+      "scanned_at": "2026-11-28T09:09:56.455152+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://www.tipperarycoco.ie/governance-and-administration/data-access-request/accessibility-statement"
+      ]
+     },
+     {
+      "url": "https://www.tipperarycoco.ie/governance-and-administration/service-design/out-hours-contact-details",
+      "host": "tipperarycoco.ie",
+      "country_code": "IRELAND",
+      "country": "Ireland",
+      "scanned_at": "2026-11-28T09:09:57.690745+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://www.tipperarycoco.ie/governance-and-administration/data-access-request/accessibility-statement"
+      ]
+     },
+     {
+      "url": "https://www.tipperarycoco.ie/news-centre",
+      "host": "tipperarycoco.ie",
+      "country_code": "IRELAND",
+      "country": "Ireland",
+      "scanned_at": "2026-11-28T09:09:58.736922+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://www.tipperarycoco.ie/governance-and-administration/data-access-request/accessibility-statement"
+      ]
+     }
+    ]
+   },
+   "lost": {
+    "statement": [
+     {
+      "url": "https://aacc.gov.mt/",
+      "host": "aacc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:14:41.956039+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://aacc.gov.mt/centru-servizz-anzjan-il-quality-label/",
+      "host": "aacc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:14:43.133855+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://aacc.gov.mt/legislazzjoni-u-pubblikazzjoni/",
+      "host": "aacc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:14:44.270787+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://accommodation.gov.mt/",
+      "host": "accommodation.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:14:45.427234+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://accommodation.gov.mt/ministry/",
+      "host": "accommodation.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:14:47.042434+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://accommodation.gov.mt/public-bodies/",
+      "host": "accommodation.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:14:48.097612+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://accounts.hants.gov.uk/",
+      "host": "accounts.hants.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T00:47:45.440082+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://activeageing.gov.mt/",
+      "host": "activeageing.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:14:52.684385+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://activeageing.gov.mt/ministry/",
+      "host": "activeageing.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:14:54.018430+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://activeageing.gov.mt/public-bodies/",
+      "host": "activeageing.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:14:55.188734+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://adhl.gard.fr/",
+      "host": "adhl.gard.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-24T10:29:23.981865+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://adhl.gard.fr/se-maintenir-dans-son-logement/laccompagnement-en-matiere-de-prevention-des-expulsions-locatives-appel30.html",
+      "host": "adhl.gard.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-24T10:29:25.200876+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://afm.gov.mt/",
+      "host": "afm.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:14:56.251106+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://afm.gov.mt/operations-deployments/",
+      "host": "afm.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:14:57.607248+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://agriculture.gov.mt/",
+      "host": "agriculture.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:14:58.790682+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://aidesauxfemmes.gard.fr/",
+      "host": "aidesauxfemmes.gard.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-24T10:34:12.926683+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://aidesauxfemmes.gard.fr/effacer-mes-traces/",
+      "host": "aidesauxfemmes.gard.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-24T10:34:14.037489+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://alliedhealthservices.gov.mt/",
+      "host": "alliedhealthservices.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:04.124834+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://alliedhealthservices.gov.mt/en/",
+      "host": "alliedhealthservices.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:05.198468+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://alliedhealthservices.gov.mt/professjonijiet/",
+      "host": "alliedhealthservices.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:06.255720+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://ambjentmalta.gov.mt/",
+      "host": "ambjentmalta.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:07.299977+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://ambjentmalta.gov.mt/mt/",
+      "host": "ambjentmalta.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:08.450589+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://ambjentmalta.gov.mt/the-department/",
+      "host": "ambjentmalta.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:09.636892+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://arpa.gov.mt/",
+      "host": "arpa.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:16.217290+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://arpa.gov.mt/biedja-cam/",
+      "host": "arpa.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:17.271983+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://artscouncilmalta.gov.mt/",
+      "host": "artscouncilmalta.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:18.318747+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://artscouncilmalta.gov.mt/opportunities/",
+      "host": "artscouncilmalta.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:19.396469+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://artscouncilmalta.gov.mt/publications/",
+      "host": "artscouncilmalta.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:20.461008+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://azop.hr/",
+      "host": "azop.hr",
+      "country_code": "CROATIA",
+      "country": "Croatia",
+      "scanned_at": "2026-11-28T09:11:23.289552+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://azop.hr/djelokrug/",
+      "host": "azop.hr",
+      "country_code": "CROATIA",
+      "country": "Croatia",
+      "scanned_at": "2026-11-28T09:11:25.267846+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://bca.gov.mt/",
+      "host": "bca.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:27.015894+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://bca.gov.mt/about%20us/",
+      "host": "bca.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:28.080839+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://bca.gov.mt/application-forms/",
+      "host": "bca.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:29.137233+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://beltvallettalc.gov.mt/",
+      "host": "beltvallettalc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:30.188488+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://beltvallettalc.gov.mt/live-streaming/",
+      "host": "beltvallettalc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:31.246361+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://berkeleyplacesurgery.nhs.uk/",
+      "host": "berkeleyplacesurgery.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:04:06.547757+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://berkeleyplacesurgery.nhs.uk/appointments-and-general-enquiries/",
+      "host": "berkeleyplacesurgery.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:04:07.931201+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://berkeleyplacesurgery.nhs.uk/cookie-policy",
+      "host": "berkeleyplacesurgery.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:04:09.295931+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://biccerija.gov.mt/",
+      "host": "biccerija.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:32.316764+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://biccerija.gov.mt/en/",
+      "host": "biccerija.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:33.380687+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://biccerija.gov.mt/progetti/kors-fuq-it-trobbija-organiku-tal-hniezer/",
+      "host": "biccerija.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:34.436301+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://biveg.unige.ch/",
+      "host": "biveg.unige.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-23T08:16:47.921905+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://biveg.unige.ch/labs/barberon",
+      "host": "biveg.unige.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-23T08:16:49.808822+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://biveg.unige.ch/publications",
+      "host": "biveg.unige.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-23T08:16:51.431056+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://blakeneysurgery.nhs.uk/",
+      "host": "blakeneysurgery.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:06:21.027195+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://blakeneysurgery.nhs.uk/appointments/",
+      "host": "blakeneysurgery.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:06:22.504337+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://blakeneysurgery.nhs.uk/cookie-policy",
+      "host": "blakeneysurgery.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:06:23.873983+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://blogs.gov.scot/child-protection-improvement-programme",
+      "host": "blogs.gov.scot",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:06:53.446183+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://blood.gov.mt/",
+      "host": "blood.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:39.748354+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://blood.gov.mt/en/",
+      "host": "blood.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:40.820780+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://blood.gov.mt/kun-eroj/",
+      "host": "blood.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:41.872956+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://bluebellsurgery.nhs.uk/",
+      "host": "bluebellsurgery.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:07:12.269472+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://bluebellsurgery.nhs.uk/cookie-policy",
+      "host": "bluebellsurgery.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:07:13.725754+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://bluebellsurgery.nhs.uk/services/new-patients/",
+      "host": "bluebellsurgery.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:07:15.066058+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://bookingsadventures.nottinghamshire.gov.uk/book/book-activities/36",
+      "host": "bookingsadventures.nottinghamshire.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:08:07.828608+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://boughtonsurgery-norfolk.nhs.uk/cookie-policy",
+      "host": "boughtonsurgery-norfolk.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:08:38.342418+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://brockworthsurgery.nhs.uk/",
+      "host": "brockworthsurgery.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:12:15.252871+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://brockworthsurgery.nhs.uk/appointments/",
+      "host": "brockworthsurgery.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:12:16.651823+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://brockworthsurgery.nhs.uk/cookie-policy",
+      "host": "brockworthsurgery.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:12:18.013344+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://buyerzone.gov.ie/",
+      "host": "buyerzone.gov.ie",
+      "country_code": "IRELAND",
+      "country": "Ireland",
+      "scanned_at": "2026-11-28T08:53:15.673648+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://buyerzone.gov.ie/contracts/home/",
+      "host": "buyerzone.gov.ie",
+      "country_code": "IRELAND",
+      "country": "Ireland",
+      "scanned_at": "2026-11-28T08:53:16.896396+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://cabnet.richmond.gov.uk/",
+      "host": "cabnet.richmond.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:16:42.286010+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://calm.hants.gov.uk/",
+      "host": "calm.hants.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:17:35.304275+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://calm.hants.gov.uk/Privacy.aspx",
+      "host": "calm.hants.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:17:36.366870+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://calm.hants.gov.uk/advanced.aspx?src=CalmView.Catalog",
+      "host": "calm.hants.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:17:37.500907+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://cam-and-uley.nhs.uk/",
+      "host": "cam-and-uley.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:17:48.582037+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://cam-and-uley.nhs.uk/cookie-policy",
+      "host": "cam-and-uley.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:17:49.941077+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://cam-and-uley.nhs.uk/news/exciting-news-systmconnect-is-launching-monday-4th-august/",
+      "host": "cam-and-uley.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:17:51.305788+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://careers.peterborough.gov.uk/",
+      "host": "careers.peterborough.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-11-27T01:24:43.040422+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://catalogue-si.unige.ch/isis",
+      "host": "catalogue-si.unige.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-23T08:18:25.388941+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://catalogue-si.unige.ch/wifi-membres",
+      "host": "catalogue-si.unige.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-23T08:18:27.008567+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://cisss-outaouais.gouv.qc.ca/obtenir-un-service/obtenir-des-soins-dans-ma-communaute/a-la-recherche-dun-medecin/",
+      "host": "cisss-outaouais.gouv.qc.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-11-25T01:28:07.756564+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://cm-baiao.pt/",
+      "host": "cm-baiao.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:39:22.458739+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://cm-baiao.pt/nova-viatura-para-o-transporte-escolar-em-campelo-e-ovil/",
+      "host": "cm-baiao.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:39:24.299307+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://cm-baiao.pt/novo-ponto-de-agua-no-monte-de-tuaraz-reforca-estruturas-de-apoio-para-o-combate-a-incendios/",
+      "host": "cm-baiao.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:39:25.916186+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://cm-felgueiras.pt/35o-grande-premio-do-minho-tem-estreia-em-felgueiras-dia-11-de-julho/",
+      "host": "cm-felgueiras.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:42:02.693311+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://cm-felgueiras.pt/classificacao-como-sitio-de-interesse-municipal-castro-da-senhora-da-aparecida-freguesia-de-pinheiro-concelho-de-felgueiras/",
+      "host": "cm-felgueiras.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:42:04.427691+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://cm-madalena.pt/",
+      "host": "cm-madalena.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:43:22.097063+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://cm-madalena.pt/221/historia",
+      "host": "cm-madalena.pt",
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "scanned_at": "2026-11-29T17:43:25.497991+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://cnrc.canada.ca/",
+      "host": "cnrc.canada.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-11-25T01:31:31.529697+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://cnrc.canada.ca/en",
+      "host": "cnrc.canada.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-11-25T01:31:32.662690+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://commerce.gov.mt/",
+      "host": "commerce.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:48.136308+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://commerce.gov.mt/premju-proprjeta-intellettwali-malta/",
+      "host": "commerce.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:49.203609+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://commerce.gov.mt/proprjeta-intellettwali/",
+      "host": "commerce.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:50.273310+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://consultation.quebec.ca/",
+      "host": "consultation.quebec.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-11-25T01:33:40.851697+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://consultation.quebec.ca/processes/Demarches-administratives-personnes-ainees",
+      "host": "consultation.quebec.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-11-25T01:33:43.769240+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://continentalshelf.gov.mt/",
+      "host": "continentalshelf.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:57.698435+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://continentalshelf.gov.mt/en/contact/",
+      "host": "continentalshelf.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:58.752233+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://continentalshelf.gov.mt/the-department/",
+      "host": "continentalshelf.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:15:59.812136+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://contracts.gov.mt/",
+      "host": "contracts.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:00.867865+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://contracts.gov.mt/dipartimenti/",
+      "host": "contracts.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:01.937273+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://contracts.gov.mt/en/",
+      "host": "contracts.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:02.987442+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://control.ee.ethz.ch/research/nccr-automation.html",
+      "host": "control.ee.ethz.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-23T08:20:12.868369+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://courts.gov.mt/",
+      "host": "courts.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:04.051219+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://courts.gov.mt/fit-and-proper/",
+      "host": "courts.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:05.126542+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://courts.gov.mt/the-courts/",
+      "host": "courts.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:06.188728+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://cpcm.gov.mt/",
+      "host": "cpcm.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:07.232230+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://cpcm.gov.mt/en/",
+      "host": "cpcm.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:08.300926+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://cpcm.gov.mt/servizzi/",
+      "host": "cpcm.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:09.361242+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://cpsu.gov.mt/",
+      "host": "cpsu.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:11.811201+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://cpsu.gov.mt/dipartimenti/",
+      "host": "cpsu.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:12.871179+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://cpsu.gov.mt/en/",
+      "host": "cpsu.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:13.930897+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://culture.gov.mt/",
+      "host": "culture.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:37.584376+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://culture.gov.mt/ministry/",
+      "host": "culture.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:38.659877+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://culture.gov.mt/public-bodies/",
+      "host": "culture.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:39.718398+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://curriculum.gov.mt/",
+      "host": "curriculum.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:40.792197+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://curriculum.gov.mt/mt/",
+      "host": "curriculum.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:41.858670+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://curriculum.gov.mt/the-department/our-mission/",
+      "host": "curriculum.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:42.908985+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://customs.gov.mt/",
+      "host": "customs.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:48.082709+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://customs.gov.mt/about-us/ucc-it-systems-assistance",
+      "host": "customs.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:49.136478+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://departmentofjustice.gov.mt/",
+      "host": "departmentofjustice.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:55.471796+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://departmentofjustice.gov.mt/dipartimenti/",
+      "host": "departmentofjustice.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:56.521742+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://departmentofjustice.gov.mt/en/",
+      "host": "departmentofjustice.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:57.572418+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://dhir.gov.mt/",
+      "host": "dhir.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:58.642777+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://dhir.gov.mt/dipartimenti/",
+      "host": "dhir.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:16:59.704865+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://dhir.gov.mt/en/",
+      "host": "dhir.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:00.750598+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://dier.gov.mt/",
+      "host": "dier.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:01.796871+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://dier.gov.mt/en/the-department/",
+      "host": "dier.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:02.868652+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://direttoratkultura.gov.mt/",
+      "host": "direttoratkultura.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:03.944541+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://direttoratkultura.gov.mt/en/",
+      "host": "direttoratkultura.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:05.008543+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://direttoratkultura.gov.mt/opportunitajiet/",
+      "host": "direttoratkultura.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:06.064365+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://divizjonitalgvernlokali.gov.mt/",
+      "host": "divizjonitalgvernlokali.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:07.112230+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://divizjonitalgvernlokali.gov.mt/dipartimenti/",
+      "host": "divizjonitalgvernlokali.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:08.197550+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://divizjonitalgvernlokali.gov.mt/en/",
+      "host": "divizjonitalgvernlokali.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:09.250996+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://dqse.gov.mt/",
+      "host": "dqse.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:10.304390+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://dqse.gov.mt/en/",
+      "host": "dqse.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:11.358615+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://dqse.gov.mt/ikkuntattjana/",
+      "host": "dqse.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:12.417930+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://economy.gov.mt/",
+      "host": "economy.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:22.615973+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://economy.gov.mt/single-digital-gateway/",
+      "host": "economy.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:23.727759+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://ecourts.gov.mt/",
+      "host": "ecourts.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:24.786502+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://ecourts.gov.mt/onlineservices",
+      "host": "ecourts.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:25.834398+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://ecourts.gov.mt/onlineservices/Insolvencies",
+      "host": "ecourts.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:26.890709+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://education.gov.mt/",
+      "host": "education.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:27.950284+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://education.gov.mt/useful-links/paid-study-leave-scheme-category-a/",
+      "host": "education.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:29.011731+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://eid.gov.mt/auth/Help",
+      "host": "eid.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:58.581766+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://eid.gov.mt/auth/Portal/TermsAndConditions",
+      "host": "eid.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:17:59.705833+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://environmentalhealth.gov.mt/",
+      "host": "environmentalhealth.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:16.975479+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://environmentalhealth.gov.mt/ehs-mt/wrau-mt/programm-dwar-l-ilma-ghall-ghawm/",
+      "host": "environmentalhealth.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:18.038936+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://environmentalhealth.gov.mt/en/",
+      "host": "environmentalhealth.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:19.090611+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://epq.gouv.qc.ca/",
+      "host": "epq.gouv.qc.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-11-25T01:53:38.485710+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://epq.gouv.qc.ca/confidentialite/?cookie",
+      "host": "epq.gouv.qc.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-11-25T01:53:40.060960+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://epq.gouv.qc.ca/produits-offerts/obligations-a-taux-progressif/",
+      "host": "epq.gouv.qc.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-11-25T01:53:41.396912+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://ereg.gov.mt/",
+      "host": "ereg.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:24.427103+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://family.gov.mt/",
+      "host": "family.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:38.269999+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://family.gov.mt/ministry/",
+      "host": "family.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:39.343903+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://family.gov.mt/public-bodies/",
+      "host": "family.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:40.397167+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://fes.gov.mt/",
+      "host": "fes.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:41.446140+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://fes.gov.mt/freedom-of-information/",
+      "host": "fes.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:42.507023+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://fguralc.gov.mt/",
+      "host": "fguralc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:43.580571+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://fguralc.gov.mt/live-streaming/",
+      "host": "fguralc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:44.645331+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://finance.gov.mt/",
+      "host": "finance.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:45.691330+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://finance.gov.mt/services/fiscal_receipts_lottery_results/",
+      "host": "finance.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:46.754664+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://fleetweb.gov.mt/",
+      "host": "fleetweb.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:50.148306+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://fleetweb.gov.mt/accessibilityStatement.aspx",
+      "host": "fleetweb.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:51.416310+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://foreign.gov.mt/",
+      "host": "foreign.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:52.478256+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://foreign.gov.mt/press-releases-media/",
+      "host": "foreign.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:53.545507+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://foreign.gov.mt/public-bodies/",
+      "host": "foreign.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:54.607273+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://fpmalta.gov.mt/",
+      "host": "fpmalta.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:55.674648+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://fpmalta.gov.mt/recruitment-process/",
+      "host": "fpmalta.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:18:56.757997+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://francken.belgium.be/",
+      "host": "francken.belgium.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-24T10:24:51.927067+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://ghajnsielemlc.gov.mt/",
+      "host": "ghajnsielemlc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:05.971125+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://ghajnsielemlc.gov.mt/live-streaming/",
+      "host": "ghajnsielemlc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:07.034197+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://gobiernoabierto.ayto-fuenlabrada.es/",
+      "host": "gobiernoabierto.ayto-fuenlabrada.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-11-26T09:24:55.882587+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://gozo.gov.mt/",
+      "host": "gozo.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:11.266220+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://gozo.gov.mt/ministry/",
+      "host": "gozo.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:14.416811+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://gozo.gov.mt/public-bodies/",
+      "host": "gozo.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:15.477413+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://gozogeneralhospital.gov.mt/",
+      "host": "gozogeneralhospital.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:19.715623+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://gozogeneralhospital.gov.mt/dipartimenti/",
+      "host": "gozogeneralhospital.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:20.780279+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://gozogeneralhospital.gov.mt/en/",
+      "host": "gozogeneralhospital.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:21.837497+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://guardianship.gov.mt/en/",
+      "host": "guardianship.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:23.967219+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://hamrunlc.gov.mt/",
+      "host": "hamrunlc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:28.217917+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://hamrunlc.gov.mt/live-streaming/",
+      "host": "hamrunlc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:29.280473+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://health.gov.mt/",
+      "host": "health.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:32.457647+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://health.gov.mt/ministry/",
+      "host": "health.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:33.508049+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://health.gov.mt/public-bodies/",
+      "host": "health.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:34.576493+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://healthscreening.gov.mt/",
+      "host": "healthscreening.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:37.682140+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://healthscreening.gov.mt/dipartimenti/",
+      "host": "healthscreening.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:38.747836+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://healthscreening.gov.mt/en/",
+      "host": "healthscreening.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:39.810824+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://homeaffairs.gov.mt/",
+      "host": "homeaffairs.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:40.859908+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://homeaffairs.gov.mt/ministry/",
+      "host": "homeaffairs.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:41.910600+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://homeaffairs.gov.mt/public-bodies/",
+      "host": "homeaffairs.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:42.954747+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://hospederias.castillalamancha.es/",
+      "host": "hospederias.castillalamancha.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-11-26T09:29:19.987800+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://hospederias.castillalamancha.es/actualidad",
+      "host": "hospederias.castillalamancha.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-11-26T09:29:21.609666+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://hospederias.castillalamancha.es/actualidad/3-planes-para-disfrutar-de-un-san-valentin-unico-en-castilla-la-mancha",
+      "host": "hospederias.castillalamancha.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-11-26T09:29:23.262422+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://humanrights.gov.mt/",
+      "host": "humanrights.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:54.426610+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://humanrights.gov.mt/about-us",
+      "host": "humanrights.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:55.496033+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://humanrights.gov.mt/mt/",
+      "host": "humanrights.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:19:56.548144+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://icref.carm.es/aviso-legal.jsp",
+      "host": "icref.carm.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-11-26T09:32:26.959860+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://icref.carm.es/educacion-financiera.jsp",
+      "host": "icref.carm.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-11-26T09:32:28.470131+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://ildmalta.gov.mt/",
+      "host": "ildmalta.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:10.902910+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://ildmalta.gov.mt/about/",
+      "host": "ildmalta.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:11.959402+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://ildmalta.gov.mt/events/first-conference-as-a-directorate/",
+      "host": "ildmalta.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:13.020466+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://inclusion.gov.mt/",
+      "host": "inclusion.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:14.069747+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://inclusion.gov.mt/protection-of-adults-in-situations-of-vulnerability-act-pasva/",
+      "host": "inclusion.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:15.136786+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://inclusion.gov.mt/subsidized-taxi-service/",
+      "host": "inclusion.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:16.185589+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://infrastructure.gov.mt/",
+      "host": "infrastructure.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:17.234074+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://infrastructure.gov.mt/ministry/",
+      "host": "infrastructure.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:18.294986+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://infrastructure.gov.mt/public-bodies/",
+      "host": "infrastructure.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:19.338472+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://jointoffice.gov.mt/",
+      "host": "jointoffice.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:29.445975+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://jointoffice.gov.mt/dipartimenti/",
+      "host": "jointoffice.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:30.497460+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://jointoffice.gov.mt/en/",
+      "host": "jointoffice.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:31.558438+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://justice.gov.mt/",
+      "host": "justice.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:32.603617+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://justice.gov.mt/ministry/",
+      "host": "justice.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:33.670038+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://justice.gov.mt/public-bodies/",
+      "host": "justice.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:34.717711+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://karingrechhospital.gov.mt/",
+      "host": "karingrechhospital.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:35.770352+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://karingrechhospital.gov.mt/dettalji-dwar-il-pazjenti-u-l-vizitaturi/",
+      "host": "karingrechhospital.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:36.830817+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://karingrechhospital.gov.mt/en/",
+      "host": "karingrechhospital.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:37.885442+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://kunsilltalmalti.gov.mt/",
+      "host": "kunsilltalmalti.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:48.661451+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://kunsilltalmalti.gov.mt/?page_id=1619",
+      "host": "kunsilltalmalti.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:49.718245+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://lands.gov.mt/",
+      "host": "lands.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:50.777218+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://lands.gov.mt/ministry/",
+      "host": "lands.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:51.854596+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://lands.gov.mt/public-bodies/",
+      "host": "lands.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:20:52.917928+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://licenzji-xufiera.gov.mt/",
+      "host": "licenzji-xufiera.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:21:22.906388+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://licenzji-xufiera.gov.mt/Home/LicenceHolder",
+      "host": "licenzji-xufiera.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:21:23.976572+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://lifelonglearning.gov.mt/",
+      "host": "lifelonglearning.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:21:25.034242+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://lifelonglearning.gov.mt/prospectus",
+      "host": "lifelonglearning.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:21:26.116943+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://localgovernment.gov.mt/",
+      "host": "localgovernment.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:21:31.199542+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://localgovernment.gov.mt/articles/bulky-refuse-collection-from-your-doorstep/",
+      "host": "localgovernment.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:21:32.274942+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://maison-habitat.puy-de-dome.fr/",
+      "host": "maison-habitat.puy-de-dome.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-24T11:15:44.511935+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://maison-habitat.puy-de-dome.fr/actualites.html",
+      "host": "maison-habitat.puy-de-dome.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-24T11:15:45.957943+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://maltacoe.gov.mt/",
+      "host": "maltacoe.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:21:36.129462+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://maltacoe.gov.mt/news/frames-of-malta-film-week-opens-at-cosmos-cinema-as-part-of-cultural-programme/",
+      "host": "maltacoe.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:21:37.214550+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://maltacoe.gov.mt/visit-malta/",
+      "host": "maltacoe.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:21:38.281110+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://marsalc.gov.mt/",
+      "host": "marsalc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:21:45.476492+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://marsalc.gov.mt/live-streaming/",
+      "host": "marsalc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:21:46.548541+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://marsaskalalc.gov.mt/",
+      "host": "marsaskalalc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:21:47.611235+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://marsaskalalc.gov.mt/ikkuntattjana/",
+      "host": "marsaskalalc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:21:48.680616+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://marsaskalalc.gov.mt/live-streaming/",
+      "host": "marsaskalalc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:21:49.745215+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://materdeihospital.gov.mt/",
+      "host": "materdeihospital.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:21:52.908708+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://materdeihospital.gov.mt/dipartimenti-u-taqsimiet/",
+      "host": "materdeihospital.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:21:53.962030+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://materdeihospital.gov.mt/en/",
+      "host": "materdeihospital.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:21:55.013347+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://mdia.gov.mt/",
+      "host": "mdia.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:22:05.909538+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://mdia.gov.mt/about/",
+      "host": "mdia.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:22:06.965028+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://mdl.unige.ch/",
+      "host": "mdl.unige.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-23T08:39:14.575815+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://mdl.unige.ch/fr/cours-dete-de-francais/cours-dete/histoire/",
+      "host": "mdl.unige.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-23T08:39:16.374882+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://medicalcouncil.gov.mt/",
+      "host": "medicalcouncil.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:22:08.023602+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://medicalcouncil.gov.mt/en/",
+      "host": "medicalcouncil.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:22:09.089320+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://medicalcouncil.gov.mt/ikkuntattjana/",
+      "host": "medicalcouncil.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:22:10.145256+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://memento.unige.ch/",
+      "host": "memento.unige.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-23T08:39:36.001643+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://memento.unige.ch/doc/0001",
+      "host": "memento.unige.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-23T08:39:37.887607+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://mentalhealthservices.gov.mt/",
+      "host": "mentalhealthservices.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:22:16.721534+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://mentalhealthservices.gov.mt/en/",
+      "host": "mentalhealthservices.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:22:17.811994+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://mentalhealthservices.gov.mt/ikkuntattjana/",
+      "host": "mentalhealthservices.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:22:18.876128+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://mfin.gov.mt/",
+      "host": "mfin.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:37.482837+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://missions.foreign.gov.mt/",
+      "host": "missions.foreign.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:22:24.044614+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://missions.foreign.gov.mt/permanent-representations/",
+      "host": "missions.foreign.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:22:25.123841+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://missions.foreign.gov.mt/press/eu-jeel-connect-event-entitled-building-bridges-through-time-preserving-heritage-for-a-sustainable-future/",
+      "host": "missions.foreign.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:22:26.182448+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://mocel.unige.ch/",
+      "host": "mocel.unige.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-23T08:40:40.707631+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://mocel.unige.ch/news-events/news/news",
+      "host": "mocel.unige.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-23T08:40:42.504695+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://mocel.unige.ch/news-events/news/news/2025-cloetta-prize-awarded-virginie-hamel-and-paul-guichard",
+      "host": "mocel.unige.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-23T08:40:44.122650+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://moocs.unige.ch/",
+      "host": "moocs.unige.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-23T08:40:57.996220+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://moocs.unige.ch/accompagnement",
+      "host": "moocs.unige.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-23T08:40:59.786112+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://moocs.unige.ch/offre/cours-ouverts",
+      "host": "moocs.unige.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-23T08:41:01.295879+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://msidalc.gov.mt/",
+      "host": "msidalc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:22:34.648626+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://msidalc.gov.mt/live-streaming/",
+      "host": "msidalc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:22:35.714485+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://mtca.gov.mt/",
+      "host": "mtca.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:22:36.765127+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://mun.sliven.bg/",
+      "host": "mun.sliven.bg",
+      "country_code": "BULGARIA",
+      "country": "Bulgaria",
+      "scanned_at": "2026-11-27T18:31:34.304392+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://mun.sliven.bg/news/456293",
+      "host": "mun.sliven.bg",
+      "country_code": "BULGARIA",
+      "country": "Bulgaria",
+      "scanned_at": "2026-11-27T18:31:35.872859+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://museum.helsingborg.se/",
+      "host": "museum.helsingborg.se",
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "scanned_at": "2026-11-27T18:51:50.167262+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://museum.helsingborg.se/web/Front",
+      "host": "museum.helsingborg.se",
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "scanned_at": "2026-11-27T18:51:51.893898+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://myhealth.gov.mt/",
+      "host": "myhealth.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:22:50.906005+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://myscholarship.gov.mt/",
+      "host": "myscholarship.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:22:55.674786+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://myscholarship.gov.mt/services/art-scholarships/",
+      "host": "myscholarship.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:22:56.740732+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://myscholarship.gov.mt/services/sports-scholarships/",
+      "host": "myscholarship.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:22:57.803506+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://nadurlc.gov.mt/",
+      "host": "nadurlc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:03.287049+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://nadurlc.gov.mt/live-streaming/",
+      "host": "nadurlc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:04.346541+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://nao.gov.mt/",
+      "host": "nao.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:05.409559+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://nao.gov.mt/2025/07/08/an-assessment-on-theinspections-coordinationsystem/",
+      "host": "nao.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:06.738598+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://ncpe.gov.mt/",
+      "host": "ncpe.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:16.529053+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://ncpe.gov.mt/directory-of-professional-women/",
+      "host": "ncpe.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:17.594073+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://ncpe.gov.mt/mt/",
+      "host": "ncpe.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:18.644612+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://nla.gov.mt/",
+      "host": "nla.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:19.706620+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://nla.gov.mt/the-quality-label/",
+      "host": "nla.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:20.769621+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://notarialacts.gov.mt/",
+      "host": "notarialacts.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:30.987886+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://notarialacts.gov.mt/General/search",
+      "host": "notarialacts.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:32.044428+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://nova.halmstad.se/",
+      "host": "nova.halmstad.se",
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "scanned_at": "2026-11-27T18:53:01.542554+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://nova.halmstad.se/startsida?p_p_id=listResult_WAR_arenaportlet_INSTANCE_WqYnXl0pAwJh&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&_listResult_WAR_arenaportlet_INSTANCE_WqYnXl0pAwJh__wu=%2FlistResult%2F%3Fwicket%3Ainterface%3D%3A0%3AsearchResultPanel%3AdataContainer%3AdataView%3A3%3AcontainerItem%3Aitem%3AindexedRecordPanel%3AcoverDecorPanel%3Acontent%3AcoverLink%3A%3AILinkListener%3A%3A",
+      "host": "nova.halmstad.se",
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "scanned_at": "2026-11-27T18:53:05.018320+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://nso.gov.mt/",
+      "host": "nso.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:36.543056+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://nso.gov.mt/calendars/",
+      "host": "nso.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:37.600496+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://nursesandmidwivescouncil.gov.mt/",
+      "host": "nursesandmidwivescouncil.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:38.660417+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://nursesandmidwivescouncil.gov.mt/en/",
+      "host": "nursesandmidwivescouncil.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:39.711439+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://nursesandmidwivesregistration.gov.mt/",
+      "host": "nursesandmidwivesregistration.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:40.757854+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://nursesandmidwivesregistration.gov.mt/Home/PrivacyPolicy",
+      "host": "nursesandmidwivesregistration.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:41.835829+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://nursesandmidwivesregistration.gov.mt/Search/Index",
+      "host": "nursesandmidwivesregistration.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:42.889438+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://nursing.gov.mt/",
+      "host": "nursing.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:43.946427+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://nursing.gov.mt/en/",
+      "host": "nursing.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:45.011493+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://nursing.gov.mt/zvilupp-professjonali-kontinwu/",
+      "host": "nursing.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:46.064223+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://opm.gov.mt/en/",
+      "host": "opm.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:48.191037+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://pcrb.gov.mt/",
+      "host": "pcrb.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:23:59.009056+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://pcrb.gov.mt/schedule-of-public-hearings/",
+      "host": "pcrb.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:00.080174+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://peoplemanagement-health.gov.mt/",
+      "host": "peoplemanagement-health.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:02.169642+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://peoplemanagement-health.gov.mt/profil-professjonali/",
+      "host": "peoplemanagement-health.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:03.230643+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://pharmaceuticalaffairs.gov.mt/",
+      "host": "pharmaceuticalaffairs.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:06.457798+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://pharmaceuticalaffairs.gov.mt/dipartimenti/",
+      "host": "pharmaceuticalaffairs.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:07.525114+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://pharmaceuticalaffairs.gov.mt/en/",
+      "host": "pharmaceuticalaffairs.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:08.593973+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://pharmacycouncil.gov.mt/",
+      "host": "pharmacycouncil.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:09.653445+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://pharmacycouncil.gov.mt/en/",
+      "host": "pharmacycouncil.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:10.726425+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://pharmacycouncil.gov.mt/ikkuntattjana/",
+      "host": "pharmacycouncil.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:11.788510+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://pharmacycouncilregistration.gov.mt/",
+      "host": "pharmacycouncilregistration.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:12.845934+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://pharmacycouncilregistration.gov.mt/PublicSearch/PublicSearch",
+      "host": "pharmacycouncilregistration.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:13.901466+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://pjazzateatrurjal.gov.mt/",
+      "host": "pjazzateatrurjal.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:14.951513+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://pjazzateatrurjal.gov.mt/contact-us/",
+      "host": "pjazzateatrurjal.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:16.023613+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://pjazzateatrurjal.gov.mt/upcoming-events/tribute-to-abba/",
+      "host": "pjazzateatrurjal.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:17.088328+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://postedworkersmalta.gov.mt/",
+      "host": "postedworkersmalta.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:24.908858+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://postedworkersmalta.gov.mt/en/",
+      "host": "postedworkersmalta.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:25.967806+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://poyc.gov.mt/",
+      "host": "poyc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:27.017854+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://poyc.gov.mt/dipartimenti/",
+      "host": "poyc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:28.081638+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://poyc.gov.mt/en/",
+      "host": "poyc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:29.126183+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://pp.mitid.dk/",
+      "host": "pp.mitid.dk",
+      "country_code": "DENMARK",
+      "country": "Denmark",
+      "scanned_at": "2026-11-29T08:04:40.381158+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://pp.mitid.dk/en-gb/get-started-with-mitid/how-to-use-mitid/",
+      "host": "pp.mitid.dk",
+      "country_code": "DENMARK",
+      "country": "Denmark",
+      "scanned_at": "2026-11-29T08:04:41.902532+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://primaryhealthcare.gov.mt/",
+      "host": "primaryhealthcare.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:33.360859+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://primaryhealthcare.gov.mt/centri-tas-sahha/",
+      "host": "primaryhealthcare.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:34.435857+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://primaryhealthcare.gov.mt/en/",
+      "host": "primaryhealthcare.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:35.498995+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://projekti.cfla.gov.lv/",
+      "host": "projekti.cfla.gov.lv",
+      "country_code": "LATVIA",
+      "country": "Latvia",
+      "scanned_at": "2026-11-25T01:06:40.727657+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://projekti.cfla.gov.lv/Login/Index?returnUrl=%2F&ENG=0",
+      "host": "projekti.cfla.gov.lv",
+      "country_code": "LATVIA",
+      "country": "Latvia",
+      "scanned_at": "2026-11-25T01:06:43.128476+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://publiccleanliness.gov.mt/",
+      "host": "publiccleanliness.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:46.747320+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://publicservice.gov.mt/",
+      "host": "publicservice.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:48.870104+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://publicservice.gov.mt/mt/page/cookie-policy",
+      "host": "publicservice.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:49.949696+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://publicworks.gov.mt/",
+      "host": "publicworks.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:51.010666+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://pulizija.gov.mt/",
+      "host": "pulizija.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:58.196147+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://pulizija.gov.mt/en/the-department/",
+      "host": "pulizija.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:24:59.256486+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://pulizija.gov.mt/mt/",
+      "host": "pulizija.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:00.326369+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://qalalc.gov.mt/",
+      "host": "qalalc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:01.388659+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://qalalc.gov.mt/live-streaming/",
+      "host": "qalalc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:02.466928+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://qormilc.gov.mt/",
+      "host": "qormilc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:03.523929+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://qormilc.gov.mt/live-streaming/",
+      "host": "qormilc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:04.599230+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://rabatmaltalc.gov.mt/",
+      "host": "rabatmaltalc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:07.116790+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://rabatmaltalc.gov.mt/live-streaming/",
+      "host": "rabatmaltalc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:08.188369+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://ranaintervencija.zagreb.hr/",
+      "host": "ranaintervencija.zagreb.hr",
+      "country_code": "CROATIA",
+      "country": "Croatia",
+      "scanned_at": "2026-11-28T09:14:44.588556+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://ranaintervencija.zagreb.hr/besplatna-komunikacijska-ploca-s-temom-odlaska-na-more/",
+      "host": "ranaintervencija.zagreb.hr",
+      "country_code": "CROATIA",
+      "country": "Croatia",
+      "scanned_at": "2026-11-28T09:14:46.253719+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://realestateregistration.gov.mt/",
+      "host": "realestateregistration.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:09.246336+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://realestateregistration.gov.mt/about/",
+      "host": "realestateregistration.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:10.299766+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://realestateregistration.gov.mt/board-members/",
+      "host": "realestateregistration.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:11.363428+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://recruitment.gov.mt/",
+      "host": "recruitment.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:12.417457+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://recruitment.gov.mt/en/discoverjob/Index",
+      "host": "recruitment.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:13.502941+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://recruitment.gov.mt/en/page/login",
+      "host": "recruitment.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:14.558814+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://ruralaffairs.gov.mt/",
+      "host": "ruralaffairs.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:23.670644+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://ruralaffairs.gov.mt/dipartimenti/",
+      "host": "ruralaffairs.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:24.725812+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://ruralaffairs.gov.mt/en/",
+      "host": "ruralaffairs.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:25.804142+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://samoc.gov.mt/",
+      "host": "samoc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:34.726827+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://samoc.gov.mt/en/",
+      "host": "samoc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:35.785076+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://sangwannlc.gov.mt/",
+      "host": "sangwannlc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:36.850368+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://sangwannlc.gov.mt/contact-us/",
+      "host": "sangwannlc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:37.921716+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://sangwannlc.gov.mt/dwar-il-kunsill-lokali/",
+      "host": "sangwannlc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:38.996999+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://santaveneralc.gov.mt/",
+      "host": "santaveneralc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:46.120380+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://santaveneralc.gov.mt/live-streaming/",
+      "host": "santaveneralc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:47.179884+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://sbdmv.gov.lv/index.php/zinas/ermonikas-speletaja-aleksandra-boginska-meistarklase",
+      "host": "sbdmv.gov.lv",
+      "country_code": "LATVIA",
+      "country": "Latvia",
+      "scanned_at": "2026-11-25T01:08:46.614938+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://sem.gov.mt/",
+      "host": "sem.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:55.729292+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://sem.gov.mt/eu-funding-programmes",
+      "host": "sem.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:56.789796+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://sem.gov.mt/information-on-eu-funding-services",
+      "host": "sem.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:25:57.867112+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://siggiewilc.gov.mt/",
+      "host": "siggiewilc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:06.277527+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://siggiewilc.gov.mt/live-streaming/",
+      "host": "siggiewilc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:07.353594+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://sisak.hr/",
+      "host": "sisak.hr",
+      "country_code": "CROATIA",
+      "country": "Croatia",
+      "scanned_at": "2026-11-28T09:15:10.823720+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://sisak.hr/odrzan-radni-sastanak-s-ravnateljima-sisackih-vrtica-i-skola-pokrenuti-brojni-radovi-nova-gradska-uprava-potice-promjene/",
+      "host": "sisak.hr",
+      "country_code": "CROATIA",
+      "country": "Croatia",
+      "scanned_at": "2026-11-28T09:15:12.738288+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://slavonski-brod.hr/",
+      "host": "slavonski-brod.hr",
+      "country_code": "CROATIA",
+      "country": "Croatia",
+      "scanned_at": "2026-11-28T09:15:26.782418+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://slavonski-brod.hr/index.php",
+      "host": "slavonski-brod.hr",
+      "country_code": "CROATIA",
+      "country": "Croatia",
+      "scanned_at": "2026-11-28T09:15:28.684747+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://slavonski-brod.hr/vijesti/15912-ddd-mjere-2025-godine-izvrsen-8-osmi-larvicidni-tretman-te-monitoring-licinki-i-adulta-komaraca",
+      "host": "slavonski-brod.hr",
+      "country_code": "CROATIA",
+      "country": "Croatia",
+      "scanned_at": "2026-11-28T09:15:30.601221+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://smb.gov.mt/",
+      "host": "smb.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:10.526073+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://smb.gov.mt/main/guidance-and-additional-material/guidance-notes/",
+      "host": "smb.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:11.581390+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://socialsecurity.gov.mt/",
+      "host": "socialsecurity.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:12.653703+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://socialsecurity.gov.mt/mt/ic-certifikazzjoni-iso-90012015-tal-unita-ghall-immaniggjar-tal-informazzjoni-imu/",
+      "host": "socialsecurity.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:13.731796+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://sollenau.noe.gv.at/",
+      "host": "sollenau.noe.gv.at",
+      "country_code": "AUSTRIA",
+      "country": "Austria",
+      "scanned_at": "2026-11-27T18:45:56.516177+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://sollenau.noe.gv.at/gemeindeamt/gemeindeamt-oeffnungszeiten/",
+      "host": "sollenau.noe.gv.at",
+      "country_code": "AUSTRIA",
+      "country": "Austria",
+      "scanned_at": "2026-11-27T18:45:58.461117+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://stipendsandgrants.gov.mt/",
+      "host": "stipendsandgrants.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:18.220267+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://stipendsandgrants.gov.mt/en/",
+      "host": "stipendsandgrants.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:19.289975+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://stipendsandgrants.gov.mt/ikkuntattjana/",
+      "host": "stipendsandgrants.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:20.338130+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://student-wellbeing-services.gov.mt/",
+      "host": "student-wellbeing-services.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:21.391729+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://student-wellbeing-services.gov.mt/dipartimenti/missjoni/",
+      "host": "student-wellbeing-services.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:22.452708+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://student-wellbeing-services.gov.mt/en/",
+      "host": "student-wellbeing-services.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:23.515638+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://superintendencepublichealth.gov.mt/",
+      "host": "superintendencepublichealth.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:25.658355+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://superintendencepublichealth.gov.mt/dipartimenti/",
+      "host": "superintendencepublichealth.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:26.737100+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://superintendencepublichealth.gov.mt/en/",
+      "host": "superintendencepublichealth.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:27.796594+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://sustainability.gov.mt/",
+      "host": "sustainability.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:28.851118+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://sustainability.gov.mt/ministry/",
+      "host": "sustainability.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:29.911272+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://sustainability.gov.mt/public-bodies/",
+      "host": "sustainability.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:30.958692+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://sustainabledevelopment.gov.mt/",
+      "host": "sustainabledevelopment.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:32.018265+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://sustainabledevelopment.gov.mt/vnr/",
+      "host": "sustainabledevelopment.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:33.075555+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://svp.gov.mt/",
+      "host": "svp.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:34.127806+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://svp.gov.mt/en/",
+      "host": "svp.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:35.184316+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://svp.gov.mt/id-dipartiment/",
+      "host": "svp.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:36.247792+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://swieqilc.gov.mt/",
+      "host": "swieqilc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:37.311702+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://swieqilc.gov.mt/dwar-il-kunsill-lokali/",
+      "host": "swieqilc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:38.383426+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://swieqilc.gov.mt/live-streaming/",
+      "host": "swieqilc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:39.434482+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://tarxienlc.gov.mt/",
+      "host": "tarxienlc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:40.495317+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://tarxienlc.gov.mt/live-streaming/",
+      "host": "tarxienlc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:41.553389+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://tourism.gov.mt/",
+      "host": "tourism.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:47.933468+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://tourism.gov.mt/ministry/",
+      "host": "tourism.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:49.010265+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://tourism.gov.mt/public-bodies/",
+      "host": "tourism.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:50.060145+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://treasury.gov.mt/",
+      "host": "treasury.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:51.119163+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://treasury.gov.mt/dipartimenti/",
+      "host": "treasury.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:52.185274+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://treasury.gov.mt/en/",
+      "host": "treasury.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:26:53.236167+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://vafabmiljo.se/",
+      "host": "vafabmiljo.se",
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "scanned_at": "2026-11-27T19:10:16.567452+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://vafabmiljo.se/foretag/",
+      "host": "vafabmiljo.se",
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "scanned_at": "2026-11-27T19:10:18.138291+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://vafabmiljo.se/min-sophamtning/",
+      "host": "vafabmiljo.se",
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "scanned_at": "2026-11-27T19:10:19.715520+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://vostanio.gov.gr/",
+      "host": "vostanio.gov.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-29T08:30:23.240475+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://vostanio.gov.gr/contact",
+      "host": "vostanio.gov.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-29T08:30:25.257441+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://vostanio.gov.gr/e-services/aitisi-bebaiosis-nosileias",
+      "host": "vostanio.gov.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-29T08:30:26.677157+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.aade.gr/",
+      "host": "aade.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-29T08:32:51.749514+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.aade.gr/dilosi-forologias-eisodimatos-fp-e1-e2-e3",
+      "host": "aade.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-29T08:32:53.198762+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.aboutswitzerland.eda.admin.ch/",
+      "host": "aboutswitzerland.eda.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:48:03.953486+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.aboutswitzerland.eda.admin.ch/de/mehr-schweiz-online",
+      "host": "aboutswitzerland.eda.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:48:05.186347+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.aboutswitzerland.eda.admin.ch/de/wissenschaft-und-forschung",
+      "host": "aboutswitzerland.eda.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:48:06.292421+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.agenda-2030.eda.admin.ch/",
+      "host": "agenda-2030.eda.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:48:16.093199+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.agenda-2030.eda.admin.ch/en",
+      "host": "agenda-2030.eda.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:48:17.442312+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.bundesreisezentrale.admin.ch/",
+      "host": "bundesreisezentrale.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:52:27.247741+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.cemalta.gov.mt/",
+      "host": "cemalta.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:27:38.846479+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://www.climateaction.gov.mt/",
+      "host": "climateaction.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:27:40.971578+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://www.denhaag.nl/nl/nieuws/stadskrant-7-van-2025-hagenaars-kijken-naar-elkaar-om/",
+      "host": "denhaag.nl",
+      "country_code": "NETHERLANDS",
+      "country": "Netherlands",
+      "scanned_at": "2026-11-25T01:18:27.183731+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.deza.eda.admin.ch/",
+      "host": "deza.eda.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:53:30.270497+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.deza.eda.admin.ch/de/rechtliches",
+      "host": "deza.eda.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:53:31.503546+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.deza.eda.admin.ch/de/was-macht-die-deza",
+      "host": "deza.eda.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:53:32.639689+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.dfae.admin.ch/",
+      "host": "dfae.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:53:33.714256+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.dfae.admin.ch/eda/fr/dfae/dfae/aktuell/dossiers/memorial-suisse-des-victimes-du-nazisme.html",
+      "host": "dfae.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:53:35.233215+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.dfae.admin.ch/eda/fr/dfae/dfae/aktuell/news.html/content/eda/fr/meta/news/2025/7/11/djtyFuY4JiFMnYU8B3eeS",
+      "host": "dfae.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:53:36.411665+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.eda.admin.ch/",
+      "host": "eda.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:54:15.427460+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.eda.admin.ch/eda/de/home/das-eda/aktuell/dossiers/schweizer-memorial-fuer-opfer-nationalsozialismus.html",
+      "host": "eda.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:54:16.774532+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.europa.eda.admin.ch/",
+      "host": "europa.eda.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:56:23.339311+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.europa.eda.admin.ch/de/bilateraler-weg",
+      "host": "europa.eda.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:56:24.658766+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.europa.eda.admin.ch/de/rechtliches",
+      "host": "europa.eda.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:56:25.769193+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.fdfa.admin.ch/",
+      "host": "fdfa.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:56:39.184734+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.fdfa.admin.ch/eda/en/fdfa/fdfa/aktuell/dossiers/swiss-memorial-for-victims-of-national-socialism.html",
+      "host": "fdfa.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T17:56:40.496939+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.immobilien.sachsen.de/",
+      "host": "immobilien.sachsen.de",
+      "country_code": "GERMANY",
+      "country": "Germany",
+      "scanned_at": "2026-11-25T19:36:32.135620+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://www.immobilien.sachsen.de/barrierefreiheit.html",
+      "host": "immobilien.sachsen.de",
+      "country_code": "GERMANY",
+      "country": "Germany",
+      "scanned_at": "2026-11-25T19:36:33.777999+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://www.kalymnos.gov.gr/",
+      "host": "kalymnos.gov.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-29T08:42:12.620271+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://www.kalymnos.gov.gr/el/enimerosi/deltia-typou/item/1983-deltio-typou",
+      "host": "kalymnos.gov.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-29T08:42:14.338953+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://www.kalymnos.gov.gr/enimerosi/announcements/item/1897-sxedio-astikis-prosvasimotitas-dimou-kalymnion",
+      "host": "kalymnos.gov.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-29T08:42:15.805000+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://www.mfa.gr/",
+      "host": "mfa.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-29T08:43:27.406309+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.minagric.gr/",
+      "host": "minagric.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-29T08:43:28.784188+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.minagric.gr/2013-04-05-10-13-09/ministry-example/ypaat-grafeio-typou/deltiatypou/18154-dt080725",
+      "host": "minagric.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-11-29T08:43:30.265420+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.mission-newyork.fdfa.admin.ch/",
+      "host": "mission-newyork.fdfa.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T18:00:13.865895+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.mission-newyork.fdfa.admin.ch/en/contact",
+      "host": "mission-newyork.fdfa.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T18:00:15.212232+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.mission-newyork.fdfa.admin.ch/en/welcome",
+      "host": "mission-newyork.fdfa.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T18:00:16.351307+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.mitid.dk/",
+      "host": "mitid.dk",
+      "country_code": "DENMARK",
+      "country": "Denmark",
+      "scanned_at": "2026-11-29T08:20:41.547386+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.mitid.dk/en-gb/get-started-with-mitid/how-to-use-mitid/",
+      "host": "mitid.dk",
+      "country_code": "DENMARK",
+      "country": "Denmark",
+      "scanned_at": "2026-11-29T08:20:43.046953+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.schweizerischesseeschifffahrtsamt.eda.admin.ch/",
+      "host": "schweizerischesseeschifffahrtsamt.eda.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T18:03:06.251011+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.schweizerischesseeschifffahrtsamt.eda.admin.ch/de/maritime-strategie-2023-2027",
+      "host": "schweizerischesseeschifffahrtsamt.eda.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T18:03:07.621271+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.schweizerischesseeschifffahrtsamt.eda.admin.ch/de/rechtliches",
+      "host": "schweizerischesseeschifffahrtsamt.eda.admin.ch",
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "scanned_at": "2026-11-28T18:03:08.728306+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.teachingcouncil.ie/",
+      "host": "teachingcouncil.ie",
+      "country_code": "IRELAND",
+      "country": "Ireland",
+      "scanned_at": "2026-11-28T09:09:50.987750+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://www.teachingcouncil.ie/about/",
+      "host": "teachingcouncil.ie",
+      "country_code": "IRELAND",
+      "country": "Ireland",
+      "scanned_at": "2026-11-28T09:09:53.062782+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://www.teachingcouncil.ie/privacy-policy/",
+      "host": "teachingcouncil.ie",
+      "country_code": "IRELAND",
+      "country": "Ireland",
+      "scanned_at": "2026-11-28T09:09:54.769033+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://www.transport.gov.mt/",
+      "host": "transport.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:09.593161+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://www.transport.gov.mt/land-199",
+      "host": "transport.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:10.650417+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://www.transport.gov.mt/sustainable-mobility-5548",
+      "host": "transport.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:11.715236+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://www.vca.gov.mt/",
+      "host": "vca.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:15.255124+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://www.vca.gov.mt/en/events/opera-in-the-capital/",
+      "host": "vca.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:16.843255+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://www.vca.gov.mt/en/support-vca/",
+      "host": "vca.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:18.393372+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://xaghralc.gov.mt/",
+      "host": "xaghralc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:19.998367+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://xaghralc.gov.mt/live-streaming/",
+      "host": "xaghralc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:21.084344+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://xewkijalc.gov.mt/",
+      "host": "xewkijalc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:22.149125+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://xewkijalc.gov.mt/live-streaming/",
+      "host": "xewkijalc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:23.225645+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://zabbarlc.gov.mt/",
+      "host": "zabbarlc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:28.972503+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://zabbarlc.gov.mt/live-streaming/",
+      "host": "zabbarlc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:30.038225+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://zebbuggozolc.gov.mt/",
+      "host": "zebbuggozolc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:31.102021+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://zebbuggozolc.gov.mt/live-streaming/",
+      "host": "zebbuggozolc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:32.194582+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://zebbugmaltalc.gov.mt/",
+      "host": "zebbugmaltalc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:33.252453+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://zebbugmaltalc.gov.mt/live-streaming/",
+      "host": "zebbugmaltalc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:34.306613+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://zurrieqlc.gov.mt/",
+      "host": "zurrieqlc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:35.362135+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://zurrieqlc.gov.mt/live-streaming/",
+      "host": "zurrieqlc.gov.mt",
+      "country_code": "MALTA",
+      "country": "Malta",
+      "scanned_at": "2026-11-28T17:29:36.434494+00:00",
+      "earlier_checks": 5
+     }
+    ]
+   }
+  }
+ }
+}
