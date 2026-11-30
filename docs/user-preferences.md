@@ -23,7 +23,7 @@ the government sites in this corpus:
 
 <!-- USER_PREFERENCES_STATS_START -->
 
-_Stats as of 2026-11-29 21:39 UTC — last scan: 2026-11-26_
+_Stats as of 2026-11-30 00:01 UTC — last scan: 2026-11-26_
 
 **Browser user preferences and design-system adoption**
 

@@ -5,12 +5,12 @@ layout: page
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-11-29 21:39 UTC — last scan: 2026-11-29_
+_Stats as of 2026-11-30 00:01 UTC — last scan: 2026-11-29_
 
-**2,129** scan batches run
+**2,139** scan batches run
 
 **87,690** of **87,696** available pages audited (**100.0%** coverage)
-**75,631** successful audits (**86.2%** of audited)
+**75,632** successful audits (**86.2%** of audited)
 
 **Overall average Lighthouse scores** (0–100 scale):
 
@@ -29,7 +29,7 @@ _Stats as of 2026-11-29 21:39 UTC — last scan: 2026-11-29_
 | Bulgaria | 353 | 353 | 86 | 81 | 88 | 88 | 2026-11-25 |
 | Canada | 4,469 | 4,469 | 93 | 90 | 88 | 88 | 2026-11-29 |
 | Croatia | 257 | 257 | 91 | 72 | 92 | 90 | 2026-11-24 |
-| Czechia | 866 | 866 | 90 | 87 | 92 | 88 | 2026-11-27 |
+| Czechia | 866 | 866 | 90 | 87 | 92 | 88 | 2026-11-29 |
 | Denmark | 1,536 | 1,536 | 88 | 95 | 96 | 90 | 2026-11-27 |
 | Estonia | 401 | 401 | 91 | 87 | 86 | 86 | 2026-11-25 |
 | Finland | 199 | 199 | 87 | 94 | 96 | 87 | 2026-11-24 |
