@@ -5,14 +5,14 @@ layout: page
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-01 03:25 UTC — last scan: 2026-11-30_
+_Stats as of 2026-12-01 08:09 UTC — last scan: 2026-12-01_
 
-**589** scan batches run
+**593** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
-**82,240** of **87,690** scanned pages were reachable (**93.8%**)
-**39,696** reachable pages loaded at least one third-party script (**48.3%** of reachable)
-**45,230** known third-party service loads identified
+**82,253** of **87,690** scanned pages were reachable (**93.8%**)
+**39,706** reachable pages loaded at least one third-party script (**48.3%** of reachable)
+**45,229** known third-party service loads identified
 **26** unique known services across **17** categories
 
 ---
@@ -35,9 +35,9 @@ _Stats as of 2026-12-01 03:25 UTC — last scan: 2026-11-30_
 | Greece | 1,752 | 1,752 | 1,648 | 824 | 1,106 | 50.0 | 67.1 | 2026-11-29 |
 | Hungary | 392 | 392 | 381 | 199 | 228 | 52.2 | 59.8 | 2026-11-27 |
 | Iceland | 145 | 145 | 143 | 81 | 47 | 56.6 | 32.9 | 2026-11-27 |
-| Ireland | 536 | 536 | 511 | 284 | 709 | 55.6 | 138.7 | 2026-11-27 |
+| Ireland | 536 | 536 | 511 | 285 | 709 | 55.8 | 138.7 | 2026-12-01 |
 | Italy | 5,351 | 5,351 | 4,904 | 1,711 | 1,627 | 34.9 | 33.2 | 2026-11-28 |
-| Latvia | 803 | 803 | 766 | 264 | 263 | 34.5 | 34.3 | 2026-11-27 |
+| Latvia | 803 | 803 | 766 | 264 | 263 | 34.5 | 34.3 | 2026-12-01 |
 | Lithuania | 122 | 122 | 114 | 57 | 102 | 50.0 | 89.5 | 2026-11-27 |
 | Luxembourg | 573 | 573 | 538 | 405 | 351 | 75.3 | 65.2 | 2026-11-28 |
 | Malta | 610 | 610 | 595 | 467 | 124 | 78.5 | 20.8 | 2026-11-28 |
@@ -49,9 +49,9 @@ _Stats as of 2026-12-01 03:25 UTC — last scan: 2026-11-30_
 | Romania | 807 | 807 | 352 | 256 | 255 | 72.7 | 72.4 | 2026-11-29 |
 | Slovakia | 442 | 442 | 418 | 227 | 244 | 54.3 | 58.4 | 2026-11-28 |
 | Slovenia | 214 | 214 | 209 | 58 | 78 | 27.8 | 37.3 | 2026-11-25 |
-| Spain | 6,091 | 6,091 | 5,474 | 2,810 | 2,616 | 51.3 | 47.8 | 2026-11-25 |
+| Spain | 6,091 | 6,091 | 5,487 | 2,819 | 2,615 | 51.4 | 47.7 | 2026-12-01 |
 | Sweden | 1,702 | 1,702 | 1,633 | 555 | 307 | 34.0 | 18.8 | 2026-11-29 |
-| Switzerland | 2,123 | 2,123 | 2,079 | 421 | 417 | 20.3 | 20.1 | 2026-11-25 |
+| Switzerland | 2,123 | 2,123 | 2,079 | 421 | 417 | 20.3 | 20.1 | 2026-12-01 |
 | United Kingdom | 19,511 | 19,511 | 18,719 | 10,615 | 14,148 | 56.7 | 75.6 | 2026-11-25 |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open and download a CSV for that country and metric from [Download machine-readable third-party tools data (JSON)](third-party-tools-data.json).
@@ -62,11 +62,11 @@ _Stats as of 2026-12-01 03:25 UTC — last scan: 2026-11-30_
 
 | # | Service | Loads |
 |--:|---------|------:|
-| 1 | Google Analytics (GA4) | **8,422** |
+| 1 | Google Analytics (GA4) | **8,425** |
 | 2 | cdnjs (Cloudflare CDN) | **7,668** |
-| 3 | jsDelivr CDN | **5,921** |
-| 4 | Google reCAPTCHA | **4,798** |
-| 5 | Google Tag Manager | **4,086** |
+| 3 | jsDelivr CDN | **5,922** |
+| 4 | Google reCAPTCHA | **4,800** |
+| 5 | Google Tag Manager | **4,079** |
 | 6 | Google Hosted Libraries | **3,099** |
 | 7 | unpkg CDN | **2,879** |
 | 8 | jQuery | **2,291** |
@@ -87,10 +87,10 @@ _Stats as of 2026-12-01 03:25 UTC — last scan: 2026-11-30_
 
 | # | Service | Reachable Pages | Prevalence of Reachable Pages |
 |--:|---------|----------------:|------------------------------:|
-| 1 | Google Analytics (GA4) | **8,210** | **43.9%** |
-| 2 | Google reCAPTCHA | **4,525** | **24.2%** |
-| 3 | jsDelivr CDN | **4,031** | **21.5%** |
-| 4 | Google Tag Manager | **3,899** | **20.8%** |
+| 1 | Google Analytics (GA4) | **8,213** | **43.9%** |
+| 2 | Google reCAPTCHA | **4,527** | **24.2%** |
+| 3 | jsDelivr CDN | **4,032** | **21.5%** |
+| 4 | Google Tag Manager | **3,892** | **20.8%** |
 | 5 | cdnjs (Cloudflare CDN) | **3,885** | **20.8%** |
 | 6 | Google Hosted Libraries | **2,808** | **15.0%** |
 | 7 | unpkg CDN | **2,207** | **11.8%** |
@@ -112,12 +112,12 @@ _Stats as of 2026-12-01 03:25 UTC — last scan: 2026-11-30_
 
 | # | Category | Loads |
 |--:|----------|------:|
-| 1 | CDN | **19,567** |
-| 2 | Analytics | **9,539** |
+| 1 | CDN | **19,568** |
+| 2 | Analytics | **9,542** |
 | 3 | JavaScript Library | **5,390** |
-| 4 | Security | **5,044** |
-| 5 | CAPTCHA | **4,798** |
-| 6 | Tag Manager | **4,602** |
+| 4 | Security | **5,046** |
+| 5 | CAPTCHA | **4,800** |
+| 6 | Tag Manager | **4,595** |
 | 7 | Icon Library | **1,922** |
 | 8 | Cookie Consent | **1,571** |
 | 9 | UI Framework | **902** |
@@ -134,7 +134,7 @@ Infrastructure-heavy categories (CDNs, core libraries, and UI assets):
 
 | # | Infrastructure Category | Loads |
 |--:|--------------------------|------:|
-| 1 | CDN | **19,567** |
+| 1 | CDN | **19,568** |
 | 2 | JavaScript Library | **5,390** |
 | 3 | Icon Library | **1,922** |
 | 4 | UI Framework | **902** |
@@ -143,10 +143,10 @@ Policy-relevant categories (tracking, consent, support, and security tooling):
 
 | # | Policy-Relevant Category | Loads |
 |--:|--------------------------|------:|
-| 1 | Analytics | **9,539** |
-| 2 | Security | **5,044** |
-| 3 | CAPTCHA | **4,798** |
-| 4 | Tag Manager | **4,602** |
+| 1 | Analytics | **9,542** |
+| 2 | Security | **5,046** |
+| 3 | CAPTCHA | **4,800** |
+| 4 | Tag Manager | **4,595** |
 | 5 | Cookie Consent | **1,571** |
 | 6 | Advertising | **439** |
 | 7 | Error Tracking | **225** |
@@ -163,9 +163,9 @@ Policy-relevant categories (tracking, consent, support, and security tooling):
 |--:|------|------:|----------------:|
 | 1 | `cdn.ent.auvergnerhonealpes.fr` | **15,103** | **1,648** |
 | 2 | `cdn.ecollege.haute-garonne.fr` | **2,422** | **270** |
-| 3 | `translate.google.com` | **2,395** | **2,392** |
+| 3 | `translate.google.com` | **2,393** | **2,390** |
 | 4 | `www.cqc.org.uk` | **1,794** | **1,775** |
-| 5 | `maps.googleapis.com` | **1,689** | **1,671** |
+| 5 | `maps.googleapis.com` | **1,686** | **1,668** |
 | 6 | `content.powerapps.com` | **1,546** | **128** |
 | 7 | `static.parastorage.com` | **1,439** | **140** |
 | 8 | `www.styleguide.sachsen.de` | **1,275** | **319** |
