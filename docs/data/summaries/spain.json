@@ -1,6 +1,6 @@
 {
   "country_code": "SPAIN",
-  "total_relationships": 16709,
+  "total_relationships": 16707,
   "total_source_domains": 241,
   "top_source_domains": [
     {
@@ -9,11 +9,11 @@
     },
     {
       "domain": "castillalamancha.es",
-      "count": 43218
+      "count": 44459
     },
     {
       "domain": "gva.es",
-      "count": 18606
+      "count": 20455
     },
     {
       "domain": "navarra.es",
@@ -211,43 +211,43 @@
     },
     {
       "domain": "castillalamancha.es",
-      "count": 21468
+      "count": 22053
     },
     {
       "domain": "gva.es",
-      "count": 11588
+      "count": 12721
     },
     {
       "domain": "facebook.com",
-      "count": 5602
+      "count": 5727
     },
     {
       "domain": "twitter.com",
-      "count": 5103
+      "count": 5219
     },
     {
       "domain": "youtube.com",
-      "count": 4748
+      "count": 4850
     },
     {
       "domain": "googleapis.com",
-      "count": 4485
+      "count": 4581
     },
     {
       "domain": "google.com",
-      "count": 4421
+      "count": 4484
     },
     {
       "domain": "jccm.es",
-      "count": 4359
+      "count": 4443
     },
     {
       "domain": "instagram.com",
-      "count": 4113
+      "count": 4192
     },
     {
       "domain": "navarra.es",
-      "count": 3369
+      "count": 3370
     },
     {
       "domain": "aragon.es",
@@ -259,15 +259,15 @@
     },
     {
       "domain": "w3.org",
-      "count": 2080
+      "count": 2098
     },
     {
       "domain": "linkedin.com",
-      "count": 1960
+      "count": 2003
     },
     {
       "domain": "googletagmanager.com",
-      "count": 1956
+      "count": 1991
     },
     {
       "domain": "juntaex.es",
@@ -287,15 +287,15 @@
     },
     {
       "domain": "gstatic.com",
-      "count": 1449
+      "count": 1484
+    },
+    {
+      "domain": "x.com",
+      "count": 1229
     },
     {
       "domain": "redsara.es",
       "count": 1208
-    },
-    {
-      "domain": "x.com",
-      "count": 1204
     },
     {
       "domain": "hacienda.gob.es",
@@ -303,35 +303,35 @@
     },
     {
       "domain": "blogspot.com",
-      "count": 1170
+      "count": 1179
     },
     {
       "domain": "europa.eu",
+      "count": 1076
+    },
+    {
+      "domain": "flickr.com",
       "count": 1067
     },
     {
       "domain": "google.es",
-      "count": 1030
-    },
-    {
-      "domain": "flickr.com",
-      "count": 1029
+      "count": 1062
     },
     {
       "domain": "cloudflare.com",
-      "count": 1016
+      "count": 1023
     },
     {
       "domain": "carm.es",
       "count": 995
     },
     {
-      "domain": "sanidad.gob.es",
-      "count": 943
+      "domain": "fontawesome.com",
+      "count": 966
     },
     {
-      "domain": "fontawesome.com",
-      "count": 940
+      "domain": "sanidad.gob.es",
+      "count": 943
     },
     {
       "domain": "boe.es",
@@ -339,11 +339,11 @@
     },
     {
       "domain": "insuit.net",
-      "count": 889
+      "count": 910
     },
     {
       "domain": "jsdelivr.net",
-      "count": 817
+      "count": 827
     },
     {
       "domain": "aemet.es",
@@ -363,7 +363,7 @@
     },
     {
       "domain": "administracion.gob.es",
-      "count": 654
+      "count": 656
     },
     {
       "domain": "asturias.es",
@@ -379,23 +379,23 @@
     },
     {
       "domain": "vimeo.com",
-      "count": 557
+      "count": 566
+    },
+    {
+      "domain": "bootstrapcdn.com",
+      "count": 556
+    },
+    {
+      "domain": "blogspot.com.es",
+      "count": 554
     },
     {
       "domain": "transparencia.gob.es",
       "count": 547
     },
     {
-      "domain": "bootstrapcdn.com",
-      "count": 547
-    },
-    {
-      "domain": "blogspot.com.es",
-      "count": 543
-    },
-    {
       "domain": "sharethis.com",
-      "count": 538
+      "count": 547
     },
     {
       "domain": "seg-social.es",
@@ -407,12 +407,12 @@
     }
   ],
   "relationship_types": {
-    "script_dependency": 2405,
+    "script_dependency": 2403,
     "image_or_media_dependency": 2040,
-    "stylesheet_dependency": 2058,
-    "editorial_link": 8532,
-    "form_destination": 1518,
+    "stylesheet_dependency": 2056,
+    "editorial_link": 8533,
+    "form_destination": 1519,
     "font_or_preload_dependency": 156
   },
-  "generated_at": "2026-11-28T15:55:26.779428+00:00"
+  "generated_at": "2026-12-01T01:58:42.372291+00:00"
 }

@@ -1,11 +1,11 @@
 {
   "country_code": "BELGIUM",
-  "total_relationships": 3872,
-  "total_source_domains": 46,
+  "total_relationships": 3892,
+  "total_source_domains": 47,
   "top_source_domains": [
     {
       "domain": "belgium.be",
-      "count": 17768
+      "count": 17779
     },
     {
       "domain": "wallonie.be",
@@ -13,7 +13,7 @@
     },
     {
       "domain": "fgov.be",
-      "count": 4224
+      "count": 4272
     },
     {
       "domain": "vlaanderen.be",
@@ -25,11 +25,11 @@
     },
     {
       "domain": "antwerpen.be",
-      "count": 3316
+      "count": 3437
     },
     {
       "domain": "hainaut.be",
-      "count": 2257
+      "count": 2260
     },
     {
       "domain": "namur.be",
@@ -37,11 +37,11 @@
     },
     {
       "domain": "irisnet.be",
-      "count": 1676
+      "count": 1692
     },
     {
       "domain": "gent.be",
-      "count": 951
+      "count": 970
     },
     {
       "domain": "liege.be",
@@ -73,7 +73,7 @@
     },
     {
       "domain": "hasselt.be",
-      "count": 474
+      "count": 484
     },
     {
       "domain": "mons.be",
@@ -184,6 +184,10 @@
       "count": 18
     },
     {
+      "domain": "ibz.be",
+      "count": 17
+    },
+    {
       "domain": "rvv-cce.be",
       "count": 12
     }
@@ -191,7 +195,7 @@
   "top_target_domains": [
     {
       "domain": "belgium.be",
-      "count": 10090
+      "count": 10110
     },
     {
       "domain": "wallonie.be",
@@ -199,31 +203,31 @@
     },
     {
       "domain": "vlaanderen.be",
-      "count": 2820
+      "count": 2821
     },
     {
       "domain": "fgov.be",
-      "count": 2562
+      "count": 2595
     },
     {
       "domain": "facebook.com",
-      "count": 2349
+      "count": 2357
     },
     {
       "domain": "googleapis.com",
-      "count": 2024
+      "count": 2030
     },
     {
       "domain": "linkedin.com",
-      "count": 1840
+      "count": 1852
     },
     {
       "domain": "antwerpen.be",
-      "count": 1792
+      "count": 1836
     },
     {
       "domain": "instagram.com",
-      "count": 1729
+      "count": 1737
     },
     {
       "domain": "mechelen.be",
@@ -239,11 +243,11 @@
     },
     {
       "domain": "youtube.com",
-      "count": 1185
+      "count": 1191
     },
     {
       "domain": "hainaut.be",
-      "count": 1128
+      "count": 1130
     },
     {
       "domain": "unpkg.com",
@@ -251,7 +255,7 @@
     },
     {
       "domain": "irisnet.be",
-      "count": 891
+      "count": 899
     },
     {
       "domain": "twitter.com",
@@ -267,11 +271,11 @@
     },
     {
       "domain": "google.com",
-      "count": 477
+      "count": 479
     },
     {
       "domain": "gstatic.com",
-      "count": 473
+      "count": 477
     },
     {
       "domain": "liege.be",
@@ -279,15 +283,15 @@
     },
     {
       "domain": "x.com",
+      "count": 395
+    },
+    {
+      "domain": "gent.be",
       "count": 389
     },
     {
       "domain": "fontawesome.com",
       "count": 386
-    },
-    {
-      "domain": "gent.be",
-      "count": 384
     },
     {
       "domain": "leuven.be",
@@ -298,16 +302,16 @@
       "count": 306
     },
     {
+      "domain": "hasselt.be",
+      "count": 270
+    },
+    {
       "domain": "mil.be",
       "count": 267
     },
     {
       "domain": "bruxelles.be",
       "count": 265
-    },
-    {
-      "domain": "hasselt.be",
-      "count": 264
     },
     {
       "domain": "prezly.com",
@@ -319,7 +323,7 @@
     },
     {
       "domain": "googletagmanager.com",
-      "count": 222
+      "count": 223
     },
     {
       "domain": "brussel.be",
@@ -375,7 +379,7 @@
     },
     {
       "domain": "socialsecurity.be",
-      "count": 123
+      "count": 124
     },
     {
       "domain": "federation-wallonie-bruxelles.be",
@@ -391,12 +395,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 1676,
-    "script_dependency": 699,
-    "image_or_media_dependency": 453,
-    "stylesheet_dependency": 620,
-    "font_or_preload_dependency": 108,
-    "form_destination": 316
+    "editorial_link": 1687,
+    "script_dependency": 701,
+    "image_or_media_dependency": 454,
+    "stylesheet_dependency": 622,
+    "font_or_preload_dependency": 110,
+    "form_destination": 318
   },
-  "generated_at": "2026-11-27T02:20:31.318675+00:00"
+  "generated_at": "2026-11-30T00:33:09.347066+00:00"
 }
