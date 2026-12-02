@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-01T12:49:39.985210+00:00",
+  "generated_at": "2026-12-02T01:30:06.272096+00:00",
   "description": "Orphan domain detection report. Compares seed domain inventory against relationship scan data to find domains not linked from any scanned government site.",
   "countries": {
     "Albania": {
