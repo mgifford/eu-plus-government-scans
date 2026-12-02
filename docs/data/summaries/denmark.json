@@ -5,7 +5,7 @@
   "top_source_domains": [
     {
       "domain": "kk.dk",
-      "count": 14941
+      "count": 14950
     },
     {
       "domain": "aarhus.dk",
@@ -207,7 +207,7 @@
   "top_target_domains": [
     {
       "domain": "kk.dk",
-      "count": 8662
+      "count": 8667
     },
     {
       "domain": "aarhus.dk",
@@ -215,7 +215,7 @@
     },
     {
       "domain": "digst.dk",
-      "count": 4724
+      "count": 4725
     },
     {
       "domain": "um.dk",
@@ -287,7 +287,7 @@
     },
     {
       "domain": "googleapis.com",
-      "count": 928
+      "count": 929
     },
     {
       "domain": "gentofte.dk",
@@ -359,7 +359,7 @@
     },
     {
       "domain": "unpkg.com",
-      "count": 398
+      "count": 400
     },
     {
       "domain": "twentythree.com",
@@ -414,5 +414,5 @@
     "stylesheet_dependency": 579,
     "font_or_preload_dependency": 124
   },
-  "generated_at": "2026-12-01T01:58:42.283292+00:00"
+  "generated_at": "2026-12-02T02:07:41.971712+00:00"
 }

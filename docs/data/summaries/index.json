@@ -9,9 +9,9 @@
     "total_source_domains": 87,
     "file": "denmark.json"
   },
-  "SPAIN": {
-    "total_relationships": 16707,
-    "total_source_domains": 241,
-    "file": "spain.json"
+  "ITALY": {
+    "total_relationships": 16471,
+    "total_source_domains": 153,
+    "file": "italy.json"
   }
 }

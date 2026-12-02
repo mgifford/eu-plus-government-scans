@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:58:45.185274+00:00",
+  "generated_at": "2026-12-02T02:07:44.734159+00:00",
   "metric": "Share of a country's scanned government domains that load at least one asset from the service.",
   "dependency_types": [
     "font_or_preload_dependency",
@@ -173,12 +173,12 @@
     {
       "service": "googleapis.com",
       "countries": 32,
-      "domains": 4503
+      "domains": 4504
     },
     {
       "service": "googletagmanager.com",
       "countries": 32,
-      "domains": 2787
+      "domains": 2789
     },
     {
       "service": "gstatic.com",
@@ -188,7 +188,7 @@
     {
       "service": "jsdelivr.net",
       "countries": 32,
-      "domains": 1215
+      "domains": 1216
     },
     {
       "service": "fontawesome.com",
@@ -198,17 +198,17 @@
     {
       "service": "google.com",
       "countries": 31,
-      "domains": 2179
+      "domains": 2180
     },
     {
       "service": "cloudflare.com",
       "countries": 31,
-      "domains": 1809
+      "domains": 1810
     },
     {
       "service": "jquery.com",
       "countries": 30,
-      "domains": 624
+      "domains": 625
     },
     {
       "service": "unpkg.com",
@@ -243,7 +243,7 @@
     {
       "service": "facebook.net",
       "countries": 22,
-      "domains": 189
+      "domains": 190
     },
     {
       "service": "addtoany.com",
@@ -1716,17 +1716,17 @@
       "country_code": "ITALY",
       "country": "Italy",
       "service": "googleapis.com",
-      "domains": 88,
+      "domains": 89,
       "scanned_domains": 148,
-      "percent": 59.5
+      "percent": 60.1
     },
     {
       "country_code": "ITALY",
       "country": "Italy",
       "service": "googletagmanager.com",
-      "domains": 32,
+      "domains": 34,
       "scanned_domains": 148,
-      "percent": 21.6
+      "percent": 23.0
     },
     {
       "country_code": "ITALY",
@@ -1740,9 +1740,9 @@
       "country_code": "ITALY",
       "country": "Italy",
       "service": "jsdelivr.net",
-      "domains": 53,
+      "domains": 54,
       "scanned_domains": 148,
-      "percent": 35.8
+      "percent": 36.5
     },
     {
       "country_code": "ITALY",
@@ -1756,25 +1756,25 @@
       "country_code": "ITALY",
       "country": "Italy",
       "service": "google.com",
-      "domains": 34,
+      "domains": 35,
       "scanned_domains": 148,
-      "percent": 23.0
+      "percent": 23.6
     },
     {
       "country_code": "ITALY",
       "country": "Italy",
       "service": "cloudflare.com",
-      "domains": 37,
+      "domains": 38,
       "scanned_domains": 148,
-      "percent": 25.0
+      "percent": 25.7
     },
     {
       "country_code": "ITALY",
       "country": "Italy",
       "service": "jquery.com",
-      "domains": 41,
+      "domains": 42,
       "scanned_domains": 148,
-      "percent": 27.7
+      "percent": 28.4
     },
     {
       "country_code": "ITALY",
@@ -1828,9 +1828,9 @@
       "country_code": "ITALY",
       "country": "Italy",
       "service": "facebook.net",
-      "domains": 5,
+      "domains": 6,
       "scanned_domains": 148,
-      "percent": 3.4
+      "percent": 4.1
     },
     {
       "country_code": "ITALY",
