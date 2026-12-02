@@ -3,7 +3,7 @@ title: Scanner Cycle Pace Report
 layout: page
 ---
 
-_Generated: 2026-12-02 09:34 UTC_
+_Generated: 2026-12-02 12:02 UTC_
 
 Whether each scanner is on pace to complete its target cycle (30 days for most
 covered in the last 7 days projected forward against the full eligible corpus.
@@ -17,11 +17,11 @@ Section 11 for the methodology.
 | accessibility | 30d | 87,696 | 100.0% (87,690) | 13,519 (last 7d) | 1,931.3/day | 45.4d | 🟢 Caught up |
 | social_media | 30d | 87,696 | 100.0% (87,690) | 13,242 (last 7d) | 1,891.7/day | 46.4d | 🟢 Caught up |
 | technology | 30d | 87,696 | 100.0% (87,690) | 13,921 (last 7d) | 1,988.7/day | 44.1d | 🟢 Caught up |
-| third_party_js | 30d | 87,696 | 100.0% (87,690) | 15,302 (last 7d) | 2,186.0/day | 40.1d | 🟢 Caught up |
+| third_party_js | 30d | 87,696 | 100.0% (87,690) | 14,796 (last 7d) | 2,113.7/day | 41.5d | 🟢 Caught up |
 | overlays | 30d | 87,696 | 1.7% (1,523) | 0 (last 7d) | 0.0/day | —d | ⚪ No data |
 | preferences | 90d | 87,696 | 11.8% (10,343) | 1,592 (last 7d) | 227.4/day | 385.6d | 🔴 Behind |
 | relationships | 60d | 87,696 | 94.7% (83,027) | 12,191 (last 7d) | 1,741.6/day | 50.4d | 🟢 On pace |
-| lighthouse | 60d | 87,696 | 100.0% (87,690) | 13,176 (last 7d) | 1,882.3/day | 46.6d | 🟢 Ahead |
+| lighthouse | 60d | 87,696 | 100.0% (87,690) | 12,636 (last 7d) | 1,805.1/day | 48.6d | 🟢 On pace |
 
 _Projection method: `effective daily throughput = distinct URLs covered in the last 7 days ÷ 7`;
 `projected cycle days = eligible URLs ÷ effective daily throughput`. The 7-day measurement
