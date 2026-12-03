@@ -28,16 +28,16 @@
       "count": 827
     },
     {
+      "domain": "limerick.ie",
+      "count": 775
+    },
+    {
       "domain": "clarecoco.ie",
       "count": 757
     },
     {
       "domain": "louthcoco.ie",
       "count": 704
-    },
-    {
-      "domain": "limerick.ie",
-      "count": 698
     },
     {
       "domain": "dlrcoco.ie",
@@ -207,11 +207,11 @@
   "top_target_domains": [
     {
       "domain": "facebook.com",
-      "count": 1124
+      "count": 1127
     },
     {
       "domain": "googleapis.com",
-      "count": 996
+      "count": 1004
     },
     {
       "domain": "instagram.com",
@@ -223,7 +223,7 @@
     },
     {
       "domain": "twitter.com",
-      "count": 743
+      "count": 746
     },
     {
       "domain": "linkedin.com",
@@ -247,7 +247,7 @@
     },
     {
       "domain": "google.com",
-      "count": 436
+      "count": 438
     },
     {
       "domain": "kilkennycoco.ie",
@@ -266,20 +266,20 @@
       "count": 367
     },
     {
+      "domain": "limerick.ie",
+      "count": 349
+    },
+    {
       "domain": "ipoi.gov.ie",
       "count": 345
     },
     {
       "domain": "cloudflare.com",
-      "count": 337
+      "count": 340
     },
     {
       "domain": "agriculture.gov.ie",
       "count": 321
-    },
-    {
-      "domain": "limerick.ie",
-      "count": 311
     },
     {
       "domain": "arcgis.com",
@@ -414,5 +414,5 @@
     "image_or_media_dependency": 200,
     "font_or_preload_dependency": 67
   },
-  "generated_at": "2026-11-28T15:55:26.671827+00:00"
+  "generated_at": "2026-12-03T07:06:21.011323+00:00"
 }

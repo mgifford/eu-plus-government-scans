@@ -1,6 +1,6 @@
 {
   "country_code": "GREECE",
-  "total_relationships": 8893,
+  "total_relationships": 8895,
   "total_source_domains": 376,
   "top_source_domains": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "domain": "mfa.gr",
-      "count": 1206
+      "count": 1211
     },
     {
       "domain": "culture.gov.gr",
@@ -207,23 +207,23 @@
   "top_target_domains": [
     {
       "domain": "googleapis.com",
-      "count": 4861
+      "count": 4890
     },
     {
       "domain": "facebook.com",
-      "count": 2753
+      "count": 2771
     },
     {
       "domain": "diavgeia.gov.gr",
-      "count": 2181
+      "count": 2193
     },
     {
       "domain": "googletagmanager.com",
-      "count": 2002
+      "count": 2006
     },
     {
       "domain": "youtube.com",
-      "count": 1832
+      "count": 1838
     },
     {
       "domain": "minedu.gov.gr",
@@ -231,31 +231,31 @@
     },
     {
       "domain": "google.com",
-      "count": 1636
+      "count": 1645
     },
     {
       "domain": "europa.eu",
-      "count": 1429
+      "count": 1439
     },
     {
       "domain": "gstatic.com",
-      "count": 1405
+      "count": 1412
     },
     {
       "domain": "www.gov.gr",
-      "count": 1216
+      "count": 1226
     },
     {
       "domain": "twitter.com",
-      "count": 1190
+      "count": 1193
     },
     {
       "domain": "instagram.com",
-      "count": 1138
+      "count": 1144
     },
     {
       "domain": "userway.org",
-      "count": 1104
+      "count": 1111
     },
     {
       "domain": "jsdelivr.net",
@@ -263,7 +263,7 @@
     },
     {
       "domain": "cloudflare.com",
-      "count": 1017
+      "count": 1021
     },
     {
       "domain": "pdm.gov.gr",
@@ -283,7 +283,7 @@
     },
     {
       "domain": "linkedin.com",
-      "count": 705
+      "count": 708
     },
     {
       "domain": "crete.gov.gr",
@@ -295,7 +295,7 @@
     },
     {
       "domain": "mfa.gr",
-      "count": 540
+      "count": 545
     },
     {
       "domain": "statistics.gr",
@@ -311,7 +311,7 @@
     },
     {
       "domain": "eopyy.gov.gr",
-      "count": 481
+      "count": 482
     },
     {
       "domain": "minagric.gr",
@@ -331,11 +331,11 @@
     },
     {
       "domain": "aade.gr",
-      "count": 423
+      "count": 425
     },
     {
       "domain": "greece20.gov.gr",
-      "count": 417
+      "count": 418
     },
     {
       "domain": "unpkg.com",
@@ -371,7 +371,7 @@
     },
     {
       "domain": "moh.gov.gr",
-      "count": 318
+      "count": 323
     },
     {
       "domain": "ppel.gov.gr",
@@ -403,16 +403,16 @@
     },
     {
       "domain": "pnai.gov.gr",
-      "count": 270
+      "count": 273
     }
   ],
   "relationship_types": {
     "editorial_link": 5135,
     "form_destination": 384,
-    "image_or_media_dependency": 673,
-    "script_dependency": 1307,
+    "image_or_media_dependency": 674,
+    "script_dependency": 1308,
     "stylesheet_dependency": 1075,
     "font_or_preload_dependency": 319
   },
-  "generated_at": "2026-11-29T06:35:11.273145+00:00"
+  "generated_at": "2026-12-03T07:06:21.317412+00:00"
 }

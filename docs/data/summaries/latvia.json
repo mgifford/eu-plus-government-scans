@@ -113,7 +113,7 @@
     },
     {
       "domain": "spkc.gov.lv",
-      "count": 322
+      "count": 340
     },
     {
       "domain": "caa.gov.lv",
@@ -230,12 +230,12 @@
       "count": 1329
     },
     {
-      "domain": "linkedin.com",
+      "domain": "googleapis.com",
       "count": 987
     },
     {
-      "domain": "googleapis.com",
-      "count": 985
+      "domain": "linkedin.com",
+      "count": 987
     },
     {
       "domain": "rtu.lv",
@@ -259,7 +259,7 @@
     },
     {
       "domain": "googletagmanager.com",
-      "count": 455
+      "count": 457
     },
     {
       "domain": "liepaja.lv",
@@ -370,6 +370,10 @@
       "count": 190
     },
     {
+      "domain": "spkc.gov.lv",
+      "count": 186
+    },
+    {
       "domain": "iub.gov.lv",
       "count": 182
     },
@@ -400,10 +404,6 @@
     {
       "domain": "rs.gov.lv",
       "count": 175
-    },
-    {
-      "domain": "spkc.gov.lv",
-      "count": 172
     }
   ],
   "relationship_types": {
@@ -414,5 +414,5 @@
     "font_or_preload_dependency": 142,
     "form_destination": 202
   },
-  "generated_at": "2026-11-29T00:13:27.249662+00:00"
+  "generated_at": "2026-12-03T07:06:21.244647+00:00"
 }
