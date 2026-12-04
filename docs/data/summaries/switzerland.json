@@ -13,11 +13,11 @@
     },
     {
       "domain": "epfl.ch",
-      "count": 10797
+      "count": 10873
     },
     {
       "domain": "unige.ch",
-      "count": 8071
+      "count": 8145
     },
     {
       "domain": "bfh.ch",
@@ -47,43 +47,43 @@
     },
     {
       "domain": "admin.ch",
-      "count": 17556
+      "count": 17557
     },
     {
       "domain": "epfl.ch",
-      "count": 5907
+      "count": 5950
     },
     {
       "domain": "unige.ch",
-      "count": 5010
+      "count": 5043
     },
     {
       "domain": "linkedin.com",
-      "count": 3216
+      "count": 3221
     },
     {
       "domain": "youtube.com",
-      "count": 2227
+      "count": 2232
     },
     {
       "domain": "instagram.com",
-      "count": 1868
+      "count": 1873
     },
     {
       "domain": "github.io",
-      "count": 1285
+      "count": 1288
     },
     {
       "domain": "facebook.com",
-      "count": 1233
+      "count": 1238
     },
     {
       "domain": "twitter.com",
-      "count": 1143
+      "count": 1145
     },
     {
       "domain": "x.com",
-      "count": 1118
+      "count": 1123
     },
     {
       "domain": "googleapis.com",
@@ -107,7 +107,7 @@
     },
     {
       "domain": "googletagmanager.com",
-      "count": 444
+      "count": 446
     },
     {
       "domain": "jsdelivr.net",
@@ -115,7 +115,7 @@
     },
     {
       "domain": "github.com",
-      "count": 335
+      "count": 338
     },
     {
       "domain": "cloudflare.com",
@@ -123,11 +123,11 @@
     },
     {
       "domain": "doi.org",
-      "count": 323
+      "count": 324
     },
     {
       "domain": "jquery.com",
-      "count": 315
+      "count": 317
     },
     {
       "domain": "uzh.ch",
@@ -139,7 +139,7 @@
     },
     {
       "domain": "cookielaw.org",
-      "count": 222
+      "count": 224
     },
     {
       "domain": "parlament.ch",
@@ -155,7 +155,7 @@
     },
     {
       "domain": "coursera.org",
-      "count": 178
+      "count": 180
     },
     {
       "domain": "arxiv.org",
@@ -250,5 +250,5 @@
     "stylesheet_dependency": 894,
     "form_destination": 476
   },
-  "generated_at": "2026-11-29T06:35:11.596603+00:00"
+  "generated_at": "2026-12-04T08:21:57.149011+00:00"
 }

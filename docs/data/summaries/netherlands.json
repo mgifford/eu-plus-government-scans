@@ -45,7 +45,7 @@
     },
     {
       "domain": "belastingdienst.nl",
-      "count": 911
+      "count": 928
     },
     {
       "domain": "zoetermeer.nl",
@@ -60,12 +60,12 @@
       "count": 773
     },
     {
-      "domain": "zaanstad.nl",
-      "count": 765
+      "domain": "breda.nl",
+      "count": 767
     },
     {
-      "domain": "breda.nl",
-      "count": 756
+      "domain": "zaanstad.nl",
+      "count": 765
     },
     {
       "domain": "ede.nl",
@@ -77,7 +77,7 @@
     },
     {
       "domain": "noord-holland.nl",
-      "count": 548
+      "count": 570
     },
     {
       "domain": "brabant.nl",
@@ -88,16 +88,16 @@
       "count": 545
     },
     {
+      "domain": "kvk.nl",
+      "count": 516
+    },
+    {
       "domain": "alphenaandenrijn.nl",
-      "count": 504
+      "count": 506
     },
     {
       "domain": "rechtspraak.nl",
       "count": 481
-    },
-    {
-      "domain": "kvk.nl",
-      "count": 475
     },
     {
       "domain": "rvo.nl",
@@ -109,7 +109,7 @@
     },
     {
       "domain": "leeuwarden.nl",
-      "count": 441
+      "count": 455
     },
     {
       "domain": "leiden.nl",
@@ -215,15 +215,15 @@
     },
     {
       "domain": "facebook.com",
-      "count": 1397
+      "count": 1398
     },
     {
       "domain": "linkedin.com",
-      "count": 1320
+      "count": 1321
     },
     {
       "domain": "instagram.com",
-      "count": 1239
+      "count": 1240
     },
     {
       "domain": "nijmegen.nl",
@@ -235,7 +235,7 @@
     },
     {
       "domain": "youtube.com",
-      "count": 846
+      "count": 847
     },
     {
       "domain": "readspeaker.com",
@@ -263,15 +263,15 @@
     },
     {
       "domain": "googleapis.com",
-      "count": 613
+      "count": 624
     },
     {
       "domain": "belastingdienst.nl",
-      "count": 586
+      "count": 592
     },
     {
       "domain": "cbs.nl",
-      "count": 532
+      "count": 535
     },
     {
       "domain": "twitter.com",
@@ -279,11 +279,11 @@
     },
     {
       "domain": "eindhoven.nl",
-      "count": 491
+      "count": 497
     },
     {
       "domain": "breda.nl",
-      "count": 461
+      "count": 468
     },
     {
       "domain": "rvo.nl",
@@ -295,7 +295,7 @@
     },
     {
       "domain": "kvk.nl",
-      "count": 375
+      "count": 399
     },
     {
       "domain": "drenthe.nl",
@@ -327,7 +327,7 @@
     },
     {
       "domain": "google.com",
-      "count": 290
+      "count": 292
     },
     {
       "domain": "zoetermeer.nl",
@@ -335,31 +335,31 @@
     },
     {
       "domain": "alphenaandenrijn.nl",
-      "count": 256
+      "count": 258
+    },
+    {
+      "domain": "noord-holland.nl",
+      "count": 254
     },
     {
       "domain": "provincie-utrecht.nl",
       "count": 247
     },
     {
-      "domain": "noord-holland.nl",
-      "count": 242
-    },
-    {
       "domain": "leeuwarden.nl",
-      "count": 235
+      "count": 245
     },
     {
       "domain": "bsky.app",
       "count": 232
     },
     {
-      "domain": "brabant.nl",
-      "count": 224
+      "domain": "googletagmanager.com",
+      "count": 225
     },
     {
-      "domain": "googletagmanager.com",
-      "count": 223
+      "domain": "brabant.nl",
+      "count": 224
     },
     {
       "domain": "leiden.nl",
@@ -414,5 +414,5 @@
     "script_dependency": 568,
     "stylesheet_dependency": 453
   },
-  "generated_at": "2026-11-29T06:35:10.809228+00:00"
+  "generated_at": "2026-12-04T08:21:57.061177+00:00"
 }

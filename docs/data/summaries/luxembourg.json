@@ -1,15 +1,15 @@
 {
   "country_code": "LUXEMBOURG",
-  "total_relationships": 2090,
+  "total_relationships": 2127,
   "total_source_domains": 39,
   "top_source_domains": [
     {
       "domain": "gouvernement.lu",
-      "count": 10684
+      "count": 11020
     },
     {
       "domain": "public.lu",
-      "count": 8891
+      "count": 9573
     },
     {
       "domain": "uni.lu",
@@ -163,19 +163,19 @@
   "top_target_domains": [
     {
       "domain": "public.lu",
-      "count": 8750
+      "count": 9289
     },
     {
       "domain": "gouvernement.lu",
-      "count": 4760
+      "count": 4891
     },
     {
       "domain": "facebook.com",
-      "count": 1182
+      "count": 1232
     },
     {
       "domain": "linkedin.com",
-      "count": 1072
+      "count": 1118
     },
     {
       "domain": "uni.lu",
@@ -183,31 +183,31 @@
     },
     {
       "domain": "twitter.com",
-      "count": 801
-    },
-    {
-      "domain": "bsky.app",
-      "count": 649
-    },
-    {
-      "domain": "instagram.com",
-      "count": 628
+      "count": 825
     },
     {
       "domain": "adobedtm.com",
-      "count": 623
+      "count": 688
+    },
+    {
+      "domain": "bsky.app",
+      "count": 671
+    },
+    {
+      "domain": "instagram.com",
+      "count": 662
     },
     {
       "domain": "etat.lu",
-      "count": 483
+      "count": 484
     },
     {
       "domain": "youtube.com",
-      "count": 421
+      "count": 445
     },
     {
       "domain": "europa.eu",
-      "count": 347
+      "count": 359
     },
     {
       "domain": "googleapis.com",
@@ -243,27 +243,27 @@
     },
     {
       "domain": "cita.lu",
-      "count": 151
+      "count": 152
     },
     {
       "domain": "gstatic.com",
       "count": 128
     },
     {
+      "domain": "google.com",
+      "count": 122
+    },
+    {
       "domain": "chem.lu",
       "count": 122
     },
     {
-      "domain": "google.com",
-      "count": 121
+      "domain": "readspeaker.com",
+      "count": 108
     },
     {
       "domain": "quilium.io",
       "count": 106
-    },
-    {
-      "domain": "readspeaker.com",
-      "count": 101
     },
     {
       "domain": "typekit.net",
@@ -278,11 +278,11 @@
       "count": 94
     },
     {
-      "domain": "bettembourg.lu",
-      "count": 90
+      "domain": "cfl.lu",
+      "count": 91
     },
     {
-      "domain": "cfl.lu",
+      "domain": "bettembourg.lu",
       "count": 90
     },
     {
@@ -326,12 +326,12 @@
       "count": 70
     },
     {
-      "domain": "e-connect.lu",
+      "domain": "education.lu",
       "count": 70
     },
     {
-      "domain": "education.lu",
-      "count": 69
+      "domain": "e-connect.lu",
+      "count": 70
     },
     {
       "domain": "strassen.lu",
@@ -343,7 +343,7 @@
     },
     {
       "domain": "services-publics.lu",
-      "count": 60
+      "count": 62
     },
     {
       "domain": "kaltura.com",
@@ -358,17 +358,17 @@
       "count": 57
     },
     {
-      "domain": "monarchie.lu",
+      "domain": "rgtr.lu",
       "count": 56
     }
   ],
   "relationship_types": {
-    "editorial_link": 1166,
-    "form_destination": 165,
-    "image_or_media_dependency": 203,
-    "script_dependency": 282,
-    "stylesheet_dependency": 244,
+    "editorial_link": 1187,
+    "form_destination": 169,
+    "image_or_media_dependency": 207,
+    "script_dependency": 286,
+    "stylesheet_dependency": 248,
     "font_or_preload_dependency": 30
   },
-  "generated_at": "2026-11-29T06:35:11.164717+00:00"
+  "generated_at": "2026-12-04T08:21:57.330247+00:00"
 }
