@@ -5,14 +5,14 @@ layout: page
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-04 08:39 UTC — last scan: 2026-12-03_
+_Stats as of 2026-12-04 09:12 UTC — last scan: 2026-12-04_
 
-**596** scan batches run
+**597** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
 **82,265** of **87,690** scanned pages were reachable (**93.8%**)
-**39,832** reachable pages loaded at least one third-party script (**48.4%** of reachable)
-**45,251** known third-party service loads identified
+**39,839** reachable pages loaded at least one third-party script (**48.4%** of reachable)
+**45,258** known third-party service loads identified
 **26** unique known services across **17** categories
 
 ---
@@ -30,7 +30,7 @@ _Stats as of 2026-12-04 08:39 UTC — last scan: 2026-12-03_
 | Denmark | 1,536 | 1,536 | 1,507 | 835 | 2,055 | 55.4 | 136.4 | 2026-11-28 |
 | Estonia | 401 | 401 | 385 | 143 | 112 | 37.1 | 29.1 | 2026-11-26 |
 | Finland | 199 | 199 | 189 | 47 | 26 | 24.9 | 13.8 | 2026-11-27 |
-| France | 10,009 | 10,009 | 9,351 | 4,276 | 2,273 | 45.7 | 24.3 | 2026-11-27 |
+| France | 10,009 | 10,009 | 9,351 | 4,283 | 2,280 | 45.8 | 24.4 | 2026-12-04 |
 | Germany | 6,599 | 6,599 | 6,491 | 1,739 | 342 | 26.8 | 5.3 | 2026-11-30 |
 | Greece | 1,752 | 1,752 | 1,648 | 824 | 1,106 | 50.0 | 67.1 | 2026-11-29 |
 | Hungary | 392 | 392 | 381 | 199 | 228 | 52.2 | 59.8 | 2026-11-27 |
@@ -63,14 +63,14 @@ _Stats as of 2026-12-04 08:39 UTC — last scan: 2026-12-03_
 | # | Service | Loads |
 |--:|---------|------:|
 | 1 | Google Analytics (GA4) | **8,431** |
-| 2 | cdnjs (Cloudflare CDN) | **7,665** |
-| 3 | jsDelivr CDN | **5,938** |
+| 2 | cdnjs (Cloudflare CDN) | **7,670** |
+| 3 | jsDelivr CDN | **5,941** |
 | 4 | Google reCAPTCHA | **4,814** |
-| 5 | Google Tag Manager | **4,087** |
+| 5 | Google Tag Manager | **4,088** |
 | 6 | Google Hosted Libraries | **3,088** |
-| 7 | unpkg CDN | **2,887** |
-| 8 | jQuery | **2,284** |
-| 9 | Font Awesome | **1,914** |
+| 7 | unpkg CDN | **2,894** |
+| 8 | jQuery | **2,281** |
+| 9 | Font Awesome | **1,908** |
 | 10 | Bootstrap | **899** |
 | 11 | Cookiebot | **808** |
 | 12 | Adobe Dynamic Tag Management / Launch | **516** |
@@ -89,13 +89,13 @@ _Stats as of 2026-12-04 08:39 UTC — last scan: 2026-12-03_
 |--:|---------|----------------:|------------------------------:|
 | 1 | Google Analytics (GA4) | **8,219** | **43.9%** |
 | 2 | Google reCAPTCHA | **4,541** | **24.3%** |
-| 3 | jsDelivr CDN | **4,024** | **21.5%** |
-| 4 | Google Tag Manager | **3,900** | **20.8%** |
-| 5 | cdnjs (Cloudflare CDN) | **3,876** | **20.7%** |
+| 3 | jsDelivr CDN | **4,027** | **21.5%** |
+| 4 | Google Tag Manager | **3,901** | **20.8%** |
+| 5 | cdnjs (Cloudflare CDN) | **3,878** | **20.7%** |
 | 6 | Google Hosted Libraries | **2,794** | **14.9%** |
-| 7 | unpkg CDN | **2,209** | **11.8%** |
-| 8 | jQuery | **1,918** | **10.2%** |
-| 9 | Font Awesome | **1,528** | **8.2%** |
+| 7 | unpkg CDN | **2,213** | **11.8%** |
+| 8 | jQuery | **1,915** | **10.2%** |
+| 9 | Font Awesome | **1,525** | **8.1%** |
 | 10 | Bootstrap | **892** | **4.8%** |
 | 11 | Cookiebot | **789** | **4.2%** |
 | 12 | Adobe Dynamic Tag Management / Launch | **513** | **2.7%** |
@@ -112,13 +112,13 @@ _Stats as of 2026-12-04 08:39 UTC — last scan: 2026-12-03_
 
 | # | Category | Loads |
 |--:|----------|------:|
-| 1 | CDN | **19,578** |
+| 1 | CDN | **19,593** |
 | 2 | Analytics | **9,548** |
-| 3 | JavaScript Library | **5,372** |
+| 3 | JavaScript Library | **5,369** |
 | 4 | Security | **5,062** |
 | 5 | CAPTCHA | **4,814** |
-| 6 | Tag Manager | **4,603** |
-| 7 | Icon Library | **1,914** |
+| 6 | Tag Manager | **4,604** |
+| 7 | Icon Library | **1,908** |
 | 8 | Cookie Consent | **1,571** |
 | 9 | UI Framework | **899** |
 | 10 | Advertising | **439** |
@@ -134,9 +134,9 @@ Infrastructure-heavy categories (CDNs, core libraries, and UI assets):
 
 | # | Infrastructure Category | Loads |
 |--:|--------------------------|------:|
-| 1 | CDN | **19,578** |
-| 2 | JavaScript Library | **5,372** |
-| 3 | Icon Library | **1,914** |
+| 1 | CDN | **19,593** |
+| 2 | JavaScript Library | **5,369** |
+| 3 | Icon Library | **1,908** |
 | 4 | UI Framework | **899** |
 
 Policy-relevant categories (tracking, consent, support, and security tooling):
@@ -146,7 +146,7 @@ Policy-relevant categories (tracking, consent, support, and security tooling):
 | 1 | Analytics | **9,548** |
 | 2 | Security | **5,062** |
 | 3 | CAPTCHA | **4,814** |
-| 4 | Tag Manager | **4,603** |
+| 4 | Tag Manager | **4,604** |
 | 5 | Cookie Consent | **1,571** |
 | 6 | Advertising | **439** |
 | 7 | Error Tracking | **225** |
@@ -161,9 +161,9 @@ Policy-relevant categories (tracking, consent, support, and security tooling):
 
 | # | Host | Loads | Reachable Pages |
 |--:|------|------:|----------------:|
-| 1 | `cdn.ent.auvergnerhonealpes.fr` | **15,103** | **1,648** |
+| 1 | `cdn.ent.auvergnerhonealpes.fr` | **15,090** | **1,648** |
 | 2 | `cdn.ecollege.haute-garonne.fr` | **2,422** | **270** |
-| 3 | `translate.google.com` | **2,409** | **2,406** |
+| 3 | `translate.google.com` | **2,415** | **2,412** |
 | 4 | `www.cqc.org.uk` | **1,839** | **1,820** |
 | 5 | `maps.googleapis.com` | **1,683** | **1,665** |
 | 6 | `content.powerapps.com` | **1,546** | **128** |
