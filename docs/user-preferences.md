@@ -23,16 +23,16 @@ the government sites in this corpus:
 
 <!-- USER_PREFERENCES_STATS_START -->
 
-_Stats as of 2026-12-03 18:54 UTC — last scan: 2026-11-26_
+_Stats as of 2026-12-04 08:39 UTC — last scan: 2026-12-04_
 
 **Browser user preferences and design-system adoption**
 
-**10,344** of **87,696** available pages scanned (**11.8%** coverage)
-**9,635** of **10,344** scanned pages were reachable (**93.1%**)
-**8,254** of **9,635** reachable pages had at least one stylesheet checked (CSS tier: **85.7%**)
-**4,448** of **9,635** reachable pages show at least one user-preference signal (**46.2%**)
-Pages containing an explicit override (`forced-color-adjust: none`): **136** — a *risk signal* for manual review under EN 301 549 clause 9.7, not a confirmed failure
-Pages matching the HTML signatures of a curated design system: **65**
+**11,761** of **87,696** available pages scanned (**13.4%** coverage)
+**10,893** of **11,761** scanned pages were reachable (**92.6%**)
+**9,285** of **10,893** reachable pages had at least one stylesheet checked (CSS tier: **85.2%**)
+**5,211** of **10,893** reachable pages show at least one user-preference signal (**47.8%**)
+Pages containing an explicit override (`forced-color-adjust: none`): **513** — a *risk signal* for manual review under EN 301 549 clause 9.7, not a confirmed failure
+Pages matching the HTML signatures of a curated design system: **144**
 
 > Registry coverage: **4** of **22** curated design-system entries have confirmed adoption signatures (**6** entries still need review). Systems without signatures cannot yet be measured for adoption.
 
@@ -42,12 +42,12 @@ Pages matching the HTML signatures of a curated design system: **65**
 
 | Signal | Pages | % of reachable |
 |--------|------:|---------------:|
-| Dark/light colour scheme (`prefers-color-scheme`) | 419 | 4.3% |
-| Declared colour scheme (`color-scheme`) | 554 | 5.7% |
-| Reduced motion (`prefers-reduced-motion`) | 4,005 | 41.6% |
-| Increased contrast (`prefers-contrast`) | 288 | 3.0% |
+| Dark/light colour scheme (`prefers-color-scheme`) | 802 | 7.4% |
+| Declared colour scheme (`color-scheme`) | 647 | 5.9% |
+| Reduced motion (`prefers-reduced-motion`) | 4,670 | 42.9% |
+| Increased contrast (`prefers-contrast`) | 581 | 5.3% |
 | Reduced transparency (`prefers-reduced-transparency`) | 6 | 0.1% |
-| Forced colours / high contrast (`forced-colors`) | 364 | 3.8% |
+| Forced colours / high contrast (`forced-colors`) | 744 | 6.8% |
 
 Counts are pages where the signal appeared in the page HTML **or** a fetched stylesheet. Attribution (HTML vs first-party CSS vs third-party CSS) is in the JSON ``feature_sources`` field.
 
@@ -65,7 +65,7 @@ Counts are pages where the signal appeared in the page HTML **or** a fetched sty
 | [Designsystem.dk](https://designsystem.dk/) | Denmark | design_system | not curated | 0 |
 | [Helsinki Design System](https://hds.hel.fi/) ⚠ | Finland | design_system | ✓ | 0 |
 | [Suomi.fi Design System](https://designsystem.suomi.fi/) | Finland | design_system | not curated | 0 |
-| [Système de Design de l'État](https://www.systeme-de-design.gouv.fr/version-courante/fr) | France | design_system | ✓ | 55 |
+| [Système de Design de l'État](https://www.systeme-de-design.gouv.fr/version-courante/fr) | France | design_system | ✓ | 134 |
 | [Angie Design System](https://digitalservicebund.github.io/angie/) | Germany | design_system | not curated | 0 |
 | [Government Digital Services Design Guide](https://guide.services.gov.gr/) ⚠ | Greece | design_system | not curated | 0 |
 | [Government Design System (Hungary)](https://services.gov.hu/design-system) | Hungary | design_system | not curated | 0 |
@@ -99,8 +99,8 @@ Counts are pages where the signal appeared in the page HTML **or** a fetched sty
 | Denmark | 1,536 | 1,536 | 1,492 | 1,313 | 907 | 60.8% | 12 | 889 | 23 | 7 | 22 |
 | Estonia | 401 | 401 | 380 | 336 | 247 | 65.0% | 17 | 243 | 23 | 4 | 3 |
 | Finland | 199 | 199 | 187 | 122 | 75 | 40.1% | 10 | 54 | 28 | 5 | 0 |
-| France | 112 | 10,009 | 98 | 81 | 57 | 58.2% | 28 | 41 | 27 | 31 | 16 |
-| **Total** | **10,344** | **87,696** | **9,635** | **8,254** | **4,448** | **46.2%** | **419** | **4,005** | **364** | **136** | **65** |
+| France | 1,529 | 10,009 | 1,356 | 1,112 | 820 | 60.5% | 411 | 706 | 407 | 408 | 95 |
+| **Total** | **11,761** | **87,696** | **10,893** | **9,285** | **5,211** | **47.8%** | **802** | **4,670** | **744** | **513** | **144** |
 
 ---
 
