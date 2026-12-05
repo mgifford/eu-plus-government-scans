@@ -1,6 +1,6 @@
 {
   "country_code": "FRANCE",
-  "total_relationships": 30434,
+  "total_relationships": 30491,
   "total_source_domains": 677,
   "top_source_domains": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "domain": "haute-garonne.fr",
-      "count": 18891
+      "count": 18921
     },
     {
       "domain": "paris.fr",
@@ -21,11 +21,11 @@
     },
     {
       "domain": "developpement-durable.gouv.fr",
-      "count": 10908
+      "count": 10994
     },
     {
       "domain": "culture.gouv.fr",
-      "count": 6366
+      "count": 6585
     },
     {
       "domain": "toulouse.fr",
@@ -33,71 +33,71 @@
     },
     {
       "domain": "rennes.fr",
-      "count": 5382
+      "count": 5486
     },
     {
       "domain": "beta.gouv.fr",
-      "count": 4900
+      "count": 5159
     },
     {
       "domain": "defense.gouv.fr",
-      "count": 4401
+      "count": 4436
     },
     {
       "domain": "education.gouv.fr",
-      "count": 4246
+      "count": 4321
     },
     {
       "domain": "loire-atlantique.fr",
-      "count": 4070
+      "count": 4093
     },
     {
       "domain": "numerique.gouv.fr",
-      "count": 3714
+      "count": 3906
     },
     {
       "domain": "herault.fr",
-      "count": 3052
+      "count": 3065
     },
     {
       "domain": "lyon.fr",
-      "count": 2999
+      "count": 3014
     },
     {
       "domain": "anct.gouv.fr",
-      "count": 2978
-    },
-    {
-      "domain": "normandie.fr",
-      "count": 2816
-    },
-    {
-      "domain": "marseille.fr",
-      "count": 2788
-    },
-    {
-      "domain": "montpellier.fr",
-      "count": 2767
-    },
-    {
-      "domain": "bordeaux-metropole.fr",
-      "count": 2746
-    },
-    {
-      "domain": "agriculture.gouv.fr",
-      "count": 2741
-    },
-    {
-      "domain": "nice.fr",
-      "count": 2734
+      "count": 2994
     },
     {
       "domain": "data.gouv.fr",
-      "count": 2701
+      "count": 2891
+    },
+    {
+      "domain": "montpellier.fr",
+      "count": 2839
+    },
+    {
+      "domain": "normandie.fr",
+      "count": 2830
+    },
+    {
+      "domain": "marseille.fr",
+      "count": 2826
+    },
+    {
+      "domain": "agriculture.gouv.fr",
+      "count": 2790
+    },
+    {
+      "domain": "nice.fr",
+      "count": 2759
+    },
+    {
+      "domain": "bordeaux-metropole.fr",
+      "count": 2747
     },
     {
       "domain": "hautsdefrance.fr",
-      "count": 2662
+      "count": 2664
     },
     {
       "domain": "angers.fr",
@@ -117,7 +117,7 @@
     },
     {
       "domain": "bourgognefranchecomte.fr",
-      "count": 2139
+      "count": 2150
     },
     {
       "domain": "centre-valdeloire.fr",
@@ -128,24 +128,24 @@
       "count": 2098
     },
     {
-      "domain": "interieur.gouv.fr",
-      "count": 2025
+      "domain": "dreets.gouv.fr",
+      "count": 2094
     },
     {
-      "domain": "dreets.gouv.fr",
-      "count": 2014
+      "domain": "interieur.gouv.fr",
+      "count": 2067
     },
     {
       "domain": "lille.fr",
-      "count": 1945
-    },
-    {
-      "domain": "lamayenne.fr",
-      "count": 1931
+      "count": 1978
     },
     {
       "domain": "limoges.fr",
-      "count": 1884
+      "count": 1974
+    },
+    {
+      "domain": "lamayenne.fr",
+      "count": 1970
     },
     {
       "domain": "grandangouleme.fr",
@@ -157,31 +157,35 @@
     },
     {
       "domain": "maine-et-loire.fr",
-      "count": 1764
+      "count": 1820
     },
     {
       "domain": "grandest.fr",
-      "count": 1719
+      "count": 1808
     },
     {
       "domain": "saint-etienne.fr",
-      "count": 1710
-    },
-    {
-      "domain": "manche.fr",
-      "count": 1677
+      "count": 1738
     },
     {
       "domain": "puy-de-dome.fr",
-      "count": 1677
+      "count": 1716
+    },
+    {
+      "domain": "manche.fr",
+      "count": 1709
     },
     {
       "domain": "gard.fr",
-      "count": 1608
+      "count": 1639
     },
     {
       "domain": "valdoise.fr",
-      "count": 1549
+      "count": 1555
+    },
+    {
+      "domain": "caen.fr",
+      "count": 1553
     },
     {
       "domain": "esante.gouv.fr",
@@ -189,19 +193,15 @@
     },
     {
       "domain": "montpellier3m.fr",
-      "count": 1505
+      "count": 1531
     },
     {
       "domain": "nouvelle-aquitaine.fr",
-      "count": 1494
+      "count": 1528
     },
     {
-      "domain": "caen.fr",
-      "count": 1461
-    },
-    {
-      "domain": "metropole-rouen-normandie.fr",
-      "count": 1459
+      "domain": "impots.gouv.fr",
+      "count": 1512
     }
   ],
   "top_target_domains": [
@@ -211,147 +211,147 @@
     },
     {
       "domain": "haute-garonne.fr",
-      "count": 14187
+      "count": 14207
     },
     {
       "domain": "facebook.com",
-      "count": 11939
+      "count": 12078
     },
     {
       "domain": "paris.fr",
-      "count": 11747
+      "count": 11748
     },
     {
       "domain": "skolengo.com",
       "count": 9584
     },
     {
+      "domain": "linkedin.com",
+      "count": 8240
+    },
+    {
       "domain": "cnam.fr",
       "count": 8204
     },
     {
-      "domain": "linkedin.com",
-      "count": 8176
-    },
-    {
       "domain": "instagram.com",
-      "count": 7188
+      "count": 7283
     },
     {
       "domain": "data.gouv.fr",
-      "count": 6637
+      "count": 6826
     },
     {
       "domain": "twitter.com",
-      "count": 6313
+      "count": 6381
     },
     {
       "domain": "youtube.com",
-      "count": 5784
+      "count": 5850
     },
     {
       "domain": "googleapis.com",
-      "count": 5712
+      "count": 5765
     },
     {
       "domain": "legifrance.gouv.fr",
-      "count": 5643
+      "count": 5738
     },
     {
       "domain": "developpement-durable.gouv.fr",
-      "count": 5354
+      "count": 5397
     },
     {
       "domain": "github.com",
-      "count": 4470
+      "count": 4536
+    },
+    {
+      "domain": "education.gouv.fr",
+      "count": 3629
+    },
+    {
+      "domain": "info.gouv.fr",
+      "count": 3606
     },
     {
       "domain": "ac-grenoble.fr",
       "count": 3598
     },
     {
-      "domain": "education.gouv.fr",
-      "count": 3580
-    },
-    {
-      "domain": "info.gouv.fr",
-      "count": 3549
-    },
-    {
       "domain": "service-public.fr",
-      "count": 3101
+      "count": 3156
     },
     {
       "domain": "service-public.gouv.fr",
-      "count": 3055
+      "count": 3093
     },
     {
       "domain": "rennes.fr",
-      "count": 2975
+      "count": 3032
     },
     {
       "domain": "beta.gouv.fr",
-      "count": 2841
+      "count": 2964
     },
     {
       "domain": "google.com",
-      "count": 2618
+      "count": 2655
     },
     {
       "domain": "toulouse.fr",
       "count": 2598
     },
     {
+      "domain": "culture.gouv.fr",
+      "count": 2468
+    },
+    {
       "domain": "ac-lyon.fr",
       "count": 2453
     },
     {
-      "domain": "cloudflare.com",
-      "count": 2392
-    },
-    {
-      "domain": "culture.gouv.fr",
-      "count": 2388
-    },
-    {
       "domain": "jsdelivr.net",
-      "count": 2385
+      "count": 2428
+    },
+    {
+      "domain": "cloudflare.com",
+      "count": 2419
+    },
+    {
+      "domain": "numerique.gouv.fr",
+      "count": 2401
     },
     {
       "domain": "ac-clermont.fr",
       "count": 2337
     },
     {
-      "domain": "numerique.gouv.fr",
-      "count": 2299
-    },
-    {
       "domain": "loire-atlantique.fr",
-      "count": 2283
+      "count": 2295
     },
     {
       "domain": "x.com",
-      "count": 2145
+      "count": 2166
     },
     {
       "domain": "defense.gouv.fr",
-      "count": 2085
+      "count": 2104
     },
     {
       "domain": "lyon.fr",
-      "count": 1831
+      "count": 1847
     },
     {
       "domain": "unpkg.com",
-      "count": 1814
+      "count": 1843
     },
     {
       "domain": "herault.fr",
-      "count": 1804
+      "count": 1809
     },
     {
       "domain": "marseille.fr",
-      "count": 1734
+      "count": 1770
     },
     {
       "domain": "isere.fr",
@@ -359,31 +359,31 @@
     },
     {
       "domain": "puy-de-dome.fr",
-      "count": 1574
+      "count": 1592
     },
     {
       "domain": "gouvernement.fr",
-      "count": 1527
+      "count": 1557
     },
     {
       "domain": "gstatic.com",
-      "count": 1520
+      "count": 1535
     },
     {
       "domain": "interieur.gouv.fr",
-      "count": 1470
+      "count": 1509
     },
     {
       "domain": "nice.fr",
-      "count": 1427
+      "count": 1443
     },
     {
       "domain": "bordeaux-metropole.fr",
-      "count": 1417
+      "count": 1418
     },
     {
       "domain": "agriculture.gouv.fr",
-      "count": 1403
+      "count": 1416
     },
     {
       "domain": "ac-toulouse.fr",
@@ -391,7 +391,7 @@
     },
     {
       "domain": "anct.gouv.fr",
-      "count": 1351
+      "count": 1361
     },
     {
       "domain": "europe-en-occitanie.eu",
@@ -399,20 +399,20 @@
     },
     {
       "domain": "tarteaucitron.io",
-      "count": 1280
+      "count": 1296
     },
     {
       "domain": "hautsdefrance.fr",
-      "count": 1259
+      "count": 1261
     }
   ],
   "relationship_types": {
-    "script_dependency": 4523,
-    "stylesheet_dependency": 4087,
-    "editorial_link": 15867,
+    "script_dependency": 4529,
+    "stylesheet_dependency": 4096,
+    "editorial_link": 15902,
     "image_or_media_dependency": 3548,
-    "form_destination": 1699,
-    "font_or_preload_dependency": 710
+    "form_destination": 1701,
+    "font_or_preload_dependency": 715
   },
-  "generated_at": "2026-11-29T15:56:08.756037+00:00"
+  "generated_at": "2026-12-05T07:00:26.152964+00:00"
 }

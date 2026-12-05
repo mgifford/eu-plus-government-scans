@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T08:21:52.984497+00:00",
+  "generated_at": "2026-12-05T07:00:22.107665+00:00",
   "shard_max_bytes": 33554432,
-  "total_rows": 339120,
-  "total_bytes": 201173982,
+  "total_rows": 339556,
+  "total_bytes": 201440130,
   "shards": [
     {
       "file": "app.001.jsonl",
@@ -73,8 +73,8 @@
     {
       "file": "com.001.jsonl",
       "group": "com",
-      "rows": 467,
-      "bytes": 276737
+      "rows": 468,
+      "bytes": 277097
     },
     {
       "file": "cy.001.jsonl",
@@ -85,8 +85,8 @@
     {
       "file": "cymru.001.jsonl",
       "group": "cymru",
-      "rows": 173,
-      "bytes": 98965
+      "rows": 175,
+      "bytes": 99952
     },
     {
       "file": "cz.001.jsonl",
@@ -122,7 +122,7 @@
       "file": "eu.001.jsonl",
       "group": "eu",
       "rows": 3675,
-      "bytes": 2143134
+      "bytes": 2143161
     },
     {
       "file": "eus.001.jsonl",
@@ -139,8 +139,8 @@
     {
       "file": "fr.001.jsonl",
       "group": "fr",
-      "rows": 31815,
-      "bytes": 20981659
+      "rows": 31878,
+      "bytes": 21020380
     },
     {
       "file": "frl.001.jsonl",
@@ -187,8 +187,8 @@
     {
       "file": "info.001.jsonl",
       "group": "info",
-      "rows": 34,
-      "bytes": 16301
+      "rows": 55,
+      "bytes": 27947
     },
     {
       "file": "is.001.jsonl",
@@ -242,7 +242,7 @@
       "file": "mt.001.jsonl",
       "group": "mt",
       "rows": 1802,
-      "bytes": 1086662
+      "bytes": 1086752
     },
     {
       "file": "nc.001.jsonl",
@@ -278,7 +278,7 @@
       "file": "org.001.jsonl",
       "group": "org",
       "rows": 1143,
-      "bytes": 570393
+      "bytes": 570278
     },
     {
       "file": "other.001.jsonl",
@@ -319,8 +319,8 @@
     {
       "file": "scot.001.jsonl",
       "group": "scot",
-      "rows": 644,
-      "bytes": 369216
+      "rows": 645,
+      "bytes": 371317
     },
     {
       "file": "se.001.jsonl",
@@ -361,14 +361,14 @@
     {
       "file": "uk.001.jsonl",
       "group": "uk",
-      "rows": 59651,
-      "bytes": 33553989
+      "rows": 59666,
+      "bytes": 33554358
     },
     {
       "file": "uk.002.jsonl",
       "group": "uk",
-      "rows": 21266,
-      "bytes": 11941408
+      "rows": 21599,
+      "bytes": 12153370
     },
     {
       "file": "wales.001.jsonl",

@@ -5,7 +5,7 @@
   "top_source_domains": [
     {
       "domain": "mapn.ro",
-      "count": 7068
+      "count": 7087
     },
     {
       "domain": "politiaromana.ro",
@@ -103,11 +103,11 @@
   "top_target_domains": [
     {
       "domain": "gov.ro",
-      "count": 2375
+      "count": 2377
     },
     {
       "domain": "mapn.ro",
-      "count": 2268
+      "count": 2273
     },
     {
       "domain": "politiaromana.ro",
@@ -123,11 +123,11 @@
     },
     {
       "domain": "googletagmanager.com",
-      "count": 605
+      "count": 606
     },
     {
       "domain": "facebook.com",
-      "count": 584
+      "count": 585
     },
     {
       "domain": "google.com",
@@ -139,7 +139,7 @@
     },
     {
       "domain": "senat.ro",
-      "count": 365
+      "count": 366
     },
     {
       "domain": "brasovcity.ro",
@@ -151,15 +151,15 @@
     },
     {
       "domain": "nato.int",
-      "count": 344
+      "count": 346
     },
     {
       "domain": "mae.ro",
-      "count": 342
+      "count": 344
     },
     {
       "domain": "presidency.ro",
-      "count": 332
+      "count": 333
     },
     {
       "domain": "certmil.ro",
@@ -167,15 +167,15 @@
     },
     {
       "domain": "europa.eu",
-      "count": 267
+      "count": 268
     },
     {
       "domain": "cdep.ro",
-      "count": 260
+      "count": 261
     },
     {
       "domain": "googleapis.com",
-      "count": 246
+      "count": 247
     },
     {
       "domain": "statcounter.com",
@@ -295,7 +295,7 @@
     },
     {
       "domain": "natohcoe.org",
-      "count": 46
+      "count": 47
     },
     {
       "domain": "map2web.eu",
@@ -310,5 +310,5 @@
     "form_destination": 95,
     "font_or_preload_dependency": 28
   },
-  "generated_at": "2026-11-29T06:35:11.482640+00:00"
+  "generated_at": "2026-12-04T21:11:06.323379+00:00"
 }

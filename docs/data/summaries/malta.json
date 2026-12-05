@@ -5,25 +5,25 @@
   "top_source_domains": [
     {
       "domain": "gov.mt",
-      "count": 33914
+      "count": 34306
+    },
+    {
+      "domain": "idpc.org.mt",
+      "count": 49
     },
     {
       "domain": "parlament.mt",
       "count": 48
-    },
-    {
-      "domain": "idpc.org.mt",
-      "count": 39
     }
   ],
   "top_target_domains": [
     {
       "domain": "gov.mt",
-      "count": 17702
+      "count": 17927
     },
     {
       "domain": "googleapis.com",
-      "count": 1917
+      "count": 1936
     },
     {
       "domain": "jsdelivr.net",
@@ -35,11 +35,11 @@
     },
     {
       "domain": "youtube.com",
-      "count": 1164
+      "count": 1175
     },
     {
       "domain": "googletagmanager.com",
-      "count": 1148
+      "count": 1171
     },
     {
       "domain": "wordpress.org",
@@ -51,31 +51,31 @@
     },
     {
       "domain": "facebook.com",
-      "count": 685
+      "count": 699
     },
     {
       "domain": "europa.eu",
-      "count": 547
+      "count": 551
     },
     {
       "domain": "gstatic.com",
-      "count": 453
+      "count": 463
     },
     {
       "domain": "instagram.com",
-      "count": 426
+      "count": 434
     },
     {
       "domain": "google.com",
-      "count": 401
+      "count": 410
     },
     {
       "domain": "cloudflare.com",
-      "count": 342
+      "count": 345
     },
     {
       "domain": "linkedin.com",
-      "count": 328
+      "count": 336
     },
     {
       "domain": "wponetap.com",
@@ -83,39 +83,39 @@
     },
     {
       "domain": "twitter.com",
-      "count": 184
+      "count": 186
     },
     {
       "domain": "fontawesome.com",
-      "count": 147
+      "count": 148
     },
     {
       "domain": "bootstrapcdn.com",
       "count": 105
     },
     {
+      "domain": "unpkg.com",
+      "count": 95
+    },
+    {
       "domain": "corterm.com",
       "count": 91
     },
     {
-      "domain": "unpkg.com",
-      "count": 88
+      "domain": "goo.gl",
+      "count": 74
     },
     {
       "domain": "office.com",
       "count": 74
     },
     {
-      "domain": "goo.gl",
-      "count": 72
+      "domain": "legislation.mt",
+      "count": 71
     },
     {
       "domain": "microsoft.com",
       "count": 71
-    },
-    {
-      "domain": "legislation.mt",
-      "count": 70
     },
     {
       "domain": "fbcdn.net",
@@ -123,7 +123,7 @@
     },
     {
       "domain": "9hdigital.com",
-      "count": 59
+      "count": 60
     },
     {
       "domain": "x.com",
@@ -167,6 +167,26 @@
     },
     {
       "domain": "dna.studio",
+      "count": 30
+    },
+    {
+      "domain": "idpc.org.mt",
+      "count": 30
+    },
+    {
+      "domain": "mapbox.com",
+      "count": 30
+    },
+    {
+      "domain": "odoo.com",
+      "count": 30
+    },
+    {
+      "domain": "simplybook.me",
+      "count": 30
+    },
+    {
+      "domain": "cookiebot.com",
       "count": 27
     },
     {
@@ -174,20 +194,16 @@
       "count": 27
     },
     {
-      "domain": "simplybook.me",
+      "domain": "fliphtml5.com",
       "count": 27
     },
     {
-      "domain": "idpc.org.mt",
+      "domain": "apple.com",
       "count": 25
     },
     {
       "domain": "ifg.mt",
       "count": 25
-    },
-    {
-      "domain": "apple.com",
-      "count": 24
     },
     {
       "domain": "azureedge.net",
@@ -198,23 +214,7 @@
       "count": 24
     },
     {
-      "domain": "cookiebot.com",
-      "count": 24
-    },
-    {
       "domain": "cookielaw.org",
-      "count": 24
-    },
-    {
-      "domain": "fondi.eu",
-      "count": 24
-    },
-    {
-      "domain": "mapbox.com",
-      "count": 24
-    },
-    {
-      "domain": "odoo.com",
       "count": 24
     }
   ],
@@ -226,5 +226,5 @@
     "font_or_preload_dependency": 16,
     "form_destination": 192
   },
-  "generated_at": "2026-11-29T06:35:12.069139+00:00"
+  "generated_at": "2026-12-05T07:00:26.052484+00:00"
 }
