@@ -5,7 +5,7 @@ layout: page
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-12-04 21:36 UTC — last scan: 2026-12-04_
+_Stats as of 2026-12-04 23:59 UTC — last scan: 2026-12-04_
 
 **2,180** scan batches run
 

@@ -5,14 +5,14 @@ layout: page
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-04 21:36 UTC — last scan: 2026-12-04_
+_Stats as of 2026-12-04 23:59 UTC — last scan: 2026-12-04_
 
-**597** scan batches run
+**598** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
 **82,265** of **87,690** scanned pages were reachable (**93.8%**)
 **39,839** reachable pages loaded at least one third-party script (**48.4%** of reachable)
-**45,258** known third-party service loads identified
+**45,252** known third-party service loads identified
 **26** unique known services across **17** categories
 
 ---
@@ -36,7 +36,7 @@ _Stats as of 2026-12-04 21:36 UTC — last scan: 2026-12-04_
 | Hungary | 392 | 392 | 381 | 199 | 228 | 52.2 | 59.8 | 2026-11-27 |
 | Iceland | 145 | 145 | 143 | 81 | 47 | 56.6 | 32.9 | 2026-11-27 |
 | Ireland | 536 | 536 | 511 | 285 | 709 | 55.8 | 138.7 | 2026-12-01 |
-| Italy | 5,351 | 5,351 | 4,904 | 1,711 | 1,627 | 34.9 | 33.2 | 2026-11-28 |
+| Italy | 5,351 | 5,351 | 4,904 | 1,711 | 1,621 | 34.9 | 33.1 | 2026-12-04 |
 | Latvia | 803 | 803 | 766 | 264 | 263 | 34.5 | 34.3 | 2026-12-01 |
 | Lithuania | 122 | 122 | 114 | 57 | 102 | 50.0 | 89.5 | 2026-11-27 |
 | Luxembourg | 573 | 573 | 538 | 405 | 351 | 75.3 | 65.2 | 2026-11-28 |
@@ -63,13 +63,13 @@ _Stats as of 2026-12-04 21:36 UTC — last scan: 2026-12-04_
 | # | Service | Loads |
 |--:|---------|------:|
 | 1 | Google Analytics (GA4) | **8,431** |
-| 2 | cdnjs (Cloudflare CDN) | **7,670** |
-| 3 | jsDelivr CDN | **5,941** |
+| 2 | cdnjs (Cloudflare CDN) | **7,668** |
+| 3 | jsDelivr CDN | **5,940** |
 | 4 | Google reCAPTCHA | **4,814** |
 | 5 | Google Tag Manager | **4,088** |
 | 6 | Google Hosted Libraries | **3,088** |
-| 7 | unpkg CDN | **2,894** |
-| 8 | jQuery | **2,281** |
+| 7 | unpkg CDN | **2,892** |
+| 8 | jQuery | **2,280** |
 | 9 | Font Awesome | **1,908** |
 | 10 | Bootstrap | **899** |
 | 11 | Cookiebot | **808** |
@@ -89,12 +89,12 @@ _Stats as of 2026-12-04 21:36 UTC — last scan: 2026-12-04_
 |--:|---------|----------------:|------------------------------:|
 | 1 | Google Analytics (GA4) | **8,219** | **43.9%** |
 | 2 | Google reCAPTCHA | **4,541** | **24.3%** |
-| 3 | jsDelivr CDN | **4,027** | **21.5%** |
+| 3 | jsDelivr CDN | **4,026** | **21.5%** |
 | 4 | Google Tag Manager | **3,901** | **20.8%** |
-| 5 | cdnjs (Cloudflare CDN) | **3,878** | **20.7%** |
+| 5 | cdnjs (Cloudflare CDN) | **3,877** | **20.7%** |
 | 6 | Google Hosted Libraries | **2,794** | **14.9%** |
-| 7 | unpkg CDN | **2,213** | **11.8%** |
-| 8 | jQuery | **1,915** | **10.2%** |
+| 7 | unpkg CDN | **2,212** | **11.8%** |
+| 8 | jQuery | **1,914** | **10.2%** |
 | 9 | Font Awesome | **1,525** | **8.1%** |
 | 10 | Bootstrap | **892** | **4.8%** |
 | 11 | Cookiebot | **789** | **4.2%** |
@@ -112,9 +112,9 @@ _Stats as of 2026-12-04 21:36 UTC — last scan: 2026-12-04_
 
 | # | Category | Loads |
 |--:|----------|------:|
-| 1 | CDN | **19,593** |
+| 1 | CDN | **19,588** |
 | 2 | Analytics | **9,548** |
-| 3 | JavaScript Library | **5,369** |
+| 3 | JavaScript Library | **5,368** |
 | 4 | Security | **5,062** |
 | 5 | CAPTCHA | **4,814** |
 | 6 | Tag Manager | **4,604** |
@@ -134,8 +134,8 @@ Infrastructure-heavy categories (CDNs, core libraries, and UI assets):
 
 | # | Infrastructure Category | Loads |
 |--:|--------------------------|------:|
-| 1 | CDN | **19,593** |
-| 2 | JavaScript Library | **5,369** |
+| 1 | CDN | **19,588** |
+| 2 | JavaScript Library | **5,368** |
 | 3 | Icon Library | **1,908** |
 | 4 | UI Framework | **899** |
 
