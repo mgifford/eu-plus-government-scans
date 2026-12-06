@@ -4,14 +4,14 @@
     "total_source_domains": 21,
     "file": "iceland.json"
   },
-  "MALTA": {
-    "total_relationships": 1749,
-    "total_source_domains": 3,
-    "file": "malta.json"
+  "AUSTRIA": {
+    "total_relationships": 2998,
+    "total_source_domains": 37,
+    "file": "austria.json"
   },
-  "FRANCE": {
-    "total_relationships": 30491,
-    "total_source_domains": 677,
-    "file": "france.json"
+  "SPAIN": {
+    "total_relationships": 17088,
+    "total_source_domains": 242,
+    "file": "spain.json"
   }
 }

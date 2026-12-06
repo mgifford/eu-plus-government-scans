@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T07:00:22.107665+00:00",
+  "generated_at": "2026-12-06T06:46:26.941319+00:00",
   "shard_max_bytes": 33554432,
-  "total_rows": 339556,
-  "total_bytes": 201440130,
+  "total_rows": 339979,
+  "total_bytes": 201838396,
   "shards": [
     {
       "file": "app.001.jsonl",
@@ -43,14 +43,14 @@
     {
       "file": "ca.001.jsonl",
       "group": "ca",
-      "rows": 13774,
-      "bytes": 8544627
+      "rows": 13777,
+      "bytes": 8546206
     },
     {
       "file": "cat.001.jsonl",
       "group": "cat",
-      "rows": 2061,
-      "bytes": 1428627
+      "rows": 2073,
+      "bytes": 1435046
     },
     {
       "file": "ch.001.jsonl",
@@ -91,14 +91,14 @@
     {
       "file": "cz.001.jsonl",
       "group": "cz",
-      "rows": 2714,
-      "bytes": 1438488
+      "rows": 2732,
+      "bytes": 1446337
     },
     {
       "file": "de.001.jsonl",
       "group": "de",
-      "rows": 22765,
-      "bytes": 15782942
+      "rows": 22766,
+      "bytes": 15783759
     },
     {
       "file": "dk.001.jsonl",
@@ -115,14 +115,14 @@
     {
       "file": "es.001.jsonl",
       "group": "es",
-      "rows": 17414,
-      "bytes": 10970237
+      "rows": 17795,
+      "bytes": 11347329
     },
     {
       "file": "eu.001.jsonl",
       "group": "eu",
-      "rows": 3675,
-      "bytes": 2143161
+      "rows": 3678,
+      "bytes": 2143415
     },
     {
       "file": "eus.001.jsonl",
@@ -152,7 +152,7 @@
       "file": "gal.001.jsonl",
       "group": "gal",
       "rows": 1095,
-      "bytes": 703857
+      "bytes": 704010
     },
     {
       "file": "gr.001.jsonl",
@@ -229,8 +229,8 @@
     {
       "file": "madrid.001.jsonl",
       "group": "madrid",
-      "rows": 124,
-      "bytes": 71202
+      "rows": 129,
+      "bytes": 75353
     },
     {
       "file": "microsoft.001.jsonl",
@@ -278,7 +278,7 @@
       "file": "org.001.jsonl",
       "group": "org",
       "rows": 1143,
-      "bytes": 570278
+      "bytes": 570282
     },
     {
       "file": "other.001.jsonl",
@@ -344,7 +344,7 @@
       "file": "sk.001.jsonl",
       "group": "sk",
       "rows": 1774,
-      "bytes": 1001729
+      "bytes": 1001677
     },
     {
       "file": "stockholm.001.jsonl",

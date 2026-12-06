@@ -1,11 +1,11 @@
 {
   "country_code": "SLOVAKIA",
-  "total_relationships": 1700,
+  "total_relationships": 1699,
   "total_source_domains": 22,
   "top_source_domains": [
     {
       "domain": "gov.sk",
-      "count": 13389
+      "count": 13406
     },
     {
       "domain": "zilina.sk",
@@ -17,7 +17,7 @@
     },
     {
       "domain": "bratislava.sk",
-      "count": 1128
+      "count": 1142
     },
     {
       "domain": "trnava.sk",
@@ -45,7 +45,7 @@
     },
     {
       "domain": "martin.sk",
-      "count": 352
+      "count": 370
     },
     {
       "domain": "mlba.sk",
@@ -53,7 +53,7 @@
     },
     {
       "domain": "minv.sk",
-      "count": 256
+      "count": 257
     },
     {
       "domain": "nbs.sk",
@@ -95,19 +95,19 @@
   "top_target_domains": [
     {
       "domain": "gov.sk",
-      "count": 7270
+      "count": 7278
     },
     {
       "domain": "slovensko.sk",
-      "count": 1126
+      "count": 1127
     },
     {
       "domain": "facebook.com",
-      "count": 816
+      "count": 818
     },
     {
       "domain": "googleapis.com",
-      "count": 816
+      "count": 818
     },
     {
       "domain": "zilina.sk",
@@ -115,7 +115,7 @@
     },
     {
       "domain": "bratislava.sk",
-      "count": 670
+      "count": 680
     },
     {
       "domain": "googletagmanager.com",
@@ -131,11 +131,11 @@
     },
     {
       "domain": "google.com",
-      "count": 475
+      "count": 477
     },
     {
       "domain": "youtube.com",
-      "count": 394
+      "count": 395
     },
     {
       "domain": "kosice.sk",
@@ -143,11 +143,11 @@
     },
     {
       "domain": "linkedin.com",
-      "count": 366
+      "count": 367
     },
     {
       "domain": "europa.eu",
-      "count": 295
+      "count": 297
     },
     {
       "domain": "banskabystrica.sk",
@@ -170,20 +170,20 @@
       "count": 175
     },
     {
+      "domain": "martin.sk",
+      "count": 156
+    },
+    {
       "domain": "syscom.sk",
-      "count": 151
+      "count": 153
     },
     {
       "domain": "minv.sk",
       "count": 145
     },
     {
-      "domain": "martin.sk",
-      "count": 144
-    },
-    {
       "domain": "aglo.sk",
-      "count": 141
+      "count": 143
     },
     {
       "domain": "trencin.sk",
@@ -259,7 +259,7 @@
     },
     {
       "domain": "microsoft.com",
-      "count": 48
+      "count": 49
     },
     {
       "domain": "bootstrapcdn.com",
@@ -282,25 +282,25 @@
       "count": 39
     },
     {
+      "domain": "pomosam.sk",
+      "count": 38
+    },
+    {
       "domain": "google-analytics.com",
       "count": 38
     },
     {
       "domain": "goo.gl",
       "count": 38
-    },
-    {
-      "domain": "fontawesome.com",
-      "count": 37
     }
   ],
   "relationship_types": {
     "editorial_link": 953,
-    "image_or_media_dependency": 160,
+    "image_or_media_dependency": 159,
     "script_dependency": 238,
     "stylesheet_dependency": 193,
     "form_destination": 110,
     "font_or_preload_dependency": 46
   },
-  "generated_at": "2026-11-21T00:31:49.133845+00:00"
+  "generated_at": "2026-12-05T20:44:26.768524+00:00"
 }

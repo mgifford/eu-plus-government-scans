@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:00:28.872709+00:00",
+  "generated_at": "2026-12-06T06:46:32.411049+00:00",
   "metric": "Share of a country's scanned government domains that load at least one asset from the service.",
   "dependency_types": [
     "font_or_preload_dependency",
@@ -36,7 +36,7 @@
     {
       "country_code": "SPAIN",
       "country": "Spain",
-      "scanned_domains": 249
+      "scanned_domains": 250
     },
     {
       "country_code": "SWEDEN",
@@ -109,13 +109,13 @@
       "scanned_domains": 34
     },
     {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "scanned_domains": 32
-    },
-    {
       "country_code": "CROATIA",
       "country": "Croatia",
+      "scanned_domains": 31
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
       "scanned_domains": 31
     },
     {
@@ -183,7 +183,7 @@
     {
       "service": "gstatic.com",
       "countries": 32,
-      "domains": 1772
+      "domains": 1774
     },
     {
       "service": "jsdelivr.net",
@@ -198,7 +198,7 @@
     {
       "service": "google.com",
       "countries": 31,
-      "domains": 2182
+      "domains": 2181
     },
     {
       "service": "cloudflare.com",
@@ -208,12 +208,12 @@
     {
       "service": "jquery.com",
       "countries": 30,
-      "domains": 626
+      "domains": 625
     },
     {
       "service": "unpkg.com",
       "countries": 29,
-      "domains": 674
+      "domains": 675
     },
     {
       "service": "bootstrapcdn.com",
@@ -223,7 +223,7 @@
     {
       "service": "typekit.net",
       "countries": 26,
-      "domains": 299
+      "domains": 298
     },
     {
       "service": "cookiebot.com",
@@ -238,12 +238,12 @@
     {
       "service": "amazonaws.com",
       "countries": 22,
-      "domains": 232
+      "domains": 231
     },
     {
       "service": "facebook.net",
       "countries": 22,
-      "domains": 190
+      "domains": 191
     },
     {
       "service": "addtoany.com",
@@ -253,7 +253,7 @@
     {
       "service": "arcgis.com",
       "countries": 20,
-      "domains": 86
+      "domains": 85
     },
     {
       "service": "cdn-cookieyes.com",
@@ -1076,88 +1076,88 @@
       "country_code": "SPAIN",
       "country": "Spain",
       "service": "googleapis.com",
-      "domains": 98,
-      "scanned_domains": 249,
-      "percent": 39.4
+      "domains": 99,
+      "scanned_domains": 250,
+      "percent": 39.6
     },
     {
       "country_code": "SPAIN",
       "country": "Spain",
       "service": "googletagmanager.com",
       "domains": 89,
-      "scanned_domains": 249,
-      "percent": 35.7
+      "scanned_domains": 250,
+      "percent": 35.6
     },
     {
       "country_code": "SPAIN",
       "country": "Spain",
       "service": "gstatic.com",
-      "domains": 51,
-      "scanned_domains": 249,
-      "percent": 20.5
+      "domains": 53,
+      "scanned_domains": 250,
+      "percent": 21.2
     },
     {
       "country_code": "SPAIN",
       "country": "Spain",
       "service": "jsdelivr.net",
       "domains": 51,
-      "scanned_domains": 249,
-      "percent": 20.5
+      "scanned_domains": 250,
+      "percent": 20.4
     },
     {
       "country_code": "SPAIN",
       "country": "Spain",
       "service": "fontawesome.com",
       "domains": 33,
-      "scanned_domains": 249,
-      "percent": 13.3
+      "scanned_domains": 250,
+      "percent": 13.2
     },
     {
       "country_code": "SPAIN",
       "country": "Spain",
       "service": "google.com",
       "domains": 47,
-      "scanned_domains": 249,
-      "percent": 18.9
+      "scanned_domains": 250,
+      "percent": 18.8
     },
     {
       "country_code": "SPAIN",
       "country": "Spain",
       "service": "cloudflare.com",
       "domains": 61,
-      "scanned_domains": 249,
-      "percent": 24.5
+      "scanned_domains": 250,
+      "percent": 24.4
     },
     {
       "country_code": "SPAIN",
       "country": "Spain",
       "service": "jquery.com",
       "domains": 24,
-      "scanned_domains": 249,
+      "scanned_domains": 250,
       "percent": 9.6
     },
     {
       "country_code": "SPAIN",
       "country": "Spain",
       "service": "unpkg.com",
-      "domains": 21,
-      "scanned_domains": 249,
-      "percent": 8.4
+      "domains": 22,
+      "scanned_domains": 250,
+      "percent": 8.8
     },
     {
       "country_code": "SPAIN",
       "country": "Spain",
       "service": "bootstrapcdn.com",
-      "domains": 25,
-      "scanned_domains": 249,
-      "percent": 10.0
+      "domains": 26,
+      "scanned_domains": 250,
+      "percent": 10.4
     },
     {
       "country_code": "SPAIN",
       "country": "Spain",
       "service": "typekit.net",
       "domains": 1,
-      "scanned_domains": 249,
+      "scanned_domains": 250,
       "percent": 0.4
     },
     {
@@ -1165,7 +1165,7 @@
       "country": "Spain",
       "service": "cookiebot.com",
       "domains": 1,
-      "scanned_domains": 249,
+      "scanned_domains": 250,
       "percent": 0.4
     },
     {
@@ -1173,7 +1173,7 @@
       "country": "Spain",
       "service": "facebook.com",
       "domains": 10,
-      "scanned_domains": 249,
+      "scanned_domains": 250,
       "percent": 4.0
     },
     {
@@ -1181,23 +1181,23 @@
       "country": "Spain",
       "service": "amazonaws.com",
       "domains": 3,
-      "scanned_domains": 249,
+      "scanned_domains": 250,
       "percent": 1.2
     },
     {
       "country_code": "SPAIN",
       "country": "Spain",
       "service": "facebook.net",
-      "domains": 9,
-      "scanned_domains": 249,
-      "percent": 3.6
+      "domains": 10,
+      "scanned_domains": 250,
+      "percent": 4.0
     },
     {
       "country_code": "SPAIN",
       "country": "Spain",
       "service": "addtoany.com",
       "domains": 20,
-      "scanned_domains": 249,
+      "scanned_domains": 250,
       "percent": 8.0
     },
     {
@@ -1205,7 +1205,7 @@
       "country": "Spain",
       "service": "arcgis.com",
       "domains": 4,
-      "scanned_domains": 249,
+      "scanned_domains": 250,
       "percent": 1.6
     },
     {
@@ -1213,7 +1213,7 @@
       "country": "Spain",
       "service": "cdn-cookieyes.com",
       "domains": 1,
-      "scanned_domains": 249,
+      "scanned_domains": 250,
       "percent": 0.4
     },
     {
@@ -1221,7 +1221,7 @@
       "country": "Spain",
       "service": "fbcdn.net",
       "domains": 2,
-      "scanned_domains": 249,
+      "scanned_domains": 250,
       "percent": 0.8
     },
     {
@@ -1229,7 +1229,7 @@
       "country": "Spain",
       "service": "cloudfront.net",
       "domains": 4,
-      "scanned_domains": 249,
+      "scanned_domains": 250,
       "percent": 1.6
     },
     {
@@ -3473,166 +3473,6 @@
       "percent": 5.9
     },
     {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "googleapis.com",
-      "domains": 20,
-      "scanned_domains": 32,
-      "percent": 62.5
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "googletagmanager.com",
-      "domains": 14,
-      "scanned_domains": 32,
-      "percent": 43.8
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "gstatic.com",
-      "domains": 13,
-      "scanned_domains": 32,
-      "percent": 40.6
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "jsdelivr.net",
-      "domains": 9,
-      "scanned_domains": 32,
-      "percent": 28.1
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "fontawesome.com",
-      "domains": 4,
-      "scanned_domains": 32,
-      "percent": 12.5
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "google.com",
-      "domains": 10,
-      "scanned_domains": 32,
-      "percent": 31.2
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "cloudflare.com",
-      "domains": 7,
-      "scanned_domains": 32,
-      "percent": 21.9
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "jquery.com",
-      "domains": 9,
-      "scanned_domains": 32,
-      "percent": 28.1
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "unpkg.com",
-      "domains": 5,
-      "scanned_domains": 32,
-      "percent": 15.6
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "bootstrapcdn.com",
-      "domains": 5,
-      "scanned_domains": 32,
-      "percent": 15.6
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "typekit.net",
-      "domains": 2,
-      "scanned_domains": 32,
-      "percent": 6.2
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "cookiebot.com",
-      "domains": 1,
-      "scanned_domains": 32,
-      "percent": 3.1
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "facebook.com",
-      "domains": 6,
-      "scanned_domains": 32,
-      "percent": 18.8
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "amazonaws.com",
-      "domains": 1,
-      "scanned_domains": 32,
-      "percent": 3.1
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "facebook.net",
-      "domains": 3,
-      "scanned_domains": 32,
-      "percent": 9.4
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "addtoany.com",
-      "domains": 0,
-      "scanned_domains": 32,
-      "percent": 0.0
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "arcgis.com",
-      "domains": 3,
-      "scanned_domains": 32,
-      "percent": 9.4
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "cdn-cookieyes.com",
-      "domains": 1,
-      "scanned_domains": 32,
-      "percent": 3.1
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "fbcdn.net",
-      "domains": 1,
-      "scanned_domains": 32,
-      "percent": 3.1
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
-      "service": "cloudfront.net",
-      "domains": 1,
-      "scanned_domains": 32,
-      "percent": 3.1
-    },
-    {
       "country_code": "CROATIA",
       "country": "Croatia",
       "service": "googleapis.com",
@@ -3791,6 +3631,166 @@
       "domains": 0,
       "scanned_domains": 31,
       "percent": 0.0
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "googleapis.com",
+      "domains": 19,
+      "scanned_domains": 31,
+      "percent": 61.3
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "googletagmanager.com",
+      "domains": 14,
+      "scanned_domains": 31,
+      "percent": 45.2
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "gstatic.com",
+      "domains": 13,
+      "scanned_domains": 31,
+      "percent": 41.9
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "jsdelivr.net",
+      "domains": 9,
+      "scanned_domains": 31,
+      "percent": 29.0
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "fontawesome.com",
+      "domains": 4,
+      "scanned_domains": 31,
+      "percent": 12.9
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "google.com",
+      "domains": 9,
+      "scanned_domains": 31,
+      "percent": 29.0
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "cloudflare.com",
+      "domains": 7,
+      "scanned_domains": 31,
+      "percent": 22.6
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "jquery.com",
+      "domains": 8,
+      "scanned_domains": 31,
+      "percent": 25.8
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "unpkg.com",
+      "domains": 5,
+      "scanned_domains": 31,
+      "percent": 16.1
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "bootstrapcdn.com",
+      "domains": 4,
+      "scanned_domains": 31,
+      "percent": 12.9
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "typekit.net",
+      "domains": 1,
+      "scanned_domains": 31,
+      "percent": 3.2
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "cookiebot.com",
+      "domains": 1,
+      "scanned_domains": 31,
+      "percent": 3.2
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "facebook.com",
+      "domains": 6,
+      "scanned_domains": 31,
+      "percent": 19.4
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "amazonaws.com",
+      "domains": 1,
+      "scanned_domains": 31,
+      "percent": 3.2
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "facebook.net",
+      "domains": 3,
+      "scanned_domains": 31,
+      "percent": 9.7
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "addtoany.com",
+      "domains": 0,
+      "scanned_domains": 31,
+      "percent": 0.0
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "arcgis.com",
+      "domains": 2,
+      "scanned_domains": 31,
+      "percent": 6.5
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "cdn-cookieyes.com",
+      "domains": 1,
+      "scanned_domains": 31,
+      "percent": 3.2
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "fbcdn.net",
+      "domains": 1,
+      "scanned_domains": 31,
+      "percent": 3.2
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "cloudfront.net",
+      "domains": 1,
+      "scanned_domains": 31,
+      "percent": 3.2
     },
     {
       "country_code": "ESTONIA",
@@ -4380,9 +4380,9 @@
       "country_code": "SLOVAKIA",
       "country": "Slovakia",
       "service": "amazonaws.com",
-      "domains": 2,
+      "domains": 1,
       "scanned_domains": 21,
-      "percent": 9.5
+      "percent": 4.8
     },
     {
       "country_code": "SLOVAKIA",

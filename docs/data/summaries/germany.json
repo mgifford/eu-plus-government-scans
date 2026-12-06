@@ -1,6 +1,6 @@
 {
   "country_code": "GERMANY",
-  "total_relationships": 22036,
+  "total_relationships": 22035,
   "total_source_domains": 232,
   "top_source_domains": [
     {
@@ -9,11 +9,11 @@
     },
     {
       "domain": "rlp.de",
-      "count": 52556
+      "count": 52899
     },
     {
       "domain": "bayern.de",
-      "count": 48235
+      "count": 48301
     },
     {
       "domain": "niedersachsen.de",
@@ -25,7 +25,7 @@
     },
     {
       "domain": "hamburg.de",
-      "count": 24852
+      "count": 24938
     },
     {
       "domain": "diplo.de",
@@ -93,7 +93,7 @@
     },
     {
       "domain": "schleswig-holstein.de",
-      "count": 709
+      "count": 715
     },
     {
       "domain": "dnb.de",
@@ -211,7 +211,7 @@
     },
     {
       "domain": "rlp.de",
-      "count": 41720
+      "count": 42035
     },
     {
       "domain": "niedersachsen.de",
@@ -219,7 +219,7 @@
     },
     {
       "domain": "bayern.de",
-      "count": 31001
+      "count": 31056
     },
     {
       "domain": "nrw.de",
@@ -227,7 +227,7 @@
     },
     {
       "domain": "hamburg.de",
-      "count": 15136
+      "count": 15204
     },
     {
       "domain": "hessen.de",
@@ -243,11 +243,11 @@
     },
     {
       "domain": "facebook.com",
-      "count": 7742
+      "count": 7752
     },
     {
       "domain": "instagram.com",
-      "count": 7476
+      "count": 7487
     },
     {
       "domain": "bund.de",
@@ -259,11 +259,11 @@
     },
     {
       "domain": "twitter.com",
-      "count": 4942
+      "count": 4943
     },
     {
       "domain": "youtube.com",
-      "count": 4805
+      "count": 4808
     },
     {
       "domain": "bremen.de",
@@ -271,7 +271,7 @@
     },
     {
       "domain": "linkedin.com",
-      "count": 3924
+      "count": 3929
     },
     {
       "domain": "berlin.de",
@@ -299,7 +299,7 @@
     },
     {
       "domain": "readspeaker.com",
-      "count": 1783
+      "count": 1786
     },
     {
       "domain": "enable-javascript.com",
@@ -383,7 +383,7 @@
     },
     {
       "domain": "europa.eu",
-      "count": 779
+      "count": 780
     },
     {
       "domain": "eye-able.com",
@@ -407,12 +407,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 11207,
+    "editorial_link": 11206,
     "font_or_preload_dependency": 368,
     "image_or_media_dependency": 2750,
     "script_dependency": 2869,
     "stylesheet_dependency": 2706,
     "form_destination": 2136
   },
-  "generated_at": "2026-11-30T07:11:34.166963+00:00"
+  "generated_at": "2026-12-05T20:44:26.970099+00:00"
 }
