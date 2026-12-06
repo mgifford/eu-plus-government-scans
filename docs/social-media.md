@@ -24,11 +24,11 @@ layout: page
 <div id="sm-tier-pie-container" style="float:right;margin:0 0 1rem 1.5rem;width:260px;max-width:45%;">
 <svg role="img" aria-labelledby="pie-title pie-desc" viewBox="0 0 240 314" width="240" height="314" xmlns="http://www.w3.org/2000/svg">
 <title id="pie-title">Social media tier distribution</title>
-<desc id="pie-desc">Pie chart: social media tier distribution across 87,696 scanned pages. Legacy only: 33,021 (37.7%), Modern only: 138 (0.2%), Mixed: 1,138 (1.3%), No Social: 48,300 (55.1%)</desc>
-<path d="M 120,110 L 120.000,20.000 A 90,90 0 0,1 172.999,182.740 Z" fill="#1a8cd8" stroke="#fff" stroke-width="1"><title>Twitter/X only: 33,021 (40.0%)</title></path>
-<path d="M 120,110 L 172.999,182.740 A 90,90 0 0,1 172.233,183.292 Z" fill="#0085ff" stroke="#fff" stroke-width="1"><title>Modern only: 138 (0.2%)</title></path>
-<path d="M 120,110 L 172.233,183.292 A 90,90 0 0,1 165.700,187.534 Z" fill="#7856ff" stroke="#fff" stroke-width="1"><title>Mixed: 1,138 (1.4%)</title></path>
-<path d="M 120,110 L 165.700,187.534 A 90,90 0 1,1 120.000,20.000 Z" fill="#cccccc" stroke="#fff" stroke-width="1"><title>No Social: 48,300 (58.5%)</title></path>
+<desc id="pie-desc">Pie chart: social media tier distribution across 87,696 scanned pages. Legacy only: 33,040 (37.7%), Modern only: 138 (0.2%), Mixed: 1,138 (1.3%), No Social: 48,288 (55.1%)</desc>
+<path d="M 120,110 L 120.000,20.000 A 90,90 0 0,1 172.910,182.805 Z" fill="#1a8cd8" stroke="#fff" stroke-width="1"><title>Twitter/X only: 33,040 (40.0%)</title></path>
+<path d="M 120,110 L 172.910,182.805 A 90,90 0 0,1 172.142,183.356 Z" fill="#0085ff" stroke="#fff" stroke-width="1"><title>Modern only: 138 (0.2%)</title></path>
+<path d="M 120,110 L 172.142,183.356 A 90,90 0 0,1 165.605,187.590 Z" fill="#7856ff" stroke="#fff" stroke-width="1"><title>Mixed: 1,138 (1.4%)</title></path>
+<path d="M 120,110 L 165.605,187.590 A 90,90 0 1,1 120.000,20.000 Z" fill="#cccccc" stroke="#fff" stroke-width="1"><title>No Social: 48,288 (58.5%)</title></path>
 <rect x="20" y="216" width="14" height="14" fill="#1a8cd8"/>
 <text x="40" y="227" font-size="11" font-family="sans-serif" fill="#333">Twitter/X only (40.0%)</text>
 <rect x="20" y="238" width="14" height="14" fill="#0085ff"/>
@@ -41,23 +41,23 @@ layout: page
 <p style="text-align:center;font-size:0.75em;margin:0.3rem 0 0;color:#555;font-style:italic;">Social media tier distribution</p>
 </div>
 
-_Stats as of 2026-12-06 13:29 UTC — last scan: 2026-12-06_
+_Stats as of 2026-12-06 17:51 UTC — last scan: 2026-12-06_
 
-**466** scan batches run
+**467** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
-**82,591** of **87,690** scanned pages were reachable (**94.2%**)
+**82,598** of **87,690** scanned pages were reachable (**94.2%**)
 
 **Legacy social media** (older, centralised platforms):
 
 | Platform | Pages with link | % of scanned | % of reachable |
 |----------|----------------|:------------:|:--------------:|
-| 🐦 Twitter | **13,731** | 15.7% | 16.6% |
-| ✖ X | **3,926** | 4.5% | 4.8% |
-| 👍 Facebook | **29,692** | 33.9% | 36.0% |
+| 🐦 Twitter | **13,735** | 15.7% | 16.6% |
+| ✖ X | **3,928** | 4.5% | 4.8% |
+| 👍 Facebook | **29,696** | 33.9% | 36.0% |
 | 💼 LinkedIn | **10,870** | 12.4% | 13.2% |
-| TikTok | **1,691** | 1.9% | 2.0% |
-| YouTube | **12,778** | 14.6% | 15.5% |
+| TikTok | **1,693** | 1.9% | 2.0% |
+| YouTube | **12,932** | 14.7% | 15.7% |
 
 **Modern / open social media** (decentralised or open platforms):
 
@@ -103,7 +103,7 @@ Countries ranked by **Digital Sovereignty Score**: the percentage of reachable p
 | 21 | Belgium | 58.5% | 722 | 4 | 41.5% | 🥉 Growing |
 | 22 | Hungary | 57.5% | 220 | 2 | 42.5% | 🥉 Growing |
 | 23 | Bulgaria | 56.7% | 173 | 0 | 43.3% | 🥉 Growing |
-| 24 | Spain | 53.2% | 2,966 | 2 | 46.8% | 🥉 Growing |
+| 24 | Spain | 52.9% | 2,954 | 2 | 47.1% | 🥉 Growing |
 | 25 | Austria | 52.2% | 412 | 0 | 47.8% | 🥉 Growing |
 | 26 | Estonia | 50.3% | 193 | 0 | 49.7% | 🥉 Growing |
 | 27 | Cyprus | 48.3% | 14 | 0 | 51.7% | 🥉 Growing |
@@ -149,11 +149,11 @@ Countries ranked by **Digital Sovereignty Score**: the percentage of reachable p
 | Romania | 807 | 807 | 352 | 60.8% | 211 | 138 | 43 | 8 | 136 | 16 | 5 | 46 | 3 | 0 | 0 | 0 | 0 | 3 | Aug 2026 – Nov 2026 |
 | Slovakia | 442 | 442 | 418 | 61.2% | 256 | 161 | 19 | 12 | 154 | 62 | 10 | 77 | 0 | 1 | 1 | 0 | 0 | 0 | Aug 2026 – Nov 2026 |
 | Slovenia | 214 | 214 | 208 | 62.5% | 130 | 77 | 24 | 7 | 68 | 12 | 6 | 47 | 0 | 1 | 1 | 0 | 0 | 0 | Aug 2026 – Nov 2026 |
-| Spain | 6,091 | 6,091 | 5,582 | 53.2% | 2,966 | 2,531 | 1,675 | 533 | 1,855 | 563 | 172 | 1,361 | 2 | 83 | 75 | 0 | 0 | 10 | Aug 2026 – Dec 2026 |
+| Spain | 6,091 | 6,091 | 5,589 | 52.9% | 2,954 | 2,550 | 1,679 | 535 | 1,859 | 563 | 174 | 1,515 | 2 | 83 | 75 | 0 | 0 | 10 | Aug 2026 – Dec 2026 |
 | Sweden | 1,702 | 1,702 | 1,633 | 61.6% | 1,005 | 609 | 82 | 22 | 507 | 419 | 27 | 214 | 1 | 18 | 18 | 0 | 0 | 1 | Aug 2026 – Nov 2026 |
 | Switzerland | 2,123 | 2,123 | 2,085 | 62.9% | 1,302 | 696 | 197 | 232 | 228 | 555 | 12 | 423 | 9 | 78 | 56 | 0 | 0 | 33 | Aug 2026 – Nov 2026 |
 | United Kingdom | 19,511 | 19,511 | 18,755 | 62.2% | 11,662 | 6,954 | 3,650 | 1,037 | 6,243 | 2,504 | 239 | 1,453 | 7 | 132 | 134 | 0 | 0 | 5 | Aug 2026 – Dec 2026 |
-| **Total** | **87,696** | **87,696** | **82,597** | **58.6%** | **48,300** | **33,021** | **13,737** | **3,932** | **29,698** | **10,870** | **1,691** | **12,784** | **138** | **1,138** | **880** | **0** | **0** | **499** | — |
+| **Total** | **87,696** | **87,696** | **82,604** | **58.6%** | **48,288** | **33,040** | **13,741** | **3,934** | **29,702** | **10,870** | **1,693** | **12,938** | **138** | **1,138** | **880** | **0** | **0** | **499** | — |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open. Full machine-readable data is available as the [social-media-data.json artifact (machine-readable JSON)](https://github.com/mgifford/eu-plus-government-scans/actions/workflows/generate-scan-progress.yml).
 
