@@ -5,9 +5,9 @@ layout: page
 
 <!-- ACCESSIBILITY_STATS_START -->
 
-_Stats as of 2026-12-06 17:51 UTC — last scan: 2026-12-06_
+_Stats as of 2026-12-06 18:25 UTC — last scan: 2026-12-06_
 
-**617** scan batches run
+**618** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
 **82,469** of **87,690** scanned pages were reachable (**94.0%**)
@@ -51,7 +51,7 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 | Poland | 14,951 | 14,951 | 13,959 | 6,016 | 3,901 | 43.1% | Aug 2026 – Dec 2026 |
 | Portugal | 3,508 | 3,508 | 3,227 | 845 | 698 | 26.2% | Aug 2026 – Nov 2026 |
 | Cyprus | 29 | 29 | 29 | 2 | 1 | 6.9% | Aug 2026 – Nov 2026 |
-| Romania | 807 | 807 | 354 | 30 | 10 | 8.5% | Aug 2026 – Nov 2026 |
+| Romania | 807 | 807 | 354 | 30 | 10 | 8.5% | Aug 2026 – Dec 2026 |
 | Slovakia | 442 | 442 | 416 | 196 | 178 | 47.1% | Aug 2026 – Nov 2026 |
 | Slovenia | 214 | 214 | 209 | 118 | 83 | 56.5% | Aug 2026 – Nov 2026 |
 | Spain | 6,091 | 6,091 | 5,511 | 2,559 | 2,263 | 46.4% | Aug 2026 – Dec 2026 |
