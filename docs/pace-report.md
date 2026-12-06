@@ -3,7 +3,7 @@ title: Scanner Cycle Pace Report
 layout: page
 ---
 
-_Generated: 2026-12-06 18:55 UTC_
+_Generated: 2026-12-06 21:34 UTC_
 
 Whether each scanner is on pace to complete its target cycle (30 days for most
 covered in the last 7 days projected forward against the full eligible corpus.
@@ -16,8 +16,8 @@ Section 11 for the methodology.
 |---|---|---|---|---|---|---|---|
 | accessibility | 30d | 87,696 | 100.0% (87,690) | 9,991 (last 7d) | 1,427.3/day | 61.4d | 🟢 Caught up |
 | social_media | 30d | 87,696 | 100.0% (87,690) | 10,822 (last 7d) | 1,546.0/day | 56.7d | 🟢 Caught up |
-| technology | 30d | 87,696 | 100.0% (87,690) | 10,978 (last 7d) | 1,568.3/day | 55.9d | 🟢 Caught up |
-| third_party_js | 30d | 87,696 | 100.0% (87,690) | 11,184 (last 7d) | 1,597.7/day | 54.9d | 🟢 Caught up |
+| technology | 30d | 87,696 | 100.0% (87,690) | 9,844 (last 7d) | 1,406.3/day | 62.4d | 🟢 Caught up |
+| third_party_js | 30d | 87,696 | 100.0% (87,690) | 9,969 (last 7d) | 1,424.1/day | 61.6d | 🟢 Caught up |
 | overlays | 30d | 87,696 | 1.7% (1,523) | 0 (last 7d) | 0.0/day | —d | ⚪ No data |
 | preferences | 90d | 87,696 | 13.4% (11,760) | 1,417 (last 7d) | 202.4/day | 433.2d | 🔴 Behind |
 | relationships | 60d | 87,696 | 94.8% (83,179) | 8,098 (last 7d) | 1,156.9/day | 75.8d | 🟡 Marginal |
