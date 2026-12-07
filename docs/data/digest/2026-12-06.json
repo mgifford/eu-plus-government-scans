@@ -1,0 +1,1766 @@
+{
+ "schema": 1,
+ "week": {
+  "first_day": "2026-11-30",
+  "last_day": "2026-12-06"
+ },
+ "generated_at": "2026-12-07T20:59:42.361580+00:00",
+ "notes": {
+  "pages_rechecked": "pages whose latest reachable scan falls in the week and that have enough earlier comparable scans to compare against",
+  "gained": "pages whose latest scan found the item while every earlier comparable scan did not, per group",
+  "lost": "pages whose latest scan did not find the item while every earlier comparable scan did, per group",
+  "earlier_checks": "number of earlier comparable scans of the page",
+  "links": "links found by the latest scan; credential parameters masked",
+  "host": "page host without a leading www., used to count websites"
+ },
+ "sections": {
+  "open_social_platforms": {
+   "status": "skipped",
+   "reason": "only 0 pages could be compared with earlier scans this week; at least 500 are needed",
+   "source": {
+    "artifact": "social-media-metadata",
+    "table": "url_social_media_results",
+    "min_platforms_version": 3,
+    "newest_scan": "2026-12-06T17:49:18.221437+00:00"
+   }
+  },
+  "accessibility_statements": {
+   "status": "drafted",
+   "source": {
+    "artifact": "accessibility-metadata",
+    "table": "url_accessibility_results",
+    "newest_scan": "2026-12-06T18:17:02.196628+00:00"
+   },
+   "rule": "A page gained a statement when its latest successful scan (reachable and parsed without error) found an accessibility statement link and at least 2 earlier successful scans all found none; it lost one when all of those earlier scans found one and the latest does not.",
+   "pages_rechecked": 8659,
+   "countries_rechecked": 18,
+   "by_country": [
+    {
+     "country_code": "BELGIUM",
+     "country": "Belgium",
+     "pages_rechecked": 363,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 21
+     }
+    },
+    {
+     "country_code": "BULGARIA",
+     "country": "Bulgaria",
+     "pages_rechecked": 186,
+     "gained": {
+      "statement": 8
+     },
+     "lost": {
+      "statement": 7
+     }
+    },
+    {
+     "country_code": "CANADA",
+     "country": "Canada",
+     "pages_rechecked": 1584,
+     "gained": {
+      "statement": 7
+     },
+     "lost": {
+      "statement": 11
+     }
+    },
+    {
+     "country_code": "CROATIA",
+     "country": "Croatia",
+     "pages_rechecked": 7,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 0
+     }
+    },
+    {
+     "country_code": "DENMARK",
+     "country": "Denmark",
+     "pages_rechecked": 315,
+     "gained": {
+      "statement": 1
+     },
+     "lost": {
+      "statement": 0
+     }
+    },
+    {
+     "country_code": "FRANCE",
+     "country": "France",
+     "pages_rechecked": 660,
+     "gained": {
+      "statement": 4
+     },
+     "lost": {
+      "statement": 16
+     }
+    },
+    {
+     "country_code": "GERMANY",
+     "country": "Germany",
+     "pages_rechecked": 1114,
+     "gained": {
+      "statement": 9
+     },
+     "lost": {
+      "statement": 3
+     }
+    },
+    {
+     "country_code": "GREECE",
+     "country": "Greece",
+     "pages_rechecked": 173,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 2
+     }
+    },
+    {
+     "country_code": "ITALY",
+     "country": "Italy",
+     "pages_rechecked": 239,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 0
+     }
+    },
+    {
+     "country_code": "LATVIA",
+     "country": "Latvia",
+     "pages_rechecked": 277,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 0
+     }
+    },
+    {
+     "country_code": "LUXEMBOURG",
+     "country": "Luxembourg",
+     "pages_rechecked": 295,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 0
+     }
+    },
+    {
+     "country_code": "NETHERLANDS",
+     "country": "Netherlands",
+     "pages_rechecked": 205,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 3
+     }
+    },
+    {
+     "country_code": "POLAND",
+     "country": "Poland",
+     "pages_rechecked": 814,
+     "gained": {
+      "statement": 4
+     },
+     "lost": {
+      "statement": 4
+     }
+    },
+    {
+     "country_code": "ROMANIA",
+     "country": "Romania",
+     "pages_rechecked": 103,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 0
+     }
+    },
+    {
+     "country_code": "SPAIN",
+     "country": "Spain",
+     "pages_rechecked": 762,
+     "gained": {
+      "statement": 5
+     },
+     "lost": {
+      "statement": 5
+     }
+    },
+    {
+     "country_code": "SWEDEN",
+     "country": "Sweden",
+     "pages_rechecked": 312,
+     "gained": {
+      "statement": 3
+     },
+     "lost": {
+      "statement": 6
+     }
+    },
+    {
+     "country_code": "SWITZERLAND",
+     "country": "Switzerland",
+     "pages_rechecked": 116,
+     "gained": {
+      "statement": 0
+     },
+     "lost": {
+      "statement": 0
+     }
+    },
+    {
+     "country_code": "UNITED_KINGDOM_UK",
+     "country": "United Kingdom",
+     "pages_rechecked": 1134,
+     "gained": {
+      "statement": 22
+     },
+     "lost": {
+      "statement": 25
+     }
+    }
+   ],
+   "gained": {
+    "statement": [
+     {
+      "url": "https://arkadia.torun.pl/",
+      "host": "arkadia.torun.pl",
+      "country_code": "POLAND",
+      "country": "Poland",
+      "scanned_at": "2026-12-05T17:37:28.323094+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://arkadia.torun.pl/deklaracja-dostepnosci/"
+      ]
+     },
+     {
+      "url": "https://arkadia.torun.pl/polityka",
+      "host": "arkadia.torun.pl",
+      "country_code": "POLAND",
+      "country": "Poland",
+      "scanned_at": "2026-12-05T17:37:31.018607+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://arkadia.torun.pl/deklaracja-dostepnosci/"
+      ]
+     },
+     {
+      "url": "https://aufarbeitung.brandenburg.de/",
+      "host": "aufarbeitung.brandenburg.de",
+      "country_code": "GERMANY",
+      "country": "Germany",
+      "scanned_at": "2026-12-03T10:38:17.897964+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://aufarbeitung.brandenburg.de/barrierefreiheit/"
+      ]
+     },
+     {
+      "url": "https://aufarbeitung.brandenburg.de/stellenausschreibung-sachbearbeitung-im-bereich-medien-und-oeffentlichkeitsarbeit/",
+      "host": "aufarbeitung.brandenburg.de",
+      "country_code": "GERMANY",
+      "country": "Germany",
+      "scanned_at": "2026-12-03T10:38:19.865169+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://aufarbeitung.brandenburg.de/barrierefreiheit/"
+      ]
+     },
+     {
+      "url": "https://ayto.renedodeesgueva.es/",
+      "host": "ayto.renedodeesgueva.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-12-04T09:09:45.706707+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://renedodeesgueva.es/declaracion-de-accesibilidad/"
+      ]
+     },
+     {
+      "url": "https://ayto.renedodeesgueva.es/politica-de-cookies-ue/",
+      "host": "ayto.renedodeesgueva.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-12-04T09:09:48.545677+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://renedodeesgueva.es/declaracion-de-accesibilidad/"
+      ]
+     },
+     {
+      "url": "https://biala.rdk.rzeszow.pl/",
+      "host": "biala.rdk.rzeszow.pl",
+      "country_code": "POLAND",
+      "country": "Poland",
+      "scanned_at": "2026-12-05T17:50:52.107610+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://rdk.rzeszow.pl/deklaracja-dostepnosci/"
+      ]
+     },
+     {
+      "url": "https://biala.rdk.rzeszow.pl/29-czerwca-2025-dzien-osiedla-biala-xiv-piknik-rodzinny-parafii-i-osiedla-biala/",
+      "host": "biala.rdk.rzeszow.pl",
+      "country_code": "POLAND",
+      "country": "Poland",
+      "scanned_at": "2026-12-05T17:50:53.679937+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://rdk.rzeszow.pl/deklaracja-dostepnosci/"
+      ]
+     },
+     {
+      "url": "https://biblisenfolie.culture.gouv.fr/",
+      "host": "biblisenfolie.culture.gouv.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:30:22.658816+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://biblisenfolie.culture.gouv.fr/accessibilite-partiellement-conforme"
+      ]
+     },
+     {
+      "url": "https://biblisenfolie.culture.gouv.fr/programme",
+      "host": "biblisenfolie.culture.gouv.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:30:24.545386+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://biblisenfolie.culture.gouv.fr/accessibilite-partiellement-conforme"
+      ]
+     },
+     {
+      "url": "https://billetterie-piscines.montpellier3m.fr/",
+      "host": "billetterie-piscines.montpellier3m.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:32:06.745693+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://billetterie-piscines.montpellier3m.fr/accessibility"
+      ]
+     },
+     {
+      "url": "https://billetterie-piscines.montpellier3m.fr/shop/terms",
+      "host": "billetterie-piscines.montpellier3m.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:32:09.243215+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://billetterie-piscines.montpellier3m.fr/accessibility"
+      ]
+     },
+     {
+      "url": "https://burkinafaso.um.dk/",
+      "host": "burkinafaso.um.dk",
+      "country_code": "DENMARK",
+      "country": "Denmark",
+      "scanned_at": "2026-12-06T08:45:00.868111+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://www.was.digst.dk/um-dk"
+      ]
+     },
+     {
+      "url": "https://canalempresa.gencat.cat/",
+      "host": "canalempresa.gencat.cat",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-12-04T09:23:10.233610+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://canalempresa.gencat.cat/ca/accessibilitat"
+      ]
+     },
+     {
+      "url": "https://canalempresa.gencat.cat/ca/fue/Comunicacio/infofue/infofue-42/",
+      "host": "canalempresa.gencat.cat",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-12-04T09:23:11.812547+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://canalempresa.gencat.cat/ca/accessibilitat"
+      ]
+     },
+     {
+      "url": "https://careers.uhliverpool.nhs.uk/",
+      "host": "careers.uhliverpool.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:20:33.275296+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://www.uhliverpool.nhs.uk/accessibility-statement"
+      ]
+     },
+     {
+      "url": "https://careers.uhliverpool.nhs.uk/your-recruitment-journey",
+      "host": "careers.uhliverpool.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:20:35.129919+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://www.uhliverpool.nhs.uk/accessibility-statement"
+      ]
+     },
+     {
+      "url": "https://ceip-maseras.centros.castillalamancha.es/content/documentos-centro",
+      "host": "ceip-maseras.centros.castillalamancha.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-12-04T09:36:17.914160+00:00",
+      "earlier_checks": 3,
+      "links": [
+       "https://ceip-maseras.centros.castillalamancha.es/sites/ceip-maseras.centros.castillalamancha.es/files/descargas/PLAN%20ACCESIBILIDAD%20COGNITIVA%2026-27.pdf"
+      ]
+     },
+     {
+      "url": "https://charity.newcastle-hospitals.nhs.uk/",
+      "host": "charity.newcastle-hospitals.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:24:57.154901+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://charity.newcastle-hospitals.nhs.uk/accessibility/"
+      ]
+     },
+     {
+      "url": "https://charity.newcastle-hospitals.nhs.uk/funding/",
+      "host": "charity.newcastle-hospitals.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:24:59.863472+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://charity.newcastle-hospitals.nhs.uk/accessibility/"
+      ]
+     },
+     {
+      "url": "https://chichestercity.gov.uk/",
+      "host": "chichestercity.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:27:03.856505+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://chichestercity.gov.uk/accessibility/"
+      ]
+     },
+     {
+      "url": "https://cid.coventry.gov.uk/",
+      "host": "cid.coventry.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:28:15.564693+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://cid.coventry.gov.uk/accessibility.page"
+      ]
+     },
+     {
+      "url": "https://cid.coventry.gov.uk/kb5/coventry/directory/family.page?familychannel=0",
+      "host": "cid.coventry.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:28:17.296658+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://cid.coventry.gov.uk/kb5/coventry/directory/accessibility.page"
+      ]
+     },
+     {
+      "url": "https://cid.coventry.gov.uk/kb5/coventry/directory/privacy_policy.page",
+      "host": "cid.coventry.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:28:18.944997+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://cid.coventry.gov.uk/kb5/coventry/directory/accessibility.page"
+      ]
+     },
+     {
+      "url": "https://cik.bg/",
+      "host": "cik.bg",
+      "country_code": "BULGARIA",
+      "country": "Bulgaria",
+      "scanned_at": "2026-12-06T08:14:34.121677+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://www.cik.bg/bg/accessibility"
+      ]
+     },
+     {
+      "url": "https://civilservicecommission.independent.gov.uk/",
+      "host": "civilservicecommission.independent.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:31:28.975510+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://civilservicecommission.independent.gov.uk/policies/accessibility-statement/"
+      ]
+     },
+     {
+      "url": "https://civilservicecommission.independent.gov.uk/home-office-and-government-digital-and-data-function-joint-winners-of-commissioners-mark-of-excellence-for-innovation-in-external-recruitment/",
+      "host": "civilservicecommission.independent.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:31:30.077073+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://civilservicecommission.independent.gov.uk/policies/accessibility-statement/"
+      ]
+     },
+     {
+      "url": "https://commercial.newcastle-hospitals.nhs.uk/",
+      "host": "commercial.newcastle-hospitals.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:35:27.992853+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://commercial.newcastle-hospitals.nhs.uk/accessibility/"
+      ]
+     },
+     {
+      "url": "https://commercial.newcastle-hospitals.nhs.uk/commercial-enterprise-team/",
+      "host": "commercial.newcastle-hospitals.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:35:29.244320+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://commercial.newcastle-hospitals.nhs.uk/accessibility/"
+      ]
+     },
+     {
+      "url": "https://commercial.newcastle-hospitals.nhs.uk/cookies",
+      "host": "commercial.newcastle-hospitals.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:35:30.867842+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://commercial.newcastle-hospitals.nhs.uk/accessibility/"
+      ]
+     },
+     {
+      "url": "https://coroners.leicester.gov.uk/",
+      "host": "coroners.leicester.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:44:11.153283+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://coroners.leicester.gov.uk/accessibility"
+      ]
+     },
+     {
+      "url": "https://coroners.leicester.gov.uk/cookies",
+      "host": "coroners.leicester.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:44:12.487121+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://coroners.leicester.gov.uk/accessibility"
+      ]
+     },
+     {
+      "url": "https://coroners.leicester.gov.uk/inquests/",
+      "host": "coroners.leicester.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:44:13.922308+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://coroners.leicester.gov.uk/accessibility"
+      ]
+     },
+     {
+      "url": "https://crawley.gov.uk/",
+      "host": "crawley.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:47:42.596711+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://crawley.gov.uk/council-information/about-website/accessibility-statement"
+      ]
+     },
+     {
+      "url": "https://crawley.gov.uk/council-information/about-website/about-cookies",
+      "host": "crawley.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:47:43.759514+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://crawley.gov.uk/council-information/about-website/accessibility-statement"
+      ]
+     },
+     {
+      "url": "https://crawley.gov.uk/council-information/help-money-worries",
+      "host": "crawley.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:47:44.944485+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://crawley.gov.uk/council-information/about-website/accessibility-statement"
+      ]
+     },
+     {
+      "url": "https://data.oxfordshire.gov.uk/",
+      "host": "data.oxfordshire.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:51:33.344112+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://data.oxfordshire.gov.uk/accessibility-statement/"
+      ]
+     },
+     {
+      "url": "https://data.oxfordshire.gov.uk/children-and-young-people/",
+      "host": "data.oxfordshire.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:51:34.758009+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://data.oxfordshire.gov.uk/accessibility-statement/"
+      ]
+     },
+     {
+      "url": "https://data.oxfordshire.gov.uk/cookies/",
+      "host": "data.oxfordshire.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:51:35.918013+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://data.oxfordshire.gov.uk/accessibility-statement/"
+      ]
+     },
+     {
+      "url": "https://en.justiz.de/index.php;jsessionid=745DFF7D31CB910D1DE6AEA854735DBB",
+      "host": "en.justiz.de",
+      "country_code": "GERMANY",
+      "country": "Germany",
+      "scanned_at": "2026-12-03T10:57:54.740775+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://en.justiz.de/kontaktformular_barrierefreiheit/index.php",
+       "https://en.justiz.de/service/barrierefreiheit/index.php"
+      ]
+     },
+     {
+      "url": "https://en.justiz.de/index.php;jsessionid=80E2028CDF474416CD77351B27DDAE03",
+      "host": "en.justiz.de",
+      "country_code": "GERMANY",
+      "country": "Germany",
+      "scanned_at": "2026-12-03T10:57:56.932248+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://en.justiz.de/kontaktformular_barrierefreiheit/index.php",
+       "https://en.justiz.de/service/barrierefreiheit/index.php"
+      ]
+     },
+     {
+      "url": "https://fmv.se/",
+      "host": "fmv.se",
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "scanned_at": "2026-12-06T08:31:42.540255+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://fmv.se/om-fmv/om-webbplatsen/tillganglighetsredogorelse/"
+      ]
+     },
+     {
+      "url": "https://gd.hamburg.de/",
+      "host": "gd.hamburg.de",
+      "country_code": "GERMANY",
+      "country": "Germany",
+      "scanned_at": "2026-12-03T11:12:26.207290+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://gd.hamburg.de/barrierefreiheit/"
+      ]
+     },
+     {
+      "url": "https://gd.hamburg.de/2025/07/11/hamburg-meister-im-flagfootball/",
+      "host": "gd.hamburg.de",
+      "country_code": "GERMANY",
+      "country": "Germany",
+      "scanned_at": "2026-12-03T11:12:29.010427+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://gd.hamburg.de/barrierefreiheit/"
+      ]
+     },
+     {
+      "url": "https://gd.hamburg.de/2025/07/13/abitur-2025/",
+      "host": "gd.hamburg.de",
+      "country_code": "GERMANY",
+      "country": "Germany",
+      "scanned_at": "2026-12-03T11:12:31.175268+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://gd.hamburg.de/barrierefreiheit/"
+      ]
+     },
+     {
+      "url": "https://grundschule-bramfeld.hamburg.de/",
+      "host": "grundschule-bramfeld.hamburg.de",
+      "country_code": "GERMANY",
+      "country": "Germany",
+      "scanned_at": "2026-12-03T11:21:50.155477+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://grundschule-bramfeld.hamburg.de/erklaerung-zur-barrierefreiheit/"
+      ]
+     },
+     {
+      "url": "https://grundschule-bramfeld.hamburg.de/2021/08/31/brotzeit/2013/",
+      "host": "grundschule-bramfeld.hamburg.de",
+      "country_code": "GERMANY",
+      "country": "Germany",
+      "scanned_at": "2026-12-03T11:21:52.054957+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://grundschule-bramfeld.hamburg.de/erklaerung-zur-barrierefreiheit/"
+      ]
+     },
+     {
+      "url": "https://learn.parl.ca/",
+      "host": "learn.parl.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-12-02T06:24:01.919568+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://lop.parl.ca/sites/PublicWebsite/default/en_CA/About/Accessibility"
+      ]
+     },
+     {
+      "url": "https://learn.parl.ca/sites/Learn/default/en_CA/VR",
+      "host": "learn.parl.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-12-02T06:24:03.214421+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://lop.parl.ca/sites/PublicWebsite/default/en_CA/About/Accessibility"
+      ]
+     },
+     {
+      "url": "https://legnb.ca/fr",
+      "host": "legnb.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-12-02T06:24:18.149546+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://legnb.ca/fr/législation/projets-de-loi/61/3/16/loi-sur-la-responsabilisation-en-matiere-dacc"
+      ]
+     },
+     {
+      "url": "https://lop.parl.ca/",
+      "host": "lop.parl.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-12-02T06:26:38.818704+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://lop.parl.ca/en/about/accessibility"
+      ]
+     },
+     {
+      "url": "https://lop.parl.ca/sites/PublicWebsite/default/en_CA/ResearchPublications?specialCollectionId=2",
+      "host": "lop.parl.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-12-02T06:26:40.307423+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://lop.parl.ca/en/about/accessibility"
+      ]
+     },
+     {
+      "url": "https://nhif.bg/",
+      "host": "nhif.bg",
+      "country_code": "BULGARIA",
+      "country": "Bulgaria",
+      "scanned_at": "2026-12-06T08:14:26.257448+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://nhif.bg/bg/accessibility"
+      ]
+     },
+     {
+      "url": "https://rts.parl.ca/",
+      "host": "rts.parl.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-12-02T06:53:52.332978+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://lop.parl.ca/sites/PublicWebsite/default/en_CA/About/Accessibility"
+      ]
+     },
+     {
+      "url": "https://rts.parl.ca/tickets?currentDate=&Facility=0&Language=",
+      "host": "rts.parl.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-12-02T06:53:53.710165+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://lop.parl.ca/sites/PublicWebsite/default/en_CA/About/Accessibility"
+      ]
+     },
+     {
+      "url": "https://svenskafaokommitten.se/",
+      "host": "svenskafaokommitten.se",
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "scanned_at": "2026-12-06T08:26:33.622928+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://svenskafaokommitten.se/om-svenska-fao-kommitten/tillganglighetsredogorelse/"
+      ]
+     },
+     {
+      "url": "https://www.plovdiv.bg/",
+      "host": "plovdiv.bg",
+      "country_code": "BULGARIA",
+      "country": "Bulgaria",
+      "scanned_at": "2026-12-06T08:11:17.844590+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://www.plovdiv.bg/%d0%b4%d0%b5%d0%ba%d0%bb%d0%b0%d1%80%d0%b0%d1%86%d0%b8%d1%8f-%d0%b7%d0%b0-%d0%b4%d0%be%d1%81%d1%82%d1%8a%d0%bf%d0%bd%d0%be%d1%81%d1%82/"
+      ]
+     },
+     {
+      "url": "https://www.plovdiv.bg/piro/",
+      "host": "plovdiv.bg",
+      "country_code": "BULGARIA",
+      "country": "Bulgaria",
+      "scanned_at": "2026-12-06T08:11:19.897477+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://www.plovdiv.bg/%d0%b4%d0%b5%d0%ba%d0%bb%d0%b0%d1%80%d0%b0%d1%86%d0%b8%d1%8f-%d0%b7%d0%b0-%d0%b4%d0%be%d1%81%d1%82%d1%8a%d0%bf%d0%bd%d0%be%d1%81%d1%82/"
+      ]
+     },
+     {
+      "url": "https://www.pts.se/",
+      "host": "pts.se",
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "scanned_at": "2026-12-06T08:18:49.864559+00:00",
+      "earlier_checks": 4,
+      "links": [
+       "https://www.pts.se/om-oss/om-pts.se/tillganglighetsredogorelse-for-webbplatsen/"
+      ]
+     },
+     {
+      "url": "https://www2.aop.bg/",
+      "host": "www2.aop.bg",
+      "country_code": "BULGARIA",
+      "country": "Bulgaria",
+      "scanned_at": "2026-12-06T08:17:11.300489+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://www2.aop.bg/politika-za-dostapnost/"
+      ]
+     },
+     {
+      "url": "https://yambol.bg/",
+      "host": "yambol.bg",
+      "country_code": "BULGARIA",
+      "country": "Bulgaria",
+      "scanned_at": "2026-12-06T08:11:47.087642+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://yambol.bg/uploads/64754CC221118BD146C5E16E76F09930"
+      ]
+     },
+     {
+      "url": "https://yambol.bg/news/regionalno-fermersko-zanayatchiysko-izlozhenie-shte-se-prove",
+      "host": "yambol.bg",
+      "country_code": "BULGARIA",
+      "country": "Bulgaria",
+      "scanned_at": "2026-12-06T08:11:49.379673+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://yambol.bg/uploads/64754CC221118BD146C5E16E76F09930"
+      ]
+     },
+     {
+      "url": "https://yambol.bg/signals",
+      "host": "yambol.bg",
+      "country_code": "BULGARIA",
+      "country": "Bulgaria",
+      "scanned_at": "2026-12-06T08:11:51.025099+00:00",
+      "earlier_checks": 5,
+      "links": [
+       "https://yambol.bg/uploads/64754CC221118BD146C5E16E76F09930"
+      ]
+     }
+    ]
+   },
+   "lost": {
+    "statement": [
+     {
+      "url": "https://aade.gr/",
+      "host": "aade.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-12-06T08:50:38.778735+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://aade.gr/en",
+      "host": "aade.gr",
+      "country_code": "GREECE",
+      "country": "Greece",
+      "scanned_at": "2026-12-06T08:50:41.015783+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://aquapark.lodz.pl/",
+      "host": "aquapark.lodz.pl",
+      "country_code": "POLAND",
+      "country": "Poland",
+      "scanned_at": "2026-12-05T17:33:32.325152+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://aquapark.lodz.pl/kup-bilet-online/",
+      "host": "aquapark.lodz.pl",
+      "country_code": "POLAND",
+      "country": "Poland",
+      "scanned_at": "2026-12-05T17:33:34.191231+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://archief.zaanstad.nl/",
+      "host": "archief.zaanstad.nl",
+      "country_code": "NETHERLANDS",
+      "country": "Netherlands",
+      "scanned_at": "2026-12-01T08:01:16.833370+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://archief.zaanstad.nl/archieven/zoek-in-de-archieven?mif3=4",
+      "host": "archief.zaanstad.nl",
+      "country_code": "NETHERLANDS",
+      "country": "Netherlands",
+      "scanned_at": "2026-12-01T08:01:18.731361+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://archief.zaanstad.nl/expositie/detail/26638c64-2f95-4c91-9d42-3c62fec72b37",
+      "host": "archief.zaanstad.nl",
+      "country_code": "NETHERLANDS",
+      "country": "Netherlands",
+      "scanned_at": "2026-12-01T08:01:19.995773+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://atlas.thuenen.de/",
+      "host": "atlas.thuenen.de",
+      "country_code": "GERMANY",
+      "country": "Germany",
+      "scanned_at": "2026-12-03T10:38:12.879048+00:00",
+      "earlier_checks": 2
+     },
+     {
+      "url": "https://atlas.thuenen.de/atlanten/fernerkundungsatlas",
+      "host": "atlas.thuenen.de",
+      "country_code": "GERMANY",
+      "country": "Germany",
+      "scanned_at": "2026-12-03T10:38:14.847371+00:00",
+      "earlier_checks": 2
+     },
+     {
+      "url": "https://batiscolaire.education.gouv.fr/recherche",
+      "host": "batiscolaire.education.gouv.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:21:47.643225+00:00",
+      "earlier_checks": 2
+     },
+     {
+      "url": "https://bd.correze.fr/",
+      "host": "bd.correze.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:22:09.560848+00:00",
+      "earlier_checks": 2
+     },
+     {
+      "url": "https://bd.correze.fr/accueil-portal.aspx",
+      "host": "bd.correze.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:22:11.113670+00:00",
+      "earlier_checks": 2
+     },
+     {
+      "url": "https://bdm.manche.fr/",
+      "host": "bdm.manche.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:22:48.914294+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://bdm.manche.fr/BDM/doc/TRAINING/216/faire-vivre-une-bibliotheque-stage-de-base",
+      "host": "bdm.manche.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:22:50.265663+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://bdm.manche.fr/accueil-portal.aspx",
+      "host": "bdm.manche.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:22:51.600409+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://beenders.belgium.be/",
+      "host": "beenders.belgium.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:00:07.935330+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://beenders.belgium.be/fr/page-daccueil",
+      "host": "beenders.belgium.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:00:09.142966+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://beenders.belgium.be/nl/biografie",
+      "host": "beenders.belgium.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:00:10.234770+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://biblioarcheo.valdoise.fr/",
+      "host": "biblioarcheo.valdoise.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:25:48.282834+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://biblioarcheo.valdoise.fr/accueil-portal.aspx",
+      "host": "biblioarcheo.valdoise.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:25:50.193060+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://bibliocollege.essonne.fr/",
+      "host": "bibliocollege.essonne.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:25:51.838282+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://bibliocollege.essonne.fr/accueil-portal.aspx",
+      "host": "bibliocollege.essonne.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:25:53.538647+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/consulta/registro.do?id=1040417",
+      "host": "bibliotecavirtual.defensa.gob.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-12-04T09:13:53.556292+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://bibliotheque.calvados.fr/",
+      "host": "bibliotheque.calvados.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:27:50.621968+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://bibliotheque.calvados.fr/les-bibliotheques-du-calvados-se-mettent-a-lheure-dete.aspx",
+      "host": "bibliotheque.calvados.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:27:52.372533+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://bibliotheques.amiens.fr/",
+      "host": "bibliotheques.amiens.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:28:28.129093+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://bibliotheques.amiens.fr/accueil-portal.aspx",
+      "host": "bibliotheques.amiens.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:28:29.767866+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://bibliotheques.valdoise.fr/",
+      "host": "bibliotheques.valdoise.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:29:13.633777+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://bibliotheques.valdoise.fr/accueil-portal.aspx",
+      "host": "bibliotheques.valdoise.fr",
+      "country_code": "FRANCE",
+      "country": "France",
+      "scanned_at": "2026-11-30T09:29:15.359589+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://bihet.belgium.be/",
+      "host": "bihet.belgium.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:03:10.464063+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://bihet.belgium.be/fr/page-daccueil",
+      "host": "bihet.belgium.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:03:11.680596+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://bihet.belgium.be/nl/biografie",
+      "host": "bihet.belgium.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:03:12.769182+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://bip.powiatraciborski.pl/",
+      "host": "bip.powiatraciborski.pl",
+      "country_code": "POLAND",
+      "country": "Poland",
+      "scanned_at": "2026-12-05T18:13:52.535923+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://bip.powiatraciborski.pl/main/polityka_prywatnosci.html",
+      "host": "bip.powiatraciborski.pl",
+      "country_code": "POLAND",
+      "country": "Poland",
+      "scanned_at": "2026-12-05T18:13:53.624288+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://catalogoarchivodevilla.madrid.es/",
+      "host": "catalogoarchivodevilla.madrid.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-12-04T09:24:49.553484+00:00",
+      "earlier_checks": 2
+     },
+     {
+      "url": "https://catalogoarchivodevilla.madrid.es/ms-opac/advanced",
+      "host": "catalogoarchivodevilla.madrid.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-12-04T09:24:50.715828+00:00",
+      "earlier_checks": 2
+     },
+     {
+      "url": "https://catalogoarchivodevilla.madrid.es/ms-opac/permalink/4@oai_villa_baratz_es_villa_473410",
+      "host": "catalogoarchivodevilla.madrid.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-12-04T09:24:51.778147+00:00",
+      "earlier_checks": 2
+     },
+     {
+      "url": "https://ceip-cristodelasala.centros.castillalamancha.es/anuncios/multiaventura-en-san-pablo-3%C2%BA-de-primaria-0",
+      "host": "ceip-cristodelasala.centros.castillalamancha.es",
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "scanned_at": "2026-12-04T09:29:38.958270+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://chorltonfamilypractice.nhs.uk/cookie-policy",
+      "host": "chorltonfamilypractice.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:28:01.424532+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://clydeviewmedicalpractice.scot.nhs.uk/cookie-policy",
+      "host": "clydeviewmedicalpractice.scot.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:33:06.558033+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://colefordmedicalpractice.nhs.uk/",
+      "host": "colefordmedicalpractice.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:34:20.448846+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://colefordmedicalpractice.nhs.uk/appointments/",
+      "host": "colefordmedicalpractice.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:34:21.821848+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://colefordmedicalpractice.nhs.uk/cookie-policy",
+      "host": "colefordmedicalpractice.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:34:23.197231+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://coltishallsurgery.nhs.uk/cookie-policy",
+      "host": "coltishallsurgery.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:35:07.546815+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://committeeadmin.lancaster.gov.uk/",
+      "host": "committeeadmin.lancaster.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:35:34.018952+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://committeeadmin.lancaster.gov.uk/ieDocHome.aspx?Categories=",
+      "host": "committeeadmin.lancaster.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:35:35.456598+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://consult.defra.gov.uk/defra-biodiversity-net-gain/improving-the-implementation-of-biodiversity-net-g/",
+      "host": "consult.defra.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:40:25.238674+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://consult.environment-agency.gov.uk/permit-consultations/",
+      "host": "consult.environment-agency.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:40:32.415362+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://cotswoldmedicalpractice.nhs.uk/",
+      "host": "cotswoldmedicalpractice.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:44:34.343774+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://cotswoldmedicalpractice.nhs.uk/appointments/",
+      "host": "cotswoldmedicalpractice.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:44:35.719709+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://cotswoldmedicalpractice.nhs.uk/cookie-policy",
+      "host": "cotswoldmedicalpractice.nhs.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:44:37.094134+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://crs.dwp.gov.uk/",
+      "host": "crs.dwp.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:48:36.338294+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://crs.dwp.gov.uk/cookies/policy",
+      "host": "crs.dwp.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T08:48:38.298770+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://democracy.gedling.gov.uk/",
+      "host": "democracy.gedling.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T09:01:00.500713+00:00",
+      "earlier_checks": 2
+     },
+     {
+      "url": "https://democracy.gedling.gov.uk/mgDelegatedDecisions.aspx?bcr=1&DM=0&DS=3&K=0&DR=&V=0",
+      "host": "democracy.gedling.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T09:01:02.669018+00:00",
+      "earlier_checks": 2
+     },
+     {
+      "url": "https://democracy.gedling.gov.uk/mgWhatsNew.aspx",
+      "host": "democracy.gedling.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T09:01:04.396219+00:00",
+      "earlier_checks": 2
+     },
+     {
+      "url": "https://democracy.peakdistrict.gov.uk/",
+      "host": "democracy.peakdistrict.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T09:05:10.477982+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://democracy.peakdistrict.gov.uk/mgListCommittees.aspx",
+      "host": "democracy.peakdistrict.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T09:05:11.643080+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://democracy.wandsworth.gov.uk/",
+      "host": "democracy.wandsworth.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T09:08:55.925993+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://democracy.wandsworth.gov.uk/mgListCommittees.aspx",
+      "host": "democracy.wandsworth.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T09:08:56.989299+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://democracy.winchester.gov.uk/",
+      "host": "democracy.winchester.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T09:10:50.438012+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://democracy.winchester.gov.uk/ieDocHome.aspx?Categories=",
+      "host": "democracy.winchester.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T09:10:51.727022+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://democracy.winchester.gov.uk/ieListDocuments.aspx?CId=138&MId=3018&Ver=4",
+      "host": "democracy.winchester.gov.uk",
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "scanned_at": "2026-12-05T09:10:52.759528+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://doris.bfs.de/",
+      "host": "doris.bfs.de",
+      "country_code": "GERMANY",
+      "country": "Germany",
+      "scanned_at": "2026-12-03T10:53:50.528403+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://genteknik.se/",
+      "host": "genteknik.se",
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "scanned_at": "2026-12-06T08:32:49.386031+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://iamn.bg/",
+      "host": "iamn.bg",
+      "country_code": "BULGARIA",
+      "country": "Bulgaria",
+      "scanned_at": "2026-12-06T08:16:44.977958+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://ilvo.vlaanderen.be/",
+      "host": "ilvo.vlaanderen.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:04:54.612791+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://jambon.belgium.be/",
+      "host": "jambon.belgium.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:06:54.348785+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://jambon.belgium.be/fr/page-daccueil",
+      "host": "jambon.belgium.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:06:55.478606+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://jambon.belgium.be/nl/biografie",
+      "host": "jambon.belgium.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:06:56.579390+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://kanselarij.belgium.be/",
+      "host": "kanselarij.belgium.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:08:25.157646+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://kanselarij.belgium.be/nl",
+      "host": "kanselarij.belgium.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:08:26.288209+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://kanselarij.belgium.be/nl/tickets",
+      "host": "kanselarij.belgium.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:08:27.377283+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://kustbevakningen.se/",
+      "host": "kustbevakningen.se",
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "scanned_at": "2026-12-06T08:31:10.388851+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://marchespublics.wallonie.be/",
+      "host": "marchespublics.wallonie.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:11:17.892425+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://marchespublics.wallonie.be/home/chercher-un-marche.html",
+      "host": "marchespublics.wallonie.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:11:19.570245+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://marchespublics.wallonie.be/pouvoirs-adjudicateurs.html",
+      "host": "marchespublics.wallonie.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:11:21.184822+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://matz.belgium.be/",
+      "host": "matz.belgium.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:11:27.870877+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://matz.belgium.be/fr/page-daccueil",
+      "host": "matz.belgium.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:11:28.986326+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://matz.belgium.be/nl/nieuws/minister-vanessa-matz-bezoekt-het-europese-astronautencentrum-eac-van-esa-keulen-belgie",
+      "host": "matz.belgium.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:11:30.070108+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://natural-resources.canada.ca/",
+      "host": "natural-resources.canada.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-12-02T06:33:22.308129+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://natural-resources.canada.ca/?wbdisable=true",
+      "host": "natural-resources.canada.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-12-02T06:33:23.463937+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://news.belgium.be/",
+      "host": "news.belgium.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:14:27.215187+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://news.belgium.be/en/federal-government-debt-end-june-2025",
+      "host": "news.belgium.be",
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "scanned_at": "2026-11-30T09:14:28.307637+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://nrc.canada.ca/",
+      "host": "nrc.canada.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-12-02T06:35:30.362609+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://nrc.canada.ca/fr",
+      "host": "nrc.canada.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-12-02T06:35:35.149594+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://portail.frq.gouv.qc.ca/",
+      "host": "portail.frq.gouv.qc.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-12-02T06:44:09.794863+00:00",
+      "earlier_checks": 2
+     },
+     {
+      "url": "https://regionaldashboard.alberta.ca/",
+      "host": "regionaldashboard.alberta.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-12-02T06:51:26.239307+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://regionaldashboard.alberta.ca/AboutSiteSelector/",
+      "host": "regionaldashboard.alberta.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-12-02T06:51:27.347699+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://ressources-naturelles.canada.ca/",
+      "host": "ressources-naturelles.canada.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-12-02T06:52:25.934672+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://ressources-naturelles.canada.ca/?wbdisable=true",
+      "host": "ressources-naturelles.canada.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-12-02T06:52:27.096731+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://santesaglac.gouv.qc.ca/",
+      "host": "santesaglac.gouv.qc.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-12-02T06:55:24.597378+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://santesaglac.gouv.qc.ca/mes-soins-et-services/trouver-un-medecin/",
+      "host": "santesaglac.gouv.qc.ca",
+      "country_code": "CANADA",
+      "country": "Canada",
+      "scanned_at": "2026-12-02T06:55:25.912395+00:00",
+      "earlier_checks": 3
+     },
+     {
+      "url": "https://varna.bg/",
+      "host": "varna.bg",
+      "country_code": "BULGARIA",
+      "country": "Bulgaria",
+      "scanned_at": "2026-12-06T08:09:07.859979+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://varna.bg/bg/",
+      "host": "varna.bg",
+      "country_code": "BULGARIA",
+      "country": "Bulgaria",
+      "scanned_at": "2026-12-06T08:09:09.771643+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://varna.bg/bg/2",
+      "host": "varna.bg",
+      "country_code": "BULGARIA",
+      "country": "Bulgaria",
+      "scanned_at": "2026-12-06T08:09:11.841048+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://www.skane.se/",
+      "host": "skane.se",
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "scanned_at": "2026-12-06T08:22:03.995113+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.skane.se/supportsidor/om-kakor/",
+      "host": "skane.se",
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "scanned_at": "2026-12-06T08:22:05.207613+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.tullverket.se/",
+      "host": "tullverket.se",
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "scanned_at": "2026-12-06T08:24:30.480801+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.tullverket.se/nyheter/infomeddelanden/varningforbluffmejl.5.6967fe101964058a61bf757.html",
+      "host": "tullverket.se",
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "scanned_at": "2026-12-06T08:24:31.632381+00:00",
+      "earlier_checks": 4
+     },
+     {
+      "url": "https://www.varna.bg/",
+      "host": "varna.bg",
+      "country_code": "BULGARIA",
+      "country": "Bulgaria",
+      "scanned_at": "2026-12-06T08:11:41.375617+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://www.varna.bg/bg/",
+      "host": "varna.bg",
+      "country_code": "BULGARIA",
+      "country": "Bulgaria",
+      "scanned_at": "2026-12-06T08:11:43.295209+00:00",
+      "earlier_checks": 5
+     },
+     {
+      "url": "https://www.varna.bg/bg/2",
+      "host": "varna.bg",
+      "country_code": "BULGARIA",
+      "country": "Bulgaria",
+      "scanned_at": "2026-12-06T08:11:45.193124+00:00",
+      "earlier_checks": 5
+     }
+    ]
+   }
+  }
+ }
+}
