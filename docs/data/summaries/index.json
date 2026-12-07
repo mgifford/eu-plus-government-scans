@@ -9,9 +9,39 @@
     "total_source_domains": 37,
     "file": "austria.json"
   },
-  "SPAIN": {
-    "total_relationships": 17088,
-    "total_source_domains": 242,
-    "file": "spain.json"
+  "GREECE": {
+    "total_relationships": 8895,
+    "total_source_domains": 376,
+    "file": "greece.json"
+  },
+  "ESTONIA": {
+    "total_relationships": 1647,
+    "total_source_domains": 32,
+    "file": "estonia.json"
+  },
+  "BELGIUM": {
+    "total_relationships": 3895,
+    "total_source_domains": 47,
+    "file": "belgium.json"
+  },
+  "SWITZERLAND": {
+    "total_relationships": 6896,
+    "total_source_domains": 9,
+    "file": "switzerland.json"
+  },
+  "SLOVENIA": {
+    "total_relationships": 922,
+    "total_source_domains": 17,
+    "file": "slovenia.json"
+  },
+  "SWEDEN": {
+    "total_relationships": 6204,
+    "total_source_domains": 246,
+    "file": "sweden.json"
+  },
+  "PORTUGAL": {
+    "total_relationships": 13759,
+    "total_source_domains": 392,
+    "file": "portugal.json"
   }
 }

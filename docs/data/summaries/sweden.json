@@ -25,7 +25,7 @@
     },
     {
       "domain": "vgregion.se",
-      "count": 1491
+      "count": 1494
     },
     {
       "domain": "norrkoping.se",
@@ -145,7 +145,7 @@
     },
     {
       "domain": "boras.se",
-      "count": 469
+      "count": 470
     },
     {
       "domain": "halmstad.se",
@@ -161,7 +161,7 @@
     },
     {
       "domain": "lantmateriet.se",
-      "count": 429
+      "count": 431
     },
     {
       "domain": "regionostergotland.se",
@@ -211,15 +211,15 @@
     },
     {
       "domain": "facebook.com",
-      "count": 2364
+      "count": 2365
     },
     {
       "domain": "linkedin.com",
-      "count": 2031
+      "count": 2032
     },
     {
       "domain": "instagram.com",
-      "count": 1938
+      "count": 1939
     },
     {
       "domain": "regionstockholm.se",
@@ -247,7 +247,7 @@
     },
     {
       "domain": "vgregion.se",
-      "count": 947
+      "count": 950
     },
     {
       "domain": "norrkoping.se",
@@ -327,11 +327,11 @@
     },
     {
       "domain": "rekai.se",
-      "count": 413
+      "count": 414
     },
     {
       "domain": "lantmateriet.se",
-      "count": 412
+      "count": 414
     },
     {
       "domain": "pts.se",
@@ -346,15 +346,15 @@
       "count": 376
     },
     {
+      "domain": "skolverket.se",
+      "count": 375
+    },
+    {
       "domain": "kronofogden.se",
       "count": 372
     },
     {
       "domain": "boverket.se",
-      "count": 368
-    },
-    {
-      "domain": "skolverket.se",
       "count": 368
     },
     {
@@ -414,5 +414,5 @@
     "image_or_media_dependency": 682,
     "font_or_preload_dependency": 316
   },
-  "generated_at": "2026-11-30T07:11:34.077349+00:00"
+  "generated_at": "2026-12-07T07:49:43.562767+00:00"
 }

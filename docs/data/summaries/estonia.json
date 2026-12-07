@@ -1,11 +1,11 @@
 {
   "country_code": "ESTONIA",
-  "total_relationships": 1651,
+  "total_relationships": 1647,
   "total_source_domains": 32,
   "top_source_domains": [
     {
       "domain": "tartu.ee",
-      "count": 4787
+      "count": 4875
     },
     {
       "domain": "tallinn.ee",
@@ -17,7 +17,7 @@
     },
     {
       "domain": "parnu.ee",
-      "count": 1665
+      "count": 1784
     },
     {
       "domain": "kliimaministeerium.ee",
@@ -28,12 +28,12 @@
       "count": 835
     },
     {
-      "domain": "siseministeerium.ee",
-      "count": 775
+      "domain": "stat.ee",
+      "count": 777
     },
     {
-      "domain": "stat.ee",
-      "count": 770
+      "domain": "siseministeerium.ee",
+      "count": 775
     },
     {
       "domain": "kul.ee",
@@ -64,12 +64,12 @@
       "count": 660
     },
     {
-      "domain": "kaitseministeerium.ee",
-      "count": 560
+      "domain": "viljandi.ee",
+      "count": 571
     },
     {
-      "domain": "viljandi.ee",
-      "count": 536
+      "domain": "kaitseministeerium.ee",
+      "count": 560
     },
     {
       "domain": "riigikantselei.ee",
@@ -135,7 +135,7 @@
   "top_target_domains": [
     {
       "domain": "tartu.ee",
-      "count": 2246
+      "count": 2283
     },
     {
       "domain": "tallinn.ee",
@@ -143,11 +143,11 @@
     },
     {
       "domain": "facebook.com",
-      "count": 1044
+      "count": 1057
     },
     {
       "domain": "parnu.ee",
-      "count": 772
+      "count": 789
     },
     {
       "domain": "agri.ee",
@@ -155,11 +155,11 @@
     },
     {
       "domain": "youtube.com",
-      "count": 626
+      "count": 629
     },
     {
       "domain": "stat.ee",
-      "count": 613
+      "count": 619
     },
     {
       "domain": "vm.ee",
@@ -167,7 +167,11 @@
     },
     {
       "domain": "instagram.com",
-      "count": 444
+      "count": 450
+    },
+    {
+      "domain": "googleapis.com",
+      "count": 449
     },
     {
       "domain": "valitsus.ee",
@@ -175,11 +179,7 @@
     },
     {
       "domain": "linkedin.com",
-      "count": 437
-    },
-    {
-      "domain": "googleapis.com",
-      "count": 432
+      "count": 438
     },
     {
       "domain": "sm.ee",
@@ -190,12 +190,12 @@
       "count": 348
     },
     {
-      "domain": "riigikantselei.ee",
-      "count": 339
+      "domain": "flickr.com",
+      "count": 341
     },
     {
-      "domain": "flickr.com",
-      "count": 337
+      "domain": "riigikantselei.ee",
+      "count": 339
     },
     {
       "domain": "ria.ee",
@@ -215,10 +215,14 @@
     },
     {
       "domain": "twitter.com",
-      "count": 280
+      "count": 281
     },
     {
       "domain": "kriis.ee",
+      "count": 263
+    },
+    {
+      "domain": "googletagmanager.com",
       "count": 263
     },
     {
@@ -230,20 +234,16 @@
       "count": 257
     },
     {
-      "domain": "googletagmanager.com",
-      "count": 255
-    },
-    {
       "domain": "kaitseministeerium.ee",
       "count": 254
     },
     {
-      "domain": "fin.ee",
-      "count": 242
+      "domain": "viljandi.ee",
+      "count": 247
     },
     {
-      "domain": "viljandi.ee",
-      "count": 235
+      "domain": "fin.ee",
+      "count": 242
     },
     {
       "domain": "riigikogu.ee",
@@ -271,7 +271,7 @@
     },
     {
       "domain": "google.com",
-      "count": 146
+      "count": 147
     },
     {
       "domain": "prokuratuur.ee",
@@ -287,7 +287,7 @@
     },
     {
       "domain": "europa.eu",
-      "count": 114
+      "count": 120
     },
     {
       "domain": "envir.ee",
@@ -302,11 +302,15 @@
       "count": 94
     },
     {
+      "domain": "fontawesome.com",
+      "count": 94
+    },
+    {
       "domain": "vportal.ee",
       "count": 93
     },
     {
-      "domain": "fontawesome.com",
+      "domain": "edupage.org",
       "count": 92
     },
     {
@@ -314,12 +318,12 @@
       "count": 91
     },
     {
-      "domain": "edupage.org",
-      "count": 87
+      "domain": "gstatic.com",
+      "count": 82
     },
     {
-      "domain": "gstatic.com",
-      "count": 76
+      "domain": "blogspot.com",
+      "count": 75
     },
     {
       "domain": "keskkonnainfo.ee",
@@ -328,19 +332,15 @@
     {
       "domain": "addtoany.com",
       "count": 66
-    },
-    {
-      "domain": "realtimeeconomy.ee",
-      "count": 65
     }
   ],
   "relationship_types": {
     "editorial_link": 965,
-    "form_destination": 103,
+    "form_destination": 102,
     "image_or_media_dependency": 156,
-    "script_dependency": 214,
-    "stylesheet_dependency": 187,
-    "font_or_preload_dependency": 26
+    "script_dependency": 213,
+    "stylesheet_dependency": 186,
+    "font_or_preload_dependency": 25
   },
-  "generated_at": "2026-11-21T00:31:49.714814+00:00"
+  "generated_at": "2026-12-07T07:49:43.178519+00:00"
 }

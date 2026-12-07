@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T06:46:26.941319+00:00",
+  "generated_at": "2026-12-07T07:49:38.731524+00:00",
   "shard_max_bytes": 33554432,
-  "total_rows": 339979,
-  "total_bytes": 201838396,
+  "total_rows": 340226,
+  "total_bytes": 201976801,
   "shards": [
     {
       "file": "app.001.jsonl",
@@ -19,8 +19,8 @@
     {
       "file": "be.001.jsonl",
       "group": "be",
-      "rows": 4059,
-      "bytes": 2419440
+      "rows": 4062,
+      "bytes": 2420819
     },
     {
       "file": "bg.001.jsonl",
@@ -56,7 +56,7 @@
       "file": "ch.001.jsonl",
       "group": "ch",
       "rows": 7166,
-      "bytes": 4500641
+      "bytes": 4500647
     },
     {
       "file": "clinic.001.jsonl",
@@ -73,8 +73,8 @@
     {
       "file": "com.001.jsonl",
       "group": "com",
-      "rows": 468,
-      "bytes": 277097
+      "rows": 477,
+      "bytes": 282112
     },
     {
       "file": "cy.001.jsonl",
@@ -109,8 +109,8 @@
     {
       "file": "ee.001.jsonl",
       "group": "ee",
-      "rows": 1696,
-      "bytes": 997774
+      "rows": 1697,
+      "bytes": 998288
     },
     {
       "file": "es.001.jsonl",
@@ -199,8 +199,8 @@
     {
       "file": "it.001.jsonl",
       "group": "it",
-      "rows": 16831,
-      "bytes": 10878442
+      "rows": 16889,
+      "bytes": 10911373
     },
     {
       "file": "kh.001.jsonl",
@@ -236,7 +236,7 @@
       "file": "microsoft.001.jsonl",
       "group": "microsoft",
       "rows": 5,
-      "bytes": 2549
+      "bytes": 2397
     },
     {
       "file": "mt.001.jsonl",
@@ -289,20 +289,20 @@
     {
       "file": "pl.001.jsonl",
       "group": "pl",
-      "rows": 59475,
-      "bytes": 33554221
+      "rows": 59481,
+      "bytes": 33554186
     },
     {
       "file": "pl.002.jsonl",
       "group": "pl",
-      "rows": 6038,
-      "bytes": 3530642
+      "rows": 6070,
+      "bytes": 3548173
     },
     {
       "file": "pt.001.jsonl",
       "group": "pt",
-      "rows": 14487,
-      "bytes": 7996891
+      "rows": 14580,
+      "bytes": 8056762
     },
     {
       "file": "ro.001.jsonl",
@@ -326,13 +326,13 @@
       "file": "se.001.jsonl",
       "group": "se",
       "rows": 6475,
-      "bytes": 3475897
+      "bytes": 3475907
     },
     {
       "file": "si.001.jsonl",
       "group": "si",
-      "rows": 917,
-      "bytes": 466623
+      "rows": 962,
+      "bytes": 487958
     },
     {
       "file": "site.001.jsonl",

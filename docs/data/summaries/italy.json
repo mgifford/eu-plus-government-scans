@@ -1,7 +1,7 @@
 {
   "country_code": "ITALY",
-  "total_relationships": 16471,
-  "total_source_domains": 153,
+  "total_relationships": 16497,
+  "total_source_domains": 152,
   "top_source_domains": [
     {
       "domain": "esteri.it",
@@ -13,55 +13,55 @@
     },
     {
       "domain": "cultura.gov.it",
-      "count": 21622
+      "count": 22645
     },
     {
       "domain": "regione.lombardia.it",
-      "count": 8121
+      "count": 8133
     },
     {
       "domain": "regione.emilia-romagna.it",
-      "count": 6563
+      "count": 6817
     },
     {
       "domain": "regione.veneto.it",
-      "count": 5239
+      "count": 5658
     },
     {
       "domain": "comune.fi.it",
-      "count": 4959
+      "count": 5267
     },
     {
       "domain": "comune.parma.it",
-      "count": 4647
+      "count": 4846
     },
     {
       "domain": "regione.lazio.it",
-      "count": 4465
+      "count": 4745
     },
     {
       "domain": "regione.campania.it",
-      "count": 4457
+      "count": 4532
     },
     {
       "domain": "camera.it",
-      "count": 4019
+      "count": 4080
     },
     {
       "domain": "comune.palermo.it",
-      "count": 3604
+      "count": 3831
     },
     {
       "domain": "comune.bologna.it",
-      "count": 3515
+      "count": 3659
     },
     {
       "domain": "comune.prato.it",
-      "count": 2890
+      "count": 3049
     },
     {
       "domain": "mef.gov.it",
-      "count": 2705
+      "count": 2730
     },
     {
       "domain": "governo.it",
@@ -69,19 +69,19 @@
     },
     {
       "domain": "comune.verona.it",
-      "count": 2412
+      "count": 2422
     },
     {
       "domain": "interno.gov.it",
-      "count": 2270
+      "count": 2394
     },
     {
       "domain": "comune.genova.it",
-      "count": 2242
+      "count": 2300
     },
     {
       "domain": "difesa.it",
-      "count": 2148
+      "count": 2171
     },
     {
       "domain": "comune.torino.it",
@@ -97,19 +97,19 @@
     },
     {
       "domain": "lavoro.gov.it",
-      "count": 1749
+      "count": 1828
     },
     {
       "domain": "regione.sicilia.it",
-      "count": 1573
-    },
-    {
-      "domain": "comune.taranto.it",
-      "count": 1448
+      "count": 1697
     },
     {
       "domain": "comune.re.it",
-      "count": 1370
+      "count": 1549
+    },
+    {
+      "domain": "comune.taranto.it",
+      "count": 1524
     },
     {
       "domain": "comune.pistoia.it",
@@ -117,59 +117,63 @@
     },
     {
       "domain": "comune.modena.it",
-      "count": 1316
+      "count": 1325
     },
     {
       "domain": "regione.piemonte.it",
-      "count": 1282
+      "count": 1317
+    },
+    {
+      "domain": "comune.perugia.it",
+      "count": 1205
     },
     {
       "domain": "comune.trento.it",
-      "count": 1182
+      "count": 1186
     },
     {
       "domain": "comune.roma.it",
       "count": 1167
     },
     {
-      "domain": "comune.perugia.it",
-      "count": 1124
-    },
-    {
       "domain": "comune.venezia.it",
-      "count": 1098
+      "count": 1100
     },
     {
       "domain": "comune.firenze.it",
       "count": 1089
     },
     {
-      "domain": "comune.livorno.it",
-      "count": 1042
+      "domain": "comune.brescia.it",
+      "count": 1087
     },
     {
-      "domain": "comune.brescia.it",
-      "count": 1009
+      "domain": "comune.livorno.it",
+      "count": 1048
+    },
+    {
+      "domain": "agid.gov.it",
+      "count": 1003
     },
     {
       "domain": "comune.cremona.it",
       "count": 998
     },
     {
-      "domain": "agid.gov.it",
-      "count": 960
-    },
-    {
-      "domain": "istat.it",
-      "count": 919
+      "domain": "comune.siena.it",
+      "count": 963
     },
     {
       "domain": "comune.napoli.it",
-      "count": 898
+      "count": 940
+    },
+    {
+      "domain": "istat.it",
+      "count": 940
     },
     {
       "domain": "comune.novara.it",
-      "count": 890
+      "count": 904
     },
     {
       "domain": "mise.gov.it",
@@ -180,28 +184,24 @@
       "count": 882
     },
     {
-      "domain": "comune.siena.it",
-      "count": 874
+      "domain": "comune.foggia.it",
+      "count": 873
     },
     {
       "domain": "comune.oristano.it",
       "count": 857
     },
     {
+      "domain": "comune.pisa.it",
+      "count": 849
+    },
+    {
       "domain": "comune.monza.it",
       "count": 846
     },
     {
-      "domain": "comune.pisa.it",
-      "count": 843
-    },
-    {
-      "domain": "comune.foggia.it",
-      "count": 831
-    },
-    {
       "domain": "comune.rimini.it",
-      "count": 824
+      "count": 842
     }
   ],
   "top_target_domains": [
@@ -215,47 +215,47 @@
     },
     {
       "domain": "facebook.com",
-      "count": 12004
+      "count": 12198
     },
     {
       "domain": "cultura.gov.it",
-      "count": 10084
+      "count": 10524
     },
     {
       "domain": "twitter.com",
-      "count": 9603
+      "count": 9714
     },
     {
       "domain": "youtube.com",
-      "count": 9523
+      "count": 9684
     },
     {
       "domain": "agid.gov.it",
-      "count": 7708
+      "count": 7864
     },
     {
       "domain": "instagram.com",
-      "count": 7427
+      "count": 7577
     },
     {
       "domain": "governo.it",
-      "count": 5308
-    },
-    {
-      "domain": "regione.lombardia.it",
-      "count": 4604
-    },
-    {
-      "domain": "europa.eu",
-      "count": 4558
+      "count": 5316
     },
     {
       "domain": "regione.emilia-romagna.it",
-      "count": 4547
+      "count": 4719
+    },
+    {
+      "domain": "regione.lombardia.it",
+      "count": 4616
+    },
+    {
+      "domain": "europa.eu",
+      "count": 4577
     },
     {
       "domain": "googleapis.com",
-      "count": 3477
+      "count": 3592
     },
     {
       "domain": "viaggiaresicuri.it",
@@ -266,116 +266,116 @@
       "count": 3458
     },
     {
-      "domain": "whatsapp.com",
-      "count": 3135
-    },
-    {
       "domain": "regione.veneto.it",
-      "count": 3058
+      "count": 3295
     },
     {
-      "domain": "regione.campania.it",
-      "count": 2813
+      "domain": "whatsapp.com",
+      "count": 3184
     },
     {
       "domain": "linkedin.com",
-      "count": 2805
+      "count": 2870
+    },
+    {
+      "domain": "regione.campania.it",
+      "count": 2856
     },
     {
       "domain": "comune.parma.it",
-      "count": 2652
+      "count": 2763
     },
     {
       "domain": "regione.lazio.it",
-      "count": 2597
-    },
-    {
-      "domain": "camera.it",
-      "count": 2398
+      "count": 2737
     },
     {
       "domain": "comune.fi.it",
-      "count": 2355
+      "count": 2524
+    },
+    {
+      "domain": "camera.it",
+      "count": 2440
     },
     {
       "domain": "comune.palermo.it",
-      "count": 2220
+      "count": 2364
     },
     {
       "domain": "comune.prato.it",
-      "count": 2075
+      "count": 2189
     },
     {
       "domain": "beniculturali.it",
-      "count": 1802
-    },
-    {
-      "domain": "googletagmanager.com",
-      "count": 1800
+      "count": 1872
     },
     {
       "domain": "comune.bologna.it",
-      "count": 1789
+      "count": 1850
+    },
+    {
+      "domain": "googletagmanager.com",
+      "count": 1833
+    },
+    {
+      "domain": "google.com",
+      "count": 1804
     },
     {
       "domain": "csm.it",
       "count": 1777
     },
     {
-      "domain": "google.com",
-      "count": 1738
-    },
-    {
       "domain": "mef.gov.it",
-      "count": 1592
+      "count": 1604
     },
     {
       "domain": "regione.toscana.it",
-      "count": 1520
+      "count": 1533
     },
     {
       "domain": "jsdelivr.net",
-      "count": 1434
-    },
-    {
-      "domain": "municipiumapp.it",
-      "count": 1416
+      "count": 1496
     },
     {
       "domain": "interno.gov.it",
-      "count": 1347
+      "count": 1419
+    },
+    {
+      "domain": "municipiumapp.it",
+      "count": 1412
     },
     {
       "domain": "comune.verona.it",
-      "count": 1215
+      "count": 1225
     },
     {
       "domain": "comune.genova.it",
-      "count": 1152
-    },
-    {
-      "domain": "cloudflare.com",
-      "count": 1111
+      "count": 1193
     },
     {
       "domain": "regione.sicilia.it",
-      "count": 1111
+      "count": 1183
+    },
+    {
+      "domain": "cloudflare.com",
+      "count": 1148
     },
     {
       "domain": "difesa.it",
-      "count": 1050
+      "count": 1057
+    },
+    {
+      "domain": "t.me",
+      "count": 1036
     },
     {
       "domain": "comune.torino.it",
       "count": 1034
     },
     {
-      "domain": "t.me",
-      "count": 1001
-    },
-    {
       "domain": "lavoro.gov.it",
-      "count": 984
+      "count": 1033
     },
     {
       "domain": "scuolamagistratura.it",
@@ -383,7 +383,7 @@
     },
     {
       "domain": "comune.modena.it",
-      "count": 911
+      "count": 920
     },
     {
       "domain": "italea.com",
@@ -391,7 +391,7 @@
     },
     {
       "domain": "quirinale.it",
-      "count": 832
+      "count": 839
     },
     {
       "domain": "opportunitaly.gov.it",
@@ -403,16 +403,16 @@
     },
     {
       "domain": "spreaker.com",
-      "count": 801
+      "count": 804
     }
   ],
   "relationship_types": {
-    "script_dependency": 2645,
-    "editorial_link": 7671,
-    "image_or_media_dependency": 2080,
-    "stylesheet_dependency": 2347,
-    "form_destination": 1458,
-    "font_or_preload_dependency": 270
+    "script_dependency": 2652,
+    "editorial_link": 7678,
+    "image_or_media_dependency": 2082,
+    "stylesheet_dependency": 2355,
+    "form_destination": 1462,
+    "font_or_preload_dependency": 268
   },
-  "generated_at": "2026-12-02T02:07:42.061962+00:00"
+  "generated_at": "2026-12-06T16:10:17.498789+00:00"
 }

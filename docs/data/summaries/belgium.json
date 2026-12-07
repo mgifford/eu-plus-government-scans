@@ -1,11 +1,11 @@
 {
   "country_code": "BELGIUM",
-  "total_relationships": 3892,
+  "total_relationships": 3895,
   "total_source_domains": 47,
   "top_source_domains": [
     {
       "domain": "belgium.be",
-      "count": 17779
+      "count": 17811
     },
     {
       "domain": "wallonie.be",
@@ -195,7 +195,7 @@
   "top_target_domains": [
     {
       "domain": "belgium.be",
-      "count": 10110
+      "count": 10128
     },
     {
       "domain": "wallonie.be",
@@ -211,7 +211,7 @@
     },
     {
       "domain": "facebook.com",
-      "count": 2357
+      "count": 2360
     },
     {
       "domain": "googleapis.com",
@@ -219,7 +219,7 @@
     },
     {
       "domain": "linkedin.com",
-      "count": 1852
+      "count": 1855
     },
     {
       "domain": "antwerpen.be",
@@ -243,7 +243,7 @@
     },
     {
       "domain": "youtube.com",
-      "count": 1191
+      "count": 1193
     },
     {
       "domain": "hainaut.be",
@@ -395,12 +395,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 1687,
+    "editorial_link": 1690,
     "script_dependency": 701,
     "image_or_media_dependency": 454,
     "stylesheet_dependency": 622,
     "font_or_preload_dependency": 110,
     "form_destination": 318
   },
-  "generated_at": "2026-11-30T00:33:09.347066+00:00"
+  "generated_at": "2026-12-07T07:49:43.275561+00:00"
 }
