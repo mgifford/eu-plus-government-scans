@@ -9,7 +9,7 @@
     },
     {
       "domain": "government.bg",
-      "count": 1981
+      "count": 2007
     },
     {
       "domain": "gabrovo.bg",
@@ -80,6 +80,10 @@
       "count": 160
     },
     {
+      "domain": "crc.bg",
+      "count": 155
+    },
+    {
       "domain": "bnb.bg",
       "count": 140
     },
@@ -90,10 +94,6 @@
     {
       "domain": "mrrb.bg",
       "count": 130
-    },
-    {
-      "domain": "crc.bg",
-      "count": 124
     },
     {
       "domain": "ombudsman.bg",
@@ -110,6 +110,10 @@
     {
       "domain": "parliament.bg",
       "count": 82
+    },
+    {
+      "domain": "nhif.bg",
+      "count": 80
     },
     {
       "domain": "mod.bg",
@@ -136,10 +140,6 @@
       "count": 65
     },
     {
-      "domain": "nhif.bg",
-      "count": 64
-    },
-    {
       "domain": "bda.bg",
       "count": 60
     },
@@ -154,6 +154,10 @@
     {
       "domain": "statereserve.bg",
       "count": 56
+    },
+    {
+      "domain": "cposa.bg",
+      "count": 50
     },
     {
       "domain": "dar.bg",
@@ -174,10 +178,6 @@
     {
       "domain": "nbksrs.bg",
       "count": 45
-    },
-    {
-      "domain": "cposa.bg",
-      "count": 40
     },
     {
       "domain": "nra.bg",
@@ -211,7 +211,7 @@
     },
     {
       "domain": "government.bg",
-      "count": 982
+      "count": 995
     },
     {
       "domain": "varna.bg",
@@ -223,7 +223,7 @@
     },
     {
       "domain": "facebook.com",
-      "count": 585
+      "count": 588
     },
     {
       "domain": "pleven.bg",
@@ -231,7 +231,7 @@
     },
     {
       "domain": "googleapis.com",
-      "count": 550
+      "count": 552
     },
     {
       "domain": "burgas.bg",
@@ -239,7 +239,7 @@
     },
     {
       "domain": "google.com",
-      "count": 454
+      "count": 457
     },
     {
       "domain": "nsi.bg",
@@ -247,7 +247,7 @@
     },
     {
       "domain": "youtube.com",
-      "count": 312
+      "count": 314
     },
     {
       "domain": "lovech.bg",
@@ -275,19 +275,19 @@
     },
     {
       "domain": "egov.bg",
-      "count": 202
+      "count": 203
     },
     {
       "domain": "googletagmanager.com",
-      "count": 192
+      "count": 193
     },
     {
       "domain": "cloudflare.com",
-      "count": 188
+      "count": 189
     },
     {
       "domain": "instagram.com",
-      "count": 186
+      "count": 187
     },
     {
       "domain": "dobrich.bg",
@@ -295,11 +295,11 @@
     },
     {
       "domain": "president.bg",
-      "count": 179
+      "count": 180
     },
     {
       "domain": "gstatic.com",
-      "count": 165
+      "count": 166
     },
     {
       "domain": "pazardzhik.bg",
@@ -311,7 +311,7 @@
     },
     {
       "domain": "jsdelivr.net",
-      "count": 146
+      "count": 148
     },
     {
       "domain": "bnb.bg",
@@ -319,11 +319,11 @@
     },
     {
       "domain": "europa.eu",
-      "count": 123
+      "count": 127
     },
     {
       "domain": "parliament.bg",
-      "count": 121
+      "count": 122
     },
     {
       "domain": "silistra.bg",
@@ -335,7 +335,7 @@
     },
     {
       "domain": "twitter.com",
-      "count": 108
+      "count": 109
     },
     {
       "domain": "yambol.bg",
@@ -355,7 +355,11 @@
     },
     {
       "domain": "linkedin.com",
-      "count": 80
+      "count": 81
+    },
+    {
+      "domain": "bootstrapcdn.com",
+      "count": 75
     },
     {
       "domain": "iag.bg",
@@ -366,16 +370,12 @@
       "count": 75
     },
     {
-      "domain": "bootstrapcdn.com",
+      "domain": "evroto.bg",
       "count": 73
     },
     {
-      "domain": "evroto.bg",
-      "count": 72
-    },
-    {
       "domain": "jquery.com",
-      "count": 71
+      "count": 72
     },
     {
       "domain": "mfa.bg",
@@ -390,19 +390,19 @@
       "count": 55
     },
     {
+      "domain": "nra.bg",
+      "count": 55
+    },
+    {
+      "domain": "nhif.bg",
+      "count": 55
+    },
+    {
       "domain": "itservice-bg.net",
       "count": 55
     },
     {
-      "domain": "nra.bg",
-      "count": 54
-    },
-    {
       "domain": "eufunds.bg",
-      "count": 50
-    },
-    {
-      "domain": "smartburgas.eu",
       "count": 50
     }
   ],
@@ -414,5 +414,5 @@
     "stylesheet_dependency": 213,
     "font_or_preload_dependency": 26
   },
-  "generated_at": "2026-11-21T15:05:34.109141+00:00"
+  "generated_at": "2026-12-08T18:32:15.758957+00:00"
 }

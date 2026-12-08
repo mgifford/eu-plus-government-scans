@@ -1,6 +1,6 @@
 {
   "country_code": "GREECE",
-  "total_relationships": 8895,
+  "total_relationships": 8897,
   "total_source_domains": 376,
   "top_source_domains": [
     {
@@ -407,12 +407,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 5135,
+    "editorial_link": 5137,
     "form_destination": 384,
     "image_or_media_dependency": 674,
     "script_dependency": 1308,
     "stylesheet_dependency": 1075,
     "font_or_preload_dependency": 319
   },
-  "generated_at": "2026-12-07T07:49:43.084008+00:00"
+  "generated_at": "2026-12-08T18:32:15.666330+00:00"
 }

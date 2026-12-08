@@ -1,8 +1,12 @@
 {
   "country_code": "HUNGARY",
-  "total_relationships": 1684,
-  "total_source_domains": 28,
+  "total_relationships": 1677,
+  "total_source_domains": 29,
   "top_source_domains": [
+    {
+      "domain": "kormany.hu",
+      "count": 1794
+    },
     {
       "domain": "mnb.hu",
       "count": 1536
@@ -13,23 +17,19 @@
     },
     {
       "domain": "debrecen.hu",
-      "count": 1354
+      "count": 1385
     },
     {
       "domain": "szekesfehervar.hu",
       "count": 1324
     },
     {
+      "domain": "sopron.hu",
+      "count": 1315
+    },
+    {
       "domain": "budapest.hu",
       "count": 1302
-    },
-    {
-      "domain": "sopron.hu",
-      "count": 1222
-    },
-    {
-      "domain": "kormany.hu",
-      "count": 1154
     },
     {
       "domain": "nyiregyhaza.hu",
@@ -45,7 +45,7 @@
     },
     {
       "domain": "police.hu",
-      "count": 836
+      "count": 927
     },
     {
       "domain": "kozbeszerzes.hu",
@@ -114,32 +114,36 @@
     {
       "domain": "kuria-birosag.hu",
       "count": 20
+    },
+    {
+      "domain": "ajbh.hu",
+      "count": 4
     }
   ],
   "top_target_domains": [
     {
+      "domain": "kormany.hu",
+      "count": 1022
+    },
+    {
       "domain": "mnb.hu",
-      "count": 953
+      "count": 955
     },
     {
       "domain": "facebook.com",
-      "count": 767
+      "count": 789
     },
     {
       "domain": "budapest.hu",
       "count": 693
     },
     {
-      "domain": "kormany.hu",
-      "count": 658
-    },
-    {
       "domain": "debrecen.hu",
-      "count": 637
+      "count": 659
     },
     {
       "domain": "googleapis.com",
-      "count": 615
+      "count": 626
     },
     {
       "domain": "kozbeszerzes.hu",
@@ -151,7 +155,7 @@
     },
     {
       "domain": "sopron.hu",
-      "count": 524
+      "count": 539
     },
     {
       "domain": "szeged.hu",
@@ -166,16 +170,20 @@
       "count": 440
     },
     {
-      "domain": "youtube.com",
-      "count": 413
+      "domain": "gov.hu",
+      "count": 439
     },
     {
-      "domain": "gov.hu",
-      "count": 396
+      "domain": "youtube.com",
+      "count": 430
+    },
+    {
+      "domain": "googletagmanager.com",
+      "count": 389
     },
     {
       "domain": "instagram.com",
-      "count": 375
+      "count": 385
     },
     {
       "domain": "kaposvar.hu",
@@ -186,8 +194,8 @@
       "count": 353
     },
     {
-      "domain": "googletagmanager.com",
-      "count": 349
+      "domain": "police.hu",
+      "count": 321
     },
     {
       "domain": "miskolc.hu",
@@ -198,8 +206,8 @@
       "count": 282
     },
     {
-      "domain": "police.hu",
-      "count": 265
+      "domain": "twitter.com",
+      "count": 249
     },
     {
       "domain": "valasztas.hu",
@@ -222,16 +230,12 @@
       "count": 210
     },
     {
-      "domain": "twitter.com",
-      "count": 190
+      "domain": "google.com",
+      "count": 188
     },
     {
       "domain": "ksh.hu",
-      "count": 187
-    },
-    {
-      "domain": "google.com",
-      "count": 180
+      "count": 188
     },
     {
       "domain": "jsdelivr.net",
@@ -243,7 +247,7 @@
     },
     {
       "domain": "magyarorszag.hu",
-      "count": 160
+      "count": 162
     },
     {
       "domain": "tatabanya.hu",
@@ -251,15 +255,19 @@
     },
     {
       "domain": "gstatic.com",
-      "count": 113
+      "count": 116
+    },
+    {
+      "domain": "linkedin.com",
+      "count": 109
     },
     {
       "domain": "edir.hu",
       "count": 108
     },
     {
-      "domain": "linkedin.com",
-      "count": 106
+      "domain": "europa.eu",
+      "count": 105
     },
     {
       "domain": "kecskemet.hu",
@@ -267,23 +275,19 @@
     },
     {
       "domain": "kozadat.hu",
-      "count": 93
+      "count": 101
+    },
+    {
+      "domain": "njt.hu",
+      "count": 91
     },
     {
       "domain": "tiktok.com",
-      "count": 86
-    },
-    {
-      "domain": "europa.eu",
-      "count": 83
+      "count": 89
     },
     {
       "domain": "nmhh.hu",
       "count": 82
-    },
-    {
-      "domain": "njt.hu",
-      "count": 81
     },
     {
       "domain": "parlament.hu",
@@ -291,7 +295,7 @@
     },
     {
       "domain": "e-kreta.hu",
-      "count": 61
+      "count": 64
     },
     {
       "domain": "google.hu",
@@ -299,7 +303,7 @@
     },
     {
       "domain": "jogtar.hu",
-      "count": 57
+      "count": 58
     },
     {
       "domain": "embedly.com",
@@ -319,12 +323,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 981,
-    "font_or_preload_dependency": 49,
+    "editorial_link": 980,
     "form_destination": 94,
-    "image_or_media_dependency": 165,
-    "script_dependency": 207,
-    "stylesheet_dependency": 188
+    "font_or_preload_dependency": 49,
+    "image_or_media_dependency": 162,
+    "script_dependency": 206,
+    "stylesheet_dependency": 186
   },
-  "generated_at": "2026-11-21T06:30:20.748378+00:00"
+  "generated_at": "2026-12-08T02:09:18.217932+00:00"
 }
