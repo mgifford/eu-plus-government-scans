@@ -1,6 +1,6 @@
 {
   "country_code": "GERMANY",
-  "total_relationships": 22035,
+  "total_relationships": 22045,
   "total_source_domains": 232,
   "top_source_domains": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "domain": "rlp.de",
-      "count": 52899
+      "count": 53393
     },
     {
       "domain": "bayern.de",
-      "count": 48301
+      "count": 49642
     },
     {
       "domain": "niedersachsen.de",
-      "count": 45635
+      "count": 46458
     },
     {
       "domain": "nrw.de",
-      "count": 38482
+      "count": 39826
     },
     {
       "domain": "hamburg.de",
@@ -84,16 +84,16 @@
       "count": 1558
     },
     {
+      "domain": "stadt-koeln.de",
+      "count": 765
+    },
+    {
       "domain": "dortmund.de",
       "count": 762
     },
     {
-      "domain": "stadt-koeln.de",
-      "count": 761
-    },
-    {
       "domain": "schleswig-holstein.de",
-      "count": 715
+      "count": 717
     },
     {
       "domain": "dnb.de",
@@ -145,7 +145,7 @@
     },
     {
       "domain": "saarland.de",
-      "count": 442
+      "count": 448
     },
     {
       "domain": "koeln.de",
@@ -211,19 +211,19 @@
     },
     {
       "domain": "rlp.de",
-      "count": 42035
+      "count": 42475
     },
     {
       "domain": "niedersachsen.de",
-      "count": 41124
+      "count": 41850
     },
     {
       "domain": "bayern.de",
-      "count": 31056
+      "count": 31940
     },
     {
       "domain": "nrw.de",
-      "count": 24743
+      "count": 25556
     },
     {
       "domain": "hamburg.de",
@@ -231,7 +231,7 @@
     },
     {
       "domain": "hessen.de",
-      "count": 12732
+      "count": 12736
     },
     {
       "domain": "diplo.de",
@@ -243,15 +243,15 @@
     },
     {
       "domain": "facebook.com",
-      "count": 7752
+      "count": 7823
     },
     {
       "domain": "instagram.com",
-      "count": 7487
+      "count": 7568
     },
     {
       "domain": "bund.de",
-      "count": 6274
+      "count": 6279
     },
     {
       "domain": "thueringen.de",
@@ -259,11 +259,11 @@
     },
     {
       "domain": "twitter.com",
-      "count": 4943
+      "count": 4963
     },
     {
       "domain": "youtube.com",
-      "count": 4808
+      "count": 4893
     },
     {
       "domain": "bremen.de",
@@ -271,15 +271,15 @@
     },
     {
       "domain": "linkedin.com",
-      "count": 3929
+      "count": 3959
+    },
+    {
+      "domain": "justiz.nrw",
+      "count": 3313
     },
     {
       "domain": "berlin.de",
       "count": 3252
-    },
-    {
-      "domain": "justiz.nrw",
-      "count": 3184
     },
     {
       "domain": "baden-wuerttemberg.de",
@@ -291,15 +291,15 @@
     },
     {
       "domain": "etracker.com",
-      "count": 2211
+      "count": 2214
     },
     {
       "domain": "zvg-portal.de",
-      "count": 1891
+      "count": 1893
     },
     {
       "domain": "readspeaker.com",
-      "count": 1786
+      "count": 1801
     },
     {
       "domain": "enable-javascript.com",
@@ -315,19 +315,19 @@
     },
     {
       "domain": "knastladen.de",
-      "count": 1308
+      "count": 1342
+    },
+    {
+      "domain": "justiz-karriere.nrw",
+      "count": 1270
     },
     {
       "domain": "schulcms.net",
       "count": 1267
     },
     {
-      "domain": "justiz-karriere.nrw",
-      "count": 1235
-    },
-    {
       "domain": "google.com",
-      "count": 1229
+      "count": 1248
     },
     {
       "domain": "muenchen.de",
@@ -363,19 +363,19 @@
     },
     {
       "domain": "justiz.de",
-      "count": 917
+      "count": 921
     },
     {
       "domain": "dwd.de",
-      "count": 851
+      "count": 854
     },
     {
       "domain": "x.com",
-      "count": 808
+      "count": 817
     },
     {
       "domain": "xing.com",
-      "count": 804
+      "count": 806
     },
     {
       "domain": "deutschland.de",
@@ -383,15 +383,15 @@
     },
     {
       "domain": "europa.eu",
-      "count": 780
+      "count": 785
     },
     {
       "domain": "eye-able.com",
-      "count": 773
+      "count": 774
     },
     {
       "domain": "tiktok.com",
-      "count": 644
+      "count": 653
     },
     {
       "domain": "stuttgart.de",
@@ -399,20 +399,20 @@
     },
     {
       "domain": "arbeitsagentur.de",
-      "count": 628
+      "count": 630
     },
     {
-      "domain": "stark-fuer-gerechtigkeit.de",
-      "count": 578
+      "domain": "justiz-auktion.de",
+      "count": 584
     }
   ],
   "relationship_types": {
-    "editorial_link": 11206,
-    "font_or_preload_dependency": 368,
+    "editorial_link": 11214,
+    "font_or_preload_dependency": 370,
     "image_or_media_dependency": 2750,
     "script_dependency": 2869,
     "stylesheet_dependency": 2706,
     "form_destination": 2136
   },
-  "generated_at": "2026-12-05T20:44:26.970099+00:00"
+  "generated_at": "2026-12-09T04:06:11.941020+00:00"
 }

@@ -1,23 +1,23 @@
 {
   "country_code": "SPAIN",
-  "total_relationships": 17088,
+  "total_relationships": 17099,
   "total_source_domains": 242,
   "top_source_domains": [
     {
       "domain": "jcyl.es",
-      "count": 49881
+      "count": 53235
     },
     {
       "domain": "castillalamancha.es",
-      "count": 46898
+      "count": 46949
     },
     {
       "domain": "gva.es",
-      "count": 22099
+      "count": 23510
     },
     {
       "domain": "navarra.es",
-      "count": 8503
+      "count": 9110
     },
     {
       "domain": "aragon.es",
@@ -33,7 +33,7 @@
     },
     {
       "domain": "caib.es",
-      "count": 2935
+      "count": 2968
     },
     {
       "domain": "sede.gob.es",
@@ -81,7 +81,7 @@
     },
     {
       "domain": "juntadeandalucia.es",
-      "count": 1172
+      "count": 1179
     },
     {
       "domain": "ayto-meco.es",
@@ -207,47 +207,47 @@
   "top_target_domains": [
     {
       "domain": "jcyl.es",
-      "count": 34420
+      "count": 36340
     },
     {
       "domain": "castillalamancha.es",
-      "count": 23367
+      "count": 23396
     },
     {
       "domain": "gva.es",
-      "count": 13602
+      "count": 14606
     },
     {
       "domain": "facebook.com",
-      "count": 5939
+      "count": 6067
     },
     {
       "domain": "twitter.com",
-      "count": 5420
+      "count": 5537
     },
     {
       "domain": "youtube.com",
-      "count": 5061
+      "count": 5164
     },
     {
       "domain": "google.com",
-      "count": 4793
+      "count": 4904
     },
     {
       "domain": "googleapis.com",
-      "count": 4779
+      "count": 4824
     },
     {
       "domain": "jccm.es",
-      "count": 4679
+      "count": 4683
     },
     {
       "domain": "instagram.com",
-      "count": 4300
+      "count": 4443
     },
     {
       "domain": "navarra.es",
-      "count": 4029
+      "count": 4286
     },
     {
       "domain": "aragon.es",
@@ -259,7 +259,7 @@
     },
     {
       "domain": "googletagmanager.com",
-      "count": 2110
+      "count": 2137
     },
     {
       "domain": "w3.org",
@@ -267,7 +267,11 @@
     },
     {
       "domain": "linkedin.com",
-      "count": 2044
+      "count": 2052
+    },
+    {
+      "domain": "educativa.com",
+      "count": 1923
     },
     {
       "domain": "juntaex.es",
@@ -275,11 +279,7 @@
     },
     {
       "domain": "caib.es",
-      "count": 1700
-    },
-    {
-      "domain": "educativa.com",
-      "count": 1672
+      "count": 1717
     },
     {
       "domain": "ayto-torrejon.es",
@@ -287,15 +287,15 @@
     },
     {
       "domain": "gstatic.com",
-      "count": 1551
+      "count": 1577
     },
     {
       "domain": "blogspot.com",
-      "count": 1271
+      "count": 1362
     },
     {
       "domain": "x.com",
-      "count": 1243
+      "count": 1290
     },
     {
       "domain": "redsara.es",
@@ -307,19 +307,19 @@
     },
     {
       "domain": "google.es",
-      "count": 1140
+      "count": 1185
     },
     {
       "domain": "flickr.com",
-      "count": 1121
+      "count": 1127
     },
     {
       "domain": "europa.eu",
-      "count": 1098
+      "count": 1124
     },
     {
       "domain": "cloudflare.com",
-      "count": 1051
+      "count": 1053
     },
     {
       "domain": "carm.es",
@@ -331,7 +331,7 @@
     },
     {
       "domain": "boe.es",
-      "count": 948
+      "count": 952
     },
     {
       "domain": "sanidad.gob.es",
@@ -343,11 +343,11 @@
     },
     {
       "domain": "jsdelivr.net",
-      "count": 867
+      "count": 868
     },
     {
       "domain": "aemet.es",
-      "count": 812
+      "count": 813
     },
     {
       "domain": "defensa.gob.es",
@@ -355,7 +355,7 @@
     },
     {
       "domain": "juntadeandalucia.es",
-      "count": 755
+      "count": 761
     },
     {
       "domain": "cantabria.es",
@@ -367,11 +367,15 @@
     },
     {
       "domain": "administracion.gob.es",
-      "count": 656
+      "count": 657
     },
     {
       "domain": "asturias.es",
       "count": 645
+    },
+    {
+      "domain": "blogspot.com.es",
+      "count": 639
     },
     {
       "domain": "ayto-fuenlabrada.es",
@@ -379,11 +383,7 @@
     },
     {
       "domain": "vimeo.com",
-      "count": 614
-    },
-    {
-      "domain": "blogspot.com.es",
-      "count": 606
+      "count": 617
     },
     {
       "domain": "sharethis.com",
@@ -407,12 +407,12 @@
     }
   ],
   "relationship_types": {
-    "script_dependency": 2446,
-    "image_or_media_dependency": 2077,
-    "stylesheet_dependency": 2099,
-    "editorial_link": 8757,
-    "form_destination": 1550,
+    "script_dependency": 2447,
+    "image_or_media_dependency": 2075,
+    "stylesheet_dependency": 2100,
+    "editorial_link": 8767,
+    "form_destination": 1551,
     "font_or_preload_dependency": 159
   },
-  "generated_at": "2026-12-06T06:46:30.420594+00:00"
+  "generated_at": "2026-12-09T20:50:03.858097+00:00"
 }
