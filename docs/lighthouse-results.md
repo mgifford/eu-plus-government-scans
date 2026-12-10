@@ -5,12 +5,12 @@ layout: page
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-12-10 15:16 UTC — last scan: 2026-12-05_
+_Stats as of 2026-12-10 23:19 UTC — last scan: 2026-12-10_
 
-**2,184** scan batches run
+**2,186** scan batches run
 
 **87,690** of **87,696** available pages audited (**100.0%** coverage)
-**75,681** successful audits (**86.3%** of audited)
+**75,936** successful audits (**86.6%** of audited)
 
 **Overall average Lighthouse scores** (0–100 scale):
 
@@ -43,11 +43,11 @@ _Stats as of 2026-12-10 15:16 UTC — last scan: 2026-12-05_
 | Latvia | 803 | 803 | 88 | 85 | 91 | 85 | 2026-11-30 |
 | Lithuania | 122 | 122 | 86 | 82 | 87 | 84 | 2026-11-24 |
 | Luxembourg | 573 | 573 | 91 | 93 | 94 | 91 | 2026-11-29 |
-| Malta | 610 | 610 | 89 | 86 | 80 | 79 | 2026-11-25 |
+| Malta | 610 | 610 | 89 | 86 | 80 | 79 | 2026-12-10 |
 | Netherlands | 945 | 945 | 91 | 94 | 94 | 88 | 2026-12-04 |
 | Norway | 249 | 249 | 91 | 93 | 92 | 89 | 2026-11-23 |
 | Poland | 14,951 | 14,951 | 88 | 86 | 88 | 90 | 2026-12-05 |
-| Portugal | 3,508 | 3,508 | 85 | 85 | 87 | 85 | 2026-12-03 |
+| Portugal | 3,508 | 3,508 | 86 | 85 | 88 | 85 | 2026-12-10 |
 | Cyprus | 29 | 29 | 81 | 86 | 83 | 86 | 2026-11-22 |
 | Romania | 807 | 807 | 89 | 78 | 90 | 84 | 2026-11-30 |
 | Slovakia | 442 | 442 | 90 | 88 | 90 | 88 | 2026-11-29 |
