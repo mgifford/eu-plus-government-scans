@@ -5,18 +5,18 @@ layout: page
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-12-11 10:01 UTC — last scan: 2026-12-10_
+_Stats as of 2026-12-11 12:55 UTC — last scan: 2026-12-11_
 
-**2,186** scan batches run
+**2,190** scan batches run
 
 **87,690** of **87,696** available pages audited (**100.0%** coverage)
-**75,936** successful audits (**86.6%** of audited)
+**75,959** successful audits (**86.6%** of audited)
 
 **Overall average Lighthouse scores** (0–100 scale):
 
 | Performance | Accessibility | Best Practices | SEO |
 |:-----------:|:-------------:|:--------------:|:---:|
-| 89 | 89 | 90 | 88 |
+| 89 | 89 | 91 | 88 |
 
 ---
 
@@ -24,7 +24,7 @@ _Stats as of 2026-12-11 10:01 UTC — last scan: 2026-12-10_
 
 | Country | Audited | Available | Perf | A11y | Best Practices | SEO | Last Scan |
 |---------|--------:|----------:|:----:|:----:|:--------------:|:---:|-----------|
-| Austria | 822 | 822 | 88 | 90 | 92 | 89 | 2026-11-30 |
+| Austria | 822 | 822 | 88 | 90 | 92 | 89 | 2026-12-11 |
 | Belgium | 1,329 | 1,329 | 86 | 92 | 92 | 90 | 2026-11-30 |
 | Bulgaria | 353 | 353 | 86 | 81 | 88 | 88 | 2026-11-25 |
 | Canada | 4,469 | 4,469 | 93 | 89 | 89 | 88 | 2026-12-04 |
@@ -39,7 +39,7 @@ _Stats as of 2026-12-11 10:01 UTC — last scan: 2026-12-10_
 | Hungary | 392 | 392 | 89 | 77 | 83 | 86 | 2026-11-30 |
 | Iceland | 145 | 145 | 91 | 92 | 91 | 91 | 2026-11-24 |
 | Ireland | 536 | 536 | 91 | 92 | 90 | 87 | 2026-11-30 |
-| Italy | 5,351 | 5,351 | 89 | 88 | 93 | 88 | 2026-12-04 |
+| Italy | 5,351 | 5,351 | 89 | 88 | 93 | 88 | 2026-12-11 |
 | Latvia | 803 | 803 | 88 | 85 | 91 | 85 | 2026-11-30 |
 | Lithuania | 122 | 122 | 86 | 82 | 87 | 84 | 2026-11-24 |
 | Luxembourg | 573 | 573 | 91 | 93 | 94 | 91 | 2026-11-29 |
@@ -54,8 +54,8 @@ _Stats as of 2026-12-11 10:01 UTC — last scan: 2026-12-10_
 | Slovenia | 214 | 214 | 87 | 80 | 89 | 85 | 2026-11-23 |
 | Spain | 6,091 | 6,091 | 85 | 80 | 81 | 84 | 2026-12-04 |
 | Sweden | 1,702 | 1,702 | 91 | 93 | 93 | 87 | 2026-12-04 |
-| Switzerland | 2,123 | 2,123 | 85 | 91 | 96 | 87 | 2026-12-04 |
-| United Kingdom | 19,511 | 19,511 | 91 | 94 | 92 | 87 | 2026-12-04 |
+| Switzerland | 2,123 | 2,123 | 85 | 91 | 96 | 87 | 2026-12-11 |
+| United Kingdom | 19,511 | 19,511 | 91 | 94 | 92 | 87 | 2026-12-11 |
 
 > Scores are averages across all successfully audited URLs, displayed as 0–100 (Lighthouse stores scores as 0.0–1.0 internally).
 
