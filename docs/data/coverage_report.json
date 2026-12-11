@@ -17,14 +17,14 @@
     "never_scanned": 0,
     "stale_31d": 0
   },
-  "SPAIN": {
-    "total_urls": 6091,
-    "attempted": 6091,
-    "successful": 5308,
-    "failed": 783,
+  "POLAND": {
+    "total_urls": 14951,
+    "attempted": 14951,
+    "successful": 13573,
+    "failed": 1378,
     "skipped": 0,
     "never_scanned": 0,
-    "stale_31d": 2158
+    "stale_31d": 2641
   },
   "LITHUANIA": {
     "total_urls": 122,
@@ -44,14 +44,14 @@
     "never_scanned": 0,
     "stale_31d": 0
   },
-  "ITALY": {
-    "total_urls": 5351,
-    "attempted": 5351,
-    "successful": 4608,
-    "failed": 743,
+  "SWITZERLAND": {
+    "total_urls": 2123,
+    "attempted": 2123,
+    "successful": 2028,
+    "failed": 95,
     "skipped": 0,
     "never_scanned": 0,
-    "stale_31d": 1130
+    "stale_31d": 0
   },
   "REPUBLIC_OF_CYPRUS": {
     "error": "TOON file not found"
@@ -65,14 +65,14 @@
     "never_scanned": 0,
     "stale_31d": 2
   },
-  "POLAND": {
-    "total_urls": 14951,
-    "attempted": 14951,
-    "successful": 13518,
-    "failed": 1433,
+  "PORTUGAL": {
+    "total_urls": 3508,
+    "attempted": 3508,
+    "successful": 3076,
+    "failed": 432,
     "skipped": 0,
     "never_scanned": 0,
-    "stale_31d": 1786
+    "stale_31d": 804
   },
   "NORWAY": {
     "total_urls": 249,
@@ -92,14 +92,8 @@
     "never_scanned": 0,
     "stale_31d": 8
   },
-  "SWITZERLAND": {
-    "total_urls": 2123,
-    "attempted": 2123,
-    "successful": 2028,
-    "failed": 95,
-    "skipped": 0,
-    "never_scanned": 0,
-    "stale_31d": 0
+  "UNITED_KINGDOM_UK": {
+    "error": "TOON file not found"
   },
   "FINLAND": {
     "total_urls": 199,
@@ -119,14 +113,14 @@
     "never_scanned": 0,
     "stale_31d": 2
   },
-  "PORTUGAL": {
-    "total_urls": 3508,
-    "attempted": 3508,
-    "successful": 3076,
-    "failed": 432,
+  "GREECE": {
+    "total_urls": 1752,
+    "attempted": 1752,
+    "successful": 1617,
+    "failed": 135,
     "skipped": 0,
     "never_scanned": 0,
-    "stale_31d": 801
+    "stale_31d": 7
   },
   "SLOVAKIA": {
     "total_urls": 442,
@@ -146,8 +140,14 @@
     "never_scanned": 0,
     "stale_31d": 29
   },
-  "UNITED_KINGDOM_UK": {
-    "error": "TOON file not found"
+  "FRANCE": {
+    "total_urls": 10009,
+    "attempted": 10009,
+    "successful": 9107,
+    "failed": 902,
+    "skipped": 0,
+    "never_scanned": 0,
+    "stale_31d": 4438
   },
   "ESTONIA": {
     "total_urls": 401,
@@ -167,14 +167,14 @@
     "never_scanned": 0,
     "stale_31d": 35
   },
-  "GREECE": {
-    "total_urls": 1752,
-    "attempted": 1752,
-    "successful": 1617,
-    "failed": 135,
+  "CANADA": {
+    "total_urls": 4469,
+    "attempted": 4469,
+    "successful": 4120,
+    "failed": 349,
     "skipped": 0,
     "never_scanned": 0,
-    "stale_31d": 0
+    "stale_31d": 4
   },
   "SLOVENIA": {
     "total_urls": 214,
@@ -194,14 +194,14 @@
     "never_scanned": 0,
     "stale_31d": 3
   },
-  "FRANCE": {
-    "total_urls": 10009,
-    "attempted": 10009,
-    "successful": 9107,
-    "failed": 902,
+  "GERMANY": {
+    "total_urls": 6599,
+    "attempted": 6599,
+    "successful": 6300,
+    "failed": 299,
     "skipped": 0,
     "never_scanned": 0,
-    "stale_31d": 4415
+    "stale_31d": 2938
   },
   "HUNGARY": {
     "total_urls": 392,
@@ -219,16 +219,16 @@
     "failed": 79,
     "skipped": 0,
     "never_scanned": 0,
-    "stale_31d": 0
+    "stale_31d": 32
   },
-  "CANADA": {
-    "total_urls": 4469,
-    "attempted": 4469,
-    "successful": 4120,
-    "failed": 349,
+  "SPAIN": {
+    "total_urls": 6091,
+    "attempted": 6091,
+    "successful": 5308,
+    "failed": 783,
     "skipped": 0,
     "never_scanned": 0,
-    "stale_31d": 0
+    "stale_31d": 2270
   },
   "BULGARIA": {
     "total_urls": 353,
@@ -248,14 +248,14 @@
     "never_scanned": 0,
     "stale_31d": 1
   },
-  "GERMANY": {
-    "total_urls": 6599,
-    "attempted": 6599,
-    "successful": 6300,
-    "failed": 299,
+  "ITALY": {
+    "total_urls": 5351,
+    "attempted": 5351,
+    "successful": 4629,
+    "failed": 722,
     "skipped": 0,
     "never_scanned": 0,
-    "stale_31d": 2930
+    "stale_31d": 397
   },
   "CROATIA": {
     "total_urls": 257,
