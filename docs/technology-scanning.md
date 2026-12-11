@@ -5,9 +5,9 @@ layout: page
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-11 08:54 UTC — last scan: 2026-12-10_
+_Stats as of 2026-12-11 10:00 UTC — last scan: 2026-12-11_
 
-**501** scan batches run
+**504** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
 **82,431** pages with technology detections (**94.0%** of scanned)
@@ -19,12 +19,12 @@ _Stats as of 2026-12-11 08:54 UTC — last scan: 2026-12-10_
 
 | Country | URLs Scanned | Pages with Detections | Available | Last Scan |
 |---------|-------------|----------------------|-----------|----------|
-| Austria | 822 | 789 | 822 | 2026-11-10 |
+| Austria | 822 | 789 | 822 | 2026-12-11 |
 | Belgium | 1,329 | 1,228 | 1,329 | 2026-11-18 |
-| Bulgaria | 353 | 302 | 353 | 2026-11-10 |
+| Bulgaria | 353 | 302 | 353 | 2026-12-11 |
 | Canada | 4,469 | 4,277 | 4,469 | 2026-11-21 |
 | Croatia | 257 | 254 | 257 | 2026-11-11 |
-| Czechia | 866 | 803 | 866 | 2026-11-10 |
+| Czechia | 866 | 803 | 866 | 2026-12-11 |
 | Denmark | 1,536 | 1,507 | 1,536 | 2026-11-17 |
 | Estonia | 401 | 384 | 401 | 2026-11-11 |
 | Finland | 199 | 191 | 199 | 2026-11-11 |
@@ -60,46 +60,46 @@ _Stats as of 2026-12-11 08:54 UTC — last scan: 2026-12-10_
 
 | # | Technology | Pages | Categories |
 |--:|-----------|------:|-----------|
-| 1 | jQuery | **44,018** | JavaScript libraries |
-| 2 | PHP | **26,908** | Programming languages |
-| 3 | Apache | **21,833** | Web servers |
-| 4 | Font Awesome | **20,128** | Font scripts |
-| 5 | Bootstrap | **19,765** | UI frameworks |
-| 6 | Google Font API | **17,554** | Font scripts |
-| 7 | Google Tag Manager | **17,411** | Tag managers |
-| 8 | MySQL | **15,630** | Databases |
-| 9 | WordPress | **15,516** | Blogs, CMS |
+| 1 | jQuery | **44,028** | JavaScript libraries |
+| 2 | PHP | **26,916** | Programming languages |
+| 3 | Apache | **21,824** | Web servers |
+| 4 | Font Awesome | **20,129** | Font scripts |
+| 5 | Bootstrap | **19,770** | UI frameworks |
+| 6 | Google Font API | **17,555** | Font scripts |
+| 7 | Google Tag Manager | **17,417** | Tag managers |
+| 8 | MySQL | **15,639** | Databases |
+| 9 | WordPress | **15,525** | Blogs, CMS |
 | 10 | Nginx | **13,954** | Reverse proxies, Web servers |
 | 11 | jQuery Migrate | **13,220** | JavaScript libraries |
 | 12 | Cloudflare | **7,921** | CDN |
-| 13 | Windows Server | **7,029** | Operating systems |
-| 14 | IIS | **6,924** | Web servers |
-| 15 | jQuery UI | **6,423** | JavaScript libraries |
-| 16 | Microsoft ASP.NET | **6,104** | Web frameworks |
+| 13 | Windows Server | **7,030** | Operating systems |
+| 14 | IIS | **6,925** | Web servers |
+| 15 | jQuery UI | **6,424** | JavaScript libraries |
+| 16 | Microsoft ASP.NET | **6,107** | Web frameworks |
 | 17 | Drupal | **5,723** | CMS |
-| 18 | reCAPTCHA | **5,029** | Security |
-| 19 | Yoast SEO | **4,969** | SEO |
-| 20 | jsDelivr | **4,579** | CDN |
+| 18 | reCAPTCHA | **5,028** | Security |
+| 19 | Yoast SEO | **4,978** | SEO |
+| 20 | jsDelivr | **4,578** | CDN |
 
 ### Top Technology Categories
 
 | # | Category | Pages |
 |--:|---------|------:|
-| 1 | JavaScript libraries | **86,253** |
-| 2 | Web servers | **48,521** |
-| 3 | Font scripts | **38,983** |
-| 4 | Programming languages | **33,900** |
-| 5 | CMS | **28,381** |
-| 6 | UI frameworks | **25,831** |
-| 7 | Tag managers | **17,442** |
-| 8 | CDN | **16,905** |
-| 9 | Databases | **16,384** |
-| 10 | Blogs | **15,668** |
+| 1 | JavaScript libraries | **86,261** |
+| 2 | Web servers | **48,511** |
+| 3 | Font scripts | **38,985** |
+| 4 | Programming languages | **33,906** |
+| 5 | CMS | **28,386** |
+| 6 | UI frameworks | **25,829** |
+| 7 | Tag managers | **17,448** |
+| 8 | CDN | **16,903** |
+| 9 | Databases | **16,393** |
+| 10 | Blogs | **15,677** |
 | 11 | Reverse proxies | **14,554** |
 | 12 | Operating systems | **11,241** |
-| 13 | Web frameworks | **9,345** |
-| 14 | JavaScript frameworks | **8,064** |
-| 15 | Miscellaneous | **5,910** |
+| 13 | Web frameworks | **9,346** |
+| 14 | JavaScript frameworks | **8,072** |
+| 15 | Miscellaneous | **5,911** |
 
 📥 Machine-readable results: [Download machine-readable technology data (JSON)](technology-data.json)
 
