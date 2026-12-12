@@ -5,12 +5,12 @@ layout: page
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-12 06:51 UTC — last scan: 2026-12-11_
+_Stats as of 2026-12-12 14:47 UTC — last scan: 2026-12-12_
 
-**613** scan batches run
+**614** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
-**82,307** of **87,690** scanned pages were reachable (**93.9%**)
+**82,308** of **87,690** scanned pages were reachable (**93.9%**)
 **40,108** reachable pages loaded at least one third-party script (**48.7%** of reachable)
 **45,804** known third-party service loads identified
 **26** unique known services across **17** categories
@@ -31,7 +31,7 @@ _Stats as of 2026-12-12 06:51 UTC — last scan: 2026-12-11_
 | Estonia | 401 | 401 | 385 | 143 | 112 | 37.1 | 29.1 | 2026-11-26 |
 | Finland | 199 | 199 | 189 | 47 | 26 | 24.9 | 13.8 | 2026-11-27 |
 | France | 10,009 | 10,009 | 9,351 | 4,283 | 2,267 | 45.8 | 24.2 | 2026-12-09 |
-| Germany | 6,599 | 6,599 | 6,491 | 1,740 | 342 | 26.8 | 5.3 | 2026-12-06 |
+| Germany | 6,599 | 6,599 | 6,492 | 1,740 | 342 | 26.8 | 5.3 | 2026-12-12 |
 | Greece | 1,752 | 1,752 | 1,653 | 848 | 1,071 | 51.3 | 64.8 | 2026-12-11 |
 | Hungary | 392 | 392 | 381 | 199 | 228 | 52.2 | 59.8 | 2026-11-27 |
 | Iceland | 145 | 145 | 143 | 81 | 47 | 56.6 | 32.9 | 2026-11-27 |
