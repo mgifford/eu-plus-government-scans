@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T09:44:37.572481+00:00",
+  "generated_at": "2026-12-12T06:00:11.030798+00:00",
   "shard_max_bytes": 33554432,
-  "total_rows": 340798,
-  "total_bytes": 202350698,
+  "total_rows": 340931,
+  "total_bytes": 202449896,
   "shards": [
     {
       "file": "app.001.jsonl",
@@ -56,7 +56,7 @@
       "file": "ch.001.jsonl",
       "group": "ch",
       "rows": 7166,
-      "bytes": 4500647
+      "bytes": 4501110
     },
     {
       "file": "clinic.001.jsonl",
@@ -80,7 +80,7 @@
       "file": "cy.001.jsonl",
       "group": "cy",
       "rows": 213,
-      "bytes": 115911
+      "bytes": 115921
     },
     {
       "file": "cymru.001.jsonl",
@@ -175,8 +175,8 @@
     {
       "file": "ie.001.jsonl",
       "group": "ie",
-      "rows": 2297,
-      "bytes": 1263901
+      "rows": 2334,
+      "bytes": 1283373
     },
     {
       "file": "im.001.jsonl",
@@ -212,7 +212,7 @@
       "file": "lt.001.jsonl",
       "group": "lt",
       "rows": 551,
-      "bytes": 281791
+      "bytes": 280851
     },
     {
       "file": "lu.001.jsonl",
@@ -301,8 +301,8 @@
     {
       "file": "pt.001.jsonl",
       "group": "pt",
-      "rows": 14580,
-      "bytes": 8056762
+      "rows": 14676,
+      "bytes": 8136955
     },
     {
       "file": "ro.001.jsonl",

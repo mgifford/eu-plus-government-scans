@@ -1,6 +1,6 @@
 {
   "country_code": "LITHUANIA",
-  "total_relationships": 537,
+  "total_relationships": 536,
   "total_source_domains": 16,
   "top_source_domains": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "domain": "lrs.lt",
-      "count": 237
+      "count": 269
     },
     {
       "domain": "kaunasin.lt",
@@ -45,11 +45,11 @@
     },
     {
       "domain": "sveikata.lt",
-      "count": 56
+      "count": 70
     },
     {
       "domain": "migracija.lt",
-      "count": 48
+      "count": 45
     },
     {
       "domain": "finmin.lt",
@@ -95,27 +95,27 @@
     },
     {
       "domain": "facebook.com",
-      "count": 151
+      "count": 153
     },
     {
       "domain": "lrs.lt",
-      "count": 135
+      "count": 147
     },
     {
       "domain": "instagram.com",
-      "count": 112
+      "count": 114
     },
     {
       "domain": "cloudflare.com",
-      "count": 101
+      "count": 103
     },
     {
       "domain": "youtube.com",
-      "count": 98
+      "count": 100
     },
     {
       "domain": "googletagmanager.com",
-      "count": 95
+      "count": 97
     },
     {
       "domain": "google.com",
@@ -131,7 +131,7 @@
     },
     {
       "domain": "linkedin.com",
-      "count": 88
+      "count": 90
     },
     {
       "domain": "panevezys.lt",
@@ -146,20 +146,20 @@
       "count": 57
     },
     {
-      "domain": "gstatic.com",
-      "count": 47
+      "domain": "sveikata.lt",
+      "count": 50
     },
     {
       "domain": "alytus.lt",
       "count": 41
     },
     {
-      "domain": "sveikata.lt",
-      "count": 40
-    },
-    {
       "domain": "jquery.com",
       "count": 37
+    },
+    {
+      "domain": "gstatic.com",
+      "count": 35
     },
     {
       "domain": "spis.lt",
@@ -182,12 +182,16 @@
       "count": 30
     },
     {
+      "domain": "migracija.lt",
+      "count": 30
+    },
+    {
       "domain": "lrv.lt",
       "count": 30
     },
     {
       "domain": "e-tar.lt",
-      "count": 27
+      "count": 29
     },
     {
       "domain": "fontawesome.com",
@@ -196,10 +200,6 @@
     {
       "domain": "sodra.lt",
       "count": 26
-    },
-    {
-      "domain": "migracija.lt",
-      "count": 24
     },
     {
       "domain": "epaslaugos.lt",
@@ -254,16 +254,16 @@
       "count": 15
     },
     {
+      "domain": "unpkg.com",
+      "count": 15
+    },
+    {
       "domain": "flickr.com",
-      "count": 12
+      "count": 14
     },
     {
       "domain": "sharepoint.com",
-      "count": 12
-    },
-    {
-      "domain": "unpkg.com",
-      "count": 12
+      "count": 14
     },
     {
       "domain": "spotify.com",
@@ -273,10 +273,10 @@
   "relationship_types": {
     "image_or_media_dependency": 49,
     "form_destination": 31,
-    "font_or_preload_dependency": 10,
+    "font_or_preload_dependency": 9,
     "script_dependency": 97,
     "stylesheet_dependency": 72,
     "editorial_link": 278
   },
-  "generated_at": "2026-11-22T06:04:41.692437+00:00"
+  "generated_at": "2026-12-12T06:00:14.824400+00:00"
 }

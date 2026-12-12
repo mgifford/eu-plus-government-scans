@@ -1,6 +1,6 @@
 {
   "country_code": "SWITZERLAND",
-  "total_relationships": 6896,
+  "total_relationships": 6890,
   "total_source_domains": 9,
   "top_source_domains": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "domain": "epfl.ch",
-      "count": 10912
+      "count": 10972
     },
     {
       "domain": "unige.ch",
@@ -47,11 +47,11 @@
     },
     {
       "domain": "admin.ch",
-      "count": 17557
+      "count": 17558
     },
     {
       "domain": "epfl.ch",
-      "count": 5968
+      "count": 5977
     },
     {
       "domain": "unige.ch",
@@ -63,11 +63,11 @@
     },
     {
       "domain": "youtube.com",
-      "count": 2234
+      "count": 2235
     },
     {
       "domain": "instagram.com",
-      "count": 1875
+      "count": 1881
     },
     {
       "domain": "github.io",
@@ -87,7 +87,7 @@
     },
     {
       "domain": "googleapis.com",
-      "count": 895
+      "count": 901
     },
     {
       "domain": "imgix.net",
@@ -103,11 +103,11 @@
     },
     {
       "domain": "google.com",
-      "count": 459
+      "count": 462
     },
     {
       "domain": "googletagmanager.com",
-      "count": 446
+      "count": 449
     },
     {
       "domain": "jsdelivr.net",
@@ -146,12 +146,12 @@
       "count": 195
     },
     {
-      "domain": "bootstrapcdn.com",
-      "count": 188
+      "domain": "gstatic.com",
+      "count": 190
     },
     {
-      "domain": "gstatic.com",
-      "count": 187
+      "domain": "bootstrapcdn.com",
+      "count": 188
     },
     {
       "domain": "coursera.org",
@@ -195,7 +195,11 @@
     },
     {
       "domain": "vimeo.com",
-      "count": 91
+      "count": 92
+    },
+    {
+      "domain": "apple.com",
+      "count": 90
     },
     {
       "domain": "acm.org",
@@ -204,10 +208,6 @@
     {
       "domain": "stanford.edu",
       "count": 90
-    },
-    {
-      "domain": "apple.com",
-      "count": 89
     },
     {
       "domain": "cloudfront.net",
@@ -226,11 +226,11 @@
       "count": 84
     },
     {
-      "domain": "europa.eu",
-      "count": 82
+      "domain": "microsoft.com",
+      "count": 83
     },
     {
-      "domain": "microsoft.com",
+      "domain": "europa.eu",
       "count": 82
     },
     {
@@ -243,12 +243,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 3622,
-    "image_or_media_dependency": 819,
-    "font_or_preload_dependency": 175,
-    "script_dependency": 910,
-    "stylesheet_dependency": 894,
-    "form_destination": 476
+    "editorial_link": 3621,
+    "image_or_media_dependency": 818,
+    "font_or_preload_dependency": 174,
+    "script_dependency": 909,
+    "stylesheet_dependency": 893,
+    "form_destination": 475
   },
-  "generated_at": "2026-12-07T07:49:43.373920+00:00"
+  "generated_at": "2026-12-12T06:00:14.733999+00:00"
 }
