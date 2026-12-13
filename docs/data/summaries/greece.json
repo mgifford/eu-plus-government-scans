@@ -29,7 +29,7 @@
     },
     {
       "domain": "culture.gov.gr",
-      "count": 1129
+      "count": 1164
     },
     {
       "domain": "pde.gov.gr",
@@ -53,7 +53,7 @@
     },
     {
       "domain": "dypa.gov.gr",
-      "count": 851
+      "count": 855
     },
     {
       "domain": "heraklion.gr",
@@ -207,11 +207,11 @@
   "top_target_domains": [
     {
       "domain": "googleapis.com",
-      "count": 4890
+      "count": 4892
     },
     {
       "domain": "facebook.com",
-      "count": 2771
+      "count": 2774
     },
     {
       "domain": "diavgeia.gov.gr",
@@ -219,11 +219,11 @@
     },
     {
       "domain": "googletagmanager.com",
-      "count": 2006
+      "count": 2010
     },
     {
       "domain": "youtube.com",
-      "count": 1838
+      "count": 1840
     },
     {
       "domain": "minedu.gov.gr",
@@ -243,7 +243,7 @@
     },
     {
       "domain": "www.gov.gr",
-      "count": 1226
+      "count": 1227
     },
     {
       "domain": "twitter.com",
@@ -255,7 +255,7 @@
     },
     {
       "domain": "userway.org",
-      "count": 1111
+      "count": 1114
     },
     {
       "domain": "jsdelivr.net",
@@ -263,7 +263,7 @@
     },
     {
       "domain": "cloudflare.com",
-      "count": 1021
+      "count": 1024
     },
     {
       "domain": "pdm.gov.gr",
@@ -298,16 +298,16 @@
       "count": 545
     },
     {
+      "domain": "culture.gov.gr",
+      "count": 498
+    },
+    {
       "domain": "statistics.gr",
       "count": 497
     },
     {
       "domain": "ypen.gov.gr",
-      "count": 489
-    },
-    {
-      "domain": "culture.gov.gr",
-      "count": 488
+      "count": 490
     },
     {
       "domain": "eopyy.gov.gr",
@@ -335,7 +335,7 @@
     },
     {
       "domain": "greece20.gov.gr",
-      "count": 418
+      "count": 419
     },
     {
       "domain": "unpkg.com",
@@ -347,7 +347,7 @@
     },
     {
       "domain": "dypa.gov.gr",
-      "count": 384
+      "count": 388
     },
     {
       "domain": "mindigital.gr",
@@ -358,12 +358,12 @@
       "count": 366
     },
     {
-      "domain": "necca.gov.gr",
+      "domain": "bootstrapcdn.com",
       "count": 354
     },
     {
-      "domain": "bootstrapcdn.com",
-      "count": 350
+      "domain": "necca.gov.gr",
+      "count": 354
     },
     {
       "domain": "grnet.gr",
@@ -414,5 +414,5 @@
     "stylesheet_dependency": 1075,
     "font_or_preload_dependency": 319
   },
-  "generated_at": "2026-12-08T18:32:15.666330+00:00"
+  "generated_at": "2026-12-13T12:38:51.737849+00:00"
 }

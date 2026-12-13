@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T06:00:11.030798+00:00",
+  "generated_at": "2026-12-13T12:38:48.381297+00:00",
   "shard_max_bytes": 33554432,
-  "total_rows": 340931,
-  "total_bytes": 202449896,
+  "total_rows": 341128,
+  "total_bytes": 202546978,
   "shards": [
     {
       "file": "app.001.jsonl",
@@ -38,7 +38,7 @@
       "file": "bzh.001.jsonl",
       "group": "bzh",
       "rows": 124,
-      "bytes": 68322
+      "bytes": 68324
     },
     {
       "file": "ca.001.jsonl",
@@ -122,7 +122,7 @@
       "file": "eu.001.jsonl",
       "group": "eu",
       "rows": 3711,
-      "bytes": 2162352
+      "bytes": 2162361
     },
     {
       "file": "eus.001.jsonl",
@@ -139,8 +139,8 @@
     {
       "file": "fr.001.jsonl",
       "group": "fr",
-      "rows": 31958,
-      "bytes": 21066813
+      "rows": 32042,
+      "bytes": 21101331
     },
     {
       "file": "frl.001.jsonl",
@@ -158,7 +158,7 @@
       "file": "gr.001.jsonl",
       "group": "gr",
       "rows": 9164,
-      "bytes": 5032634
+      "bytes": 5032639
     },
     {
       "file": "hr.001.jsonl",
@@ -206,7 +206,7 @@
       "file": "kh.001.jsonl",
       "group": "kh",
       "rows": 14,
-      "bytes": 8191
+      "bytes": 6539
     },
     {
       "file": "lt.001.jsonl",
@@ -278,7 +278,7 @@
       "file": "org.001.jsonl",
       "group": "org",
       "rows": 1143,
-      "bytes": 570287
+      "bytes": 570351
     },
     {
       "file": "other.001.jsonl",
@@ -320,7 +320,7 @@
       "file": "scot.001.jsonl",
       "group": "scot",
       "rows": 645,
-      "bytes": 371323
+      "bytes": 371327
     },
     {
       "file": "se.001.jsonl",
@@ -361,14 +361,14 @@
     {
       "file": "uk.001.jsonl",
       "group": "uk",
-      "rows": 59685,
-      "bytes": 33554181
+      "rows": 59683,
+      "bytes": 33553921
     },
     {
       "file": "uk.002.jsonl",
       "group": "uk",
-      "rows": 21805,
-      "bytes": 12274770
+      "rows": 21920,
+      "bytes": 12339162
     },
     {
       "file": "wales.001.jsonl",
