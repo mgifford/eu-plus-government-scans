@@ -41,7 +41,7 @@ layout: page
 <p style="text-align:center;font-size:0.75em;margin:0.3rem 0 0;color:#555;font-style:italic;">Social media tier distribution</p>
 </div>
 
-_Stats as of 2026-12-14 07:08 UTC — last scan: 2026-12-14_
+_Stats as of 2026-12-14 07:42 UTC — last scan: 2026-12-14_
 
 **493** scan batches run
 
