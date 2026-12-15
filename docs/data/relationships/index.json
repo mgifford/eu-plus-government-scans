@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T12:38:48.381297+00:00",
+  "generated_at": "2026-12-15T01:27:48.658446+00:00",
   "shard_max_bytes": 33554432,
-  "total_rows": 341128,
-  "total_bytes": 202546978,
+  "total_rows": 341182,
+  "total_bytes": 202573585,
   "shards": [
     {
       "file": "app.001.jsonl",
@@ -44,13 +44,13 @@
       "file": "ca.001.jsonl",
       "group": "ca",
       "rows": 13777,
-      "bytes": 8546498
+      "bytes": 8546520
     },
     {
       "file": "cat.001.jsonl",
       "group": "cat",
       "rows": 2073,
-      "bytes": 1435046
+      "bytes": 1435138
     },
     {
       "file": "ch.001.jsonl",
@@ -97,8 +97,8 @@
     {
       "file": "de.001.jsonl",
       "group": "de",
-      "rows": 22775,
-      "bytes": 15788442
+      "rows": 22802,
+      "bytes": 15800279
     },
     {
       "file": "dk.001.jsonl",
@@ -115,20 +115,20 @@
     {
       "file": "es.001.jsonl",
       "group": "es",
-      "rows": 17818,
-      "bytes": 11400952
+      "rows": 17844,
+      "bytes": 11414927
     },
     {
       "file": "eu.001.jsonl",
       "group": "eu",
-      "rows": 3711,
-      "bytes": 2162361
+      "rows": 3712,
+      "bytes": 2163031
     },
     {
       "file": "eus.001.jsonl",
       "group": "eus",
       "rows": 647,
-      "bytes": 446467
+      "bytes": 446478
     },
     {
       "file": "fi.001.jsonl",

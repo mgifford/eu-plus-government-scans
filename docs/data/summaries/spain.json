@@ -1,23 +1,23 @@
 {
   "country_code": "SPAIN",
-  "total_relationships": 17099,
+  "total_relationships": 17103,
   "total_source_domains": 242,
   "top_source_domains": [
     {
       "domain": "jcyl.es",
-      "count": 53235
+      "count": 57466
     },
     {
       "domain": "castillalamancha.es",
-      "count": 46949
+      "count": 47259
     },
     {
       "domain": "gva.es",
-      "count": 23510
+      "count": 23596
     },
     {
       "domain": "navarra.es",
-      "count": 9110
+      "count": 11853
     },
     {
       "domain": "aragon.es",
@@ -57,7 +57,7 @@
     },
     {
       "domain": "hacienda.gob.es",
-      "count": 1657
+      "count": 1713
     },
     {
       "domain": "jccm.es",
@@ -100,12 +100,12 @@
       "count": 1028
     },
     {
-      "domain": "valencia.es",
-      "count": 993
+      "domain": "asturias.es",
+      "count": 1025
     },
     {
-      "domain": "asturias.es",
-      "count": 989
+      "domain": "valencia.es",
+      "count": 993
     },
     {
       "domain": "seg-social.es",
@@ -184,6 +184,10 @@
       "count": 472
     },
     {
+      "domain": "mapa.gob.es",
+      "count": 447
+    },
+    {
       "domain": "ayto-caceres.es",
       "count": 446
     },
@@ -198,56 +202,52 @@
     {
       "domain": "congreso.es",
       "count": 415
-    },
-    {
-      "domain": "policia.es",
-      "count": 399
     }
   ],
   "top_target_domains": [
     {
       "domain": "jcyl.es",
-      "count": 36340
+      "count": 39125
     },
     {
       "domain": "castillalamancha.es",
-      "count": 23396
+      "count": 23567
     },
     {
       "domain": "gva.es",
-      "count": 14606
+      "count": 14670
     },
     {
       "domain": "facebook.com",
-      "count": 6067
-    },
-    {
-      "domain": "twitter.com",
-      "count": 5537
-    },
-    {
-      "domain": "youtube.com",
-      "count": 5164
-    },
-    {
-      "domain": "google.com",
-      "count": 4904
-    },
-    {
-      "domain": "googleapis.com",
-      "count": 4824
-    },
-    {
-      "domain": "jccm.es",
-      "count": 4683
-    },
-    {
-      "domain": "instagram.com",
-      "count": 4443
+      "count": 6216
     },
     {
       "domain": "navarra.es",
-      "count": 4286
+      "count": 5711
+    },
+    {
+      "domain": "twitter.com",
+      "count": 5657
+    },
+    {
+      "domain": "youtube.com",
+      "count": 5380
+    },
+    {
+      "domain": "google.com",
+      "count": 5260
+    },
+    {
+      "domain": "googleapis.com",
+      "count": 4991
+    },
+    {
+      "domain": "jccm.es",
+      "count": 4713
+    },
+    {
+      "domain": "instagram.com",
+      "count": 4629
     },
     {
       "domain": "aragon.es",
@@ -259,19 +259,19 @@
     },
     {
       "domain": "googletagmanager.com",
-      "count": 2137
+      "count": 2251
     },
     {
       "domain": "w3.org",
-      "count": 2098
-    },
-    {
-      "domain": "linkedin.com",
-      "count": 2052
+      "count": 2181
     },
     {
       "domain": "educativa.com",
-      "count": 1923
+      "count": 2090
+    },
+    {
+      "domain": "linkedin.com",
+      "count": 2075
     },
     {
       "domain": "juntaex.es",
@@ -287,51 +287,51 @@
     },
     {
       "domain": "gstatic.com",
-      "count": 1577
+      "count": 1594
     },
     {
       "domain": "blogspot.com",
-      "count": 1362
+      "count": 1444
     },
     {
       "domain": "x.com",
-      "count": 1290
-    },
-    {
-      "domain": "redsara.es",
-      "count": 1209
-    },
-    {
-      "domain": "hacienda.gob.es",
-      "count": 1192
+      "count": 1314
     },
     {
       "domain": "google.es",
-      "count": 1185
+      "count": 1222
     },
     {
-      "domain": "flickr.com",
-      "count": 1127
+      "domain": "hacienda.gob.es",
+      "count": 1211
+    },
+    {
+      "domain": "redsara.es",
+      "count": 1211
     },
     {
       "domain": "europa.eu",
-      "count": 1124
+      "count": 1156
+    },
+    {
+      "domain": "flickr.com",
+      "count": 1135
     },
     {
       "domain": "cloudflare.com",
-      "count": 1053
+      "count": 1057
+    },
+    {
+      "domain": "fontawesome.com",
+      "count": 1004
     },
     {
       "domain": "carm.es",
       "count": 998
     },
     {
-      "domain": "fontawesome.com",
-      "count": 997
-    },
-    {
       "domain": "boe.es",
-      "count": 952
+      "count": 958
     },
     {
       "domain": "sanidad.gob.es",
@@ -343,15 +343,15 @@
     },
     {
       "domain": "jsdelivr.net",
-      "count": 868
+      "count": 879
     },
     {
       "domain": "aemet.es",
-      "count": 813
+      "count": 819
     },
     {
       "domain": "defensa.gob.es",
-      "count": 782
+      "count": 783
     },
     {
       "domain": "juntadeandalucia.es",
@@ -362,20 +362,20 @@
       "count": 729
     },
     {
+      "domain": "asturias.es",
+      "count": 674
+    },
+    {
       "domain": "sede.gob.es",
       "count": 664
     },
     {
-      "domain": "administracion.gob.es",
-      "count": 657
-    },
-    {
-      "domain": "asturias.es",
-      "count": 645
-    },
-    {
       "domain": "blogspot.com.es",
-      "count": 639
+      "count": 661
+    },
+    {
+      "domain": "administracion.gob.es",
+      "count": 660
     },
     {
       "domain": "ayto-fuenlabrada.es",
@@ -383,36 +383,36 @@
     },
     {
       "domain": "vimeo.com",
-      "count": 617
+      "count": 623
     },
     {
       "domain": "sharethis.com",
-      "count": 602
-    },
-    {
-      "domain": "bootstrapcdn.com",
-      "count": 586
+      "count": 607
     },
     {
       "domain": "readspeaker.com",
-      "count": 579
+      "count": 601
+    },
+    {
+      "domain": "bootstrapcdn.com",
+      "count": 589
     },
     {
       "domain": "transparencia.gob.es",
-      "count": 548
+      "count": 552
     },
     {
-      "domain": "pinterest.com",
-      "count": 544
+      "domain": "ilunionaccede.es",
+      "count": 552
     }
   ],
   "relationship_types": {
     "script_dependency": 2447,
-    "image_or_media_dependency": 2075,
+    "image_or_media_dependency": 2078,
     "stylesheet_dependency": 2100,
-    "editorial_link": 8767,
+    "editorial_link": 8768,
     "form_destination": 1551,
     "font_or_preload_dependency": 159
   },
-  "generated_at": "2026-12-09T20:50:03.858097+00:00"
+  "generated_at": "2026-12-15T01:27:52.941825+00:00"
 }
