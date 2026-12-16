@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:27:55.637481+00:00",
+  "generated_at": "2026-12-16T02:46:22.935245+00:00",
   "metric": "Share of a country's scanned government domains that load at least one asset from the service.",
   "dependency_types": [
     "font_or_preload_dependency",

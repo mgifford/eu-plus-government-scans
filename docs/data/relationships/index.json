@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T01:27:48.658446+00:00",
+  "generated_at": "2026-12-16T02:46:15.805003+00:00",
   "shard_max_bytes": 33554432,
-  "total_rows": 341182,
-  "total_bytes": 202573585,
+  "total_rows": 341208,
+  "total_bytes": 202612870,
   "shards": [
     {
       "file": "app.001.jsonl",
@@ -199,8 +199,8 @@
     {
       "file": "it.001.jsonl",
       "group": "it",
-      "rows": 16938,
-      "bytes": 10940222
+      "rows": 16964,
+      "bytes": 10979507
     },
     {
       "file": "kh.001.jsonl",
