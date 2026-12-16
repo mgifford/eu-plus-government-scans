@@ -41,9 +41,9 @@ layout: page
 <p style="text-align:center;font-size:0.75em;margin:0.3rem 0 0;color:#555;font-style:italic;">Social media tier distribution</p>
 </div>
 
-_Stats as of 2026-12-16 17:55 UTC — last scan: 2026-12-16_
+_Stats as of 2026-12-16 19:41 UTC — last scan: 2026-12-16_
 
-**496** scan batches run
+**497** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
 **82,637** of **87,690** scanned pages were reachable (**94.2%**)
@@ -146,7 +146,7 @@ Countries ranked by **Digital Sovereignty Score**: the percentage of reachable p
 | Poland | 14,951 | 14,951 | 13,919 | 47.9% | 6,633 | 7,201 | 1,021 | 346 | 7,053 | 837 | 552 | 1,530 | 35 | 50 | 1 | 0 | 0 | 84 | Aug 2026 – Dec 2026 |
 | Portugal | 3,508 | 3,508 | 3,235 | 65.3% | 2,111 | 1,117 | 348 | 97 | 1,030 | 268 | 44 | 765 | 1 | 6 | 2 | 0 | 0 | 5 | Aug 2026 – Nov 2026 |
 | Cyprus | 29 | 29 | 29 | 24.1% | 7 | 21 | 12 | 1 | 22 | 3 | 0 | 17 | 0 | 1 | 1 | 0 | 0 | 1 | Aug 2026 – Dec 2026 |
-| Romania | 807 | 807 | 352 | 60.8% | 211 | 138 | 43 | 8 | 136 | 16 | 5 | 46 | 3 | 0 | 0 | 0 | 0 | 3 | Aug 2026 – Nov 2026 |
+| Romania | 807 | 807 | 352 | 60.8% | 211 | 138 | 43 | 8 | 136 | 16 | 5 | 46 | 3 | 0 | 0 | 0 | 0 | 3 | Aug 2026 – Dec 2026 |
 | Slovakia | 442 | 442 | 418 | 61.0% | 255 | 162 | 19 | 10 | 155 | 57 | 12 | 73 | 0 | 1 | 1 | 0 | 0 | 0 | Aug 2026 – Dec 2026 |
 | Slovenia | 214 | 214 | 208 | 62.0% | 129 | 78 | 25 | 7 | 69 | 13 | 6 | 47 | 0 | 1 | 1 | 0 | 0 | 0 | Aug 2026 – Dec 2026 |
 | Spain | 6,091 | 6,091 | 5,598 | 52.7% | 2,948 | 2,562 | 1,682 | 543 | 1,865 | 565 | 177 | 1,693 | 2 | 86 | 78 | 0 | 0 | 10 | Aug 2026 – Dec 2026 |
