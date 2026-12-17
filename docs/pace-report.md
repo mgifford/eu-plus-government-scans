@@ -3,7 +3,7 @@ title: Scanner Cycle Pace Report
 layout: page
 ---
 
-_Generated: 2026-12-17 06:56 UTC_
+_Generated: 2026-12-17 07:29 UTC_
 
 Whether each scanner is on pace to complete its target cycle (30 days for most
 covered in the last 7 days projected forward against the full eligible corpus.
@@ -14,7 +14,7 @@ Section 11 for the methodology.
 
 | Scanner | Target cycle | Eligible URLs | Corpus covered | Covered (window) | Daily throughput | Projected cycle | Status |
 |---|---|---|---|---|---|---|---|
-| accessibility | 30d | 87,696 | 100.0% (87,690) | 8,080 (last 7d) | 1,154.3/day | 76.0d | 🟢 Caught up |
+| accessibility | 30d | 87,696 | 100.0% (87,690) | 7,647 (last 7d) | 1,092.4/day | 80.3d | 🟢 Caught up |
 | social_media | 30d | 87,696 | 100.0% (87,690) | 10,872 (last 7d) | 1,553.1/day | 56.5d | 🟢 Caught up |
 | technology | 30d | 87,696 | 100.0% (87,690) | 13,229 (last 7d) | 1,889.9/day | 46.4d | 🟢 Caught up |
 | third_party_js | 30d | 87,696 | 100.0% (87,690) | 9,083 (last 7d) | 1,297.6/day | 67.6d | 🟢 Caught up |
