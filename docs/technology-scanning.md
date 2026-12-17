@@ -5,12 +5,12 @@ layout: page
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-17 21:54 UTC — last scan: 2026-12-17_
+_Stats as of 2026-12-17 22:53 UTC — last scan: 2026-12-17_
 
-**530** scan batches run
+**531** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
-**82,472** pages with technology detections (**94.0%** of scanned)
+**82,476** pages with technology detections (**94.1%** of scanned)
 **480** unique technologies identified
 
 ---
@@ -28,7 +28,7 @@ _Stats as of 2026-12-17 21:54 UTC — last scan: 2026-12-17_
 | Denmark | 1,536 | 1,507 | 1,536 | 2026-12-12 |
 | Estonia | 401 | 384 | 401 | 2026-12-12 |
 | Finland | 199 | 191 | 199 | 2026-12-12 |
-| France | 10,009 | 9,384 | 10,009 | 2026-12-09 |
+| France | 10,009 | 9,388 | 10,009 | 2026-12-17 |
 | Germany | 6,599 | 6,495 | 6,599 | 2026-12-17 |
 | Greece | 1,752 | 1,658 | 1,752 | 2026-12-16 |
 | Hungary | 392 | 384 | 392 | 2026-12-12 |
@@ -60,46 +60,46 @@ _Stats as of 2026-12-17 21:54 UTC — last scan: 2026-12-17_
 
 | # | Technology | Pages | Categories |
 |--:|-----------|------:|-----------|
-| 1 | jQuery | **44,038** | JavaScript libraries |
-| 2 | PHP | **26,925** | Programming languages |
-| 3 | Apache | **21,794** | Web servers |
-| 4 | Font Awesome | **20,134** | Font scripts |
-| 5 | Bootstrap | **19,759** | UI frameworks |
+| 1 | jQuery | **44,009** | JavaScript libraries |
+| 2 | PHP | **26,907** | Programming languages |
+| 3 | Apache | **21,787** | Web servers |
+| 4 | Font Awesome | **20,129** | Font scripts |
+| 5 | Bootstrap | **19,746** | UI frameworks |
 | 6 | Google Font API | **17,574** | Font scripts |
-| 7 | Google Tag Manager | **17,423** | Tag managers |
-| 8 | MySQL | **15,659** | Databases |
-| 9 | WordPress | **15,545** | Blogs, CMS |
-| 10 | Nginx | **13,925** | Reverse proxies, Web servers |
-| 11 | jQuery Migrate | **13,223** | JavaScript libraries |
-| 12 | Cloudflare | **7,943** | CDN |
-| 13 | Windows Server | **6,993** | Operating systems |
-| 14 | IIS | **6,886** | Web servers |
-| 15 | jQuery UI | **6,395** | JavaScript libraries |
-| 16 | Microsoft ASP.NET | **6,083** | Web frameworks |
-| 17 | Drupal | **5,724** | CMS |
+| 7 | Google Tag Manager | **17,422** | Tag managers |
+| 8 | MySQL | **15,656** | Databases |
+| 9 | WordPress | **15,542** | Blogs, CMS |
+| 10 | Nginx | **13,917** | Reverse proxies, Web servers |
+| 11 | jQuery Migrate | **13,222** | JavaScript libraries |
+| 12 | Cloudflare | **7,940** | CDN |
+| 13 | Windows Server | **6,992** | Operating systems |
+| 14 | IIS | **6,885** | Web servers |
+| 15 | jQuery UI | **6,386** | JavaScript libraries |
+| 16 | Microsoft ASP.NET | **6,082** | Web frameworks |
+| 17 | Drupal | **5,707** | CMS |
 | 18 | reCAPTCHA | **5,020** | Security |
-| 19 | Yoast SEO | **5,005** | SEO |
+| 19 | Yoast SEO | **5,002** | SEO |
 | 20 | jsDelivr | **4,587** | CDN |
 
 ### Top Technology Categories
 
 | # | Category | Pages |
 |--:|---------|------:|
-| 1 | JavaScript libraries | **86,216** |
-| 2 | Web servers | **48,411** |
-| 3 | Font scripts | **39,004** |
-| 4 | Programming languages | **33,898** |
-| 5 | CMS | **28,406** |
-| 6 | UI frameworks | **25,817** |
-| 7 | Tag managers | **17,454** |
+| 1 | JavaScript libraries | **86,162** |
+| 2 | Web servers | **48,400** |
+| 3 | Font scripts | **38,988** |
+| 4 | Programming languages | **33,888** |
+| 5 | CMS | **28,388** |
+| 6 | UI frameworks | **25,802** |
+| 7 | Tag managers | **17,453** |
 | 8 | CDN | **16,933** |
-| 9 | Databases | **16,409** |
-| 10 | Blogs | **15,697** |
-| 11 | Reverse proxies | **14,526** |
-| 12 | Operating systems | **11,184** |
-| 13 | Web frameworks | **9,313** |
-| 14 | JavaScript frameworks | **8,040** |
-| 15 | Miscellaneous | **5,916** |
+| 9 | Databases | **16,406** |
+| 10 | Blogs | **15,694** |
+| 11 | Reverse proxies | **14,516** |
+| 12 | Operating systems | **11,176** |
+| 13 | Web frameworks | **9,320** |
+| 14 | JavaScript frameworks | **8,045** |
+| 15 | Miscellaneous | **5,923** |
 
 📥 Machine-readable results: [Download machine-readable technology data (JSON)](technology-data.json)
 
