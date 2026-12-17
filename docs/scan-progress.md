@@ -3,7 +3,7 @@ title: Scan Progress Report
 layout: page
 ---
 
-_Generated: 2026-12-17 05:51 UTC_
+_Generated: 2026-12-17 06:25 UTC_
 
 This report tracks how far along each scan type is across all countries. It is regenerated automatically after every scan run.
 
@@ -13,9 +13,9 @@ Coverage is measured as pages scanned out of **87,696** pages available in the s
 
 | Scan Type | Pages Scanned | Available | Coverage | Avg Age |
 |-----------|--------------|-----------|----------|---------|
-| **Combined Reachability** | **82,645 confirmed reachable** | 87,696 | **<span role="img" aria-label="94.2% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:113px;"></span></span><span class="sm-bar__label">94.2%</span></span>** | — |
-| Social Media | 87,696 scanned (82,643 reachable) | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 70.0 days |
-| Technology | 87,696 scanned | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 70.8 days |
+| **Combined Reachability** | **82,648 confirmed reachable** | 87,696 | **<span role="img" aria-label="94.2% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:113px;"></span></span><span class="sm-bar__label">94.2%</span></span>** | — |
+| Social Media | 87,696 scanned (82,646 reachable) | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 69.8 days |
+| Technology | 87,696 scanned | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 70.7 days |
 | Lighthouse | 76,063 scanned | 87,696 | <span role="img" aria-label="86.7% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:104px;"></span></span><span class="sm-bar__label">86.7%</span></span> | 60.0 days |
 | Accessibility Statements | 87,696 scanned | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 76.0 days |
 
@@ -71,7 +71,7 @@ Coverage is measured as pages scanned out of **87,696** pages available in the s
 | Hungary | 392 | 392 | 386 | 168 | 2 | 0 | 216 | 29 | 0 | 0 | 2 | Aug 2026 – Dec 2026 |
 | Iceland | 145 | 145 | 143 | 41 | 0 | 0 | 102 | 8 | 6 | 0 | 0 | Aug 2026 – Dec 2026 |
 | Ireland | 536 | 536 | 503 | 252 | 0 | 21 | 230 | 158 | 42 | 18 | 3 | Aug 2026 – Dec 2026 |
-| Italy | 5,351 | 5,351 | 4,917 | 2,752 | 5 | 16 | 2,144 | 2,016 | 154 | 0 | 21 | Aug 2026 – Dec 2026 |
+| Italy | 5,351 | 5,351 | 4,917 | 2,752 | 5 | 16 | 2,144 | 2,015 | 154 | 0 | 21 | Aug 2026 – Dec 2026 |
 | Latvia | 803 | 803 | 768 | 461 | 0 | 11 | 296 | 274 | 63 | 5 | 6 | Aug 2026 – Dec 2026 |
 | Lithuania | 122 | 122 | 114 | 31 | 0 | 0 | 83 | 2 | 4 | 0 | 0 | Aug 2026 – Dec 2026 |
 | Luxembourg | 573 | 573 | 547 | 162 | 0 | 141 | 244 | 178 | 12 | 141 | 3 | Aug 2026 – Dec 2026 |
@@ -79,7 +79,7 @@ Coverage is measured as pages scanned out of **87,696** pages available in the s
 | Netherlands | 945 | 945 | 915 | 261 | 10 | 67 | 577 | 107 | 85 | 49 | 33 | Aug 2026 – Dec 2026 |
 | Norway | 249 | 249 | 244 | 59 | 2 | 0 | 183 | 4 | 13 | 0 | 2 | Aug 2026 – Dec 2026 |
 | Poland | 14,951 | 14,951 | 13,919 | 7,201 | 35 | 50 | 6,633 | 1,021 | 346 | 1 | 84 | Aug 2026 – Dec 2026 |
-| Portugal | 3,508 | 3,508 | 3,235 | 1,117 | 1 | 6 | 2,111 | 348 | 97 | 2 | 5 | Aug 2026 – Nov 2026 |
+| Portugal | 3,508 | 3,508 | 3,238 | 1,118 | 1 | 6 | 2,113 | 349 | 98 | 2 | 5 | Aug 2026 – Dec 2026 |
 | Cyprus | 29 | 29 | 29 | 21 | 0 | 1 | 7 | 12 | 1 | 1 | 1 | Aug 2026 – Dec 2026 |
 | Romania | 807 | 807 | 352 | 138 | 3 | 0 | 211 | 43 | 8 | 0 | 3 | Aug 2026 – Dec 2026 |
 | Slovakia | 442 | 442 | 418 | 162 | 0 | 1 | 255 | 19 | 10 | 1 | 0 | Aug 2026 – Dec 2026 |
@@ -107,7 +107,7 @@ Coverage is measured as pages scanned out of **87,696** pages available in the s
 | Estonia | 401 | 2026-12-12 |
 | Finland | 199 | 2026-12-12 |
 | France | 10,009 | 2026-12-09 |
-| Germany | 6,599 | 2026-12-02 |
+| Germany | 6,599 | 2026-12-17 |
 | Greece | 1,752 | 2026-12-16 |
 | Hungary | 392 | 2026-12-12 |
 | Iceland | 145 | 2026-12-12 |
