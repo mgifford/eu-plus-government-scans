@@ -3,7 +3,7 @@ title: Scan Progress Report
 layout: page
 ---
 
-_Generated: 2026-12-17 21:20 UTC_
+_Generated: 2026-12-17 21:54 UTC_
 
 This report tracks how far along each scan type is across all countries. It is regenerated automatically after every scan run.
 
@@ -16,8 +16,8 @@ Coverage is measured as pages scanned out of **87,696** pages available in the s
 | **Combined Reachability** | **82,663 confirmed reachable** | 87,696 | **<span role="img" aria-label="94.3% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:113px;"></span></span><span class="sm-bar__label">94.3%</span></span>** | — |
 | Social Media | 87,696 scanned (82,661 reachable) | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 70.0 days |
 | Technology | 87,696 scanned | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 71.1 days |
-| Lighthouse | 76,083 scanned | 87,696 | <span role="img" aria-label="86.8% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:104px;"></span></span><span class="sm-bar__label">86.8%</span></span> | 60.1 days |
-| Accessibility Statements | 87,696 scanned | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 76.2 days |
+| Lighthouse | 76,084 scanned | 87,696 | <span role="img" aria-label="86.8% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:104px;"></span></span><span class="sm-bar__label">86.8%</span></span> | 59.9 days |
+| Accessibility Statements | 87,696 scanned | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 76.0 days |
 
 > **Combined Reachability** counts each URL once if it was confirmed reachable by any scan type. **Avg Age** shows the mean number of days (or hours) since each URL in that scan type was last scanned — lower is fresher.
 
@@ -156,7 +156,7 @@ Coverage is measured as pages scanned out of **87,696** pages available in the s
 | Malta | 588 | 89 | 86 | 80 | 78 | 2026-12-17 |
 | Netherlands | 880 | 91 | 94 | 94 | 88 | 2026-12-17 |
 | Norway | 247 | 91 | 93 | 92 | 89 | 2026-11-23 |
-| Poland | 12,770 | 88 | 86 | 88 | 90 | 2026-12-17 |
+| Poland | 12,771 | 88 | 86 | 88 | 90 | 2026-12-17 |
 | Portugal | 2,482 | 86 | 85 | 88 | 85 | 2026-12-17 |
 | Cyprus | 28 | 81 | 86 | 83 | 86 | 2026-10-21 |
 | Romania | 241 | 89 | 78 | 90 | 84 | 2026-12-17 |
@@ -197,7 +197,7 @@ Checks whether each government page links to an accessibility statement as requi
 | Malta | 610 | 595 | 386 | 381 | 65% | Aug 2026 – Nov 2026 |
 | Netherlands | 945 | 916 | 421 | 413 | 46% | Aug 2026 – Dec 2026 |
 | Norway | 249 | 244 | 115 | 109 | 47% | Aug 2026 – Nov 2026 |
-| Poland | 14,951 | 13,961 | 6,023 | 3,909 | 43% | Aug 2026 – Dec 2026 |
+| Poland | 14,951 | 13,963 | 6,027 | 3,913 | 43% | Aug 2026 – Dec 2026 |
 | Portugal | 3,508 | 3,244 | 876 | 726 | 27% | Aug 2026 – Dec 2026 |
 | Cyprus | 29 | 29 | 2 | 1 | 7% | Aug 2026 – Nov 2026 |
 | Romania | 807 | 354 | 30 | 10 | 8% | Aug 2026 – Dec 2026 |
