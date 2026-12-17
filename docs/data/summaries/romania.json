@@ -1,11 +1,11 @@
 {
   "country_code": "ROMANIA",
-  "total_relationships": 1631,
-  "total_source_domains": 24,
+  "total_relationships": 1628,
+  "total_source_domains": 23,
   "top_source_domains": [
     {
       "domain": "mapn.ro",
-      "count": 7087
+      "count": 7450
     },
     {
       "domain": "politiaromana.ro",
@@ -13,302 +13,298 @@
     },
     {
       "domain": "sibiu.ro",
-      "count": 2318
+      "count": 2732
     },
     {
       "domain": "brasovcity.ro",
-      "count": 1082
+      "count": 1229
     },
     {
       "domain": "pmb.ro",
-      "count": 905
+      "count": 1081
     },
     {
       "domain": "just.ro",
-      "count": 550
+      "count": 564
     },
     {
       "domain": "sri.ro",
-      "count": 282
+      "count": 366
     },
     {
       "domain": "senat.ro",
-      "count": 267
-    },
-    {
-      "domain": "anaf.ro",
-      "count": 260
+      "count": 358
     },
     {
       "domain": "gov.ro",
-      "count": 246
+      "count": 315
     },
     {
-      "domain": "oradea.ro",
-      "count": 246
+      "domain": "anaf.ro",
+      "count": 304
     },
     {
       "domain": "ms.ro",
-      "count": 231
+      "count": 293
+    },
+    {
+      "domain": "oradea.ro",
+      "count": 254
     },
     {
       "domain": "constanta.ro",
-      "count": 108
+      "count": 135
+    },
+    {
+      "domain": "edu.ro",
+      "count": 130
+    },
+    {
+      "domain": "sie.ro",
+      "count": 124
+    },
+    {
+      "domain": "mae.ro",
+      "count": 120
+    },
+    {
+      "domain": "mmediu.ro",
+      "count": 117
     },
     {
       "domain": "asfromania.ro",
       "count": 105
     },
     {
-      "domain": "edu.ro",
-      "count": 103
-    },
-    {
-      "domain": "mae.ro",
-      "count": 96
-    },
-    {
-      "domain": "sie.ro",
-      "count": 93
-    },
-    {
-      "domain": "mmediu.ro",
-      "count": 87
-    },
-    {
       "domain": "onpcsb.ro",
-      "count": 75
+      "count": 100
     },
     {
-      "domain": "bacau.ro",
-      "count": 63
+      "domain": "roaep.ro",
+      "count": 32
     },
     {
       "domain": "cnas.ro",
       "count": 30
     },
     {
-      "domain": "roaep.ro",
-      "count": 24
-    },
-    {
       "domain": "dataprotection.ro",
-      "count": 20
+      "count": 25
     },
     {
       "domain": "insse.ro",
-      "count": 15
+      "count": 20
     }
   ],
   "top_target_domains": [
     {
       "domain": "gov.ro",
-      "count": 2377
+      "count": 2495
     },
     {
       "domain": "mapn.ro",
-      "count": 2273
+      "count": 2374
     },
     {
       "domain": "politiaromana.ro",
-      "count": 1973
+      "count": 1975
     },
     {
       "domain": "sibiu.ro",
-      "count": 1013
+      "count": 1221
     },
     {
       "domain": "pmb.ro",
-      "count": 626
+      "count": 733
     },
     {
       "domain": "googletagmanager.com",
-      "count": 606
+      "count": 628
     },
     {
       "domain": "facebook.com",
-      "count": 585
+      "count": 624
     },
     {
       "domain": "google.com",
-      "count": 446
+      "count": 489
     },
     {
       "domain": "just.ro",
-      "count": 417
+      "count": 435
     },
     {
       "domain": "senat.ro",
-      "count": 366
+      "count": 413
     },
     {
       "domain": "brasovcity.ro",
-      "count": 363
+      "count": 408
     },
     {
       "domain": "sri.ro",
-      "count": 363
-    },
-    {
-      "domain": "nato.int",
-      "count": 346
+      "count": 403
     },
     {
       "domain": "mae.ro",
-      "count": 344
+      "count": 377
+    },
+    {
+      "domain": "nato.int",
+      "count": 363
     },
     {
       "domain": "presidency.ro",
-      "count": 333
-    },
-    {
-      "domain": "certmil.ro",
-      "count": 280
+      "count": 347
     },
     {
       "domain": "europa.eu",
-      "count": 268
+      "count": 293
     },
     {
-      "domain": "cdep.ro",
-      "count": 261
+      "domain": "certmil.ro",
+      "count": 290
     },
     {
       "domain": "googleapis.com",
-      "count": 247
+      "count": 289
+    },
+    {
+      "domain": "cdep.ro",
+      "count": 273
     },
     {
       "domain": "statcounter.com",
-      "count": 244
+      "count": 272
     },
     {
       "domain": "fiipregatit.ro",
-      "count": 240
-    },
-    {
-      "domain": "mfinante.ro",
-      "count": 205
+      "count": 258
     },
     {
       "domain": "instagram.com",
-      "count": 192
+      "count": 216
+    },
+    {
+      "domain": "mfinante.ro",
+      "count": 213
     },
     {
       "domain": "anaf.ro",
-      "count": 184
+      "count": 209
     },
     {
       "domain": "youtube.com",
-      "count": 175
-    },
-    {
-      "domain": "twitter.com",
-      "count": 172
+      "count": 200
     },
     {
       "domain": "ms.ro",
-      "count": 162
+      "count": 196
+    },
+    {
+      "domain": "twitter.com",
+      "count": 195
     },
     {
       "domain": "sts.ro",
-      "count": 161
+      "count": 172
     },
     {
       "domain": "apple.com",
-      "count": 120
-    },
-    {
-      "domain": "mai-dga.ro",
-      "count": 114
+      "count": 136
     },
     {
       "domain": "userway.org",
-      "count": 111
+      "count": 131
+    },
+    {
+      "domain": "mai-dga.ro",
+      "count": 115
+    },
+    {
+      "domain": "jsdelivr.net",
+      "count": 106
+    },
+    {
+      "domain": "bootstrapcdn.com",
+      "count": 96
     },
     {
       "domain": "112.ro",
       "count": 93
     },
     {
-      "domain": "jsdelivr.net",
-      "count": 84
-    },
-    {
-      "domain": "oradea.ro",
-      "count": 76
+      "domain": "jquery.com",
+      "count": 87
     },
     {
       "domain": "defense.ro",
-      "count": 75
+      "count": 85
     },
     {
-      "domain": "bootstrapcdn.com",
-      "count": 72
+      "domain": "sie.ro",
+      "count": 84
     },
     {
       "domain": "cloudflare.com",
-      "count": 69
+      "count": 82
     },
     {
-      "domain": "infocons.ro",
-      "count": 69
+      "domain": "oradea.ro",
+      "count": 82
     },
     {
       "domain": "linkedin.com",
-      "count": 67
+      "count": 78
     },
     {
-      "domain": "jquery.com",
-      "count": 67
+      "domain": "sibiucity.ro",
+      "count": 73
+    },
+    {
+      "domain": "infocons.ro",
+      "count": 71
+    },
+    {
+      "domain": "edu.ro",
+      "count": 68
     },
     {
       "domain": "igpr.ro",
       "count": 63
     },
     {
-      "domain": "sie.ro",
-      "count": 63
-    },
-    {
-      "domain": "edu.ro",
-      "count": 57
-    },
-    {
       "domain": "politiadefrontiera.ro",
-      "count": 57
+      "count": 58
     },
     {
       "domain": "igsu.ro",
-      "count": 54
-    },
-    {
-      "domain": "sibiucity.ro",
-      "count": 54
+      "count": 55
     },
     {
       "domain": "dataprotection.ro",
-      "count": 48
-    },
-    {
-      "domain": "armataromaniei.ro",
-      "count": 47
-    },
-    {
-      "domain": "natohcoe.org",
-      "count": 47
+      "count": 54
     },
     {
       "domain": "map2web.eu",
-      "count": 45
+      "count": 51
+    },
+    {
+      "domain": "armataromaniei.ro",
+      "count": 51
+    },
+    {
+      "domain": "natohcoe.org",
+      "count": 51
     }
   ],
   "relationship_types": {
-    "editorial_link": 984,
+    "editorial_link": 987,
     "image_or_media_dependency": 151,
-    "script_dependency": 196,
-    "stylesheet_dependency": 177,
-    "form_destination": 95,
-    "font_or_preload_dependency": 28
+    "script_dependency": 193,
+    "stylesheet_dependency": 173,
+    "font_or_preload_dependency": 30,
+    "form_destination": 94
   },
-  "generated_at": "2026-12-04T21:11:06.323379+00:00"
+  "generated_at": "2026-12-17T13:15:59.583716+00:00"
 }

@@ -1,15 +1,15 @@
 {
   "country_code": "LUXEMBOURG",
-  "total_relationships": 2127,
+  "total_relationships": 2123,
   "total_source_domains": 39,
   "top_source_domains": [
     {
       "domain": "gouvernement.lu",
-      "count": 11020
+      "count": 11602
     },
     {
       "domain": "public.lu",
-      "count": 9573
+      "count": 10629
     },
     {
       "domain": "uni.lu",
@@ -125,7 +125,7 @@
     },
     {
       "domain": "chl.lu",
-      "count": 55
+      "count": 65
     },
     {
       "domain": "chd.lu",
@@ -163,19 +163,19 @@
   "top_target_domains": [
     {
       "domain": "public.lu",
-      "count": 9289
+      "count": 10101
     },
     {
       "domain": "gouvernement.lu",
-      "count": 4891
+      "count": 5197
     },
     {
       "domain": "facebook.com",
-      "count": 1232
+      "count": 1292
     },
     {
       "domain": "linkedin.com",
-      "count": 1118
+      "count": 1180
     },
     {
       "domain": "uni.lu",
@@ -183,31 +183,31 @@
     },
     {
       "domain": "twitter.com",
-      "count": 825
+      "count": 866
     },
     {
       "domain": "adobedtm.com",
-      "count": 688
+      "count": 768
     },
     {
       "domain": "bsky.app",
-      "count": 671
+      "count": 704
     },
     {
       "domain": "instagram.com",
-      "count": 662
+      "count": 702
     },
     {
       "domain": "etat.lu",
-      "count": 484
+      "count": 491
     },
     {
       "domain": "youtube.com",
-      "count": 445
+      "count": 472
     },
     {
       "domain": "europa.eu",
-      "count": 359
+      "count": 378
     },
     {
       "domain": "googleapis.com",
@@ -243,7 +243,11 @@
     },
     {
       "domain": "cita.lu",
-      "count": 152
+      "count": 154
+    },
+    {
+      "domain": "readspeaker.com",
+      "count": 131
     },
     {
       "domain": "gstatic.com",
@@ -256,10 +260,6 @@
     {
       "domain": "chem.lu",
       "count": 122
-    },
-    {
-      "domain": "readspeaker.com",
-      "count": 108
     },
     {
       "domain": "quilium.io",
@@ -303,11 +303,11 @@
     },
     {
       "domain": "guichet.lu",
-      "count": 76
+      "count": 78
     },
     {
       "domain": "geoportail.lu",
-      "count": 75
+      "count": 78
     },
     {
       "domain": "mersch.lu",
@@ -319,14 +319,14 @@
     },
     {
       "domain": "tiktok.com",
-      "count": 71
-    },
-    {
-      "domain": "petitiounen.lu",
-      "count": 70
+      "count": 73
     },
     {
       "domain": "education.lu",
+      "count": 72
+    },
+    {
+      "domain": "petitiounen.lu",
       "count": 70
     },
     {
@@ -338,37 +338,37 @@
       "count": 69
     },
     {
+      "domain": "services-publics.lu",
+      "count": 65
+    },
+    {
       "domain": "petange.lu",
       "count": 65
     },
     {
-      "domain": "services-publics.lu",
-      "count": 62
+      "domain": "chl.lu",
+      "count": 61
+    },
+    {
+      "domain": "ilr.lu",
+      "count": 60
+    },
+    {
+      "domain": "secu.lu",
+      "count": 60
     },
     {
       "domain": "kaltura.com",
       "count": 60
-    },
-    {
-      "domain": "ilr.lu",
-      "count": 58
-    },
-    {
-      "domain": "secu.lu",
-      "count": 57
-    },
-    {
-      "domain": "rgtr.lu",
-      "count": 56
     }
   ],
   "relationship_types": {
-    "editorial_link": 1187,
+    "editorial_link": 1183,
     "form_destination": 169,
     "image_or_media_dependency": 207,
     "script_dependency": 286,
     "stylesheet_dependency": 248,
     "font_or_preload_dependency": 30
   },
-  "generated_at": "2026-12-04T08:21:57.330247+00:00"
+  "generated_at": "2026-12-17T13:15:59.177503+00:00"
 }

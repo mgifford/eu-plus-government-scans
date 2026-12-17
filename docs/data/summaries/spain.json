@@ -1,103 +1,103 @@
 {
   "country_code": "SPAIN",
-  "total_relationships": 17103,
-  "total_source_domains": 242,
+  "total_relationships": 17090,
+  "total_source_domains": 244,
   "top_source_domains": [
     {
       "domain": "jcyl.es",
-      "count": 57466
+      "count": 61921
     },
     {
       "domain": "castillalamancha.es",
-      "count": 47259
+      "count": 47436
     },
     {
       "domain": "gva.es",
-      "count": 23596
+      "count": 23608
     },
     {
       "domain": "navarra.es",
-      "count": 11853
+      "count": 11928
     },
     {
       "domain": "aragon.es",
-      "count": 5471
+      "count": 5996
     },
     {
       "domain": "madrid.es",
-      "count": 4544
+      "count": 5123
     },
     {
       "domain": "juntaex.es",
-      "count": 3385
+      "count": 3664
     },
     {
       "domain": "caib.es",
-      "count": 2968
+      "count": 3109
     },
     {
       "domain": "sede.gob.es",
-      "count": 2564
+      "count": 2781
     },
     {
       "domain": "ayto-torrejon.es",
-      "count": 2460
+      "count": 2735
     },
     {
       "domain": "sanidad.gob.es",
-      "count": 2028
+      "count": 2104
     },
     {
       "domain": "defensa.gob.es",
-      "count": 1988
+      "count": 2088
     },
     {
       "domain": "carm.es",
-      "count": 1813
+      "count": 1775
     },
     {
       "domain": "hacienda.gob.es",
-      "count": 1713
+      "count": 1741
     },
     {
       "domain": "jccm.es",
-      "count": 1593
-    },
-    {
-      "domain": "cantabria.es",
-      "count": 1497
+      "count": 1735
     },
     {
       "domain": "inaem.gob.es",
-      "count": 1442
+      "count": 1665
+    },
+    {
+      "domain": "cantabria.es",
+      "count": 1574
     },
     {
       "domain": "digital.gob.es",
-      "count": 1390
-    },
-    {
-      "domain": "aemet.es",
-      "count": 1227
-    },
-    {
-      "domain": "juntadeandalucia.es",
-      "count": 1179
-    },
-    {
-      "domain": "ayto-meco.es",
-      "count": 1120
-    },
-    {
-      "domain": "ayto-fuenlabrada.es",
-      "count": 1074
+      "count": 1549
     },
     {
       "domain": "cultura.gob.es",
-      "count": 1046
+      "count": 1432
+    },
+    {
+      "domain": "ayto-meco.es",
+      "count": 1384
+    },
+    {
+      "domain": "aemet.es",
+      "count": 1283
+    },
+    {
+      "domain": "juntadeandalucia.es",
+      "count": 1231
+    },
+    {
+      "domain": "ayto-fuenlabrada.es",
+      "count": 1226
     },
     {
       "domain": "ayto-alcaladehenares.es",
-      "count": 1028
+      "count": 1054
     },
     {
       "domain": "asturias.es",
@@ -105,11 +105,11 @@
     },
     {
       "domain": "valencia.es",
-      "count": 993
+      "count": 1021
     },
     {
       "domain": "seg-social.es",
-      "count": 966
+      "count": 995
     },
     {
       "domain": "miteco.gob.es",
@@ -117,15 +117,15 @@
     },
     {
       "domain": "inclusion.gob.es",
-      "count": 860
-    },
-    {
-      "domain": "mjusticia.gob.es",
-      "count": 800
+      "count": 883
     },
     {
       "domain": "educacionfpydeportes.gob.es",
-      "count": 760
+      "count": 847
+    },
+    {
+      "domain": "mjusticia.gob.es",
+      "count": 833
     },
     {
       "domain": "comercio.gob.es",
@@ -133,161 +133,161 @@
     },
     {
       "domain": "transportes.gob.es",
-      "count": 681
+      "count": 711
     },
     {
       "domain": "consumo.gob.es",
-      "count": 613
+      "count": 677
     },
     {
       "domain": "transparencialocal.gob.es",
       "count": 600
     },
     {
-      "domain": "dgt.es",
-      "count": 569
+      "domain": "administracion.gob.es",
+      "count": 598
+    },
+    {
+      "domain": "ayto-villacanada.es",
+      "count": 587
+    },
+    {
+      "domain": "ayto-smv.es",
+      "count": 571
+    },
+    {
+      "domain": "ine.es",
+      "count": 561
     },
     {
       "domain": "aemps.gob.es",
       "count": 560
     },
     {
-      "domain": "ine.es",
-      "count": 555
+      "domain": "dgt.es",
+      "count": 538
     },
     {
-      "domain": "ayto-villacanada.es",
-      "count": 545
+      "domain": "ayto-nuevobaztan.es",
+      "count": 534
     },
     {
       "domain": "dgt.gob.es",
       "count": 532
     },
     {
-      "domain": "administracion.gob.es",
-      "count": 510
+      "domain": "marbella.es",
+      "count": 514
     },
     {
-      "domain": "ayto-nuevobaztan.es",
-      "count": 502
+      "domain": "zaragoza.es",
+      "count": 497
     },
     {
       "domain": "ayto-pinto.es",
       "count": 495
     },
     {
-      "domain": "ayto-smv.es",
-      "count": 478
-    },
-    {
-      "domain": "zaragoza.es",
-      "count": 472
-    },
-    {
-      "domain": "mapa.gob.es",
-      "count": 447
-    },
-    {
-      "domain": "ayto-caceres.es",
-      "count": 446
-    },
-    {
-      "domain": "igualdad.gob.es",
-      "count": 440
-    },
-    {
-      "domain": "marbella.es",
-      "count": 416
+      "domain": "alhamademurcia.es",
+      "count": 476
     },
     {
       "domain": "congreso.es",
-      "count": 415
+      "count": 470
+    },
+    {
+      "domain": "mapa.gob.es",
+      "count": 461
+    },
+    {
+      "domain": "ayto-caceres.es",
+      "count": 460
     }
   ],
   "top_target_domains": [
     {
       "domain": "jcyl.es",
-      "count": 39125
+      "count": 42831
     },
     {
       "domain": "castillalamancha.es",
-      "count": 23567
+      "count": 23678
     },
     {
       "domain": "gva.es",
-      "count": 14670
+      "count": 14686
     },
     {
       "domain": "facebook.com",
-      "count": 6216
-    },
-    {
-      "domain": "navarra.es",
-      "count": 5711
+      "count": 6461
     },
     {
       "domain": "twitter.com",
-      "count": 5657
+      "count": 5869
+    },
+    {
+      "domain": "navarra.es",
+      "count": 5762
     },
     {
       "domain": "youtube.com",
-      "count": 5380
+      "count": 5574
     },
     {
       "domain": "google.com",
-      "count": 5260
+      "count": 5389
     },
     {
       "domain": "googleapis.com",
-      "count": 4991
+      "count": 5182
     },
     {
       "domain": "jccm.es",
-      "count": 4713
+      "count": 4809
     },
     {
       "domain": "instagram.com",
-      "count": 4629
+      "count": 4799
     },
     {
       "domain": "aragon.es",
-      "count": 2908
+      "count": 3215
     },
     {
       "domain": "madrid.es",
-      "count": 2397
-    },
-    {
-      "domain": "googletagmanager.com",
-      "count": 2251
+      "count": 2696
     },
     {
       "domain": "w3.org",
-      "count": 2181
+      "count": 2419
+    },
+    {
+      "domain": "googletagmanager.com",
+      "count": 2350
+    },
+    {
+      "domain": "linkedin.com",
+      "count": 2193
     },
     {
       "domain": "educativa.com",
       "count": 2090
     },
     {
-      "domain": "linkedin.com",
-      "count": 2075
-    },
-    {
       "domain": "juntaex.es",
-      "count": 1797
+      "count": 1932
     },
     {
       "domain": "caib.es",
-      "count": 1717
+      "count": 1820
     },
     {
       "domain": "ayto-torrejon.es",
-      "count": 1603
+      "count": 1787
     },
     {
       "domain": "gstatic.com",
-      "count": 1594
+      "count": 1625
     },
     {
       "domain": "blogspot.com",
@@ -295,124 +295,124 @@
     },
     {
       "domain": "x.com",
-      "count": 1314
-    },
-    {
-      "domain": "google.es",
-      "count": 1222
-    },
-    {
-      "domain": "hacienda.gob.es",
-      "count": 1211
+      "count": 1411
     },
     {
       "domain": "redsara.es",
-      "count": 1211
+      "count": 1297
+    },
+    {
+      "domain": "hacienda.gob.es",
+      "count": 1240
+    },
+    {
+      "domain": "google.es",
+      "count": 1231
     },
     {
       "domain": "europa.eu",
-      "count": 1156
+      "count": 1211
     },
     {
       "domain": "flickr.com",
-      "count": 1135
+      "count": 1154
     },
     {
       "domain": "cloudflare.com",
-      "count": 1057
+      "count": 1119
     },
     {
       "domain": "fontawesome.com",
-      "count": 1004
-    },
-    {
-      "domain": "carm.es",
-      "count": 998
+      "count": 1024
     },
     {
       "domain": "boe.es",
-      "count": 958
+      "count": 1021
     },
     {
       "domain": "sanidad.gob.es",
-      "count": 948
+      "count": 995
+    },
+    {
+      "domain": "carm.es",
+      "count": 988
     },
     {
       "domain": "insuit.net",
-      "count": 913
+      "count": 955
     },
     {
       "domain": "jsdelivr.net",
-      "count": 879
+      "count": 952
     },
     {
       "domain": "aemet.es",
-      "count": 819
+      "count": 857
     },
     {
       "domain": "defensa.gob.es",
-      "count": 783
+      "count": 821
     },
     {
       "domain": "juntadeandalucia.es",
-      "count": 761
+      "count": 804
     },
     {
       "domain": "cantabria.es",
-      "count": 729
+      "count": 768
     },
     {
-      "domain": "asturias.es",
-      "count": 674
+      "domain": "ayto-fuenlabrada.es",
+      "count": 713
     },
     {
       "domain": "sede.gob.es",
-      "count": 664
+      "count": 709
+    },
+    {
+      "domain": "administracion.gob.es",
+      "count": 692
+    },
+    {
+      "domain": "readspeaker.com",
+      "count": 677
+    },
+    {
+      "domain": "asturias.es",
+      "count": 677
     },
     {
       "domain": "blogspot.com.es",
       "count": 661
     },
     {
-      "domain": "administracion.gob.es",
-      "count": 660
+      "domain": "ilunionaccede.es",
+      "count": 646
     },
     {
-      "domain": "ayto-fuenlabrada.es",
-      "count": 631
+      "domain": "saludcastillayleon.es",
+      "count": 646
+    },
+    {
+      "domain": "turismocastillayleon.com",
+      "count": 646
     },
     {
       "domain": "vimeo.com",
-      "count": 623
-    },
-    {
-      "domain": "sharethis.com",
-      "count": 607
-    },
-    {
-      "domain": "readspeaker.com",
-      "count": 601
+      "count": 629
     },
     {
       "domain": "bootstrapcdn.com",
-      "count": 589
-    },
-    {
-      "domain": "transparencia.gob.es",
-      "count": 552
-    },
-    {
-      "domain": "ilunionaccede.es",
-      "count": 552
+      "count": 616
     }
   ],
   "relationship_types": {
-    "script_dependency": 2447,
-    "image_or_media_dependency": 2078,
-    "stylesheet_dependency": 2100,
-    "editorial_link": 8768,
+    "script_dependency": 2438,
+    "image_or_media_dependency": 2074,
+    "stylesheet_dependency": 2098,
+    "editorial_link": 8775,
     "form_destination": 1551,
-    "font_or_preload_dependency": 159
+    "font_or_preload_dependency": 154
   },
-  "generated_at": "2026-12-15T01:27:52.941825+00:00"
+  "generated_at": "2026-12-17T22:38:41.351348+00:00"
 }

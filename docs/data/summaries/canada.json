@@ -1,7 +1,7 @@
 {
   "country_code": "CANADA",
-  "total_relationships": 327720,
-  "total_source_domains": 9559,
+  "total_relationships": 327748,
+  "total_source_domains": 9562,
   "top_source_domains": [
     {
       "domain": "sachsen.de",
@@ -36,12 +36,12 @@
       "count": 64666
     },
     {
-      "domain": "rlp.de",
-      "count": 54743
+      "domain": "jcyl.es",
+      "count": 57466
     },
     {
-      "domain": "jcyl.es",
-      "count": 53235
+      "domain": "rlp.de",
+      "count": 54743
     },
     {
       "domain": "bayern.de",
@@ -49,7 +49,7 @@
     },
     {
       "domain": "castillalamancha.es",
-      "count": 46949
+      "count": 47259
     },
     {
       "domain": "niedersachsen.de",
@@ -57,7 +57,7 @@
     },
     {
       "domain": "gencat.cat",
-      "count": 41623
+      "count": 41695
     },
     {
       "domain": "nrw.de",
@@ -81,7 +81,7 @@
     },
     {
       "domain": "gva.es",
-      "count": 23510
+      "count": 23596
     },
     {
       "domain": "cultura.gov.it",
@@ -93,7 +93,7 @@
     },
     {
       "domain": "diplo.de",
-      "count": 22197
+      "count": 22611
     },
     {
       "domain": "xunta.gal",
@@ -109,7 +109,7 @@
     },
     {
       "domain": "hessen.de",
-      "count": 18676
+      "count": 18760
     },
     {
       "domain": "torun.pl",
@@ -133,15 +133,15 @@
     },
     {
       "domain": "tarnow.pl",
-      "count": 16041
+      "count": 16073
     },
     {
       "domain": "blog.gov.uk",
-      "count": 15538
+      "count": 15747
     },
     {
       "domain": "scot.nhs.uk",
-      "count": 15239
+      "count": 15268
     },
     {
       "domain": "kk.dk",
@@ -180,38 +180,38 @@
       "count": 12357
     },
     {
+      "domain": "navarra.es",
+      "count": 11853
+    },
+    {
       "domain": "aarhus.dk",
       "count": 11796
     },
     {
-      "domain": "developpement-durable.gouv.fr",
-      "count": 11333
+      "domain": "gouvernement.lu",
+      "count": 11602
     },
     {
-      "domain": "gouvernement.lu",
-      "count": 11020
+      "domain": "developpement-durable.gouv.fr",
+      "count": 11526
     },
     {
       "domain": "epfl.ch",
       "count": 10972
     },
     {
-      "domain": "ostrava.cz",
-      "count": 10438
-    },
-    {
-      "domain": "service.gov.uk",
-      "count": 9598
+      "domain": "public.lu",
+      "count": 10629
     }
   ],
   "top_target_domains": [
     {
       "domain": "facebook.com",
-      "count": 140148
+      "count": 141133
     },
     {
       "domain": "googleapis.com",
-      "count": 114534
+      "count": 115209
     },
     {
       "domain": "sachsen.de",
@@ -223,11 +223,11 @@
     },
     {
       "domain": "instagram.com",
-      "count": 81763
+      "count": 82539
     },
     {
       "domain": "youtube.com",
-      "count": 77693
+      "count": 78401
     },
     {
       "domain": "auvergnerhonealpes.fr",
@@ -235,15 +235,15 @@
     },
     {
       "domain": "google.com",
-      "count": 64556
+      "count": 65279
     },
     {
       "domain": "twitter.com",
-      "count": 64188
+      "count": 64761
     },
     {
       "domain": "linkedin.com",
-      "count": 57899
+      "count": 58380
     },
     {
       "domain": "krakow.pl",
@@ -255,7 +255,7 @@
     },
     {
       "domain": "googletagmanager.com",
-      "count": 52894
+      "count": 53159
     },
     {
       "domain": "rlp.de",
@@ -266,6 +266,10 @@
       "count": 41969
     },
     {
+      "domain": "jcyl.es",
+      "count": 39125
+    },
+    {
       "domain": "poznan.pl",
       "count": 38867
     },
@@ -274,12 +278,8 @@
       "count": 36874
     },
     {
-      "domain": "jcyl.es",
-      "count": 36340
-    },
-    {
       "domain": "cloudflare.com",
-      "count": 34575
+      "count": 34823
     },
     {
       "domain": "bayern.de",
@@ -287,15 +287,15 @@
     },
     {
       "domain": "jsdelivr.net",
-      "count": 33303
+      "count": 33475
     },
     {
       "domain": "gstatic.com",
-      "count": 29600
+      "count": 29745
     },
     {
       "domain": "esteri.it",
-      "count": 28934
+      "count": 28936
     },
     {
       "domain": "nrw.de",
@@ -303,11 +303,11 @@
     },
     {
       "domain": "gencat.cat",
-      "count": 24277
+      "count": 24318
     },
     {
       "domain": "castillalamancha.es",
-      "count": 23396
+      "count": 23567
     },
     {
       "domain": "giustizia.it",
@@ -323,11 +323,11 @@
     },
     {
       "domain": "fontawesome.com",
-      "count": 16572
+      "count": 16624
     },
     {
       "domain": "x.com",
-      "count": 16204
+      "count": 16356
     },
     {
       "domain": "hamburg.de",
@@ -335,15 +335,15 @@
     },
     {
       "domain": "gva.es",
-      "count": 14606
+      "count": 14670
     },
     {
       "domain": "europa.eu",
-      "count": 14484
+      "count": 14574
     },
     {
       "domain": "hessen.de",
-      "count": 14421
+      "count": 14474
     },
     {
       "domain": "haute-garonne.fr",
@@ -351,7 +351,7 @@
     },
     {
       "domain": "unpkg.com",
-      "count": 13746
+      "count": 13880
     },
     {
       "domain": "gdansk.pl",
@@ -359,7 +359,7 @@
     },
     {
       "domain": "bootstrapcdn.com",
-      "count": 12534
+      "count": 12623
     },
     {
       "domain": "uni.opole.pl",
@@ -367,23 +367,23 @@
     },
     {
       "domain": "jquery.com",
-      "count": 11767
+      "count": 11826
     },
     {
       "domain": "paris.fr",
-      "count": 11750
+      "count": 11751
     },
     {
       "domain": "xunta.gal",
       "count": 11708
     },
     {
-      "domain": "cqc.org.uk",
-      "count": 10875
+      "domain": "diplo.de",
+      "count": 10998
     },
     {
-      "domain": "diplo.de",
-      "count": 10794
+      "domain": "cqc.org.uk",
+      "count": 10910
     },
     {
       "domain": "steiermark.at",
@@ -395,24 +395,24 @@
     },
     {
       "domain": "cloudfront.net",
-      "count": 10490
+      "count": 10585
     },
     {
       "domain": "belgium.be",
       "count": 10128
     },
     {
-      "domain": "canada.ca",
-      "count": 10054
+      "domain": "public.lu",
+      "count": 10105
     }
   ],
   "relationship_types": {
-    "editorial_link": 169094,
-    "form_destination": 21816,
-    "image_or_media_dependency": 34315,
-    "script_dependency": 51977,
-    "stylesheet_dependency": 41763,
-    "font_or_preload_dependency": 8755
+    "editorial_link": 169080,
+    "form_destination": 21812,
+    "image_or_media_dependency": 34309,
+    "script_dependency": 51989,
+    "stylesheet_dependency": 41781,
+    "font_or_preload_dependency": 8777
   },
-  "generated_at": "2026-12-14T04:09:34.746471+00:00"
+  "generated_at": "2026-12-17T13:15:59.452862+00:00"
 }

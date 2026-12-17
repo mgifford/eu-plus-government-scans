@@ -5,7 +5,7 @@
   "top_source_domains": [
     {
       "domain": "overheid.nl",
-      "count": 3655
+      "count": 3671
     },
     {
       "domain": "amsterdam.nl",
@@ -207,7 +207,7 @@
   "top_target_domains": [
     {
       "domain": "overheid.nl",
-      "count": 2520
+      "count": 2530
     },
     {
       "domain": "amsterdam.nl",
@@ -311,7 +311,7 @@
     },
     {
       "domain": "rijksoverheid.nl",
-      "count": 336
+      "count": 338
     },
     {
       "domain": "zuid-holland.nl",
@@ -414,5 +414,5 @@
     "script_dependency": 568,
     "stylesheet_dependency": 453
   },
-  "generated_at": "2026-12-04T08:21:57.061177+00:00"
+  "generated_at": "2026-12-17T05:35:23.686771+00:00"
 }

@@ -29,11 +29,11 @@
     },
     {
       "domain": "diplo.de",
-      "count": 22197
+      "count": 22611
     },
     {
       "domain": "hessen.de",
-      "count": 18676
+      "count": 18760
     },
     {
       "domain": "sachsen-anhalt.de",
@@ -53,7 +53,7 @@
     },
     {
       "domain": "bremen.de",
-      "count": 6214
+      "count": 6219
     },
     {
       "domain": "berlin.de",
@@ -61,7 +61,7 @@
     },
     {
       "domain": "duesseldorf.de",
-      "count": 2033
+      "count": 2035
     },
     {
       "domain": "essen.de",
@@ -231,11 +231,11 @@
     },
     {
       "domain": "hessen.de",
-      "count": 14421
+      "count": 14474
     },
     {
       "domain": "diplo.de",
-      "count": 10785
+      "count": 10989
     },
     {
       "domain": "sachsen-anhalt.de",
@@ -243,11 +243,11 @@
     },
     {
       "domain": "facebook.com",
-      "count": 7990
+      "count": 8025
     },
     {
       "domain": "instagram.com",
-      "count": 7739
+      "count": 7768
     },
     {
       "domain": "bund.de",
@@ -259,19 +259,19 @@
     },
     {
       "domain": "twitter.com",
-      "count": 5055
+      "count": 5083
     },
     {
       "domain": "youtube.com",
-      "count": 5016
+      "count": 5019
     },
     {
       "domain": "bremen.de",
-      "count": 4795
+      "count": 4799
     },
     {
       "domain": "linkedin.com",
-      "count": 4074
+      "count": 4076
     },
     {
       "domain": "baden-wuerttemberg.de",
@@ -287,7 +287,7 @@
     },
     {
       "domain": "auswaertiges-amt.de",
-      "count": 2781
+      "count": 2837
     },
     {
       "domain": "etracker.com",
@@ -339,7 +339,7 @@
     },
     {
       "domain": "duesseldorf.de",
-      "count": 1153
+      "count": 1155
     },
     {
       "domain": "brandenburg.de",
@@ -347,7 +347,7 @@
     },
     {
       "domain": "wordpress.org",
-      "count": 1059
+      "count": 1062
     },
     {
       "domain": "jsdelivr.net",
@@ -387,7 +387,7 @@
     },
     {
       "domain": "deutschland.de",
-      "count": 792
+      "count": 809
     },
     {
       "domain": "tiktok.com",
@@ -414,5 +414,5 @@
     "stylesheet_dependency": 2707,
     "form_destination": 2136
   },
-  "generated_at": "2026-12-14T04:09:34.969549+00:00"
+  "generated_at": "2026-12-17T13:15:59.655215+00:00"
 }
