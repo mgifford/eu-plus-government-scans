@@ -1,6 +1,6 @@
 {
   "country_code": "POLAND",
-  "total_relationships": 62921,
+  "total_relationships": 62934,
   "total_source_domains": 2529,
   "top_source_domains": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "domain": "tarnow.pl",
-      "count": 16041
+      "count": 16073
     },
     {
       "domain": "ug.edu.pl",
@@ -196,12 +196,12 @@
       "count": 696
     },
     {
-      "domain": "ksiaznica.szczecin.pl",
-      "count": 687
+      "domain": "um.bydgoszcz.pl",
+      "count": 693
     },
     {
-      "domain": "logistyk-zsl.wroclaw.pl",
-      "count": 682
+      "domain": "ksiaznica.szczecin.pl",
+      "count": 687
     }
   ],
   "top_target_domains": [
@@ -219,11 +219,11 @@
     },
     {
       "domain": "googleapis.com",
-      "count": 35564
+      "count": 35573
     },
     {
       "domain": "facebook.com",
-      "count": 32108
+      "count": 32111
     },
     {
       "domain": "gdansk.pl",
@@ -231,15 +231,15 @@
     },
     {
       "domain": "googletagmanager.com",
-      "count": 12732
+      "count": 12733
     },
     {
       "domain": "instagram.com",
-      "count": 12706
+      "count": 12707
     },
     {
       "domain": "youtube.com",
-      "count": 12370
+      "count": 12374
     },
     {
       "domain": "uni.opole.pl",
@@ -247,11 +247,11 @@
     },
     {
       "domain": "google.com",
-      "count": 12031
+      "count": 12029
     },
     {
       "domain": "gstatic.com",
-      "count": 8889
+      "count": 8890
     },
     {
       "domain": "ug.edu.pl",
@@ -263,11 +263,11 @@
     },
     {
       "domain": "tarnow.pl",
-      "count": 6557
+      "count": 6572
     },
     {
       "domain": "jsdelivr.net",
-      "count": 6131
+      "count": 6133
     },
     {
       "domain": "cloudflare.com",
@@ -291,7 +291,7 @@
     },
     {
       "domain": "linkedin.com",
-      "count": 4051
+      "count": 4052
     },
     {
       "domain": "mixbet.radom.pl",
@@ -407,12 +407,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 34091,
-    "form_destination": 3367,
-    "image_or_media_dependency": 6912,
-    "script_dependency": 8876,
-    "stylesheet_dependency": 7749,
-    "font_or_preload_dependency": 1926
+    "editorial_link": 34094,
+    "form_destination": 3368,
+    "image_or_media_dependency": 6914,
+    "script_dependency": 8878,
+    "stylesheet_dependency": 7752,
+    "font_or_preload_dependency": 1928
   },
-  "generated_at": "2026-12-11T09:44:41.916501+00:00"
+  "generated_at": "2026-12-16T17:33:53.758336+00:00"
 }

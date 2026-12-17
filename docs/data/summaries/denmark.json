@@ -164,12 +164,12 @@
       "count": 285
     },
     {
-      "domain": "aalborg.dk",
-      "count": 275
+      "domain": "odense.dk",
+      "count": 281
     },
     {
-      "domain": "odense.dk",
-      "count": 252
+      "domain": "aalborg.dk",
+      "count": 275
     },
     {
       "domain": "mssb.dk",
@@ -215,7 +215,7 @@
     },
     {
       "domain": "digst.dk",
-      "count": 4725
+      "count": 4727
     },
     {
       "domain": "um.dk",
@@ -227,15 +227,15 @@
     },
     {
       "domain": "facebook.com",
-      "count": 2531
+      "count": 2533
     },
     {
       "domain": "cookieinformation.com",
-      "count": 2186
+      "count": 2188
     },
     {
       "domain": "linkedin.com",
-      "count": 1975
+      "count": 1977
     },
     {
       "domain": "cloudflare.com",
@@ -243,11 +243,11 @@
     },
     {
       "domain": "cludo.com",
-      "count": 1655
+      "count": 1657
     },
     {
       "domain": "borger.dk",
-      "count": 1416
+      "count": 1418
     },
     {
       "domain": "aspnetcdn.com",
@@ -259,7 +259,7 @@
     },
     {
       "domain": "instagram.com",
-      "count": 1285
+      "count": 1287
     },
     {
       "domain": "vejle.dk",
@@ -299,7 +299,7 @@
     },
     {
       "domain": "twitter.com",
-      "count": 804
+      "count": 805
     },
     {
       "domain": "viborg.dk",
@@ -414,5 +414,5 @@
     "stylesheet_dependency": 579,
     "font_or_preload_dependency": 124
   },
-  "generated_at": "2026-12-14T04:09:34.890097+00:00"
+  "generated_at": "2026-12-17T00:36:21.448920+00:00"
 }

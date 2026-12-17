@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T02:46:15.805003+00:00",
+  "generated_at": "2026-12-17T00:36:16.892128+00:00",
   "shard_max_bytes": 33554432,
-  "total_rows": 341208,
-  "total_bytes": 202612870,
+  "total_rows": 341385,
+  "total_bytes": 202721516,
   "shards": [
     {
       "file": "app.001.jsonl",
@@ -56,7 +56,7 @@
       "file": "ch.001.jsonl",
       "group": "ch",
       "rows": 7166,
-      "bytes": 4501110
+      "bytes": 4501144
     },
     {
       "file": "clinic.001.jsonl",
@@ -104,7 +104,7 @@
       "file": "dk.001.jsonl",
       "group": "dk",
       "rows": 4566,
-      "bytes": 2687526
+      "bytes": 2687536
     },
     {
       "file": "ee.001.jsonl",
@@ -223,8 +223,8 @@
     {
       "file": "lv.001.jsonl",
       "group": "lv",
-      "rows": 3490,
-      "bytes": 1992598
+      "rows": 3495,
+      "bytes": 1994867
     },
     {
       "file": "madrid.001.jsonl",
@@ -289,20 +289,20 @@
     {
       "file": "pl.001.jsonl",
       "group": "pl",
-      "rows": 59466,
-      "bytes": 33554203
+      "rows": 59468,
+      "bytes": 33554202
     },
     {
       "file": "pl.002.jsonl",
       "group": "pl",
-      "rows": 6223,
-      "bytes": 3632438
+      "rows": 6248,
+      "bytes": 3645211
     },
     {
       "file": "pt.001.jsonl",
       "group": "pt",
-      "rows": 14676,
-      "bytes": 8136955
+      "rows": 14677,
+      "bytes": 8137412
     },
     {
       "file": "ro.001.jsonl",
@@ -320,7 +320,7 @@
       "file": "scot.001.jsonl",
       "group": "scot",
       "rows": 645,
-      "bytes": 371327
+      "bytes": 371329
     },
     {
       "file": "se.001.jsonl",
@@ -361,14 +361,14 @@
     {
       "file": "uk.001.jsonl",
       "group": "uk",
-      "rows": 59683,
-      "bytes": 33553921
+      "rows": 59667,
+      "bytes": 33554160
     },
     {
       "file": "uk.002.jsonl",
       "group": "uk",
-      "rows": 21920,
-      "bytes": 12339162
+      "rows": 22080,
+      "bytes": 12432025
     },
     {
       "file": "wales.001.jsonl",

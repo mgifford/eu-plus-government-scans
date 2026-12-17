@@ -1,6 +1,6 @@
 {
   "country_code": "PORTUGAL",
-  "total_relationships": 13984,
+  "total_relationships": 13985,
   "total_source_domains": 406,
   "top_source_domains": [
     {
@@ -45,7 +45,7 @@
     },
     {
       "domain": "cm-olhao.pt",
-      "count": 1516
+      "count": 1532
     },
     {
       "domain": "bnportugal.gov.pt",
@@ -156,6 +156,14 @@
       "count": 896
     },
     {
+      "domain": "cm-pacosdeferreira.pt",
+      "count": 884
+    },
+    {
+      "domain": "cm-tavira.pt",
+      "count": 875
+    },
+    {
       "domain": "cm-amadora.pt",
       "count": 873
     },
@@ -166,14 +174,6 @@
     {
       "domain": "mne.gov.pt",
       "count": 873
-    },
-    {
-      "domain": "cm-pacosdeferreira.pt",
-      "count": 868
-    },
-    {
-      "domain": "cm-tavira.pt",
-      "count": 853
     },
     {
       "domain": "cm-monchique.pt",
@@ -207,27 +207,27 @@
   "top_target_domains": [
     {
       "domain": "googleapis.com",
-      "count": 5302
+      "count": 5306
     },
     {
       "domain": "facebook.com",
-      "count": 5037
+      "count": 5045
     },
     {
       "domain": "youtube.com",
-      "count": 4107
+      "count": 4113
     },
     {
       "domain": "instagram.com",
-      "count": 3955
+      "count": 3961
     },
     {
       "domain": "googletagmanager.com",
-      "count": 3547
+      "count": 3550
     },
     {
       "domain": "google.com",
-      "count": 3324
+      "count": 3325
     },
     {
       "domain": "madeira.gov.pt",
@@ -239,15 +239,15 @@
     },
     {
       "domain": "livroreclamacoes.pt",
-      "count": 2151
+      "count": 2152
     },
     {
       "domain": "portugal.gov.pt",
-      "count": 1944
+      "count": 1945
     },
     {
       "domain": "cloudflare.com",
-      "count": 1858
+      "count": 1863
     },
     {
       "domain": "wiremaze.com",
@@ -267,19 +267,19 @@
     },
     {
       "domain": "jsdelivr.net",
-      "count": 1667
+      "count": 1670
     },
     {
       "domain": "azores.gov.pt",
-      "count": 1528
+      "count": 1531
     },
     {
       "domain": "gstatic.com",
-      "count": 1380
+      "count": 1381
     },
     {
       "domain": "linkedin.com",
-      "count": 1375
+      "count": 1377
     },
     {
       "domain": "cm-porto.pt",
@@ -287,7 +287,7 @@
     },
     {
       "domain": "europa.eu",
-      "count": 1167
+      "count": 1171
     },
     {
       "domain": "anmp.pt",
@@ -299,7 +299,7 @@
     },
     {
       "domain": "w3.org",
-      "count": 875
+      "count": 878
     },
     {
       "domain": "cm-alcobaca.pt",
@@ -330,12 +330,12 @@
       "count": 723
     },
     {
-      "domain": "cm-sintra.pt",
-      "count": 711
+      "domain": "cm-olhao.pt",
+      "count": 721
     },
     {
-      "domain": "cm-olhao.pt",
-      "count": 709
+      "domain": "cm-sintra.pt",
+      "count": 711
     },
     {
       "domain": "cm-braga.pt",
@@ -346,12 +346,12 @@
       "count": 699
     },
     {
-      "domain": "jquery.com",
-      "count": 687
+      "domain": "bootstrapcdn.com",
+      "count": 689
     },
     {
-      "domain": "bootstrapcdn.com",
-      "count": 685
+      "domain": "jquery.com",
+      "count": 689
     },
     {
       "domain": "recuperarportugal.gov.pt",
@@ -387,7 +387,7 @@
     },
     {
       "domain": "portugal2020.pt",
-      "count": 555
+      "count": 556
     },
     {
       "domain": "cm-pontedelima.pt",
@@ -403,16 +403,16 @@
     },
     {
       "domain": "autarquia360.com",
-      "count": 533
+      "count": 536
     }
   ],
   "relationship_types": {
     "font_or_preload_dependency": 458,
     "script_dependency": 2183,
     "editorial_link": 7815,
-    "stylesheet_dependency": 1599,
+    "stylesheet_dependency": 1600,
     "form_destination": 762,
     "image_or_media_dependency": 1167
   },
-  "generated_at": "2026-12-12T06:00:15.011473+00:00"
+  "generated_at": "2026-12-17T00:36:21.556922+00:00"
 }

@@ -17,7 +17,7 @@
     },
     {
       "domain": "unige.ch",
-      "count": 8145
+      "count": 8166
     },
     {
       "domain": "bfh.ch",
@@ -55,19 +55,19 @@
     },
     {
       "domain": "unige.ch",
-      "count": 5045
+      "count": 5058
     },
     {
       "domain": "linkedin.com",
-      "count": 3223
+      "count": 3224
     },
     {
       "domain": "youtube.com",
-      "count": 2235
+      "count": 2236
     },
     {
       "domain": "instagram.com",
-      "count": 1881
+      "count": 1882
     },
     {
       "domain": "github.io",
@@ -75,11 +75,11 @@
     },
     {
       "domain": "facebook.com",
-      "count": 1240
+      "count": 1241
     },
     {
       "domain": "twitter.com",
-      "count": 1145
+      "count": 1146
     },
     {
       "domain": "x.com",
@@ -127,7 +127,7 @@
     },
     {
       "domain": "jquery.com",
-      "count": 317
+      "count": 318
     },
     {
       "domain": "uzh.ch",
@@ -139,7 +139,7 @@
     },
     {
       "domain": "cookielaw.org",
-      "count": 224
+      "count": 225
     },
     {
       "domain": "parlament.ch",
@@ -155,7 +155,7 @@
     },
     {
       "domain": "coursera.org",
-      "count": 180
+      "count": 181
     },
     {
       "domain": "arxiv.org",
@@ -250,5 +250,5 @@
     "stylesheet_dependency": 893,
     "form_destination": 475
   },
-  "generated_at": "2026-12-12T06:00:14.733999+00:00"
+  "generated_at": "2026-12-17T00:36:21.243468+00:00"
 }
