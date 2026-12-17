@@ -5,9 +5,9 @@ layout: page
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-17 00:04 UTC — last scan: 2026-12-16_
+_Stats as of 2026-12-17 00:49 UTC — last scan: 2026-12-17_
 
-**526** scan batches run
+**527** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
 **82,462** pages with technology detections (**94.0%** of scanned)
@@ -44,7 +44,7 @@ _Stats as of 2026-12-17 00:04 UTC — last scan: 2026-12-16_
 | Poland | 14,951 | 13,898 | 14,951 | 2026-12-10 |
 | Portugal | 3,508 | 3,212 | 3,508 | 2026-12-16 |
 | Cyprus | 29 | 29 | 29 | 2026-12-13 |
-| Romania | 807 | 352 | 807 | 2026-11-25 |
+| Romania | 807 | 352 | 807 | 2026-12-17 |
 | Slovakia | 442 | 418 | 442 | 2026-12-14 |
 | Slovenia | 214 | 209 | 214 | 2026-12-14 |
 | Spain | 6,091 | 5,589 | 6,091 | 2026-12-08 |
@@ -64,7 +64,7 @@ _Stats as of 2026-12-17 00:04 UTC — last scan: 2026-12-16_
 | 2 | PHP | **26,924** | Programming languages |
 | 3 | Apache | **21,799** | Web servers |
 | 4 | Font Awesome | **20,134** | Font scripts |
-| 5 | Bootstrap | **19,769** | UI frameworks |
+| 5 | Bootstrap | **19,767** | UI frameworks |
 | 6 | Google Font API | **17,579** | Font scripts |
 | 7 | Google Tag Manager | **17,415** | Tag managers |
 | 8 | MySQL | **15,660** | Databases |
@@ -90,7 +90,7 @@ _Stats as of 2026-12-17 00:04 UTC — last scan: 2026-12-16_
 | 3 | Font scripts | **39,009** |
 | 4 | Programming languages | **33,897** |
 | 5 | CMS | **28,402** |
-| 6 | UI frameworks | **25,830** |
+| 6 | UI frameworks | **25,827** |
 | 7 | Tag managers | **17,446** |
 | 8 | CDN | **16,936** |
 | 9 | Databases | **16,410** |

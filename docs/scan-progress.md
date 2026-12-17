@@ -3,7 +3,7 @@ title: Scan Progress Report
 layout: page
 ---
 
-_Generated: 2026-12-17 00:04 UTC_
+_Generated: 2026-12-17 00:49 UTC_
 
 This report tracks how far along each scan type is across all countries. It is regenerated automatically after every scan run.
 
@@ -122,7 +122,7 @@ Coverage is measured as pages scanned out of **87,696** pages available in the s
 | Poland | 14,951 | 2026-12-10 |
 | Portugal | 3,508 | 2026-12-16 |
 | Cyprus | 29 | 2026-12-13 |
-| Romania | 807 | 2026-11-25 |
+| Romania | 807 | 2026-12-17 |
 | Slovakia | 442 | 2026-12-14 |
 | Slovenia | 214 | 2026-12-14 |
 | Spain | 6,091 | 2026-12-08 |

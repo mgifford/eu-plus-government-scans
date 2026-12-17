@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 00:04 UTC",
+  "generated_at": "2026-12-17 00:49 UTC",
   "base_url": "https://mgifford.github.io/eu-plus-government-scans/",
   "note": "Compact cross-reference index: technology → page count, categories, and per-country page counts. For full per-URL drilldown data see the technology-data.json workflow artifact.",
   "by_technology": {
@@ -163,7 +163,7 @@
       }
     },
     "Bootstrap": {
-      "pages": 19769,
+      "pages": 19767,
       "categories": [
         "UI frameworks"
       ],
@@ -193,7 +193,7 @@
         "POLAND": 4846,
         "PORTUGAL": 722,
         "REPUBLIC_OF_CYPRUS": 14,
-        "ROMANIA": 148,
+        "ROMANIA": 146,
         "SLOVAKIA": 96,
         "SLOVENIA": 63,
         "SPAIN": 1859,
@@ -1179,7 +1179,7 @@
       }
     },
     "animate.css": {
-      "pages": 2176,
+      "pages": 2175,
       "categories": [
         "UI frameworks"
       ],
@@ -1205,7 +1205,7 @@
         "POLAND": 978,
         "PORTUGAL": 170,
         "REPUBLIC_OF_CYPRUS": 2,
-        "ROMANIA": 15,
+        "ROMANIA": 14,
         "SLOVAKIA": 9,
         "SLOVENIA": 5,
         "SPAIN": 134,
@@ -8240,7 +8240,7 @@
       ]
     },
     "UI frameworks": {
-      "pages": 25830,
+      "pages": 25827,
       "technologies": [
         "Bootstrap",
         "Bulma",
