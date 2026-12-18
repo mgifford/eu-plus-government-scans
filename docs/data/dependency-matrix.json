@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:38:44.062427+00:00",
+  "generated_at": "2026-12-18T22:28:09.156426+00:00",
   "metric": "Share of a country's scanned government domains that load at least one asset from the service.",
   "dependency_types": [
     "font_or_preload_dependency",
@@ -11,7 +11,7 @@
     {
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
-      "scanned_domains": 3405
+      "scanned_domains": 3401
     },
     {
       "country_code": "POLAND",
@@ -21,7 +21,7 @@
     {
       "country_code": "FRANCE",
       "country": "France",
-      "scanned_domains": 669
+      "scanned_domains": 670
     },
     {
       "country_code": "PORTUGAL",
@@ -41,7 +41,7 @@
     {
       "country_code": "SWEDEN",
       "country": "Sweden",
-      "scanned_domains": 241
+      "scanned_domains": 240
     },
     {
       "country_code": "GERMANY",
@@ -173,12 +173,12 @@
     {
       "service": "googleapis.com",
       "countries": 32,
-      "domains": 4516
+      "domains": 4512
     },
     {
       "service": "googletagmanager.com",
       "countries": 32,
-      "domains": 2781
+      "domains": 2778
     },
     {
       "service": "gstatic.com",
@@ -188,22 +188,22 @@
     {
       "service": "jsdelivr.net",
       "countries": 32,
-      "domains": 1219
+      "domains": 1217
     },
     {
       "service": "fontawesome.com",
       "countries": 32,
-      "domains": 875
+      "domains": 874
     },
     {
       "service": "google.com",
       "countries": 31,
-      "domains": 2186
+      "domains": 2189
     },
     {
       "service": "cloudflare.com",
       "countries": 31,
-      "domains": 1821
+      "domains": 1820
     },
     {
       "service": "jquery.com",
@@ -213,17 +213,17 @@
     {
       "service": "unpkg.com",
       "countries": 29,
-      "domains": 676
+      "domains": 674
     },
     {
       "service": "bootstrapcdn.com",
       "countries": 29,
-      "domains": 590
+      "domains": 589
     },
     {
       "service": "typekit.net",
       "countries": 26,
-      "domains": 306
+      "domains": 305
     },
     {
       "service": "cookiebot.com",
@@ -233,7 +233,7 @@
     {
       "service": "facebook.com",
       "countries": 23,
-      "domains": 224
+      "domains": 225
     },
     {
       "service": "amazonaws.com",
@@ -258,7 +258,7 @@
     {
       "service": "cdn-cookieyes.com",
       "countries": 18,
-      "domains": 187
+      "domains": 188
     },
     {
       "service": "fbcdn.net",
@@ -276,24 +276,24 @@
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "googleapis.com",
-      "domains": 1607,
-      "scanned_domains": 3405,
+      "domains": 1604,
+      "scanned_domains": 3401,
       "percent": 47.2
     },
     {
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "googletagmanager.com",
-      "domains": 1221,
-      "scanned_domains": 3405,
-      "percent": 35.9
+      "domains": 1218,
+      "scanned_domains": 3401,
+      "percent": 35.8
     },
     {
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "gstatic.com",
-      "domains": 612,
-      "scanned_domains": 3405,
+      "domains": 611,
+      "scanned_domains": 3401,
       "percent": 18.0
     },
     {
@@ -301,7 +301,7 @@
       "country": "United Kingdom",
       "service": "jsdelivr.net",
       "domains": 488,
-      "scanned_domains": 3405,
+      "scanned_domains": 3401,
       "percent": 14.3
     },
     {
@@ -309,7 +309,7 @@
       "country": "United Kingdom",
       "service": "fontawesome.com",
       "domains": 409,
-      "scanned_domains": 3405,
+      "scanned_domains": 3401,
       "percent": 12.0
     },
     {
@@ -317,23 +317,23 @@
       "country": "United Kingdom",
       "service": "google.com",
       "domains": 1225,
-      "scanned_domains": 3405,
+      "scanned_domains": 3401,
       "percent": 36.0
     },
     {
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "cloudflare.com",
-      "domains": 972,
-      "scanned_domains": 3405,
-      "percent": 28.5
+      "domains": 971,
+      "scanned_domains": 3401,
+      "percent": 28.6
     },
     {
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "jquery.com",
       "domains": 178,
-      "scanned_domains": 3405,
+      "scanned_domains": 3401,
       "percent": 5.2
     },
     {
@@ -341,15 +341,15 @@
       "country": "United Kingdom",
       "service": "unpkg.com",
       "domains": 339,
-      "scanned_domains": 3405,
+      "scanned_domains": 3401,
       "percent": 10.0
     },
     {
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "bootstrapcdn.com",
-      "domains": 154,
-      "scanned_domains": 3405,
+      "domains": 153,
+      "scanned_domains": 3401,
       "percent": 4.5
     },
     {
@@ -357,7 +357,7 @@
       "country": "United Kingdom",
       "service": "typekit.net",
       "domains": 166,
-      "scanned_domains": 3405,
+      "scanned_domains": 3401,
       "percent": 4.9
     },
     {
@@ -365,15 +365,15 @@
       "country": "United Kingdom",
       "service": "cookiebot.com",
       "domains": 64,
-      "scanned_domains": 3405,
+      "scanned_domains": 3401,
       "percent": 1.9
     },
     {
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "facebook.com",
-      "domains": 27,
-      "scanned_domains": 3405,
+      "domains": 28,
+      "scanned_domains": 3401,
       "percent": 0.8
     },
     {
@@ -381,7 +381,7 @@
       "country": "United Kingdom",
       "service": "amazonaws.com",
       "domains": 141,
-      "scanned_domains": 3405,
+      "scanned_domains": 3401,
       "percent": 4.1
     },
     {
@@ -389,7 +389,7 @@
       "country": "United Kingdom",
       "service": "facebook.net",
       "domains": 60,
-      "scanned_domains": 3405,
+      "scanned_domains": 3401,
       "percent": 1.8
     },
     {
@@ -397,7 +397,7 @@
       "country": "United Kingdom",
       "service": "addtoany.com",
       "domains": 39,
-      "scanned_domains": 3405,
+      "scanned_domains": 3401,
       "percent": 1.1
     },
     {
@@ -405,15 +405,15 @@
       "country": "United Kingdom",
       "service": "arcgis.com",
       "domains": 27,
-      "scanned_domains": 3405,
+      "scanned_domains": 3401,
       "percent": 0.8
     },
     {
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "cdn-cookieyes.com",
-      "domains": 63,
-      "scanned_domains": 3405,
+      "domains": 64,
+      "scanned_domains": 3401,
       "percent": 1.9
     },
     {
@@ -421,7 +421,7 @@
       "country": "United Kingdom",
       "service": "fbcdn.net",
       "domains": 21,
-      "scanned_domains": 3405,
+      "scanned_domains": 3401,
       "percent": 0.6
     },
     {
@@ -429,7 +429,7 @@
       "country": "United Kingdom",
       "service": "cloudfront.net",
       "domains": 364,
-      "scanned_domains": 3405,
+      "scanned_domains": 3401,
       "percent": 10.7
     },
     {
@@ -476,7 +476,7 @@
       "country_code": "POLAND",
       "country": "Poland",
       "service": "google.com",
-      "domains": 373,
+      "domains": 374,
       "scanned_domains": 2461,
       "percent": 15.2
     },
@@ -596,96 +596,96 @@
       "country_code": "FRANCE",
       "country": "France",
       "service": "googleapis.com",
-      "domains": 227,
-      "scanned_domains": 669,
-      "percent": 33.9
+      "domains": 226,
+      "scanned_domains": 670,
+      "percent": 33.7
     },
     {
       "country_code": "FRANCE",
       "country": "France",
       "service": "googletagmanager.com",
       "domains": 90,
-      "scanned_domains": 669,
-      "percent": 13.5
+      "scanned_domains": 670,
+      "percent": 13.4
     },
     {
       "country_code": "FRANCE",
       "country": "France",
       "service": "gstatic.com",
-      "domains": 113,
-      "scanned_domains": 669,
-      "percent": 16.9
+      "domains": 114,
+      "scanned_domains": 670,
+      "percent": 17.0
     },
     {
       "country_code": "FRANCE",
       "country": "France",
       "service": "jsdelivr.net",
-      "domains": 89,
-      "scanned_domains": 669,
-      "percent": 13.3
+      "domains": 88,
+      "scanned_domains": 670,
+      "percent": 13.1
     },
     {
       "country_code": "FRANCE",
       "country": "France",
       "service": "fontawesome.com",
       "domains": 57,
-      "scanned_domains": 669,
+      "scanned_domains": 670,
       "percent": 8.5
     },
     {
       "country_code": "FRANCE",
       "country": "France",
       "service": "google.com",
-      "domains": 89,
-      "scanned_domains": 669,
-      "percent": 13.3
+      "domains": 91,
+      "scanned_domains": 670,
+      "percent": 13.6
     },
     {
       "country_code": "FRANCE",
       "country": "France",
       "service": "cloudflare.com",
-      "domains": 114,
-      "scanned_domains": 669,
-      "percent": 17.0
+      "domains": 115,
+      "scanned_domains": 670,
+      "percent": 17.2
     },
     {
       "country_code": "FRANCE",
       "country": "France",
       "service": "jquery.com",
       "domains": 47,
-      "scanned_domains": 669,
+      "scanned_domains": 670,
       "percent": 7.0
     },
     {
       "country_code": "FRANCE",
       "country": "France",
       "service": "unpkg.com",
-      "domains": 70,
-      "scanned_domains": 669,
-      "percent": 10.5
+      "domains": 68,
+      "scanned_domains": 670,
+      "percent": 10.1
     },
     {
       "country_code": "FRANCE",
       "country": "France",
       "service": "bootstrapcdn.com",
       "domains": 71,
-      "scanned_domains": 669,
+      "scanned_domains": 670,
       "percent": 10.6
     },
     {
       "country_code": "FRANCE",
       "country": "France",
       "service": "typekit.net",
-      "domains": 32,
-      "scanned_domains": 669,
-      "percent": 4.8
+      "domains": 31,
+      "scanned_domains": 670,
+      "percent": 4.6
     },
     {
       "country_code": "FRANCE",
       "country": "France",
       "service": "cookiebot.com",
       "domains": 4,
-      "scanned_domains": 669,
+      "scanned_domains": 670,
       "percent": 0.6
     },
     {
@@ -693,7 +693,7 @@
       "country": "France",
       "service": "facebook.com",
       "domains": 10,
-      "scanned_domains": 669,
+      "scanned_domains": 670,
       "percent": 1.5
     },
     {
@@ -701,7 +701,7 @@
       "country": "France",
       "service": "amazonaws.com",
       "domains": 12,
-      "scanned_domains": 669,
+      "scanned_domains": 670,
       "percent": 1.8
     },
     {
@@ -709,7 +709,7 @@
       "country": "France",
       "service": "facebook.net",
       "domains": 11,
-      "scanned_domains": 669,
+      "scanned_domains": 670,
       "percent": 1.6
     },
     {
@@ -717,7 +717,7 @@
       "country": "France",
       "service": "addtoany.com",
       "domains": 29,
-      "scanned_domains": 669,
+      "scanned_domains": 670,
       "percent": 4.3
     },
     {
@@ -725,7 +725,7 @@
       "country": "France",
       "service": "arcgis.com",
       "domains": 5,
-      "scanned_domains": 669,
+      "scanned_domains": 670,
       "percent": 0.7
     },
     {
@@ -733,7 +733,7 @@
       "country": "France",
       "service": "cdn-cookieyes.com",
       "domains": 1,
-      "scanned_domains": 669,
+      "scanned_domains": 670,
       "percent": 0.1
     },
     {
@@ -741,7 +741,7 @@
       "country": "France",
       "service": "fbcdn.net",
       "domains": 12,
-      "scanned_domains": 669,
+      "scanned_domains": 670,
       "percent": 1.8
     },
     {
@@ -749,7 +749,7 @@
       "country": "France",
       "service": "cloudfront.net",
       "domains": 12,
-      "scanned_domains": 669,
+      "scanned_domains": 670,
       "percent": 1.8
     },
     {
@@ -1237,15 +1237,15 @@
       "country": "Sweden",
       "service": "googleapis.com",
       "domains": 60,
-      "scanned_domains": 241,
-      "percent": 24.9
+      "scanned_domains": 240,
+      "percent": 25.0
     },
     {
       "country_code": "SWEDEN",
       "country": "Sweden",
       "service": "googletagmanager.com",
       "domains": 15,
-      "scanned_domains": 241,
+      "scanned_domains": 240,
       "percent": 6.2
     },
     {
@@ -1253,47 +1253,47 @@
       "country": "Sweden",
       "service": "gstatic.com",
       "domains": 18,
-      "scanned_domains": 241,
+      "scanned_domains": 240,
       "percent": 7.5
     },
     {
       "country_code": "SWEDEN",
       "country": "Sweden",
       "service": "jsdelivr.net",
-      "domains": 17,
-      "scanned_domains": 241,
-      "percent": 7.1
+      "domains": 16,
+      "scanned_domains": 240,
+      "percent": 6.7
     },
     {
       "country_code": "SWEDEN",
       "country": "Sweden",
       "service": "fontawesome.com",
-      "domains": 8,
-      "scanned_domains": 241,
-      "percent": 3.3
+      "domains": 7,
+      "scanned_domains": 240,
+      "percent": 2.9
     },
     {
       "country_code": "SWEDEN",
       "country": "Sweden",
       "service": "google.com",
       "domains": 25,
-      "scanned_domains": 241,
+      "scanned_domains": 240,
       "percent": 10.4
     },
     {
       "country_code": "SWEDEN",
       "country": "Sweden",
       "service": "cloudflare.com",
-      "domains": 27,
-      "scanned_domains": 241,
-      "percent": 11.2
+      "domains": 26,
+      "scanned_domains": 240,
+      "percent": 10.8
     },
     {
       "country_code": "SWEDEN",
       "country": "Sweden",
       "service": "jquery.com",
       "domains": 12,
-      "scanned_domains": 241,
+      "scanned_domains": 240,
       "percent": 5.0
     },
     {
@@ -1301,7 +1301,7 @@
       "country": "Sweden",
       "service": "unpkg.com",
       "domains": 2,
-      "scanned_domains": 241,
+      "scanned_domains": 240,
       "percent": 0.8
     },
     {
@@ -1309,7 +1309,7 @@
       "country": "Sweden",
       "service": "bootstrapcdn.com",
       "domains": 11,
-      "scanned_domains": 241,
+      "scanned_domains": 240,
       "percent": 4.6
     },
     {
@@ -1317,15 +1317,15 @@
       "country": "Sweden",
       "service": "typekit.net",
       "domains": 9,
-      "scanned_domains": 241,
-      "percent": 3.7
+      "scanned_domains": 240,
+      "percent": 3.8
     },
     {
       "country_code": "SWEDEN",
       "country": "Sweden",
       "service": "cookiebot.com",
       "domains": 17,
-      "scanned_domains": 241,
+      "scanned_domains": 240,
       "percent": 7.1
     },
     {
@@ -1333,7 +1333,7 @@
       "country": "Sweden",
       "service": "facebook.com",
       "domains": 1,
-      "scanned_domains": 241,
+      "scanned_domains": 240,
       "percent": 0.4
     },
     {
@@ -1341,7 +1341,7 @@
       "country": "Sweden",
       "service": "amazonaws.com",
       "domains": 3,
-      "scanned_domains": 241,
+      "scanned_domains": 240,
       "percent": 1.2
     },
     {
@@ -1349,7 +1349,7 @@
       "country": "Sweden",
       "service": "facebook.net",
       "domains": 1,
-      "scanned_domains": 241,
+      "scanned_domains": 240,
       "percent": 0.4
     },
     {
@@ -1357,7 +1357,7 @@
       "country": "Sweden",
       "service": "addtoany.com",
       "domains": 0,
-      "scanned_domains": 241,
+      "scanned_domains": 240,
       "percent": 0.0
     },
     {
@@ -1365,7 +1365,7 @@
       "country": "Sweden",
       "service": "arcgis.com",
       "domains": 0,
-      "scanned_domains": 241,
+      "scanned_domains": 240,
       "percent": 0.0
     },
     {
@@ -1373,7 +1373,7 @@
       "country": "Sweden",
       "service": "cdn-cookieyes.com",
       "domains": 3,
-      "scanned_domains": 241,
+      "scanned_domains": 240,
       "percent": 1.2
     },
     {
@@ -1381,7 +1381,7 @@
       "country": "Sweden",
       "service": "fbcdn.net",
       "domains": 0,
-      "scanned_domains": 241,
+      "scanned_domains": 240,
       "percent": 0.0
     },
     {
@@ -1389,7 +1389,7 @@
       "country": "Sweden",
       "service": "cloudfront.net",
       "domains": 1,
-      "scanned_domains": 241,
+      "scanned_domains": 240,
       "percent": 0.4
     },
     {

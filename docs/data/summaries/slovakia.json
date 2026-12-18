@@ -1,11 +1,11 @@
 {
   "country_code": "SLOVAKIA",
-  "total_relationships": 1699,
+  "total_relationships": 1706,
   "total_source_domains": 22,
   "top_source_domains": [
     {
       "domain": "gov.sk",
-      "count": 13406
+      "count": 13535
     },
     {
       "domain": "zilina.sk",
@@ -25,7 +25,7 @@
     },
     {
       "domain": "kosice.sk",
-      "count": 789
+      "count": 826
     },
     {
       "domain": "banskabystrica.sk",
@@ -56,16 +56,16 @@
       "count": 257
     },
     {
+      "domain": "mfsr.sk",
+      "count": 130
+    },
+    {
       "domain": "nbs.sk",
       "count": 111
     },
     {
-      "domain": "mfsr.sk",
-      "count": 104
-    },
-    {
       "domain": "nitra.sk",
-      "count": 91
+      "count": 110
     },
     {
       "domain": "mindop.sk",
@@ -95,19 +95,19 @@
   "top_target_domains": [
     {
       "domain": "gov.sk",
-      "count": 7278
+      "count": 7363
     },
     {
       "domain": "slovensko.sk",
-      "count": 1127
+      "count": 1131
     },
     {
       "domain": "facebook.com",
-      "count": 818
+      "count": 825
     },
     {
       "domain": "googleapis.com",
-      "count": 818
+      "count": 825
     },
     {
       "domain": "zilina.sk",
@@ -119,7 +119,7 @@
     },
     {
       "domain": "googletagmanager.com",
-      "count": 580
+      "count": 582
     },
     {
       "domain": "trnava.sk",
@@ -127,27 +127,27 @@
     },
     {
       "domain": "instagram.com",
-      "count": 520
+      "count": 524
     },
     {
       "domain": "google.com",
-      "count": 477
+      "count": 481
     },
     {
       "domain": "youtube.com",
-      "count": 395
+      "count": 399
     },
     {
       "domain": "kosice.sk",
-      "count": 379
+      "count": 392
     },
     {
       "domain": "linkedin.com",
-      "count": 367
+      "count": 370
     },
     {
       "domain": "europa.eu",
-      "count": 297
+      "count": 309
     },
     {
       "domain": "banskabystrica.sk",
@@ -155,7 +155,7 @@
     },
     {
       "domain": "gstatic.com",
-      "count": 227
+      "count": 230
     },
     {
       "domain": "jsdelivr.net",
@@ -214,19 +214,23 @@
       "count": 72
     },
     {
+      "domain": "windows.net",
+      "count": 68
+    },
+    {
       "domain": "cinemaware.eu",
       "count": 68
     },
     {
-      "domain": "windows.net",
+      "domain": "nitra.sk",
       "count": 65
     },
     {
-      "domain": "plausible.io",
-      "count": 60
+      "domain": "planobnovy.sk",
+      "count": 63
     },
     {
-      "domain": "planobnovy.sk",
+      "domain": "plausible.io",
       "count": 60
     },
     {
@@ -239,14 +243,14 @@
     },
     {
       "domain": "mpsvr.sk",
-      "count": 54
-    },
-    {
-      "domain": "nitra.sk",
-      "count": 54
+      "count": 55
     },
     {
       "domain": "slov-lex.sk",
+      "count": 51
+    },
+    {
+      "domain": "microsoft.com",
       "count": 50
     },
     {
@@ -258,12 +262,12 @@
       "count": 49
     },
     {
-      "domain": "microsoft.com",
-      "count": 49
-    },
-    {
       "domain": "bootstrapcdn.com",
       "count": 45
+    },
+    {
+      "domain": "pomosam.sk",
+      "count": 40
     },
     {
       "domain": "eures.sk",
@@ -275,32 +279,28 @@
     },
     {
       "domain": "pohladavkystatu.sk",
-      "count": 39
+      "count": 40
+    },
+    {
+      "domain": "mfsr.sk",
+      "count": 40
     },
     {
       "domain": "ustavnysud.sk",
       "count": 39
     },
     {
-      "domain": "pomosam.sk",
-      "count": 38
-    },
-    {
       "domain": "google-analytics.com",
-      "count": 38
-    },
-    {
-      "domain": "goo.gl",
       "count": 38
     }
   ],
   "relationship_types": {
-    "editorial_link": 953,
-    "image_or_media_dependency": 159,
-    "script_dependency": 238,
-    "stylesheet_dependency": 193,
+    "editorial_link": 955,
+    "image_or_media_dependency": 160,
+    "script_dependency": 239,
+    "stylesheet_dependency": 194,
     "form_destination": 110,
-    "font_or_preload_dependency": 46
+    "font_or_preload_dependency": 48
   },
-  "generated_at": "2026-12-05T20:44:26.768524+00:00"
+  "generated_at": "2026-12-18T18:29:42.926518+00:00"
 }

@@ -1,6 +1,6 @@
 {
   "country_code": "CZECHIA",
-  "total_relationships": 2593,
+  "total_relationships": 2594,
   "total_source_domains": 54,
   "top_source_domains": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "domain": "brno.cz",
-      "count": 4418
+      "count": 4893
     },
     {
       "domain": "justice.cz",
@@ -211,7 +211,7 @@
     },
     {
       "domain": "brno.cz",
-      "count": 2140
+      "count": 2394
     },
     {
       "domain": "justice.cz",
@@ -219,19 +219,19 @@
     },
     {
       "domain": "facebook.com",
-      "count": 949
+      "count": 978
     },
     {
       "domain": "googleapis.com",
       "count": 929
     },
     {
-      "domain": "plzensky-kraj.cz",
-      "count": 508
+      "domain": "instagram.com",
+      "count": 511
     },
     {
-      "domain": "instagram.com",
-      "count": 490
+      "domain": "plzensky-kraj.cz",
+      "count": 508
     },
     {
       "domain": "kraj-lbc.cz",
@@ -243,11 +243,11 @@
     },
     {
       "domain": "twitter.com",
-      "count": 438
+      "count": 449
     },
     {
       "domain": "youtube.com",
-      "count": 424
+      "count": 447
     },
     {
       "domain": "psp.cz",
@@ -282,16 +282,16 @@
       "count": 300
     },
     {
+      "domain": "google.com",
+      "count": 291
+    },
+    {
       "domain": "msmt.cz",
       "count": 288
     },
     {
       "domain": "liberec.cz",
       "count": 287
-    },
-    {
-      "domain": "google.com",
-      "count": 286
     },
     {
       "domain": "mf.gov.cz",
@@ -338,6 +338,10 @@
       "count": 180
     },
     {
+      "domain": "smlouvy.gov.cz",
+      "count": 177
+    },
+    {
       "domain": "portal.gov.cz",
       "count": 175
     },
@@ -348,10 +352,6 @@
     {
       "domain": "jquery.com",
       "count": 171
-    },
-    {
-      "domain": "smlouvy.gov.cz",
-      "count": 168
     },
     {
       "domain": "nzip.cz",
@@ -367,7 +367,7 @@
     },
     {
       "domain": "x.com",
-      "count": 122
+      "count": 128
     },
     {
       "domain": "bezstavy.cz",
@@ -383,7 +383,7 @@
     },
     {
       "domain": "arcgis.com",
-      "count": 111
+      "count": 117
     },
     {
       "domain": "tenderarena.cz",
@@ -391,7 +391,7 @@
     },
     {
       "domain": "mvcr.cz",
-      "count": 107
+      "count": 110
     },
     {
       "domain": "zdravaova.cz",
@@ -407,12 +407,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 1537,
+    "editorial_link": 1538,
     "script_dependency": 317,
     "stylesheet_dependency": 271,
     "form_destination": 158,
     "image_or_media_dependency": 236,
     "font_or_preload_dependency": 74
   },
-  "generated_at": "2026-12-05T20:44:26.862383+00:00"
+  "generated_at": "2026-12-18T04:51:32.413216+00:00"
 }
