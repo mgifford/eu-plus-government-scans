@@ -5,9 +5,9 @@ layout: page
 
 <!-- ACCESSIBILITY_STATS_START -->
 
-_Stats as of 2026-12-18 21:21 UTC — last scan: 2026-12-18_
+_Stats as of 2026-12-18 21:54 UTC — last scan: 2026-12-18_
 
-**641** scan batches run
+**642** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
 **82,662** of **87,690** scanned pages were reachable (**94.3%**)
