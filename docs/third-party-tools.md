@@ -5,14 +5,14 @@ layout: page
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-18 06:28 UTC — last scan: 2026-12-17_
+_Stats as of 2026-12-18 07:02 UTC — last scan: 2026-12-18_
 
-**627** scan batches run
+**628** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
-**82,443** of **87,690** scanned pages were reachable (**94.0%**)
-**40,249** reachable pages loaded at least one third-party script (**48.8%** of reachable)
-**45,940** known third-party service loads identified
+**82,446** of **87,690** scanned pages were reachable (**94.0%**)
+**40,260** reachable pages loaded at least one third-party script (**48.8%** of reachable)
+**45,875** known third-party service loads identified
 **26** unique known services across **17** categories
 
 ---
@@ -43,7 +43,7 @@ _Stats as of 2026-12-18 06:28 UTC — last scan: 2026-12-17_
 | Malta | 610 | 610 | 595 | 467 | 124 | 78.5 | 20.8 | 2026-11-28 |
 | Netherlands | 945 | 945 | 916 | 378 | 269 | 41.3 | 29.4 | 2026-12-07 |
 | Norway | 249 | 249 | 244 | 137 | 106 | 56.1 | 43.4 | 2026-11-28 |
-| Poland | 14,951 | 14,951 | 13,767 | 7,315 | 9,842 | 53.1 | 71.5 | 2026-12-15 |
+| Poland | 14,951 | 14,951 | 13,770 | 7,326 | 9,777 | 53.2 | 71.0 | 2026-12-18 |
 | Portugal | 3,508 | 3,508 | 3,252 | 1,374 | 2,154 | 42.3 | 66.2 | 2026-12-17 |
 | Cyprus | 29 | 29 | 29 | 19 | 21 | 65.5 | 72.4 | 2026-11-28 |
 | Romania | 807 | 807 | 352 | 256 | 255 | 72.7 | 72.4 | 2026-12-14 |
@@ -62,13 +62,13 @@ _Stats as of 2026-12-18 06:28 UTC — last scan: 2026-12-17_
 
 | # | Service | Loads |
 |--:|---------|------:|
-| 1 | Google Analytics (GA4) | **8,561** |
-| 2 | cdnjs (Cloudflare CDN) | **7,685** |
-| 3 | jsDelivr CDN | **5,989** |
-| 4 | Google reCAPTCHA | **4,851** |
-| 5 | Google Tag Manager | **4,262** |
-| 6 | Google Hosted Libraries | **3,208** |
-| 7 | unpkg CDN | **2,894** |
+| 1 | Google Analytics (GA4) | **8,547** |
+| 2 | cdnjs (Cloudflare CDN) | **7,675** |
+| 3 | jsDelivr CDN | **5,985** |
+| 4 | Google reCAPTCHA | **4,843** |
+| 5 | Google Tag Manager | **4,240** |
+| 6 | Google Hosted Libraries | **3,204** |
+| 7 | unpkg CDN | **2,889** |
 | 8 | jQuery | **2,298** |
 | 9 | Font Awesome | **2,026** |
 | 10 | Bootstrap | **907** |
@@ -77,7 +77,7 @@ _Stats as of 2026-12-18 06:28 UTC — last scan: 2026-12-17_
 | 13 | Facebook Pixel | **436** |
 | 14 | CookieInformation | **396** |
 | 15 | OneTrust | **311** |
-| 16 | Cloudflare Turnstile / Challenge | **265** |
+| 16 | Cloudflare Turnstile / Challenge | **267** |
 | 17 | Sentry | **225** |
 | 18 | Google Analytics (Universal) | **85** |
 | 19 | Usercentrics | **60** |
@@ -87,13 +87,13 @@ _Stats as of 2026-12-18 06:28 UTC — last scan: 2026-12-17_
 
 | # | Service | Reachable Pages | Prevalence of Reachable Pages |
 |--:|---------|----------------:|------------------------------:|
-| 1 | Google Analytics (GA4) | **8,354** | **44.6%** |
-| 2 | Google reCAPTCHA | **4,577** | **24.4%** |
-| 3 | Google Tag Manager | **4,077** | **21.8%** |
-| 4 | jsDelivr CDN | **4,053** | **21.6%** |
-| 5 | cdnjs (Cloudflare CDN) | **3,888** | **20.8%** |
-| 6 | Google Hosted Libraries | **2,919** | **15.6%** |
-| 7 | unpkg CDN | **2,217** | **11.8%** |
+| 1 | Google Analytics (GA4) | **8,340** | **44.5%** |
+| 2 | Google reCAPTCHA | **4,570** | **24.4%** |
+| 3 | Google Tag Manager | **4,060** | **21.7%** |
+| 4 | jsDelivr CDN | **4,049** | **21.6%** |
+| 5 | cdnjs (Cloudflare CDN) | **3,881** | **20.7%** |
+| 6 | Google Hosted Libraries | **2,915** | **15.6%** |
+| 7 | unpkg CDN | **2,213** | **11.8%** |
 | 8 | jQuery | **1,932** | **10.3%** |
 | 9 | Font Awesome | **1,650** | **8.8%** |
 | 10 | Bootstrap | **900** | **4.8%** |
@@ -101,7 +101,7 @@ _Stats as of 2026-12-18 06:28 UTC — last scan: 2026-12-17_
 | 12 | Adobe Dynamic Tag Management / Launch | **505** | **2.7%** |
 | 13 | Facebook Pixel | **422** | **2.3%** |
 | 14 | CookieInformation | **396** | **2.1%** |
-| 15 | Cloudflare Turnstile / Challenge | **262** | **1.4%** |
+| 15 | Cloudflare Turnstile / Challenge | **264** | **1.4%** |
 | 16 | OneTrust | **211** | **1.1%** |
 | 17 | Sentry | **210** | **1.1%** |
 | 18 | Google Analytics (Universal) | **84** | **0.4%** |
@@ -112,12 +112,12 @@ _Stats as of 2026-12-18 06:28 UTC — last scan: 2026-12-17_
 
 | # | Category | Loads |
 |--:|----------|------:|
-| 1 | CDN | **19,776** |
-| 2 | Analytics | **9,672** |
-| 3 | JavaScript Library | **5,506** |
-| 4 | Security | **5,116** |
-| 5 | CAPTCHA | **4,851** |
-| 6 | Tag Manager | **4,770** |
+| 1 | CDN | **19,753** |
+| 2 | Analytics | **9,658** |
+| 3 | JavaScript Library | **5,502** |
+| 4 | Security | **5,110** |
+| 5 | CAPTCHA | **4,843** |
+| 6 | Tag Manager | **4,748** |
 | 7 | Icon Library | **2,026** |
 | 8 | Cookie Consent | **1,575** |
 | 9 | UI Framework | **907** |
@@ -134,8 +134,8 @@ Infrastructure-heavy categories (CDNs, core libraries, and UI assets):
 
 | # | Infrastructure Category | Loads |
 |--:|--------------------------|------:|
-| 1 | CDN | **19,776** |
-| 2 | JavaScript Library | **5,506** |
+| 1 | CDN | **19,753** |
+| 2 | JavaScript Library | **5,502** |
 | 3 | Icon Library | **2,026** |
 | 4 | UI Framework | **907** |
 
@@ -143,10 +143,10 @@ Policy-relevant categories (tracking, consent, support, and security tooling):
 
 | # | Policy-Relevant Category | Loads |
 |--:|--------------------------|------:|
-| 1 | Analytics | **9,672** |
-| 2 | Security | **5,116** |
-| 3 | CAPTCHA | **4,851** |
-| 4 | Tag Manager | **4,770** |
+| 1 | Analytics | **9,658** |
+| 2 | Security | **5,110** |
+| 3 | CAPTCHA | **4,843** |
+| 4 | Tag Manager | **4,748** |
 | 5 | Cookie Consent | **1,575** |
 | 6 | Advertising | **436** |
 | 7 | Error Tracking | **225** |
@@ -165,13 +165,13 @@ Policy-relevant categories (tracking, consent, support, and security tooling):
 | 2 | `translate.google.com` | **2,444** | **2,441** |
 | 3 | `cdn.ecollege.haute-garonne.fr` | **2,412** | **269** |
 | 4 | `www.cqc.org.uk` | **1,849** | **1,830** |
-| 5 | `maps.googleapis.com` | **1,674** | **1,656** |
+| 5 | `maps.googleapis.com` | **1,676** | **1,658** |
 | 6 | `content.powerapps.com` | **1,546** | **128** |
 | 7 | `static.parastorage.com` | **1,399** | **140** |
 | 8 | `www.styleguide.sachsen.de` | **1,275** | **319** |
 | 9 | `cc.cdn.civiccomputing.com` | **1,000** | **997** |
 | 10 | `ajax.aspnetcdn.com` | **877** | **435** |
-| 11 | `cdn-cookieyes.com` | **837** | **830** |
+| 11 | `cdn-cookieyes.com` | **839** | **832** |
 | 12 | `d2m1owqtx0c1qg.cloudfront.net` | **804** | **417** |
 | 13 | `dksxg5o1pn16c.cloudfront.net` | **777** | **57** |
 | 14 | `cdn.xl.pt` | **777** | **16** |
