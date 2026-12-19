@@ -65,7 +65,7 @@
     },
     {
       "domain": "viljandi.ee",
-      "count": 571
+      "count": 607
     },
     {
       "domain": "kaitseministeerium.ee",
@@ -143,7 +143,7 @@
     },
     {
       "domain": "facebook.com",
-      "count": 1057
+      "count": 1059
     },
     {
       "domain": "parnu.ee",
@@ -191,7 +191,7 @@
     },
     {
       "domain": "flickr.com",
-      "count": 341
+      "count": 342
     },
     {
       "domain": "riigikantselei.ee",
@@ -218,12 +218,16 @@
       "count": 281
     },
     {
+      "domain": "googletagmanager.com",
+      "count": 265
+    },
+    {
       "domain": "kriis.ee",
       "count": 263
     },
     {
-      "domain": "googletagmanager.com",
-      "count": 263
+      "domain": "viljandi.ee",
+      "count": 260
     },
     {
       "domain": "kul.ee",
@@ -236,10 +240,6 @@
     {
       "domain": "kaitseministeerium.ee",
       "count": 254
-    },
-    {
-      "domain": "viljandi.ee",
-      "count": 247
     },
     {
       "domain": "fin.ee",
@@ -271,7 +271,7 @@
     },
     {
       "domain": "google.com",
-      "count": 147
+      "count": 149
     },
     {
       "domain": "prokuratuur.ee",
@@ -294,15 +294,15 @@
       "count": 105
     },
     {
+      "domain": "fontawesome.com",
+      "count": 96
+    },
+    {
       "domain": "tehik.ee",
       "count": 95
     },
     {
       "domain": "politsei.ee",
-      "count": 94
-    },
-    {
-      "domain": "fontawesome.com",
       "count": 94
     },
     {
@@ -342,5 +342,5 @@
     "stylesheet_dependency": 186,
     "font_or_preload_dependency": 25
   },
-  "generated_at": "2026-12-07T07:49:43.178519+00:00"
+  "generated_at": "2026-12-19T04:47:28.023756+00:00"
 }

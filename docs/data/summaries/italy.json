@@ -1,6 +1,6 @@
 {
   "country_code": "ITALY",
-  "total_relationships": 16485,
+  "total_relationships": 16480,
   "total_source_domains": 152,
   "top_source_domains": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "domain": "cultura.gov.it",
-      "count": 23045
+      "count": 23881
     },
     {
       "domain": "regione.lombardia.it",
@@ -88,12 +88,12 @@
       "count": 2136
     },
     {
-      "domain": "lavoro.gov.it",
-      "count": 2015
+      "domain": "comune.torino.it",
+      "count": 2032
     },
     {
-      "domain": "comune.torino.it",
-      "count": 1960
+      "domain": "lavoro.gov.it",
+      "count": 2015
     },
     {
       "domain": "regione.sicilia.it",
@@ -121,7 +121,7 @@
     },
     {
       "domain": "regione.piemonte.it",
-      "count": 1408
+      "count": 1417
     },
     {
       "domain": "comune.perugia.it",
@@ -215,27 +215,27 @@
     },
     {
       "domain": "facebook.com",
-      "count": 12676
+      "count": 12736
     },
     {
       "domain": "cultura.gov.it",
-      "count": 10737
+      "count": 11107
     },
     {
       "domain": "youtube.com",
-      "count": 10101
+      "count": 10134
     },
     {
       "domain": "twitter.com",
-      "count": 10032
+      "count": 10042
     },
     {
       "domain": "agid.gov.it",
-      "count": 8327
+      "count": 8357
     },
     {
       "domain": "instagram.com",
-      "count": 7906
+      "count": 7944
     },
     {
       "domain": "regione.lombardia.it",
@@ -255,7 +255,7 @@
     },
     {
       "domain": "googleapis.com",
-      "count": 3973
+      "count": 3995
     },
     {
       "domain": "viaggiaresicuri.it",
@@ -271,7 +271,7 @@
     },
     {
       "domain": "whatsapp.com",
-      "count": 3286
+      "count": 3289
     },
     {
       "domain": "comune.parma.it",
@@ -279,7 +279,7 @@
     },
     {
       "domain": "linkedin.com",
-      "count": 3090
+      "count": 3093
     },
     {
       "domain": "regione.campania.it",
@@ -306,20 +306,20 @@
       "count": 2369
     },
     {
+      "domain": "beniculturali.it",
+      "count": 1964
+    },
+    {
       "domain": "google.com",
-      "count": 1928
+      "count": 1936
     },
     {
       "domain": "comune.bologna.it",
       "count": 1913
     },
     {
-      "domain": "beniculturali.it",
-      "count": 1882
-    },
-    {
       "domain": "googletagmanager.com",
-      "count": 1881
+      "count": 1887
     },
     {
       "domain": "csm.it",
@@ -335,11 +335,11 @@
     },
     {
       "domain": "jsdelivr.net",
-      "count": 1598
+      "count": 1600
     },
     {
       "domain": "interno.gov.it",
-      "count": 1544
+      "count": 1545
     },
     {
       "domain": "comune.genova.it",
@@ -351,7 +351,7 @@
     },
     {
       "domain": "cloudflare.com",
-      "count": 1261
+      "count": 1269
     },
     {
       "domain": "municipiumapp.it",
@@ -367,15 +367,15 @@
     },
     {
       "domain": "t.me",
-      "count": 1115
+      "count": 1116
+    },
+    {
+      "domain": "comune.torino.it",
+      "count": 1106
     },
     {
       "domain": "difesa.it",
       "count": 1064
-    },
-    {
-      "domain": "comune.torino.it",
-      "count": 1061
     },
     {
       "domain": "comune.modena.it",
@@ -394,25 +394,25 @@
       "count": 853
     },
     {
+      "domain": "italia.it",
+      "count": 852
+    },
+    {
       "domain": "comune.messina.it",
       "count": 851
     },
     {
-      "domain": "italia.it",
-      "count": 849
-    },
-    {
       "domain": "regione.piemonte.it",
-      "count": 833
+      "count": 843
     }
   ],
   "relationship_types": {
     "script_dependency": 2653,
-    "editorial_link": 7674,
-    "image_or_media_dependency": 2074,
+    "editorial_link": 7671,
+    "image_or_media_dependency": 2072,
     "stylesheet_dependency": 2356,
     "form_destination": 1458,
     "font_or_preload_dependency": 270
   },
-  "generated_at": "2026-12-18T04:51:32.495558+00:00"
+  "generated_at": "2026-12-19T17:23:55.144993+00:00"
 }

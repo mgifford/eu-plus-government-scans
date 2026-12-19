@@ -152,12 +152,12 @@
       "count": 936
     },
     {
-      "domain": "cm-guimaraes.pt",
-      "count": 896
+      "domain": "cm-pacosdeferreira.pt",
+      "count": 900
     },
     {
-      "domain": "cm-pacosdeferreira.pt",
-      "count": 884
+      "domain": "cm-guimaraes.pt",
+      "count": 896
     },
     {
       "domain": "cm-tavira.pt",
@@ -207,19 +207,19 @@
   "top_target_domains": [
     {
       "domain": "googleapis.com",
-      "count": 5309
+      "count": 5310
     },
     {
       "domain": "facebook.com",
-      "count": 5045
+      "count": 5047
     },
     {
       "domain": "youtube.com",
-      "count": 4113
+      "count": 4115
     },
     {
       "domain": "instagram.com",
-      "count": 3961
+      "count": 3963
     },
     {
       "domain": "googletagmanager.com",
@@ -227,7 +227,7 @@
     },
     {
       "domain": "google.com",
-      "count": 3325
+      "count": 3326
     },
     {
       "domain": "madeira.gov.pt",
@@ -239,15 +239,15 @@
     },
     {
       "domain": "livroreclamacoes.pt",
-      "count": 2152
+      "count": 2153
     },
     {
       "domain": "portugal.gov.pt",
-      "count": 1945
+      "count": 1946
     },
     {
       "domain": "cloudflare.com",
-      "count": 1863
+      "count": 1864
     },
     {
       "domain": "wiremaze.com",
@@ -279,7 +279,7 @@
     },
     {
       "domain": "linkedin.com",
-      "count": 1377
+      "count": 1378
     },
     {
       "domain": "cm-porto.pt",
@@ -299,7 +299,7 @@
     },
     {
       "domain": "w3.org",
-      "count": 878
+      "count": 879
     },
     {
       "domain": "cm-alcobaca.pt",
@@ -394,16 +394,16 @@
       "count": 541
     },
     {
+      "domain": "autarquia360.com",
+      "count": 537
+    },
+    {
       "domain": "cm-feira.pt",
       "count": 537
     },
     {
       "domain": "cm-portimao.pt",
       "count": 537
-    },
-    {
-      "domain": "autarquia360.com",
-      "count": 536
     }
   ],
   "relationship_types": {
@@ -414,5 +414,5 @@
     "form_destination": 762,
     "image_or_media_dependency": 1167
   },
-  "generated_at": "2026-12-18T18:29:42.858695+00:00"
+  "generated_at": "2026-12-19T21:44:37.848193+00:00"
 }

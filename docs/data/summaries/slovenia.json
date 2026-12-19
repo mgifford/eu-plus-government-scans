@@ -1,11 +1,11 @@
 {
   "country_code": "SLOVENIA",
-  "total_relationships": 922,
+  "total_relationships": 924,
   "total_source_domains": 17,
   "top_source_domains": [
     {
       "domain": "gov.si",
-      "count": 5756
+      "count": 5810
     },
     {
       "domain": "maribor.si",
@@ -75,11 +75,11 @@
   "top_target_domains": [
     {
       "domain": "gov.si",
-      "count": 3944
+      "count": 3974
     },
     {
       "domain": "facebook.com",
-      "count": 329
+      "count": 331
     },
     {
       "domain": "maribor.si",
@@ -95,7 +95,7 @@
     },
     {
       "domain": "youtube.com",
-      "count": 231
+      "count": 233
     },
     {
       "domain": "google.com",
@@ -103,7 +103,7 @@
     },
     {
       "domain": "googleapis.com",
-      "count": 216
+      "count": 218
     },
     {
       "domain": "celje.si",
@@ -115,7 +115,7 @@
     },
     {
       "domain": "instagram.com",
-      "count": 170
+      "count": 172
     },
     {
       "domain": "kamnik.si",
@@ -138,16 +138,16 @@
       "count": 95
     },
     {
+      "domain": "linkedin.com",
+      "count": 80
+    },
+    {
       "domain": "vlada.si",
       "count": 80
     },
     {
       "domain": "trbovlje.si",
       "count": 80
-    },
-    {
-      "domain": "linkedin.com",
-      "count": 78
     },
     {
       "domain": "koper.si",
@@ -179,7 +179,7 @@
     },
     {
       "domain": "evropskasredstva.si",
-      "count": 52
+      "count": 54
     },
     {
       "domain": "jsdelivr.net",
@@ -278,9 +278,9 @@
     "editorial_link": 554,
     "image_or_media_dependency": 92,
     "font_or_preload_dependency": 16,
-    "script_dependency": 115,
-    "stylesheet_dependency": 99,
+    "script_dependency": 116,
+    "stylesheet_dependency": 100,
     "form_destination": 46
   },
-  "generated_at": "2026-12-07T07:49:43.467865+00:00"
+  "generated_at": "2026-12-19T17:23:55.195272+00:00"
 }
