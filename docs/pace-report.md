@@ -3,7 +3,7 @@ title: Scanner Cycle Pace Report
 layout: page
 ---
 
-_Generated: 2026-12-19 15:24 UTC_
+_Generated: 2026-12-19 15:57 UTC_
 
 Whether each scanner is on pace to complete its target cycle (30 days for most
 covered in the last 7 days projected forward against the full eligible corpus.
@@ -21,7 +21,7 @@ Section 11 for the methodology.
 | overlays | 30d | 87,696 | 1.7% (1,523) | 0 (last 7d) | 0.0/day | —d | ⚪ No data |
 | preferences | 90d | 87,696 | 16.6% (14,553) | 1,462 (last 7d) | 208.9/day | 419.9d | 🔴 Behind |
 | relationships | 60d | 87,696 | 95.0% (83,299) | 9,694 (last 7d) | 1,384.9/day | 63.3d | 🟡 Marginal |
-| lighthouse | 60d | 87,696 | 100.0% (87,690) | 17,365 (last 7d) | 2,480.7/day | 35.4d | 🟢 Ahead |
+| lighthouse | 60d | 87,696 | 100.0% (87,690) | 18,320 (last 7d) | 2,617.1/day | 33.5d | 🟢 Ahead |
 
 _Projection method: `effective daily throughput = distinct URLs covered in the last 7 days ÷ 7`;
 `projected cycle days = eligible URLs ÷ effective daily throughput`. The 7-day measurement
