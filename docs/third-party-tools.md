@@ -5,14 +5,14 @@ layout: page
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-20 12:50 UTC — last scan: 2026-12-20_
+_Stats as of 2026-12-20 14:33 UTC — last scan: 2026-12-20_
 
-**636** scan batches run
+**637** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
-**82,483** of **87,690** scanned pages were reachable (**94.1%**)
-**40,335** reachable pages loaded at least one third-party script (**48.9%** of reachable)
-**45,891** known third-party service loads identified
+**82,488** of **87,690** scanned pages were reachable (**94.1%**)
+**40,346** reachable pages loaded at least one third-party script (**48.9%** of reachable)
+**45,867** known third-party service loads identified
 **26** unique known services across **17** categories
 
 ---
@@ -30,7 +30,7 @@ _Stats as of 2026-12-20 12:50 UTC — last scan: 2026-12-20_
 | Denmark | 1,536 | 1,536 | 1,507 | 835 | 2,051 | 55.4 | 136.1 | 2026-12-11 |
 | Estonia | 401 | 401 | 385 | 143 | 112 | 37.1 | 29.1 | 2026-11-26 |
 | Finland | 199 | 199 | 189 | 47 | 26 | 24.9 | 13.8 | 2026-11-27 |
-| France | 10,009 | 10,009 | 9,361 | 4,289 | 2,256 | 45.8 | 24.1 | 2026-12-18 |
+| France | 10,009 | 10,009 | 9,366 | 4,300 | 2,232 | 45.9 | 23.8 | 2026-12-20 |
 | Germany | 6,599 | 6,599 | 6,497 | 1,742 | 342 | 26.8 | 5.3 | 2026-12-19 |
 | Greece | 1,752 | 1,752 | 1,653 | 848 | 1,071 | 51.3 | 64.8 | 2026-12-11 |
 | Hungary | 392 | 392 | 381 | 199 | 228 | 52.2 | 59.8 | 2026-11-27 |
@@ -62,16 +62,16 @@ _Stats as of 2026-12-20 12:50 UTC — last scan: 2026-12-20_
 
 | # | Service | Loads |
 |--:|---------|------:|
-| 1 | Google Analytics (GA4) | **8,510** |
+| 1 | Google Analytics (GA4) | **8,507** |
 | 2 | cdnjs (Cloudflare CDN) | **7,695** |
 | 3 | jsDelivr CDN | **6,008** |
-| 4 | Google reCAPTCHA | **4,874** |
-| 5 | Google Tag Manager | **4,240** |
+| 4 | Google reCAPTCHA | **4,869** |
+| 5 | Google Tag Manager | **4,242** |
 | 6 | Google Hosted Libraries | **3,196** |
-| 7 | unpkg CDN | **2,876** |
+| 7 | unpkg CDN | **2,871** |
 | 8 | jQuery | **2,305** |
-| 9 | Font Awesome | **2,023** |
-| 10 | Bootstrap | **905** |
+| 9 | Font Awesome | **2,013** |
+| 10 | Bootstrap | **902** |
 | 11 | Cookiebot | **808** |
 | 12 | Adobe Dynamic Tag Management / Launch | **508** |
 | 13 | Facebook Pixel | **438** |
@@ -87,16 +87,16 @@ _Stats as of 2026-12-20 12:50 UTC — last scan: 2026-12-20_
 
 | # | Service | Reachable Pages | Prevalence of Reachable Pages |
 |--:|---------|----------------:|------------------------------:|
-| 1 | Google Analytics (GA4) | **8,305** | **44.3%** |
-| 2 | Google reCAPTCHA | **4,598** | **24.5%** |
+| 1 | Google Analytics (GA4) | **8,302** | **44.3%** |
+| 2 | Google reCAPTCHA | **4,593** | **24.5%** |
 | 3 | jsDelivr CDN | **4,072** | **21.7%** |
-| 4 | Google Tag Manager | **4,061** | **21.7%** |
+| 4 | Google Tag Manager | **4,063** | **21.7%** |
 | 5 | cdnjs (Cloudflare CDN) | **3,886** | **20.7%** |
 | 6 | Google Hosted Libraries | **2,909** | **15.5%** |
-| 7 | unpkg CDN | **2,203** | **11.8%** |
+| 7 | unpkg CDN | **2,196** | **11.7%** |
 | 8 | jQuery | **1,937** | **10.3%** |
-| 9 | Font Awesome | **1,650** | **8.8%** |
-| 10 | Bootstrap | **898** | **4.8%** |
+| 9 | Font Awesome | **1,645** | **8.8%** |
+| 10 | Bootstrap | **895** | **4.8%** |
 | 11 | Cookiebot | **791** | **4.2%** |
 | 12 | Adobe Dynamic Tag Management / Launch | **505** | **2.7%** |
 | 13 | Facebook Pixel | **424** | **2.3%** |
@@ -112,15 +112,15 @@ _Stats as of 2026-12-20 12:50 UTC — last scan: 2026-12-20_
 
 | # | Category | Loads |
 |--:|----------|------:|
-| 1 | CDN | **19,775** |
-| 2 | Analytics | **9,623** |
+| 1 | CDN | **19,770** |
+| 2 | Analytics | **9,620** |
 | 3 | JavaScript Library | **5,501** |
-| 4 | Security | **5,139** |
-| 5 | CAPTCHA | **4,874** |
-| 6 | Tag Manager | **4,748** |
-| 7 | Icon Library | **2,023** |
+| 4 | Security | **5,134** |
+| 5 | CAPTCHA | **4,869** |
+| 6 | Tag Manager | **4,750** |
+| 7 | Icon Library | **2,013** |
 | 8 | Cookie Consent | **1,573** |
-| 9 | UI Framework | **905** |
+| 9 | UI Framework | **902** |
 | 10 | Advertising | **438** |
 | 11 | Error Tracking | **225** |
 | 12 | Payments | **43** |
@@ -134,19 +134,19 @@ Infrastructure-heavy categories (CDNs, core libraries, and UI assets):
 
 | # | Infrastructure Category | Loads |
 |--:|--------------------------|------:|
-| 1 | CDN | **19,775** |
+| 1 | CDN | **19,770** |
 | 2 | JavaScript Library | **5,501** |
-| 3 | Icon Library | **2,023** |
-| 4 | UI Framework | **905** |
+| 3 | Icon Library | **2,013** |
+| 4 | UI Framework | **902** |
 
 Policy-relevant categories (tracking, consent, support, and security tooling):
 
 | # | Policy-Relevant Category | Loads |
 |--:|--------------------------|------:|
-| 1 | Analytics | **9,623** |
-| 2 | Security | **5,139** |
-| 3 | CAPTCHA | **4,874** |
-| 4 | Tag Manager | **4,748** |
+| 1 | Analytics | **9,620** |
+| 2 | Security | **5,134** |
+| 3 | CAPTCHA | **4,869** |
+| 4 | Tag Manager | **4,750** |
 | 5 | Cookie Consent | **1,573** |
 | 6 | Advertising | **438** |
 | 7 | Error Tracking | **225** |
@@ -161,7 +161,7 @@ Policy-relevant categories (tracking, consent, support, and security tooling):
 
 | # | Host | Loads | Reachable Pages |
 |--:|------|------:|----------------:|
-| 1 | `cdn.ent.auvergnerhonealpes.fr` | **15,030** | **1,647** |
+| 1 | `cdn.ent.auvergnerhonealpes.fr` | **15,025** | **1,647** |
 | 2 | `translate.google.com` | **2,455** | **2,452** |
 | 3 | `cdn.ecollege.haute-garonne.fr` | **2,412** | **269** |
 | 4 | `www.cqc.org.uk` | **1,855** | **1,836** |
@@ -175,7 +175,7 @@ Policy-relevant categories (tracking, consent, support, and security tooling):
 | 12 | `d2m1owqtx0c1qg.cloudfront.net` | **804** | **417** |
 | 13 | `dksxg5o1pn16c.cloudfront.net` | **777** | **57** |
 | 14 | `cdn.xl.pt` | **777** | **16** |
-| 15 | `static.addtoany.com` | **663** | **658** |
+| 15 | `static.addtoany.com` | **661** | **656** |
 
 > These hosts were seen as third-party script sources but did not match a known service signature. Review this queue regularly and promote stable, policy-relevant hosts into the signature list.
 
