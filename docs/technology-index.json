@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20 09:03 UTC",
+  "generated_at": "2026-12-20 12:50 UTC",
   "base_url": "https://mgifford.github.io/eu-plus-government-scans/",
   "note": "Compact cross-reference index: technology → page count, categories, and per-country page counts. For full per-URL drilldown data see the technology-data.json workflow artifact.",
   "by_technology": {
     "jQuery": {
-      "pages": 43882,
+      "pages": 43883,
       "categories": [
         "JavaScript libraries"
       ],
@@ -19,7 +19,7 @@
         "ESTONIA": 264,
         "FINLAND": 45,
         "FRANCE": 3073,
-        "GERMANY": 3500,
+        "GERMANY": 3501,
         "GREECE": 1023,
         "HUNGARY": 216,
         "ICELAND": 65,
@@ -44,7 +44,7 @@
       }
     },
     "PHP": {
-      "pages": 26869,
+      "pages": 26872,
       "categories": [
         "Programming languages"
       ],
@@ -59,7 +59,7 @@
         "ESTONIA": 223,
         "FINLAND": 33,
         "FRANCE": 2573,
-        "GERMANY": 1941,
+        "GERMANY": 1944,
         "GREECE": 848,
         "HUNGARY": 75,
         "ICELAND": 36,
@@ -163,7 +163,7 @@
       }
     },
     "Bootstrap": {
-      "pages": 19681,
+      "pages": 19682,
       "categories": [
         "UI frameworks"
       ],
@@ -178,7 +178,7 @@
         "ESTONIA": 51,
         "FINLAND": 17,
         "FRANCE": 1318,
-        "GERMANY": 860,
+        "GERMANY": 861,
         "GREECE": 486,
         "HUNGARY": 63,
         "ICELAND": 15,
@@ -1107,7 +1107,7 @@
       }
     },
     "OWL Carousel": {
-      "pages": 2574,
+      "pages": 2577,
       "categories": [
         "Widgets"
       ],
@@ -1136,7 +1136,7 @@
         "POLAND": 944,
         "PORTUGAL": 151,
         "REPUBLIC_OF_CYPRUS": 3,
-        "ROMANIA": 17,
+        "ROMANIA": 20,
         "SLOVAKIA": 15,
         "SLOVENIA": 8,
         "SPAIN": 299,
@@ -1177,7 +1177,7 @@
       }
     },
     "animate.css": {
-      "pages": 2162,
+      "pages": 2165,
       "categories": [
         "UI frameworks"
       ],
@@ -1203,7 +1203,7 @@
         "POLAND": 970,
         "PORTUGAL": 170,
         "REPUBLIC_OF_CYPRUS": 2,
-        "ROMANIA": 14,
+        "ROMANIA": 17,
         "SLOVAKIA": 8,
         "SLOVENIA": 5,
         "SPAIN": 136,
@@ -1285,7 +1285,7 @@
       }
     },
     "TYPO3 CMS": {
-      "pages": 1858,
+      "pages": 1861,
       "categories": [
         "CMS"
       ],
@@ -1295,7 +1295,7 @@
         "CZECHIA": 3,
         "DENMARK": 3,
         "FRANCE": 173,
-        "GERMANY": 987,
+        "GERMANY": 990,
         "ITALY": 96,
         "LUXEMBOURG": 2,
         "NETHERLANDS": 62,
@@ -1416,7 +1416,7 @@
       }
     },
     "Leaflet": {
-      "pages": 1632,
+      "pages": 1633,
       "categories": [
         "Maps"
       ],
@@ -1429,7 +1429,7 @@
         "DENMARK": 5,
         "ESTONIA": 2,
         "FRANCE": 252,
-        "GERMANY": 123,
+        "GERMANY": 124,
         "GREECE": 51,
         "IRELAND": 15,
         "ITALY": 136,
@@ -1445,7 +1445,7 @@
       }
     },
     "Vue.js": {
-      "pages": 1539,
+      "pages": 1537,
       "categories": [
         "JavaScript frameworks"
       ],
@@ -1458,7 +1458,7 @@
         "DENMARK": 105,
         "ESTONIA": 5,
         "FRANCE": 144,
-        "GERMANY": 59,
+        "GERMANY": 57,
         "GREECE": 43,
         "HUNGARY": 11,
         "IRELAND": 23,
@@ -1524,7 +1524,7 @@
       }
     },
     "Node.js": {
-      "pages": 1475,
+      "pages": 1473,
       "categories": [
         "Programming languages"
       ],
@@ -1537,7 +1537,7 @@
         "ESTONIA": 6,
         "FINLAND": 10,
         "FRANCE": 228,
-        "GERMANY": 51,
+        "GERMANY": 49,
         "GREECE": 38,
         "HUNGARY": 26,
         "ICELAND": 16,
@@ -1889,7 +1889,7 @@
       }
     },
     "Osano": {
-      "pages": 1019,
+      "pages": 1017,
       "categories": [
         "Cookie compliance"
       ],
@@ -1901,7 +1901,7 @@
         "CZECHIA": 7,
         "ESTONIA": 3,
         "FRANCE": 16,
-        "GERMANY": 196,
+        "GERMANY": 194,
         "GREECE": 34,
         "HUNGARY": 11,
         "IRELAND": 21,
@@ -2112,7 +2112,7 @@
       }
     },
     "Nuxt.js": {
-      "pages": 660,
+      "pages": 658,
       "categories": [
         "JavaScript frameworks"
       ],
@@ -2123,7 +2123,7 @@
         "CZECHIA": 3,
         "DENMARK": 105,
         "FRANCE": 92,
-        "GERMANY": 28,
+        "GERMANY": 26,
         "GREECE": 8,
         "HUNGARY": 11,
         "ITALY": 1,
@@ -2688,7 +2688,7 @@
       }
     },
     "WordPress Super Cache": {
-      "pages": 477,
+      "pages": 479,
       "categories": [
         "Caching"
       ],
@@ -2706,6 +2706,7 @@
         "LUXEMBOURG": 15,
         "POLAND": 213,
         "PORTUGAL": 9,
+        "ROMANIA": 2,
         "SLOVAKIA": 3,
         "SPAIN": 14,
         "SWEDEN": 1,
@@ -8064,7 +8065,7 @@
   },
   "by_category": {
     "JavaScript libraries": {
-      "pages": 85927,
+      "pages": 85928,
       "technologies": [
         "AOS",
         "Axios",
@@ -8164,7 +8165,7 @@
       ]
     },
     "Programming languages": {
-      "pages": 33807,
+      "pages": 33808,
       "technologies": [
         "CFML",
         "Go",
@@ -8178,7 +8179,7 @@
       ]
     },
     "CMS": {
-      "pages": 28354,
+      "pages": 28357,
       "technologies": [
         "AMP Plugin",
         "Adobe Experience Manager",
@@ -8245,7 +8246,7 @@
       ]
     },
     "UI frameworks": {
-      "pages": 25702,
+      "pages": 25706,
       "technologies": [
         "Bootstrap",
         "Bulma",
@@ -8371,7 +8372,7 @@
       ]
     },
     "JavaScript frameworks": {
-      "pages": 8046,
+      "pages": 8042,
       "technologies": [
         "AMP",
         "Alpine.js",
@@ -8445,7 +8446,7 @@
       ]
     },
     "Caching": {
-      "pages": 5474,
+      "pages": 5476,
       "technologies": [
         "Google PageSpeed",
         "Litespeed Cache",
@@ -8468,7 +8469,7 @@
       ]
     },
     "Widgets": {
-      "pages": 4721,
+      "pages": 4724,
       "technologies": [
         "AMP Plugin",
         "AddThis",
@@ -8507,7 +8508,7 @@
       ]
     },
     "Maps": {
-      "pages": 4100,
+      "pages": 4101,
       "technologies": [
         "ArcGIS API for JavaScript",
         "Google Maps",
@@ -8554,7 +8555,7 @@
       ]
     },
     "Cookie compliance": {
-      "pages": 3042,
+      "pages": 3040,
       "technologies": [
         "CIVIC",
         "CookieHub",
