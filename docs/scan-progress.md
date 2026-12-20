@@ -3,7 +3,7 @@ title: Scan Progress Report
 layout: page
 ---
 
-_Generated: 2026-12-20 01:55 UTC_
+_Generated: 2026-12-20 05:12 UTC_
 
 This report tracks how far along each scan type is across all countries. It is regenerated automatically after every scan run.
 
@@ -13,11 +13,11 @@ Coverage is measured as pages scanned out of **87,696** pages available in the s
 
 | Scan Type | Pages Scanned | Available | Coverage | Avg Age |
 |-----------|--------------|-----------|----------|---------|
-| **Combined Reachability** | **82,687 confirmed reachable** | 87,696 | **<span role="img" aria-label="94.3% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:113px;"></span></span><span class="sm-bar__label">94.3%</span></span>** | — |
-| Social Media | 87,696 scanned (82,685 reachable) | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 70.8 days |
-| Technology | 87,696 scanned | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 71.2 days |
-| Lighthouse | 76,181 scanned | 87,696 | <span role="img" aria-label="86.9% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:104px;"></span></span><span class="sm-bar__label">86.9%</span></span> | 60.0 days |
-| Accessibility Statements | 87,696 scanned | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 77.2 days |
+| **Combined Reachability** | **82,691 confirmed reachable** | 87,696 | **<span role="img" aria-label="94.3% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:113px;"></span></span><span class="sm-bar__label">94.3%</span></span>** | — |
+| Social Media | 87,696 scanned (82,689 reachable) | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 70.6 days |
+| Technology | 87,696 scanned | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 71.3 days |
+| Lighthouse | 76,181 scanned | 87,696 | <span role="img" aria-label="86.9% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:104px;"></span></span><span class="sm-bar__label">86.9%</span></span> | 60.1 days |
+| Accessibility Statements | 87,696 scanned | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 77.3 days |
 
 > **Combined Reachability** counts each URL once if it was confirmed reachable by any scan type. **Avg Age** shows the mean number of days (or hours) since each URL in that scan type was last scanned — lower is fresher.
 
@@ -59,7 +59,7 @@ Coverage is measured as pages scanned out of **87,696** pages available in the s
 | Austria | 822 | 822 | 789 | 363 | 0 | 18 | 408 | 35 | 24 | 18 | 0 | Aug 2026 – Dec 2026 |
 | Belgium | 1,329 | 1,329 | 1,240 | 464 | 4 | 46 | 726 | 158 | 74 | 28 | 22 | Aug 2026 – Dec 2026 |
 | Bulgaria | 353 | 353 | 305 | 140 | 0 | 0 | 165 | 22 | 6 | 0 | 0 | Aug 2026 – Dec 2026 |
-| Canada | 4,469 | 4,469 | 4,288 | 1,488 | 4 | 48 | 2,748 | 463 | 167 | 51 | 1 | Aug 2026 – Dec 2026 |
+| Canada | 4,469 | 4,469 | 4,292 | 1,485 | 4 | 48 | 2,755 | 457 | 170 | 51 | 1 | Aug 2026 – Dec 2026 |
 | Croatia | 257 | 257 | 254 | 105 | 0 | 0 | 149 | 47 | 15 | 0 | 0 | Aug 2026 – Dec 2026 |
 | Czechia | 866 | 866 | 806 | 304 | 0 | 0 | 502 | 127 | 32 | 0 | 0 | Aug 2026 – Dec 2026 |
 | Denmark | 1,536 | 1,536 | 1,509 | 539 | 0 | 17 | 953 | 157 | 19 | 17 | 0 | Aug 2026 – Dec 2026 |
