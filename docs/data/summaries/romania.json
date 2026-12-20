@@ -17,7 +17,7 @@
     },
     {
       "domain": "brasovcity.ro",
-      "count": 1229
+      "count": 1249
     },
     {
       "domain": "pmb.ro",
@@ -119,27 +119,27 @@
     },
     {
       "domain": "googletagmanager.com",
-      "count": 628
+      "count": 629
     },
     {
       "domain": "facebook.com",
-      "count": 624
+      "count": 625
     },
     {
       "domain": "google.com",
-      "count": 489
+      "count": 491
     },
     {
       "domain": "just.ro",
       "count": 435
     },
     {
-      "domain": "senat.ro",
-      "count": 413
+      "domain": "brasovcity.ro",
+      "count": 415
     },
     {
-      "domain": "brasovcity.ro",
-      "count": 408
+      "domain": "senat.ro",
+      "count": 413
     },
     {
       "domain": "sri.ro",
@@ -162,12 +162,12 @@
       "count": 293
     },
     {
-      "domain": "certmil.ro",
+      "domain": "googleapis.com",
       "count": 290
     },
     {
-      "domain": "googleapis.com",
-      "count": 289
+      "domain": "certmil.ro",
+      "count": 290
     },
     {
       "domain": "cdep.ro",
@@ -183,7 +183,7 @@
     },
     {
       "domain": "instagram.com",
-      "count": 216
+      "count": 217
     },
     {
       "domain": "mfinante.ro",
@@ -195,7 +195,7 @@
     },
     {
       "domain": "youtube.com",
-      "count": 200
+      "count": 201
     },
     {
       "domain": "ms.ro",
@@ -215,7 +215,7 @@
     },
     {
       "domain": "userway.org",
-      "count": 131
+      "count": 133
     },
     {
       "domain": "mai-dga.ro",
@@ -223,7 +223,7 @@
     },
     {
       "domain": "jsdelivr.net",
-      "count": 106
+      "count": 108
     },
     {
       "domain": "bootstrapcdn.com",
@@ -306,5 +306,5 @@
     "font_or_preload_dependency": 30,
     "form_destination": 94
   },
-  "generated_at": "2026-12-17T13:15:59.583716+00:00"
+  "generated_at": "2026-12-20T21:55:12.883168+00:00"
 }

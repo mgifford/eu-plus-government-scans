@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T21:44:33.126311+00:00",
+  "generated_at": "2026-12-20T21:55:07.052260+00:00",
   "shard_max_bytes": 33554432,
-  "total_rows": 342098,
-  "total_bytes": 203042985,
+  "total_rows": 342302,
+  "total_bytes": 203115155,
   "shards": [
     {
       "file": "app.001.jsonl",
@@ -13,14 +13,14 @@
     {
       "file": "at.001.jsonl",
       "group": "at",
-      "rows": 3063,
-      "bytes": 1944378
+      "rows": 3085,
+      "bytes": 1951264
     },
     {
       "file": "be.001.jsonl",
       "group": "be",
-      "rows": 4062,
-      "bytes": 2420819
+      "rows": 4063,
+      "bytes": 2419530
     },
     {
       "file": "bg.001.jsonl",
@@ -38,13 +38,13 @@
       "file": "bzh.001.jsonl",
       "group": "bzh",
       "rows": 125,
-      "bytes": 68543
+      "bytes": 68399
     },
     {
       "file": "ca.001.jsonl",
       "group": "ca",
-      "rows": 13778,
-      "bytes": 8546880
+      "rows": 13798,
+      "bytes": 8557578
     },
     {
       "file": "cat.001.jsonl",
@@ -73,8 +73,8 @@
     {
       "file": "com.001.jsonl",
       "group": "com",
-      "rows": 480,
-      "bytes": 283636
+      "rows": 481,
+      "bytes": 283545
     },
     {
       "file": "cy.001.jsonl",
@@ -103,8 +103,8 @@
     {
       "file": "dk.001.jsonl",
       "group": "dk",
-      "rows": 4566,
-      "bytes": 2687536
+      "rows": 4586,
+      "bytes": 2692950
     },
     {
       "file": "ee.001.jsonl",
@@ -121,8 +121,8 @@
     {
       "file": "eu.001.jsonl",
       "group": "eu",
-      "rows": 3720,
-      "bytes": 2166540
+      "rows": 3721,
+      "bytes": 2167470
     },
     {
       "file": "eus.001.jsonl",
@@ -139,8 +139,8 @@
     {
       "file": "fr.001.jsonl",
       "group": "fr",
-      "rows": 32238,
-      "bytes": 21190977
+      "rows": 32356,
+      "bytes": 21232728
     },
     {
       "file": "frl.001.jsonl",
@@ -169,14 +169,14 @@
     {
       "file": "hu.001.jsonl",
       "group": "hu",
-      "rows": 1717,
-      "bytes": 961109
+      "rows": 1720,
+      "bytes": 962590
     },
     {
       "file": "ie.001.jsonl",
       "group": "ie",
-      "rows": 2334,
-      "bytes": 1283373
+      "rows": 2352,
+      "bytes": 1289797
     },
     {
       "file": "im.001.jsonl",
@@ -284,7 +284,7 @@
       "file": "org.001.jsonl",
       "group": "org",
       "rows": 1164,
-      "bytes": 578229
+      "bytes": 578339
     },
     {
       "file": "other.001.jsonl",

@@ -1,6 +1,6 @@
 {
   "country_code": "BELGIUM",
-  "total_relationships": 3895,
+  "total_relationships": 3887,
   "total_source_domains": 47,
   "top_source_domains": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "domain": "wallonie.be",
-      "count": 13111
+      "count": 13836
     },
     {
       "domain": "fgov.be",
@@ -17,7 +17,7 @@
     },
     {
       "domain": "vlaanderen.be",
-      "count": 3841
+      "count": 3928
     },
     {
       "domain": "mechelen.be",
@@ -195,15 +195,15 @@
   "top_target_domains": [
     {
       "domain": "belgium.be",
-      "count": 10128
+      "count": 10132
     },
     {
       "domain": "wallonie.be",
-      "count": 8784
+      "count": 9269
     },
     {
       "domain": "vlaanderen.be",
-      "count": 2821
+      "count": 2883
     },
     {
       "domain": "fgov.be",
@@ -211,15 +211,15 @@
     },
     {
       "domain": "facebook.com",
-      "count": 2360
+      "count": 2385
     },
     {
       "domain": "googleapis.com",
-      "count": 2030
+      "count": 2043
     },
     {
       "domain": "linkedin.com",
-      "count": 1855
+      "count": 1871
     },
     {
       "domain": "antwerpen.be",
@@ -227,7 +227,7 @@
     },
     {
       "domain": "instagram.com",
-      "count": 1737
+      "count": 1754
     },
     {
       "domain": "mechelen.be",
@@ -239,11 +239,11 @@
     },
     {
       "domain": "jsdelivr.net",
-      "count": 1291
+      "count": 1323
     },
     {
       "domain": "youtube.com",
-      "count": 1193
+      "count": 1215
     },
     {
       "domain": "hainaut.be",
@@ -259,23 +259,23 @@
     },
     {
       "domain": "twitter.com",
-      "count": 819
+      "count": 829
     },
     {
       "domain": "namur.be",
-      "count": 798
+      "count": 799
     },
     {
       "domain": "cloudflare.com",
-      "count": 523
+      "count": 527
     },
     {
       "domain": "google.com",
-      "count": 479
+      "count": 481
     },
     {
       "domain": "gstatic.com",
-      "count": 477
+      "count": 481
     },
     {
       "domain": "liege.be",
@@ -299,7 +299,7 @@
     },
     {
       "domain": "bootstrapcdn.com",
-      "count": 306
+      "count": 308
     },
     {
       "domain": "hasselt.be",
@@ -314,16 +314,16 @@
       "count": 265
     },
     {
+      "domain": "googletagmanager.com",
+      "count": 236
+    },
+    {
       "domain": "prezly.com",
       "count": 234
     },
     {
       "domain": "kortrijk.be",
       "count": 230
-    },
-    {
-      "domain": "googletagmanager.com",
-      "count": 223
     },
     {
       "domain": "brussel.be",
@@ -355,7 +355,7 @@
     },
     {
       "domain": "europa.eu",
-      "count": 147
+      "count": 149
     },
     {
       "domain": "brugge.be",
@@ -370,6 +370,10 @@
       "count": 140
     },
     {
+      "domain": "federation-wallonie-bruxelles.be",
+      "count": 125
+    },
+    {
       "domain": "tiny.cloud",
       "count": 125
     },
@@ -382,10 +386,6 @@
       "count": 124
     },
     {
-      "domain": "federation-wallonie-bruxelles.be",
-      "count": 120
-    },
-    {
       "domain": "parlement-wallonie.be",
       "count": 120
     },
@@ -395,12 +395,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 1690,
-    "script_dependency": 701,
-    "image_or_media_dependency": 454,
-    "stylesheet_dependency": 622,
-    "font_or_preload_dependency": 110,
-    "form_destination": 318
+    "editorial_link": 1689,
+    "script_dependency": 700,
+    "image_or_media_dependency": 452,
+    "stylesheet_dependency": 620,
+    "font_or_preload_dependency": 109,
+    "form_destination": 317
   },
-  "generated_at": "2026-12-19T21:44:37.525172+00:00"
+  "generated_at": "2026-12-20T04:36:09.136382+00:00"
 }

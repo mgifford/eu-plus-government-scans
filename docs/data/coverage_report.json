@@ -8,11 +8,11 @@
     "never_scanned": 0,
     "stale_31d": 0
   },
-  "AUSTRIA": {
-    "total_urls": 822,
-    "attempted": 822,
-    "successful": 784,
-    "failed": 38,
+  "LATVIA": {
+    "total_urls": 803,
+    "attempted": 803,
+    "successful": 730,
+    "failed": 73,
     "skipped": 0,
     "never_scanned": 0,
     "stale_31d": 0
@@ -35,11 +35,11 @@
     "never_scanned": 0,
     "stale_31d": 0
   },
-  "BELGIUM": {
-    "total_urls": 1329,
-    "attempted": 1329,
-    "successful": 1223,
-    "failed": 106,
+  "NETHERLANDS": {
+    "total_urls": 945,
+    "attempted": 945,
+    "successful": 865,
+    "failed": 80,
     "skipped": 0,
     "never_scanned": 0,
     "stale_31d": 0
@@ -62,20 +62,20 @@
     "never_scanned": 0,
     "stale_31d": 0
   },
-  "IRELAND": {
-    "total_urls": 536,
-    "attempted": 536,
-    "successful": 504,
+  "LUXEMBOURG": {
+    "total_urls": 573,
+    "attempted": 573,
+    "successful": 541,
     "failed": 32,
     "skipped": 0,
     "never_scanned": 0,
     "stale_31d": 0
   },
-  "PORTUGAL": {
-    "total_urls": 3508,
-    "attempted": 3508,
-    "successful": 3049,
-    "failed": 459,
+  "CANADA": {
+    "total_urls": 4469,
+    "attempted": 4469,
+    "successful": 4124,
+    "failed": 345,
     "skipped": 0,
     "never_scanned": 0,
     "stale_31d": 0
@@ -89,80 +89,11 @@
     "never_scanned": 0,
     "stale_31d": 0
   },
-  "DENMARK": {
-    "total_urls": 1536,
-    "attempted": 1536,
-    "successful": 1500,
-    "failed": 36,
-    "skipped": 0,
-    "never_scanned": 0,
-    "stale_31d": 0
-  },
-  "UNITED_KINGDOM_UK": {
-    "error": "TOON file not found"
-  },
-  "CROATIA": {
-    "total_urls": 257,
-    "attempted": 257,
-    "successful": 254,
-    "failed": 3,
-    "skipped": 0,
-    "never_scanned": 0,
-    "stale_31d": 1
-  },
-  "LATVIA": {
-    "total_urls": 803,
-    "attempted": 803,
-    "successful": 730,
-    "failed": 73,
-    "skipped": 0,
-    "never_scanned": 0,
-    "stale_31d": 0
-  },
-  "FRANCE": {
-    "total_urls": 10009,
-    "attempted": 10009,
-    "successful": 9074,
-    "failed": 935,
-    "skipped": 0,
-    "never_scanned": 0,
-    "stale_31d": 1514
-  },
-  "LITHUANIA": {
-    "total_urls": 122,
-    "attempted": 122,
-    "successful": 108,
-    "failed": 14,
-    "skipped": 0,
-    "never_scanned": 0,
-    "stale_31d": 0
-  },
-  "NETHERLANDS": {
-    "total_urls": 945,
-    "attempted": 945,
-    "successful": 865,
-    "failed": 80,
-    "skipped": 0,
-    "never_scanned": 0,
-    "stale_31d": 0
-  },
-  "CANADA": {
-    "total_urls": 4469,
-    "attempted": 4469,
-    "successful": 4149,
-    "failed": 320,
-    "skipped": 0,
-    "never_scanned": 0,
-    "stale_31d": 0
-  },
-  "REPUBLIC_OF_CYPRUS": {
-    "error": "TOON file not found"
-  },
-  "LUXEMBOURG": {
-    "total_urls": 573,
-    "attempted": 573,
-    "successful": 541,
-    "failed": 32,
+  "ROMANIA": {
+    "total_urls": 807,
+    "attempted": 807,
+    "successful": 239,
+    "failed": 568,
     "skipped": 0,
     "never_scanned": 0,
     "stale_31d": 0
@@ -174,43 +105,16 @@
     "failed": 197,
     "skipped": 0,
     "never_scanned": 0,
-    "stale_31d": 1152
+    "stale_31d": 1232
   },
-  "SLOVAKIA": {
-    "total_urls": 442,
-    "attempted": 442,
-    "successful": 398,
-    "failed": 44,
+  "CROATIA": {
+    "total_urls": 257,
+    "attempted": 257,
+    "successful": 254,
+    "failed": 3,
     "skipped": 0,
     "never_scanned": 0,
-    "stale_31d": 0
-  },
-  "ROMANIA": {
-    "total_urls": 807,
-    "attempted": 807,
-    "successful": 239,
-    "failed": 568,
-    "skipped": 0,
-    "never_scanned": 0,
-    "stale_31d": 5
-  },
-  "SPAIN": {
-    "total_urls": 6091,
-    "attempted": 6091,
-    "successful": 5216,
-    "failed": 875,
-    "skipped": 0,
-    "never_scanned": 0,
-    "stale_31d": 418
-  },
-  "ESTONIA": {
-    "total_urls": 401,
-    "attempted": 401,
-    "successful": 378,
-    "failed": 23,
-    "skipped": 0,
-    "never_scanned": 0,
-    "stale_31d": 0
+    "stale_31d": 239
   },
   "MALTA": {
     "total_urls": 610,
@@ -221,6 +125,33 @@
     "never_scanned": 0,
     "stale_31d": 0
   },
+  "SPAIN": {
+    "total_urls": 6091,
+    "attempted": 6091,
+    "successful": 5216,
+    "failed": 875,
+    "skipped": 0,
+    "never_scanned": 0,
+    "stale_31d": 419
+  },
+  "LITHUANIA": {
+    "total_urls": 122,
+    "attempted": 122,
+    "successful": 108,
+    "failed": 14,
+    "skipped": 0,
+    "never_scanned": 0,
+    "stale_31d": 0
+  },
+  "CZECHIA": {
+    "total_urls": 866,
+    "attempted": 866,
+    "successful": 785,
+    "failed": 81,
+    "skipped": 0,
+    "never_scanned": 0,
+    "stale_31d": 258
+  },
   "ITALY": {
     "total_urls": 5351,
     "attempted": 5351,
@@ -228,7 +159,76 @@
     "failed": 898,
     "skipped": 0,
     "never_scanned": 0,
+    "stale_31d": 1
+  },
+  "REPUBLIC_OF_CYPRUS": {
+    "error": "TOON file not found"
+  },
+  "SWEDEN": {
+    "total_urls": 1702,
+    "attempted": 1702,
+    "successful": 1480,
+    "failed": 222,
+    "skipped": 0,
+    "never_scanned": 0,
+    "stale_31d": 2
+  },
+  "POLAND": {
+    "total_urls": 14951,
+    "attempted": 14951,
+    "successful": 13548,
+    "failed": 1403,
+    "skipped": 0,
+    "never_scanned": 0,
+    "stale_31d": 9358
+  },
+  "SLOVAKIA": {
+    "total_urls": 442,
+    "attempted": 442,
+    "successful": 398,
+    "failed": 44,
+    "skipped": 0,
+    "never_scanned": 0,
     "stale_31d": 0
+  },
+  "AUSTRIA": {
+    "total_urls": 822,
+    "attempted": 822,
+    "successful": 743,
+    "failed": 79,
+    "skipped": 0,
+    "never_scanned": 0,
+    "stale_31d": 0
+  },
+  "PORTUGAL": {
+    "total_urls": 3508,
+    "attempted": 3508,
+    "successful": 3049,
+    "failed": 459,
+    "skipped": 0,
+    "never_scanned": 0,
+    "stale_31d": 0
+  },
+  "ESTONIA": {
+    "total_urls": 401,
+    "attempted": 401,
+    "successful": 378,
+    "failed": 23,
+    "skipped": 0,
+    "never_scanned": 0,
+    "stale_31d": 0
+  },
+  "BELGIUM": {
+    "total_urls": 1329,
+    "attempted": 1329,
+    "successful": 1125,
+    "failed": 204,
+    "skipped": 0,
+    "never_scanned": 0,
+    "stale_31d": 267
+  },
+  "UNITED_KINGDOM_UK": {
+    "error": "TOON file not found"
   },
   "BULGARIA": {
     "total_urls": 353,
@@ -239,23 +239,23 @@
     "never_scanned": 0,
     "stale_31d": 4
   },
-  "CZECHIA": {
-    "total_urls": 866,
-    "attempted": 866,
-    "successful": 785,
-    "failed": 81,
+  "IRELAND": {
+    "total_urls": 536,
+    "attempted": 536,
+    "successful": 496,
+    "failed": 40,
     "skipped": 0,
     "never_scanned": 0,
     "stale_31d": 0
   },
-  "POLAND": {
-    "total_urls": 14951,
-    "attempted": 14951,
-    "successful": 13548,
-    "failed": 1403,
+  "FRANCE": {
+    "total_urls": 10009,
+    "attempted": 10009,
+    "successful": 9086,
+    "failed": 923,
     "skipped": 0,
     "never_scanned": 0,
-    "stale_31d": 9347
+    "stale_31d": 551
   },
   "SLOVENIA": {
     "total_urls": 214,
@@ -266,13 +266,13 @@
     "never_scanned": 0,
     "stale_31d": 0
   },
-  "SWEDEN": {
-    "total_urls": 1702,
-    "attempted": 1702,
-    "successful": 1480,
-    "failed": 222,
+  "DENMARK": {
+    "total_urls": 1536,
+    "attempted": 1536,
+    "successful": 1498,
+    "failed": 38,
     "skipped": 0,
     "never_scanned": 0,
-    "stale_31d": 2
+    "stale_31d": 43
   }
 }

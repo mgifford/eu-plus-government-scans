@@ -1,19 +1,27 @@
 {
   "country_code": "HUNGARY",
-  "total_relationships": 1677,
+  "total_relationships": 1680,
   "total_source_domains": 29,
   "top_source_domains": [
+    {
+      "domain": "mnb.hu",
+      "count": 1852
+    },
     {
       "domain": "kormany.hu",
       "count": 1794
     },
     {
-      "domain": "mnb.hu",
-      "count": 1536
+      "domain": "sopron.hu",
+      "count": 1571
     },
     {
       "domain": "miskolc.hu",
       "count": 1490
+    },
+    {
+      "domain": "budapest.hu",
+      "count": 1487
     },
     {
       "domain": "debrecen.hu",
@@ -22,14 +30,6 @@
     {
       "domain": "szekesfehervar.hu",
       "count": 1324
-    },
-    {
-      "domain": "sopron.hu",
-      "count": 1315
-    },
-    {
-      "domain": "budapest.hu",
-      "count": 1302
     },
     {
       "domain": "nyiregyhaza.hu",
@@ -44,6 +44,10 @@
       "count": 1035
     },
     {
+      "domain": "szombathely.hu",
+      "count": 976
+    },
+    {
       "domain": "police.hu",
       "count": 927
     },
@@ -52,12 +56,8 @@
       "count": 835
     },
     {
-      "domain": "szombathely.hu",
-      "count": 812
-    },
-    {
       "domain": "kaposvar.hu",
-      "count": 637
+      "count": 754
     },
     {
       "domain": "pecs.hu",
@@ -92,16 +92,16 @@
       "count": 230
     },
     {
+      "domain": "hunyadisopron.hu",
+      "count": 110
+    },
+    {
       "domain": "naih.hu",
       "count": 107
     },
     {
       "domain": "valasztas.hu",
       "count": 92
-    },
-    {
-      "domain": "hunyadisopron.hu",
-      "count": 88
     },
     {
       "domain": "parlament.hu",
@@ -122,72 +122,72 @@
   ],
   "top_target_domains": [
     {
-      "domain": "kormany.hu",
-      "count": 1022
+      "domain": "mnb.hu",
+      "count": 1149
     },
     {
-      "domain": "mnb.hu",
-      "count": 955
+      "domain": "kormany.hu",
+      "count": 1026
     },
     {
       "domain": "facebook.com",
-      "count": 789
+      "count": 840
     },
     {
       "domain": "budapest.hu",
-      "count": 693
+      "count": 796
+    },
+    {
+      "domain": "googleapis.com",
+      "count": 667
     },
     {
       "domain": "debrecen.hu",
       "count": 659
     },
     {
-      "domain": "googleapis.com",
-      "count": 626
+      "domain": "sopron.hu",
+      "count": 654
+    },
+    {
+      "domain": "szombathely.hu",
+      "count": 654
     },
     {
       "domain": "kozbeszerzes.hu",
       "count": 600
     },
     {
-      "domain": "szombathely.hu",
-      "count": 545
-    },
-    {
-      "domain": "sopron.hu",
-      "count": 539
-    },
-    {
       "domain": "szeged.hu",
       "count": 500
     },
     {
+      "domain": "youtube.com",
+      "count": 452
+    },
+    {
       "domain": "gyor.hu",
-      "count": 448
+      "count": 449
+    },
+    {
+      "domain": "gov.hu",
+      "count": 441
     },
     {
       "domain": "nyiregyhaza.hu",
       "count": 440
     },
     {
-      "domain": "gov.hu",
-      "count": 439
-    },
-    {
-      "domain": "youtube.com",
-      "count": 430
-    },
-    {
       "domain": "googletagmanager.com",
-      "count": 389
-    },
-    {
-      "domain": "instagram.com",
-      "count": 385
+      "count": 424
     },
     {
       "domain": "kaposvar.hu",
-      "count": 357
+      "count": 422
+    },
+    {
+      "domain": "instagram.com",
+      "count": 407
     },
     {
       "domain": "szekesfehervar.hu",
@@ -207,15 +207,15 @@
     },
     {
       "domain": "twitter.com",
-      "count": 249
+      "count": 260
     },
     {
       "domain": "valasztas.hu",
-      "count": 244
+      "count": 250
     },
     {
       "domain": "cloudflare.com",
-      "count": 239
+      "count": 248
     },
     {
       "domain": "birosag.hu",
@@ -231,7 +231,7 @@
     },
     {
       "domain": "google.com",
-      "count": 188
+      "count": 199
     },
     {
       "domain": "ksh.hu",
@@ -239,7 +239,7 @@
     },
     {
       "domain": "jsdelivr.net",
-      "count": 171
+      "count": 173
     },
     {
       "domain": "pecs.hu",
@@ -255,47 +255,51 @@
     },
     {
       "domain": "gstatic.com",
-      "count": 116
+      "count": 128
     },
     {
       "domain": "linkedin.com",
-      "count": 109
+      "count": 116
     },
     {
       "domain": "edir.hu",
-      "count": 108
+      "count": 116
+    },
+    {
+      "domain": "kozadat.hu",
+      "count": 110
     },
     {
       "domain": "europa.eu",
-      "count": 105
+      "count": 106
     },
     {
       "domain": "kecskemet.hu",
       "count": 103
     },
     {
-      "domain": "kozadat.hu",
-      "count": 101
+      "domain": "tiktok.com",
+      "count": 93
     },
     {
       "domain": "njt.hu",
       "count": 91
     },
     {
-      "domain": "tiktok.com",
-      "count": 89
+      "domain": "nmhh.hu",
+      "count": 85
     },
     {
-      "domain": "nmhh.hu",
-      "count": 82
+      "domain": "e-kreta.hu",
+      "count": 72
     },
     {
       "domain": "parlament.hu",
       "count": 65
     },
     {
-      "domain": "e-kreta.hu",
-      "count": 64
+      "domain": "hunyadisopron.hu",
+      "count": 60
     },
     {
       "domain": "google.hu",
@@ -310,25 +314,21 @@
       "count": 55
     },
     {
+      "domain": "kormanyhivatalok.hu",
+      "count": 53
+    },
+    {
       "domain": "gyor.eu",
       "count": 52
-    },
-    {
-      "domain": "bekescsaba.hu",
-      "count": 50
-    },
-    {
-      "domain": "kormanyhivatalok.hu",
-      "count": 50
     }
   ],
   "relationship_types": {
     "editorial_link": 980,
     "form_destination": 94,
     "font_or_preload_dependency": 49,
-    "image_or_media_dependency": 162,
-    "script_dependency": 206,
-    "stylesheet_dependency": 186
+    "image_or_media_dependency": 163,
+    "script_dependency": 207,
+    "stylesheet_dependency": 187
   },
-  "generated_at": "2026-12-19T21:44:37.928616+00:00"
+  "generated_at": "2026-12-20T21:55:12.784761+00:00"
 }

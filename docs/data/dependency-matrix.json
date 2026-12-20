@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:44:41.139840+00:00",
+  "generated_at": "2026-12-20T21:55:15.979363+00:00",
   "metric": "Share of a country's scanned government domains that load at least one asset from the service.",
   "dependency_types": [
     "font_or_preload_dependency",
@@ -188,7 +188,7 @@
     {
       "service": "jsdelivr.net",
       "countries": 32,
-      "domains": 1216
+      "domains": 1215
     },
     {
       "service": "fontawesome.com",
@@ -213,7 +213,7 @@
     {
       "service": "unpkg.com",
       "countries": 29,
-      "domains": 675
+      "domains": 676
     },
     {
       "service": "bootstrapcdn.com",
@@ -636,9 +636,9 @@
       "country_code": "FRANCE",
       "country": "France",
       "service": "google.com",
-      "domains": 91,
+      "domains": 90,
       "scanned_domains": 670,
-      "percent": 13.6
+      "percent": 13.4
     },
     {
       "country_code": "FRANCE",
@@ -1620,9 +1620,9 @@
       "country_code": "CANADA",
       "country": "Canada",
       "service": "unpkg.com",
-      "domains": 20,
+      "domains": 21,
       "scanned_domains": 198,
-      "percent": 10.1
+      "percent": 10.6
     },
     {
       "country_code": "CANADA",
@@ -2076,9 +2076,9 @@
       "country_code": "IRELAND",
       "country": "Ireland",
       "service": "google.com",
-      "domains": 21,
+      "domains": 22,
       "scanned_domains": 107,
-      "percent": 19.6
+      "percent": 20.6
     },
     {
       "country_code": "IRELAND",
@@ -3180,9 +3180,9 @@
       "country_code": "AUSTRIA",
       "country": "Austria",
       "service": "jsdelivr.net",
-      "domains": 5,
+      "domains": 4,
       "scanned_domains": 34,
-      "percent": 14.7
+      "percent": 11.8
     },
     {
       "country_code": "AUSTRIA",
