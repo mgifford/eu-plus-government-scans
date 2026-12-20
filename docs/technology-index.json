@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20 05:12 UTC",
+  "generated_at": "2026-12-20 05:45 UTC",
   "base_url": "https://mgifford.github.io/eu-plus-government-scans/",
   "note": "Compact cross-reference index: technology → page count, categories, and per-country page counts. For full per-URL drilldown data see the technology-data.json workflow artifact.",
   "by_technology": {
     "jQuery": {
-      "pages": 43899,
+      "pages": 43882,
       "categories": [
         "JavaScript libraries"
       ],
@@ -32,7 +32,7 @@
         "NETHERLANDS": 334,
         "NORWAY": 63,
         "POLAND": 10208,
-        "PORTUGAL": 1597,
+        "PORTUGAL": 1580,
         "REPUBLIC_OF_CYPRUS": 23,
         "ROMANIA": 283,
         "SLOVAKIA": 228,
@@ -44,7 +44,7 @@
       }
     },
     "PHP": {
-      "pages": 26879,
+      "pages": 26869,
       "categories": [
         "Programming languages"
       ],
@@ -72,7 +72,7 @@
         "NETHERLANDS": 254,
         "NORWAY": 8,
         "POLAND": 7631,
-        "PORTUGAL": 667,
+        "PORTUGAL": 657,
         "REPUBLIC_OF_CYPRUS": 16,
         "ROMANIA": 44,
         "SLOVAKIA": 140,
@@ -84,7 +84,7 @@
       }
     },
     "Apache": {
-      "pages": 21792,
+      "pages": 21790,
       "categories": [
         "Web servers"
       ],
@@ -112,7 +112,7 @@
         "NETHERLANDS": 116,
         "NORWAY": 15,
         "POLAND": 5700,
-        "PORTUGAL": 393,
+        "PORTUGAL": 391,
         "ROMANIA": 162,
         "SLOVAKIA": 41,
         "SLOVENIA": 63,
@@ -123,7 +123,7 @@
       }
     },
     "Font Awesome": {
-      "pages": 20067,
+      "pages": 20060,
       "categories": [
         "Font scripts"
       ],
@@ -151,7 +151,7 @@
         "NETHERLANDS": 125,
         "NORWAY": 21,
         "POLAND": 5689,
-        "PORTUGAL": 921,
+        "PORTUGAL": 914,
         "REPUBLIC_OF_CYPRUS": 19,
         "ROMANIA": 177,
         "SLOVAKIA": 100,
@@ -163,7 +163,7 @@
       }
     },
     "Bootstrap": {
-      "pages": 19694,
+      "pages": 19681,
       "categories": [
         "UI frameworks"
       ],
@@ -191,7 +191,7 @@
         "NETHERLANDS": 129,
         "NORWAY": 42,
         "POLAND": 4818,
-        "PORTUGAL": 722,
+        "PORTUGAL": 709,
         "REPUBLIC_OF_CYPRUS": 13,
         "ROMANIA": 146,
         "SLOVAKIA": 96,
@@ -203,7 +203,7 @@
       }
     },
     "Google Font API": {
-      "pages": 17511,
+      "pages": 17517,
       "categories": [
         "Font scripts"
       ],
@@ -231,7 +231,7 @@
         "NETHERLANDS": 93,
         "NORWAY": 41,
         "POLAND": 6452,
-        "PORTUGAL": 724,
+        "PORTUGAL": 730,
         "REPUBLIC_OF_CYPRUS": 19,
         "ROMANIA": 64,
         "SLOVAKIA": 109,
@@ -243,7 +243,7 @@
       }
     },
     "Google Tag Manager": {
-      "pages": 17328,
+      "pages": 17327,
       "categories": [
         "Tag managers"
       ],
@@ -271,7 +271,7 @@
         "NETHERLANDS": 120,
         "NORWAY": 45,
         "POLAND": 3878,
-        "PORTUGAL": 704,
+        "PORTUGAL": 703,
         "REPUBLIC_OF_CYPRUS": 11,
         "ROMANIA": 155,
         "SLOVAKIA": 113,
@@ -283,7 +283,7 @@
       }
     },
     "MySQL": {
-      "pages": 15633,
+      "pages": 15631,
       "categories": [
         "Databases"
       ],
@@ -311,7 +311,7 @@
         "NETHERLANDS": 83,
         "NORWAY": 7,
         "POLAND": 5614,
-        "PORTUGAL": 384,
+        "PORTUGAL": 382,
         "REPUBLIC_OF_CYPRUS": 15,
         "ROMANIA": 30,
         "SLOVAKIA": 115,
@@ -323,7 +323,7 @@
       }
     },
     "WordPress": {
-      "pages": 15519,
+      "pages": 15517,
       "categories": [
         "Blogs",
         "CMS"
@@ -352,7 +352,7 @@
         "NETHERLANDS": 83,
         "NORWAY": 7,
         "POLAND": 5540,
-        "PORTUGAL": 381,
+        "PORTUGAL": 379,
         "REPUBLIC_OF_CYPRUS": 15,
         "ROMANIA": 30,
         "SLOVAKIA": 115,
@@ -364,7 +364,7 @@
       }
     },
     "Nginx": {
-      "pages": 13899,
+      "pages": 13906,
       "categories": [
         "Reverse proxies",
         "Web servers"
@@ -393,7 +393,7 @@
         "NETHERLANDS": 217,
         "NORWAY": 21,
         "POLAND": 2708,
-        "PORTUGAL": 1090,
+        "PORTUGAL": 1097,
         "REPUBLIC_OF_CYPRUS": 3,
         "ROMANIA": 17,
         "SLOVAKIA": 64,
@@ -405,7 +405,7 @@
       }
     },
     "jQuery Migrate": {
-      "pages": 13190,
+      "pages": 13189,
       "categories": [
         "JavaScript libraries"
       ],
@@ -433,7 +433,7 @@
         "NETHERLANDS": 58,
         "NORWAY": 1,
         "POLAND": 4774,
-        "PORTUGAL": 378,
+        "PORTUGAL": 377,
         "REPUBLIC_OF_CYPRUS": 12,
         "ROMANIA": 67,
         "SLOVAKIA": 95,
@@ -485,7 +485,7 @@
       }
     },
     "Windows Server": {
-      "pages": 6947,
+      "pages": 6950,
       "categories": [
         "Operating systems"
       ],
@@ -512,7 +512,7 @@
         "NETHERLANDS": 92,
         "NORWAY": 30,
         "POLAND": 429,
-        "PORTUGAL": 574,
+        "PORTUGAL": 577,
         "REPUBLIC_OF_CYPRUS": 4,
         "ROMANIA": 13,
         "SLOVAKIA": 31,
@@ -524,7 +524,7 @@
       }
     },
     "IIS": {
-      "pages": 6844,
+      "pages": 6847,
       "categories": [
         "Web servers"
       ],
@@ -551,7 +551,7 @@
         "NETHERLANDS": 92,
         "NORWAY": 30,
         "POLAND": 418,
-        "PORTUGAL": 565,
+        "PORTUGAL": 568,
         "REPUBLIC_OF_CYPRUS": 4,
         "ROMANIA": 13,
         "SLOVAKIA": 31,
@@ -563,7 +563,7 @@
       }
     },
     "jQuery UI": {
-      "pages": 6366,
+      "pages": 6368,
       "categories": [
         "JavaScript libraries"
       ],
@@ -591,7 +591,7 @@
         "NETHERLANDS": 38,
         "NORWAY": 8,
         "POLAND": 1038,
-        "PORTUGAL": 407,
+        "PORTUGAL": 409,
         "ROMANIA": 116,
         "SLOVAKIA": 49,
         "SLOVENIA": 17,
@@ -602,7 +602,7 @@
       }
     },
     "Microsoft ASP.NET": {
-      "pages": 6043,
+      "pages": 6046,
       "categories": [
         "Web frameworks"
       ],
@@ -629,7 +629,7 @@
         "NETHERLANDS": 83,
         "NORWAY": 22,
         "POLAND": 396,
-        "PORTUGAL": 452,
+        "PORTUGAL": 455,
         "REPUBLIC_OF_CYPRUS": 4,
         "ROMANIA": 6,
         "SLOVAKIA": 30,
@@ -716,7 +716,7 @@
       }
     },
     "Yoast SEO": {
-      "pages": 4974,
+      "pages": 4972,
       "categories": [
         "SEO"
       ],
@@ -742,7 +742,7 @@
         "NETHERLANDS": 37,
         "NORWAY": 1,
         "POLAND": 1607,
-        "PORTUGAL": 102,
+        "PORTUGAL": 100,
         "ROMANIA": 10,
         "SLOVAKIA": 46,
         "SPAIN": 119,
@@ -792,7 +792,7 @@
       }
     },
     "Slick": {
-      "pages": 4070,
+      "pages": 4066,
       "categories": [
         "JavaScript libraries"
       ],
@@ -818,7 +818,7 @@
         "NETHERLANDS": 24,
         "NORWAY": 1,
         "POLAND": 1110,
-        "PORTUGAL": 163,
+        "PORTUGAL": 159,
         "REPUBLIC_OF_CYPRUS": 9,
         "ROMANIA": 64,
         "SLOVAKIA": 7,
@@ -830,7 +830,7 @@
       }
     },
     "Lightbox": {
-      "pages": 3705,
+      "pages": 3702,
       "categories": [
         "JavaScript libraries"
       ],
@@ -858,7 +858,7 @@
         "NETHERLANDS": 16,
         "NORWAY": 1,
         "POLAND": 1508,
-        "PORTUGAL": 107,
+        "PORTUGAL": 104,
         "REPUBLIC_OF_CYPRUS": 10,
         "ROMANIA": 105,
         "SLOVAKIA": 25,
@@ -870,7 +870,7 @@
       }
     },
     "Modernizr": {
-      "pages": 3574,
+      "pages": 3577,
       "categories": [
         "JavaScript libraries"
       ],
@@ -897,7 +897,7 @@
         "NETHERLANDS": 19,
         "NORWAY": 15,
         "POLAND": 644,
-        "PORTUGAL": 174,
+        "PORTUGAL": 177,
         "ROMANIA": 11,
         "SLOVAKIA": 23,
         "SLOVENIA": 15,
@@ -1002,7 +1002,7 @@
       }
     },
     "Cart Functionality": {
-      "pages": 3150,
+      "pages": 3148,
       "categories": [
         "Ecommerce"
       ],
@@ -1024,7 +1024,7 @@
         "NETHERLANDS": 9,
         "NORWAY": 3,
         "POLAND": 158,
-        "PORTUGAL": 326,
+        "PORTUGAL": 324,
         "REPUBLIC_OF_CYPRUS": 3,
         "ROMANIA": 12,
         "SPAIN": 518,
@@ -1034,7 +1034,7 @@
       }
     },
     "Elementor": {
-      "pages": 3044,
+      "pages": 3045,
       "categories": [
         "Page builders"
       ],
@@ -1059,7 +1059,7 @@
         "MALTA": 5,
         "NETHERLANDS": 5,
         "POLAND": 1588,
-        "PORTUGAL": 75,
+        "PORTUGAL": 76,
         "REPUBLIC_OF_CYPRUS": 9,
         "ROMANIA": 10,
         "SLOVAKIA": 26,
@@ -1070,7 +1070,7 @@
       }
     },
     "Java": {
-      "pages": 2690,
+      "pages": 2692,
       "categories": [
         "Programming languages"
       ],
@@ -1096,7 +1096,7 @@
         "NETHERLANDS": 11,
         "NORWAY": 3,
         "POLAND": 40,
-        "PORTUGAL": 14,
+        "PORTUGAL": 16,
         "ROMANIA": 6,
         "SLOVAKIA": 1,
         "SLOVENIA": 1,
@@ -1213,7 +1213,7 @@
       }
     },
     "Google Maps": {
-      "pages": 2157,
+      "pages": 2156,
       "categories": [
         "Maps"
       ],
@@ -1237,7 +1237,7 @@
         "NETHERLANDS": 7,
         "NORWAY": 7,
         "POLAND": 485,
-        "PORTUGAL": 153,
+        "PORTUGAL": 152,
         "ROMANIA": 1,
         "SLOVAKIA": 6,
         "SLOVENIA": 4,
@@ -1248,7 +1248,7 @@
       }
     },
     "Underscore.js": {
-      "pages": 1935,
+      "pages": 1936,
       "categories": [
         "JavaScript libraries"
       ],
@@ -1273,7 +1273,7 @@
         "MALTA": 9,
         "NETHERLANDS": 8,
         "POLAND": 687,
-        "PORTUGAL": 46,
+        "PORTUGAL": 47,
         "REPUBLIC_OF_CYPRUS": 6,
         "ROMANIA": 1,
         "SLOVAKIA": 2,
@@ -1308,7 +1308,7 @@
       }
     },
     "Ubuntu": {
-      "pages": 1783,
+      "pages": 1792,
       "categories": [
         "Operating systems"
       ],
@@ -1334,7 +1334,7 @@
         "NETHERLANDS": 4,
         "NORWAY": 3,
         "POLAND": 222,
-        "PORTUGAL": 93,
+        "PORTUGAL": 102,
         "ROMANIA": 13,
         "SLOVENIA": 5,
         "SPAIN": 32,
@@ -1344,7 +1344,7 @@
       }
     },
     "Swiper Slider": {
-      "pages": 1759,
+      "pages": 1756,
       "categories": [
         "Miscellaneous"
       ],
@@ -1367,7 +1367,7 @@
         "LUXEMBOURG": 7,
         "MALTA": 2,
         "POLAND": 823,
-        "PORTUGAL": 75,
+        "PORTUGAL": 72,
         "REPUBLIC_OF_CYPRUS": 7,
         "ROMANIA": 2,
         "SLOVAKIA": 4,
@@ -1378,7 +1378,7 @@
       }
     },
     "YouTube": {
-      "pages": 1690,
+      "pages": 1689,
       "categories": [
         "Video players"
       ],
@@ -1404,7 +1404,7 @@
         "NETHERLANDS": 2,
         "NORWAY": 1,
         "POLAND": 443,
-        "PORTUGAL": 70,
+        "PORTUGAL": 69,
         "REPUBLIC_OF_CYPRUS": 1,
         "ROMANIA": 7,
         "SLOVAKIA": 13,
@@ -1416,7 +1416,7 @@
       }
     },
     "Leaflet": {
-      "pages": 1633,
+      "pages": 1632,
       "categories": [
         "Maps"
       ],
@@ -1437,7 +1437,7 @@
         "LUXEMBOURG": 6,
         "NETHERLANDS": 34,
         "POLAND": 446,
-        "PORTUGAL": 43,
+        "PORTUGAL": 42,
         "SPAIN": 101,
         "SWEDEN": 11,
         "SWITZERLAND": 5,
@@ -1524,7 +1524,7 @@
       }
     },
     "Node.js": {
-      "pages": 1472,
+      "pages": 1475,
       "categories": [
         "Programming languages"
       ],
@@ -1550,7 +1550,7 @@
         "NETHERLANDS": 26,
         "NORWAY": 15,
         "POLAND": 109,
-        "PORTUGAL": 120,
+        "PORTUGAL": 123,
         "ROMANIA": 3,
         "SLOVAKIA": 23,
         "SLOVENIA": 4,
@@ -1579,7 +1579,7 @@
       }
     },
     "Moment.js": {
-      "pages": 1432,
+      "pages": 1431,
       "categories": [
         "JavaScript libraries"
       ],
@@ -1606,7 +1606,7 @@
         "NETHERLANDS": 8,
         "NORWAY": 1,
         "POLAND": 250,
-        "PORTUGAL": 76,
+        "PORTUGAL": 75,
         "SLOVAKIA": 11,
         "SLOVENIA": 3,
         "SPAIN": 84,
@@ -1616,7 +1616,7 @@
       }
     },
     "FancyBox": {
-      "pages": 1398,
+      "pages": 1395,
       "categories": [
         "JavaScript libraries"
       ],
@@ -1635,7 +1635,7 @@
         "LITHUANIA": 4,
         "NETHERLANDS": 3,
         "POLAND": 392,
-        "PORTUGAL": 50,
+        "PORTUGAL": 47,
         "SLOVAKIA": 7,
         "SLOVENIA": 1,
         "SPAIN": 20,
@@ -1674,7 +1674,7 @@
       }
     },
     "React": {
-      "pages": 1249,
+      "pages": 1255,
       "categories": [
         "JavaScript frameworks"
       ],
@@ -1698,7 +1698,7 @@
         "NETHERLANDS": 48,
         "NORWAY": 28,
         "POLAND": 100,
-        "PORTUGAL": 52,
+        "PORTUGAL": 58,
         "ROMANIA": 2,
         "SLOVAKIA": 19,
         "SLOVENIA": 2,
@@ -1733,40 +1733,8 @@
         "UNITED_KINGDOM_UK": 481
       }
     },
-    "ZURB Foundation": {
-      "pages": 1153,
-      "categories": [
-        "UI frameworks"
-      ],
-      "by_country": {
-        "AUSTRIA": 5,
-        "BELGIUM": 21,
-        "CANADA": 105,
-        "CROATIA": 6,
-        "ESTONIA": 3,
-        "FINLAND": 1,
-        "FRANCE": 39,
-        "GERMANY": 198,
-        "GREECE": 8,
-        "HUNGARY": 5,
-        "IRELAND": 6,
-        "ITALY": 11,
-        "LITHUANIA": 1,
-        "MALTA": 2,
-        "NETHERLANDS": 13,
-        "NORWAY": 4,
-        "POLAND": 92,
-        "PORTUGAL": 121,
-        "ROMANIA": 3,
-        "SLOVENIA": 3,
-        "SPAIN": 187,
-        "SWEDEN": 21,
-        "SWITZERLAND": 8,
-        "UNITED_KINGDOM_UK": 290
-      }
-    },
     "Select2": {
-      "pages": 1152,
+      "pages": 1155,
       "categories": [
         "JavaScript libraries"
       ],
@@ -1792,7 +1760,7 @@
         "NETHERLANDS": 2,
         "NORWAY": 5,
         "POLAND": 222,
-        "PORTUGAL": 42,
+        "PORTUGAL": 45,
         "ROMANIA": 59,
         "SLOVAKIA": 7,
         "SLOVENIA": 10,
@@ -1802,8 +1770,40 @@
         "UNITED_KINGDOM_UK": 204
       }
     },
+    "ZURB Foundation": {
+      "pages": 1150,
+      "categories": [
+        "UI frameworks"
+      ],
+      "by_country": {
+        "AUSTRIA": 5,
+        "BELGIUM": 21,
+        "CANADA": 105,
+        "CROATIA": 6,
+        "ESTONIA": 3,
+        "FINLAND": 1,
+        "FRANCE": 39,
+        "GERMANY": 198,
+        "GREECE": 8,
+        "HUNGARY": 5,
+        "IRELAND": 6,
+        "ITALY": 11,
+        "LITHUANIA": 1,
+        "MALTA": 2,
+        "NETHERLANDS": 13,
+        "NORWAY": 4,
+        "POLAND": 92,
+        "PORTUGAL": 118,
+        "ROMANIA": 3,
+        "SLOVENIA": 3,
+        "SPAIN": 187,
+        "SWEDEN": 21,
+        "SWITZERLAND": 8,
+        "UNITED_KINGDOM_UK": 290
+      }
+    },
     "Joomla": {
-      "pages": 1129,
+      "pages": 1127,
       "categories": [
         "CMS"
       ],
@@ -1823,7 +1823,7 @@
         "LATVIA": 11,
         "NETHERLANDS": 6,
         "POLAND": 715,
-        "PORTUGAL": 111,
+        "PORTUGAL": 109,
         "SLOVAKIA": 3,
         "SPAIN": 34,
         "SWEDEN": 1,
@@ -1831,7 +1831,7 @@
       }
     },
     "Ruby": {
-      "pages": 1058,
+      "pages": 1055,
       "categories": [
         "Programming languages"
       ],
@@ -1852,7 +1852,7 @@
         "MALTA": 3,
         "NORWAY": 3,
         "POLAND": 32,
-        "PORTUGAL": 374,
+        "PORTUGAL": 371,
         "SPAIN": 24,
         "SWEDEN": 5,
         "SWITZERLAND": 36,
@@ -1860,7 +1860,7 @@
       }
     },
     "Ruby on Rails": {
-      "pages": 1057,
+      "pages": 1054,
       "categories": [
         "Web frameworks"
       ],
@@ -1881,7 +1881,7 @@
         "MALTA": 3,
         "NORWAY": 3,
         "POLAND": 32,
-        "PORTUGAL": 374,
+        "PORTUGAL": 371,
         "SPAIN": 24,
         "SWEDEN": 5,
         "SWITZERLAND": 36,
@@ -2141,7 +2141,7 @@
       }
     },
     "AddToAny": {
-      "pages": 646,
+      "pages": 645,
       "categories": [
         "Widgets"
       ],
@@ -2160,7 +2160,7 @@
         "LUXEMBOURG": 1,
         "MALTA": 3,
         "POLAND": 93,
-        "PORTUGAL": 20,
+        "PORTUGAL": 19,
         "REPUBLIC_OF_CYPRUS": 7,
         "SLOVAKIA": 1,
         "SPAIN": 128,
@@ -2422,7 +2422,7 @@
       }
     },
     "webpack": {
-      "pages": 536,
+      "pages": 542,
       "categories": [
         "Miscellaneous"
       ],
@@ -2445,7 +2445,7 @@
         "NETHERLANDS": 12,
         "NORWAY": 19,
         "POLAND": 68,
-        "PORTUGAL": 33,
+        "PORTUGAL": 39,
         "SLOVAKIA": 19,
         "SLOVENIA": 2,
         "SPAIN": 9,
@@ -2528,7 +2528,7 @@
       }
     },
     "W3 Total Cache": {
-      "pages": 512,
+      "pages": 513,
       "categories": [
         "Caching"
       ],
@@ -2545,7 +2545,7 @@
         "LATVIA": 9,
         "NORWAY": 1,
         "POLAND": 147,
-        "PORTUGAL": 19,
+        "PORTUGAL": 20,
         "SLOVAKIA": 3,
         "SPAIN": 10,
         "SWEDEN": 2,
@@ -2554,7 +2554,7 @@
       }
     },
     "Google Cloud": {
-      "pages": 510,
+      "pages": 508,
       "categories": [
         "CDN"
       ],
@@ -2569,7 +2569,7 @@
         "NETHERLANDS": 24,
         "NORWAY": 23,
         "POLAND": 5,
-        "PORTUGAL": 8,
+        "PORTUGAL": 6,
         "ROMANIA": 104,
         "SPAIN": 63,
         "SWEDEN": 2,
@@ -2637,7 +2637,7 @@
       }
     },
     "Next.js": {
-      "pages": 487,
+      "pages": 493,
       "categories": [
         "Web frameworks",
         "Web servers"
@@ -2661,7 +2661,7 @@
         "NETHERLANDS": 12,
         "NORWAY": 15,
         "POLAND": 56,
-        "PORTUGAL": 33,
+        "PORTUGAL": 39,
         "SLOVAKIA": 19,
         "SLOVENIA": 2,
         "SPAIN": 9,
@@ -2833,7 +2833,7 @@
       }
     },
     "wpBakery": {
-      "pages": 435,
+      "pages": 432,
       "categories": [
         "Page builders"
       ],
@@ -2850,7 +2850,7 @@
         "ITALY": 20,
         "LATVIA": 5,
         "POLAND": 138,
-        "PORTUGAL": 21,
+        "PORTUGAL": 18,
         "ROMANIA": 3,
         "SLOVAKIA": 5,
         "SPAIN": 18,
@@ -2995,7 +2995,7 @@
       }
     },
     "MooTools": {
-      "pages": 375,
+      "pages": 373,
       "categories": [
         "JavaScript frameworks"
       ],
@@ -3008,7 +3008,7 @@
         "ITALY": 20,
         "LATVIA": 8,
         "POLAND": 243,
-        "PORTUGAL": 31,
+        "PORTUGAL": 29,
         "SPAIN": 4,
         "SWITZERLAND": 1,
         "UNITED_KINGDOM_UK": 11
@@ -3264,7 +3264,7 @@
       }
     },
     "Express": {
-      "pages": 286,
+      "pages": 283,
       "categories": [
         "Web frameworks",
         "Web servers"
@@ -3280,7 +3280,7 @@
         "ITALY": 14,
         "NETHERLANDS": 5,
         "POLAND": 25,
-        "PORTUGAL": 77,
+        "PORTUGAL": 74,
         "SLOVENIA": 2,
         "SPAIN": 2,
         "SWITZERLAND": 18,
@@ -3337,7 +3337,7 @@
       }
     },
     "Ionicons": {
-      "pages": 270,
+      "pages": 269,
       "categories": [
         "Font scripts"
       ],
@@ -3353,7 +3353,7 @@
         "LITHUANIA": 1,
         "NETHERLANDS": 10,
         "POLAND": 47,
-        "PORTUGAL": 16,
+        "PORTUGAL": 15,
         "SLOVENIA": 2,
         "SPAIN": 19,
         "SWEDEN": 1,
@@ -3527,7 +3527,7 @@
       }
     },
     "SweetAlert2": {
-      "pages": 233,
+      "pages": 230,
       "categories": [
         "JavaScript libraries"
       ],
@@ -3545,14 +3545,14 @@
         "IRELAND": 1,
         "ITALY": 14,
         "POLAND": 67,
-        "PORTUGAL": 8,
+        "PORTUGAL": 5,
         "ROMANIA": 1,
         "SPAIN": 27,
         "UNITED_KINGDOM_UK": 11
       }
     },
     "Hammer.js": {
-      "pages": 227,
+      "pages": 226,
       "categories": [
         "JavaScript libraries"
       ],
@@ -3572,7 +3572,6 @@
         "NETHERLANDS": 1,
         "NORWAY": 1,
         "POLAND": 54,
-        "PORTUGAL": 1,
         "SLOVENIA": 2,
         "SPAIN": 9,
         "SWEDEN": 5,
@@ -3629,7 +3628,7 @@
       }
     },
     "Twitter typeahead.js": {
-      "pages": 216,
+      "pages": 215,
       "categories": [
         "JavaScript libraries"
       ],
@@ -3645,7 +3644,7 @@
         "NETHERLANDS": 3,
         "NORWAY": 3,
         "POLAND": 11,
-        "PORTUGAL": 3,
+        "PORTUGAL": 2,
         "SLOVAKIA": 1,
         "SWEDEN": 4,
         "UNITED_KINGDOM_UK": 94
@@ -3675,48 +3674,6 @@
         "UNITED_KINGDOM_UK": 28
       }
     },
-    "FlexSlider": {
-      "pages": 209,
-      "categories": [
-        "Widgets"
-      ],
-      "by_country": {
-        "AUSTRIA": 3,
-        "CANADA": 9,
-        "CZECHIA": 5,
-        "ESTONIA": 1,
-        "GREECE": 7,
-        "HUNGARY": 3,
-        "IRELAND": 8,
-        "ITALY": 1,
-        "POLAND": 22,
-        "PORTUGAL": 12,
-        "ROMANIA": 102,
-        "SPAIN": 5,
-        "SWITZERLAND": 3,
-        "UNITED_KINGDOM_UK": 28
-      }
-    },
-    "Liferay": {
-      "pages": 209,
-      "categories": [
-        "CMS"
-      ],
-      "by_country": {
-        "CANADA": 3,
-        "FRANCE": 1,
-        "GREECE": 18,
-        "HUNGARY": 6,
-        "ITALY": 43,
-        "LITHUANIA": 2,
-        "MALTA": 1,
-        "PORTUGAL": 12,
-        "ROMANIA": 1,
-        "SPAIN": 47,
-        "SWEDEN": 39,
-        "UNITED_KINGDOM_UK": 36
-      }
-    },
     "styled-components": {
       "pages": 208,
       "categories": [
@@ -3737,6 +3694,48 @@
         "POLAND": 19,
         "SWEDEN": 8,
         "UNITED_KINGDOM_UK": 105
+      }
+    },
+    "FlexSlider": {
+      "pages": 207,
+      "categories": [
+        "Widgets"
+      ],
+      "by_country": {
+        "AUSTRIA": 3,
+        "CANADA": 9,
+        "CZECHIA": 5,
+        "ESTONIA": 1,
+        "GREECE": 7,
+        "HUNGARY": 3,
+        "IRELAND": 8,
+        "ITALY": 1,
+        "POLAND": 22,
+        "PORTUGAL": 10,
+        "ROMANIA": 102,
+        "SPAIN": 5,
+        "SWITZERLAND": 3,
+        "UNITED_KINGDOM_UK": 28
+      }
+    },
+    "Liferay": {
+      "pages": 206,
+      "categories": [
+        "CMS"
+      ],
+      "by_country": {
+        "CANADA": 3,
+        "FRANCE": 1,
+        "GREECE": 18,
+        "HUNGARY": 6,
+        "ITALY": 43,
+        "LITHUANIA": 2,
+        "MALTA": 1,
+        "PORTUGAL": 9,
+        "ROMANIA": 1,
+        "SPAIN": 47,
+        "SWEDEN": 39,
+        "UNITED_KINGDOM_UK": 36
       }
     },
     "Gravity Forms": {
@@ -3876,7 +3875,7 @@
       }
     },
     "particles.js": {
-      "pages": 153,
+      "pages": 154,
       "categories": [
         "JavaScript graphics"
       ],
@@ -3889,7 +3888,7 @@
         "GREECE": 7,
         "ITALY": 11,
         "POLAND": 74,
-        "PORTUGAL": 21,
+        "PORTUGAL": 22,
         "REPUBLIC_OF_CYPRUS": 3,
         "ROMANIA": 3,
         "SLOVAKIA": 3,
@@ -4223,7 +4222,7 @@
       }
     },
     "SiteGround": {
-      "pages": 115,
+      "pages": 116,
       "categories": [
         "PaaS"
       ],
@@ -4234,7 +4233,7 @@
         "IRELAND": 3,
         "ITALY": 5,
         "MALTA": 2,
-        "PORTUGAL": 4,
+        "PORTUGAL": 5,
         "SPAIN": 5,
         "UNITED_KINGDOM_UK": 74
       }
@@ -4348,7 +4347,7 @@
       }
     },
     "D3": {
-      "pages": 91,
+      "pages": 90,
       "categories": [
         "JavaScript graphics"
       ],
@@ -4365,12 +4364,36 @@
         "NETHERLANDS": 4,
         "NORWAY": 2,
         "POLAND": 13,
-        "PORTUGAL": 3,
+        "PORTUGAL": 2,
         "SLOVAKIA": 1,
         "SPAIN": 7,
         "SWEDEN": 5,
         "SWITZERLAND": 3,
         "UNITED_KINGDOM_UK": 6
+      }
+    },
+    "MailChimp": {
+      "pages": 90,
+      "categories": [
+        "Email",
+        "Marketing automation"
+      ],
+      "by_country": {
+        "BELGIUM": 4,
+        "BULGARIA": 1,
+        "CANADA": 8,
+        "FRANCE": 5,
+        "GERMANY": 2,
+        "GREECE": 2,
+        "IRELAND": 3,
+        "ITALY": 3,
+        "MALTA": 1,
+        "NORWAY": 1,
+        "POLAND": 6,
+        "PORTUGAL": 11,
+        "ROMANIA": 1,
+        "SPAIN": 6,
+        "UNITED_KINGDOM_UK": 36
       }
     },
     "decimal.js": {
@@ -4394,30 +4417,6 @@
         "ROMANIA": 2,
         "SPAIN": 13,
         "UNITED_KINGDOM_UK": 4
-      }
-    },
-    "MailChimp": {
-      "pages": 89,
-      "categories": [
-        "Email",
-        "Marketing automation"
-      ],
-      "by_country": {
-        "BELGIUM": 4,
-        "BULGARIA": 1,
-        "CANADA": 8,
-        "FRANCE": 5,
-        "GERMANY": 2,
-        "GREECE": 2,
-        "IRELAND": 3,
-        "ITALY": 3,
-        "MALTA": 1,
-        "NORWAY": 1,
-        "POLAND": 6,
-        "PORTUGAL": 10,
-        "ROMANIA": 1,
-        "SPAIN": 6,
-        "UNITED_KINGDOM_UK": 36
       }
     },
     "Froala Editor": {
@@ -4585,24 +4584,6 @@
         "UNITED_KINGDOM_UK": 13
       }
     },
-    "basket.js": {
-      "pages": 77,
-      "categories": [
-        "JavaScript libraries"
-      ],
-      "by_country": {
-        "BELGIUM": 2,
-        "CANADA": 1,
-        "DENMARK": 1,
-        "FRANCE": 7,
-        "GERMANY": 4,
-        "GREECE": 6,
-        "POLAND": 29,
-        "PORTUGAL": 14,
-        "SPAIN": 1,
-        "UNITED_KINGDOM_UK": 12
-      }
-    },
     "Livewire": {
       "pages": 76,
       "categories": [
@@ -4623,6 +4604,24 @@
         "SPAIN": 4,
         "SWITZERLAND": 4,
         "UNITED_KINGDOM_UK": 14
+      }
+    },
+    "basket.js": {
+      "pages": 76,
+      "categories": [
+        "JavaScript libraries"
+      ],
+      "by_country": {
+        "BELGIUM": 2,
+        "CANADA": 1,
+        "DENMARK": 1,
+        "FRANCE": 7,
+        "GERMANY": 4,
+        "GREECE": 6,
+        "POLAND": 29,
+        "PORTUGAL": 13,
+        "SPAIN": 1,
+        "UNITED_KINGDOM_UK": 12
       }
     },
     "CFML": {
@@ -4664,27 +4663,6 @@
         "UNITED_KINGDOM_UK": 7
       }
     },
-    "Mustache": {
-      "pages": 75,
-      "categories": [
-        "JavaScript frameworks"
-      ],
-      "by_country": {
-        "BELGIUM": 7,
-        "CANADA": 3,
-        "ESTONIA": 1,
-        "FRANCE": 14,
-        "GERMANY": 9,
-        "ITALY": 5,
-        "LATVIA": 1,
-        "NETHERLANDS": 3,
-        "POLAND": 8,
-        "PORTUGAL": 6,
-        "SLOVAKIA": 5,
-        "SPAIN": 11,
-        "SWEDEN": 2
-      }
-    },
     "jqPlot": {
       "pages": 75,
       "categories": [
@@ -4723,6 +4701,27 @@
         "UNITED_KINGDOM_UK": 19
       }
     },
+    "Mustache": {
+      "pages": 74,
+      "categories": [
+        "JavaScript frameworks"
+      ],
+      "by_country": {
+        "BELGIUM": 7,
+        "CANADA": 3,
+        "ESTONIA": 1,
+        "FRANCE": 14,
+        "GERMANY": 9,
+        "ITALY": 5,
+        "LATVIA": 1,
+        "NETHERLANDS": 3,
+        "POLAND": 8,
+        "PORTUGAL": 5,
+        "SLOVAKIA": 5,
+        "SPAIN": 11,
+        "SWEDEN": 2
+      }
+    },
     "mod_jk": {
       "pages": 72,
       "categories": [
@@ -4756,8 +4755,22 @@
         "UNITED_KINGDOM_UK": 20
       }
     },
+    "Pure CSS": {
+      "pages": 64,
+      "categories": [
+        "UI frameworks"
+      ],
+      "by_country": {
+        "BULGARIA": 1,
+        "CZECHIA": 1,
+        "FRANCE": 29,
+        "POLAND": 5,
+        "SPAIN": 1,
+        "UNITED_KINGDOM_UK": 27
+      }
+    },
     "Bootstrap Table": {
-      "pages": 65,
+      "pages": 63,
       "categories": [
         "JavaScript libraries"
       ],
@@ -4771,24 +4784,10 @@
         "ITALY": 7,
         "NETHERLANDS": 2,
         "POLAND": 7,
-        "PORTUGAL": 10,
+        "PORTUGAL": 8,
         "SPAIN": 3,
         "SWEDEN": 3,
         "UNITED_KINGDOM_UK": 9
-      }
-    },
-    "Pure CSS": {
-      "pages": 64,
-      "categories": [
-        "UI frameworks"
-      ],
-      "by_country": {
-        "BULGARIA": 1,
-        "CZECHIA": 1,
-        "FRANCE": 29,
-        "POLAND": 5,
-        "SPAIN": 1,
-        "UNITED_KINGDOM_UK": 27
       }
     },
     "Ckan": {
@@ -6246,6 +6245,20 @@
         "SLOVAKIA": 1
       }
     },
+    "Jetty": {
+      "pages": 13,
+      "categories": [
+        "Web servers"
+      ],
+      "by_country": {
+        "FRANCE": 2,
+        "ITALY": 2,
+        "POLAND": 1,
+        "PORTUGAL": 5,
+        "SWEDEN": 2,
+        "UNITED_KINGDOM_UK": 1
+      }
+    },
     "Klaviyo": {
       "pages": 13,
       "categories": [
@@ -6407,20 +6420,6 @@
       ],
       "by_country": {
         "NETHERLANDS": 11
-      }
-    },
-    "Jetty": {
-      "pages": 11,
-      "categories": [
-        "Web servers"
-      ],
-      "by_country": {
-        "FRANCE": 2,
-        "ITALY": 2,
-        "POLAND": 1,
-        "PORTUGAL": 3,
-        "SWEDEN": 2,
-        "UNITED_KINGDOM_UK": 1
       }
     },
     "Neos CMS": {
@@ -8065,7 +8064,7 @@
   },
   "by_category": {
     "JavaScript libraries": {
-      "pages": 85955,
+      "pages": 85927,
       "technologies": [
         "AOS",
         "Axios",
@@ -8110,7 +8109,7 @@
       ]
     },
     "Web servers": {
-      "pages": 48287,
+      "pages": 48300,
       "technologies": [
         "Akka HTTP",
         "Amazon EC2",
@@ -8152,7 +8151,7 @@
       ]
     },
     "Font scripts": {
-      "pages": 38863,
+      "pages": 38861,
       "technologies": [
         "Cufon",
         "Font Awesome",
@@ -8165,7 +8164,7 @@
       ]
     },
     "Programming languages": {
-      "pages": 33815,
+      "pages": 33807,
       "technologies": [
         "CFML",
         "Go",
@@ -8179,7 +8178,7 @@
       ]
     },
     "CMS": {
-      "pages": 28361,
+      "pages": 28354,
       "technologies": [
         "AMP Plugin",
         "Adobe Experience Manager",
@@ -8246,7 +8245,7 @@
       ]
     },
     "UI frameworks": {
-      "pages": 25718,
+      "pages": 25702,
       "technologies": [
         "Bootstrap",
         "Bulma",
@@ -8269,14 +8268,14 @@
       ]
     },
     "Tag managers": {
-      "pages": 17359,
+      "pages": 17358,
       "technologies": [
         "Google Tag Manager",
         "TagCommander"
       ]
     },
     "CDN": {
-      "pages": 17007,
+      "pages": 17005,
       "technologies": [
         "Akamai",
         "Amazon Cloudfront",
@@ -8291,7 +8290,7 @@
       ]
     },
     "Databases": {
-      "pages": 16387,
+      "pages": 16385,
       "technologies": [
         "Firebase",
         "Lucene",
@@ -8305,7 +8304,7 @@
       ]
     },
     "Blogs": {
-      "pages": 15671,
+      "pages": 15669,
       "technologies": [
         "Blogger",
         "BoldGrid",
@@ -8316,7 +8315,7 @@
       ]
     },
     "Reverse proxies": {
-      "pages": 14490,
+      "pages": 14497,
       "technologies": [
         "Envoy",
         "F5 BigIP",
@@ -8325,7 +8324,7 @@
       ]
     },
     "Operating systems": {
-      "pages": 11123,
+      "pages": 11135,
       "technologies": [
         "CentOS",
         "Debian",
@@ -8340,7 +8339,7 @@
       ]
     },
     "Web frameworks": {
-      "pages": 9282,
+      "pages": 9285,
       "technologies": [
         "Akka HTTP",
         "Blazor",
@@ -8372,7 +8371,7 @@
       ]
     },
     "JavaScript frameworks": {
-      "pages": 8043,
+      "pages": 8046,
       "technologies": [
         "AMP",
         "Alpine.js",
@@ -8412,7 +8411,7 @@
       ]
     },
     "Miscellaneous": {
-      "pages": 5919,
+      "pages": 5922,
       "technologies": [
         "Amazon S3",
         "Auth0 Lock",
@@ -8446,7 +8445,7 @@
       ]
     },
     "Caching": {
-      "pages": 5473,
+      "pages": 5474,
       "technologies": [
         "Google PageSpeed",
         "Litespeed Cache",
@@ -8462,14 +8461,14 @@
       ]
     },
     "SEO": {
-      "pages": 5003,
+      "pages": 5001,
       "technologies": [
         "All in One SEO Pack",
         "Yoast SEO"
       ]
     },
     "Widgets": {
-      "pages": 4724,
+      "pages": 4721,
       "technologies": [
         "AMP Plugin",
         "AddThis",
@@ -8489,7 +8488,7 @@
       ]
     },
     "PaaS": {
-      "pages": 4598,
+      "pages": 4599,
       "technologies": [
         "Amazon Web Services",
         "Atlassian Statuspage",
@@ -8508,7 +8507,7 @@
       ]
     },
     "Maps": {
-      "pages": 4102,
+      "pages": 4100,
       "technologies": [
         "ArcGIS API for JavaScript",
         "Google Maps",
@@ -8517,7 +8516,7 @@
       ]
     },
     "Ecommerce": {
-      "pages": 3933,
+      "pages": 3931,
       "technologies": [
         "Botble CMS",
         "Cart Functionality",
@@ -8544,7 +8543,7 @@
       ]
     },
     "Page builders": {
-      "pages": 3658,
+      "pages": 3656,
       "technologies": [
         "Elementor",
         "Mobirise",
@@ -8567,7 +8566,7 @@
       ]
     },
     "Video players": {
-      "pages": 1715,
+      "pages": 1714,
       "technologies": [
         "Plyr",
         "VideoJS",
@@ -8701,7 +8700,7 @@
       ]
     },
     "Marketing automation": {
-      "pages": 176,
+      "pages": 177,
       "technologies": [
         "HubSpot",
         "Klaviyo",
@@ -8758,7 +8757,7 @@
       ]
     },
     "Email": {
-      "pages": 89,
+      "pages": 90,
       "technologies": [
         "MailChimp"
       ]
