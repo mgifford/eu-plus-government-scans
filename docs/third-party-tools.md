@@ -5,14 +5,14 @@ layout: page
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-21 06:45 UTC — last scan: 2026-12-20_
+_Stats as of 2026-12-21 07:18 UTC — last scan: 2026-12-21_
 
-**638** scan batches run
+**639** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
-**82,490** of **87,690** scanned pages were reachable (**94.1%**)
-**40,348** reachable pages loaded at least one third-party script (**48.9%** of reachable)
-**45,868** known third-party service loads identified
+**82,491** of **87,690** scanned pages were reachable (**94.1%**)
+**40,349** reachable pages loaded at least one third-party script (**48.9%** of reachable)
+**45,867** known third-party service loads identified
 **26** unique known services across **17** categories
 
 ---
@@ -31,7 +31,7 @@ _Stats as of 2026-12-21 06:45 UTC — last scan: 2026-12-20_
 | Estonia | 401 | 401 | 385 | 143 | 112 | 37.1 | 29.1 | 2026-11-26 |
 | Finland | 199 | 199 | 189 | 47 | 26 | 24.9 | 13.8 | 2026-11-27 |
 | France | 10,009 | 10,009 | 9,366 | 4,300 | 2,232 | 45.9 | 23.8 | 2026-12-20 |
-| Germany | 6,599 | 6,599 | 6,497 | 1,742 | 342 | 26.8 | 5.3 | 2026-12-19 |
+| Germany | 6,599 | 6,599 | 6,498 | 1,743 | 341 | 26.8 | 5.2 | 2026-12-21 |
 | Greece | 1,752 | 1,752 | 1,653 | 848 | 1,071 | 51.3 | 64.8 | 2026-12-11 |
 | Hungary | 392 | 392 | 381 | 199 | 228 | 52.2 | 59.8 | 2026-11-27 |
 | Iceland | 145 | 145 | 143 | 81 | 47 | 56.6 | 32.9 | 2026-11-27 |
@@ -72,7 +72,7 @@ _Stats as of 2026-12-21 06:45 UTC — last scan: 2026-12-20_
 | 8 | jQuery | **2,305** |
 | 9 | Font Awesome | **2,013** |
 | 10 | Bootstrap | **902** |
-| 11 | Cookiebot | **808** |
+| 11 | Cookiebot | **807** |
 | 12 | Adobe Dynamic Tag Management / Launch | **508** |
 | 13 | Facebook Pixel | **438** |
 | 14 | CookieInformation | **396** |
@@ -97,7 +97,7 @@ _Stats as of 2026-12-21 06:45 UTC — last scan: 2026-12-20_
 | 8 | jQuery | **1,937** | **10.3%** |
 | 9 | Font Awesome | **1,645** | **8.8%** |
 | 10 | Bootstrap | **895** | **4.8%** |
-| 11 | Cookiebot | **791** | **4.2%** |
+| 11 | Cookiebot | **790** | **4.2%** |
 | 12 | Adobe Dynamic Tag Management / Launch | **505** | **2.7%** |
 | 13 | Facebook Pixel | **424** | **2.3%** |
 | 14 | CookieInformation | **396** | **2.1%** |
@@ -119,7 +119,7 @@ _Stats as of 2026-12-21 06:45 UTC — last scan: 2026-12-20_
 | 5 | CAPTCHA | **4,869** |
 | 6 | Tag Manager | **4,752** |
 | 7 | Icon Library | **2,013** |
-| 8 | Cookie Consent | **1,572** |
+| 8 | Cookie Consent | **1,571** |
 | 9 | UI Framework | **902** |
 | 10 | Advertising | **438** |
 | 11 | Error Tracking | **225** |
@@ -147,7 +147,7 @@ Policy-relevant categories (tracking, consent, support, and security tooling):
 | 2 | Security | **5,134** |
 | 3 | CAPTCHA | **4,869** |
 | 4 | Tag Manager | **4,752** |
-| 5 | Cookie Consent | **1,572** |
+| 5 | Cookie Consent | **1,571** |
 | 6 | Advertising | **438** |
 | 7 | Error Tracking | **225** |
 | 8 | Payments | **43** |
