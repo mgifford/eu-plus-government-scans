@@ -5,9 +5,9 @@ layout: page
 
 <!-- ACCESSIBILITY_STATS_START -->
 
-_Stats as of 2026-12-21 18:38 UTC — last scan: 2026-12-21_
+_Stats as of 2026-12-21 19:11 UTC — last scan: 2026-12-21_
 
-**650** scan batches run
+**652** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
 **82,715** of **87,690** scanned pages were reachable (**94.3%**)
@@ -26,12 +26,12 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 
 | Country | Scanned | Available | Reachable | Has Statement | In Footer | Statement % | Scan Period |
 |---------|---------|-----------|-----------|--------------|-----------|------------|-------------|
-| Austria | 822 | 822 | 789 | 562 | 535 | 71.2% | Aug 2026 – Nov 2026 |
+| Austria | 822 | 822 | 789 | 562 | 535 | 71.2% | Aug 2026 – Dec 2026 |
 | Belgium | 1,329 | 1,329 | 1,240 | 593 | 539 | 47.8% | Aug 2026 – Dec 2026 |
 | Bulgaria | 353 | 353 | 308 | 105 | 96 | 34.1% | Aug 2026 – Dec 2026 |
 | Canada | 4,469 | 4,469 | 4,296 | 1,116 | 919 | 26.0% | Aug 2026 – Dec 2026 |
 | Croatia | 257 | 257 | 254 | 105 | 80 | 41.3% | Aug 2026 – Dec 2026 |
-| Czechia | 866 | 866 | 807 | 458 | 410 | 56.8% | Aug 2026 – Nov 2026 |
+| Czechia | 866 | 866 | 807 | 458 | 410 | 56.8% | Aug 2026 – Dec 2026 |
 | Denmark | 1,536 | 1,536 | 1,509 | 968 | 950 | 64.1% | Aug 2026 – Dec 2026 |
 | Estonia | 401 | 401 | 390 | 153 | 80 | 39.2% | Aug 2026 – Nov 2026 |
 | Finland | 199 | 199 | 189 | 135 | 128 | 71.4% | Aug 2026 – Nov 2026 |
