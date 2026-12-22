@@ -1,15 +1,15 @@
 {
   "country_code": "LUXEMBOURG",
-  "total_relationships": 2123,
+  "total_relationships": 2121,
   "total_source_domains": 39,
   "top_source_domains": [
     {
       "domain": "gouvernement.lu",
-      "count": 11602
+      "count": 12170
     },
     {
       "domain": "public.lu",
-      "count": 10629
+      "count": 11135
     },
     {
       "domain": "uni.lu",
@@ -163,19 +163,19 @@
   "top_target_domains": [
     {
       "domain": "public.lu",
-      "count": 10101
+      "count": 10618
     },
     {
       "domain": "gouvernement.lu",
-      "count": 5197
+      "count": 5408
     },
     {
       "domain": "facebook.com",
-      "count": 1292
+      "count": 1332
     },
     {
       "domain": "linkedin.com",
-      "count": 1180
+      "count": 1227
     },
     {
       "domain": "uni.lu",
@@ -183,31 +183,31 @@
     },
     {
       "domain": "twitter.com",
-      "count": 866
+      "count": 900
     },
     {
       "domain": "adobedtm.com",
-      "count": 768
+      "count": 811
     },
     {
       "domain": "bsky.app",
-      "count": 704
+      "count": 738
     },
     {
       "domain": "instagram.com",
-      "count": 702
+      "count": 714
     },
     {
       "domain": "etat.lu",
-      "count": 491
+      "count": 494
     },
     {
       "domain": "youtube.com",
-      "count": 472
+      "count": 485
     },
     {
       "domain": "europa.eu",
-      "count": 378
+      "count": 398
     },
     {
       "domain": "googleapis.com",
@@ -247,7 +247,7 @@
     },
     {
       "domain": "readspeaker.com",
-      "count": 131
+      "count": 134
     },
     {
       "domain": "gstatic.com",
@@ -255,7 +255,7 @@
     },
     {
       "domain": "google.com",
-      "count": 122
+      "count": 124
     },
     {
       "domain": "chem.lu",
@@ -267,7 +267,7 @@
     },
     {
       "domain": "typekit.net",
-      "count": 96
+      "count": 99
     },
     {
       "domain": "dudelange.lu",
@@ -294,20 +294,20 @@
       "count": 89
     },
     {
+      "domain": "geoportail.lu",
+      "count": 87
+    },
+    {
       "domain": "fontawesome.com",
       "count": 86
     },
     {
       "domain": "unpkg.com",
-      "count": 82
+      "count": 85
     },
     {
       "domain": "guichet.lu",
-      "count": 78
-    },
-    {
-      "domain": "geoportail.lu",
-      "count": 78
+      "count": 82
     },
     {
       "domain": "mersch.lu",
@@ -330,16 +330,16 @@
       "count": 70
     },
     {
+      "domain": "services-publics.lu",
+      "count": 70
+    },
+    {
       "domain": "e-connect.lu",
       "count": 70
     },
     {
       "domain": "strassen.lu",
       "count": 69
-    },
-    {
-      "domain": "services-publics.lu",
-      "count": 65
     },
     {
       "domain": "petange.lu",
@@ -363,12 +363,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 1183,
+    "editorial_link": 1181,
     "form_destination": 169,
     "image_or_media_dependency": 207,
     "script_dependency": 286,
     "stylesheet_dependency": 248,
     "font_or_preload_dependency": 30
   },
-  "generated_at": "2026-12-20T21:55:12.325683+00:00"
+  "generated_at": "2026-12-22T00:54:46.316987+00:00"
 }

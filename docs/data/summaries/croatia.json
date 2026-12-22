@@ -1,99 +1,99 @@
 {
   "country_code": "CROATIA",
-  "total_relationships": 1334,
+  "total_relationships": 1321,
   "total_source_domains": 30,
   "top_source_domains": [
     {
       "domain": "zagreb.hr",
-      "count": 2668
+      "count": 3003
     },
     {
       "domain": "gov.hr",
-      "count": 2296
+      "count": 2715
     },
     {
       "domain": "rijeka.hr",
-      "count": 1483
+      "count": 1786
     },
     {
       "domain": "vukovar.hr",
-      "count": 1222
+      "count": 1468
     },
     {
       "domain": "slavonski-brod.hr",
-      "count": 1219
+      "count": 1463
     },
     {
       "domain": "hzjz.hr",
-      "count": 677
+      "count": 808
     },
     {
       "domain": "varazdin.hr",
-      "count": 579
-    },
-    {
-      "domain": "pozega.hr",
-      "count": 483
+      "count": 702
     },
     {
       "domain": "sabor.hr",
-      "count": 476
+      "count": 563
+    },
+    {
+      "domain": "pozega.hr",
+      "count": 557
     },
     {
       "domain": "dubrovnik.hr",
-      "count": 438
-    },
-    {
-      "domain": "hzzo.hr",
-      "count": 397
+      "count": 518
     },
     {
       "domain": "sibenik.hr",
-      "count": 393
+      "count": 472
     },
     {
       "domain": "dzs.hr",
+      "count": 458
+    },
+    {
+      "domain": "hzzo.hr",
+      "count": 450
+    },
+    {
+      "domain": "azop.hr",
       "count": 380
     },
     {
       "domain": "osijek.hr",
-      "count": 322
-    },
-    {
-      "domain": "azop.hr",
-      "count": 318
+      "count": 361
     },
     {
       "domain": "koprivnica.hr",
-      "count": 290
+      "count": 348
     },
     {
       "domain": "split.hr",
-      "count": 265
+      "count": 319
     },
     {
       "domain": "karlovac.hr",
-      "count": 263
+      "count": 316
     },
     {
       "domain": "zadar.hr",
-      "count": 250
+      "count": 302
     },
     {
       "domain": "sisak.hr",
-      "count": 190
+      "count": 228
     },
     {
       "domain": "pula.hr",
-      "count": 188
+      "count": 226
     },
     {
       "domain": "sudovi.hr",
-      "count": 170
+      "count": 204
     },
     {
       "domain": "hakom.hr",
-      "count": 160
+      "count": 192
     },
     {
       "domain": "morh.hr",
@@ -101,19 +101,19 @@
     },
     {
       "domain": "hnb.hr",
-      "count": 85
+      "count": 102
     },
     {
       "domain": "predsjednik.hr",
-      "count": 65
+      "count": 78
     },
     {
       "domain": "usud.hr",
-      "count": 35
+      "count": 45
     },
     {
       "domain": "soa.hr",
-      "count": 30
+      "count": 36
     },
     {
       "domain": "policija.hr",
@@ -126,213 +126,213 @@
   ],
   "top_target_domains": [
     {
-      "domain": "zagreb.hr",
-      "count": 1294
+      "domain": "gov.hr",
+      "count": 1484
     },
     {
-      "domain": "gov.hr",
-      "count": 1262
+      "domain": "zagreb.hr",
+      "count": 1455
     },
     {
       "domain": "rijeka.hr",
-      "count": 585
+      "count": 709
     },
     {
       "domain": "facebook.com",
-      "count": 540
+      "count": 641
     },
     {
       "domain": "googletagmanager.com",
-      "count": 461
+      "count": 561
     },
     {
       "domain": "skole.hr",
-      "count": 460
+      "count": 552
     },
     {
       "domain": "googleapis.com",
-      "count": 350
+      "count": 416
     },
     {
       "domain": "youtube.com",
-      "count": 344
+      "count": 410
     },
     {
       "domain": "hzjz.hr",
-      "count": 334
-    },
-    {
-      "domain": "sabor.hr",
-      "count": 287
+      "count": 400
     },
     {
       "domain": "instagram.com",
-      "count": 281
+      "count": 336
+    },
+    {
+      "domain": "sabor.hr",
+      "count": 330
     },
     {
       "domain": "hzzo.hr",
-      "count": 275
+      "count": 314
     },
     {
       "domain": "pozega.hr",
-      "count": 237
+      "count": 285
     },
     {
       "domain": "europa.eu",
-      "count": 233
+      "count": 273
     },
     {
       "domain": "twitter.com",
-      "count": 228
+      "count": 267
     },
     {
       "domain": "dzs.hr",
-      "count": 205
+      "count": 246
     },
     {
       "domain": "arcgis.com",
-      "count": 204
+      "count": 234
     },
     {
       "domain": "jsdelivr.net",
-      "count": 190
-    },
-    {
-      "domain": "google.com",
-      "count": 187
+      "count": 229
     },
     {
       "domain": "vukovar.hr",
-      "count": 181
+      "count": 217
+    },
+    {
+      "domain": "google.com",
+      "count": 210
     },
     {
       "domain": "linkedin.com",
-      "count": 173
+      "count": 205
     },
     {
       "domain": "koprivnica.hr",
-      "count": 170
+      "count": 204
     },
     {
       "domain": "slavonski-brod.hr",
-      "count": 159
+      "count": 191
     },
     {
       "domain": "sibenik.hr",
-      "count": 150
+      "count": 180
     },
     {
       "domain": "dubrovnik.hr",
-      "count": 141
-    },
-    {
-      "domain": "hakom.hr",
-      "count": 123
+      "count": 168
     },
     {
       "domain": "varazdin.hr",
-      "count": 123
+      "count": 148
+    },
+    {
+      "domain": "hakom.hr",
+      "count": 147
     },
     {
       "domain": "cloudflare.com",
-      "count": 117
+      "count": 137
     },
     {
       "domain": "karlovac.hr",
-      "count": 95
+      "count": 114
     },
     {
       "domain": "azop.hr",
-      "count": 90
+      "count": 108
     },
     {
       "domain": "fontawesome.com",
-      "count": 90
+      "count": 108
     },
     {
       "domain": "tiktok.com",
-      "count": 87
-    },
-    {
-      "domain": "osijek.hr",
-      "count": 86
+      "count": 107
     },
     {
       "domain": "split.hr",
-      "count": 85
+      "count": 103
+    },
+    {
+      "domain": "osijek.hr",
+      "count": 94
     },
     {
       "domain": "pula.hr",
-      "count": 75
+      "count": 90
     },
     {
       "domain": "zadar.hr",
-      "count": 75
-    },
-    {
-      "domain": "addtoany.com",
-      "count": 70
+      "count": 90
     },
     {
       "domain": "gstatic.com",
-      "count": 69
+      "count": 81
     },
     {
-      "domain": "nn.hr",
-      "count": 64
+      "domain": "addtoany.com",
+      "count": 80
     },
     {
       "domain": "termsfeed.com",
-      "count": 60
+      "count": 72
     },
     {
       "domain": "flickr.com",
-      "count": 59
+      "count": 69
     },
     {
       "domain": "x.com",
-      "count": 56
+      "count": 68
+    },
+    {
+      "domain": "nn.hr",
+      "count": 68
     },
     {
       "domain": "usud.hr",
-      "count": 56
+      "count": 67
     },
     {
       "domain": "pravosudje.hr",
-      "count": 55
-    },
-    {
-      "domain": "omoguru.com",
-      "count": 55
+      "count": 66
     },
     {
       "domain": "mingo.hr",
-      "count": 55
+      "count": 65
+    },
+    {
+      "domain": "omoguru.com",
+      "count": 64
+    },
+    {
+      "domain": "gtranslate.net",
+      "count": 60
     },
     {
       "domain": "mojarijeka.hr",
-      "count": 50
+      "count": 60
     },
     {
       "domain": "sisak.hr",
-      "count": 50
+      "count": 60
     },
     {
       "domain": "turizamvukovar.hr",
-      "count": 50
-    },
-    {
-      "domain": "globaldizajn.hr",
-      "count": 50
+      "count": 60
     }
   ],
   "relationship_types": {
-    "editorial_link": 871,
+    "editorial_link": 861,
     "font_or_preload_dependency": 15,
-    "form_destination": 64,
-    "image_or_media_dependency": 97,
-    "script_dependency": 164,
-    "stylesheet_dependency": 123
+    "form_destination": 63,
+    "image_or_media_dependency": 95,
+    "script_dependency": 165,
+    "stylesheet_dependency": 122
   },
-  "generated_at": "2026-12-09T04:06:11.745222+00:00"
+  "generated_at": "2026-12-21T15:09:07.238246+00:00"
 }

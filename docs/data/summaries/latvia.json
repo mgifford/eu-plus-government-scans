@@ -1,418 +1,418 @@
 {
   "country_code": "LATVIA",
-  "total_relationships": 3359,
+  "total_relationships": 3389,
   "total_source_domains": 146,
   "top_source_domains": [
     {
       "domain": "riga.lv",
-      "count": 5808
+      "count": 6963
     },
     {
       "domain": "rtu.lv",
-      "count": 1965
+      "count": 2321
     },
     {
       "domain": "daugavpils.lv",
-      "count": 1637
+      "count": 1912
     },
     {
       "domain": "jelgava.lv",
-      "count": 1494
-    },
-    {
-      "domain": "viaa.gov.lv",
-      "count": 1005
+      "count": 1800
     },
     {
       "domain": "liepaja.lv",
-      "count": 944
+      "count": 1151
+    },
+    {
+      "domain": "viaa.gov.lv",
+      "count": 1010
     },
     {
       "domain": "iem.gov.lv",
-      "count": 750
+      "count": 800
     },
     {
       "domain": "kem.gov.lv",
-      "count": 615
+      "count": 696
+    },
+    {
+      "domain": "daba.gov.lv",
+      "count": 593
     },
     {
       "domain": "valic.gov.lv",
-      "count": 530
+      "count": 590
+    },
+    {
+      "domain": "fid.gov.lv",
+      "count": 570
+    },
+    {
+      "domain": "vid.gov.lv",
+      "count": 559
+    },
+    {
+      "domain": "lnkc.gov.lv",
+      "count": 537
+    },
+    {
+      "domain": "csp.gov.lv",
+      "count": 536
+    },
+    {
+      "domain": "kase.gov.lv",
+      "count": 516
+    },
+    {
+      "domain": "saeima.lv",
+      "count": 514
+    },
+    {
+      "domain": "jc.gov.lv",
+      "count": 512
     },
     {
       "domain": "vugd.gov.lv",
       "count": 510
     },
     {
-      "domain": "vid.gov.lv",
-      "count": 505
-    },
-    {
-      "domain": "lnkc.gov.lv",
-      "count": 495
-    },
-    {
-      "domain": "daba.gov.lv",
-      "count": 492
-    },
-    {
-      "domain": "fid.gov.lv",
-      "count": 485
-    },
-    {
       "domain": "mk.gov.lv",
-      "count": 470
-    },
-    {
-      "domain": "saeima.lv",
-      "count": 458
-    },
-    {
-      "domain": "csp.gov.lv",
-      "count": 445
-    },
-    {
-      "domain": "kase.gov.lv",
-      "count": 428
-    },
-    {
-      "domain": "pmlp.gov.lv",
-      "count": 426
-    },
-    {
-      "domain": "lgia.gov.lv",
-      "count": 425
-    },
-    {
-      "domain": "jc.gov.lv",
-      "count": 415
+      "count": 508
     },
     {
       "domain": "stars.gov.lv",
-      "count": 408
-    },
-    {
-      "domain": "mod.gov.lv",
-      "count": 401
+      "count": 490
     },
     {
       "domain": "dabasmuzejs.gov.lv",
-      "count": 400
+      "count": 468
     },
     {
-      "domain": "ptac.gov.lv",
-      "count": 377
+      "domain": "lgia.gov.lv",
+      "count": 452
+    },
+    {
+      "domain": "pmlp.gov.lv",
+      "count": 441
     },
     {
       "domain": "lad.gov.lv",
-      "count": 365
+      "count": 438
+    },
+    {
+      "domain": "ptac.gov.lv",
+      "count": 414
+    },
+    {
+      "domain": "mod.gov.lv",
+      "count": 405
+    },
+    {
+      "domain": "caa.gov.lv",
+      "count": 384
+    },
+    {
+      "domain": "vvd.gov.lv",
+      "count": 378
+    },
+    {
+      "domain": "lnmm.gov.lv",
+      "count": 355
     },
     {
       "domain": "lrvk.gov.lv",
       "count": 352
     },
     {
+      "domain": "knab.gov.lv",
+      "count": 348
+    },
+    {
+      "domain": "likumi.lv",
+      "count": 348
+    },
+    {
       "domain": "spkc.gov.lv",
       "count": 340
     },
     {
-      "domain": "caa.gov.lv",
-      "count": 320
+      "domain": "siva.gov.lv",
+      "count": 333
     },
     {
-      "domain": "vvd.gov.lv",
-      "count": 320
+      "domain": "iub.gov.lv",
+      "count": 327
+    },
+    {
+      "domain": "izm.gov.lv",
+      "count": 324
+    },
+    {
+      "domain": "zva.gov.lv",
+      "count": 324
+    },
+    {
+      "domain": "ta.gov.lv",
+      "count": 322
     },
     {
       "domain": "rs.gov.lv",
       "count": 315
     },
     {
-      "domain": "zva.gov.lv",
-      "count": 310
-    },
-    {
-      "domain": "siva.gov.lv",
-      "count": 305
-    },
-    {
-      "domain": "lnmm.gov.lv",
-      "count": 296
-    },
-    {
-      "domain": "ta.gov.lv",
-      "count": 295
-    },
-    {
-      "domain": "knab.gov.lv",
-      "count": 294
+      "domain": "business.gov.lv",
+      "count": 303
     },
     {
       "domain": "zm.gov.lv",
       "count": 291
     },
     {
-      "domain": "likumi.lv",
-      "count": 290
+      "domain": "rvt.lv",
+      "count": 288
+    },
+    {
+      "domain": "vm.gov.lv",
+      "count": 288
+    },
+    {
+      "domain": "nva.gov.lv",
+      "count": 287
     },
     {
       "domain": "lm.gov.lv",
       "count": 285
     },
     {
-      "domain": "nva.gov.lv",
+      "domain": "lnvm.gov.lv",
+      "count": 282
+    },
+    {
+      "domain": "em.gov.lv",
       "count": 279
     },
     {
-      "domain": "vm.gov.lv",
+      "domain": "eveseliba.gov.lv",
       "count": 276
     },
     {
-      "domain": "iub.gov.lv",
-      "count": 272
+      "domain": "rpr.gov.lv",
+      "count": 276
     },
     {
-      "domain": "izm.gov.lv",
-      "count": 272
-    },
-    {
-      "domain": "researchlatvia.gov.lv",
+      "domain": "fm.gov.lv",
       "count": 264
-    },
-    {
-      "domain": "vtua.gov.lv",
-      "count": 260
-    },
-    {
-      "domain": "vamoic.gov.lv",
-      "count": 255
-    },
-    {
-      "domain": "mfa.gov.lv",
-      "count": 248
-    },
-    {
-      "domain": "ventspils.lv",
-      "count": 248
-    },
-    {
-      "domain": "lzp.gov.lv",
-      "count": 245
-    },
-    {
-      "domain": "vpd.gov.lv",
-      "count": 245
     }
   ],
   "top_target_domains": [
     {
       "domain": "riga.lv",
-      "count": 2804
+      "count": 3354
     },
     {
       "domain": "facebook.com",
-      "count": 2321
+      "count": 2566
     },
     {
       "domain": "youtube.com",
-      "count": 1634
+      "count": 1798
     },
     {
       "domain": "latvija.gov.lv",
-      "count": 1518
+      "count": 1626
     },
     {
       "domain": "twitter.com",
-      "count": 1365
+      "count": 1502
     },
     {
       "domain": "instagram.com",
-      "count": 1329
+      "count": 1480
     },
     {
       "domain": "googleapis.com",
-      "count": 990
+      "count": 1164
     },
     {
       "domain": "linkedin.com",
-      "count": 987
+      "count": 1087
     },
     {
       "domain": "rtu.lv",
-      "count": 911
+      "count": 1072
     },
     {
       "domain": "daugavpils.lv",
-      "count": 604
-    },
-    {
-      "domain": "flickr.com",
-      "count": 582
+      "count": 712
     },
     {
       "domain": "jelgava.lv",
-      "count": 551
+      "count": 667
+    },
+    {
+      "domain": "flickr.com",
+      "count": 635
     },
     {
       "domain": "google.com",
-      "count": 459
-    },
-    {
-      "domain": "googletagmanager.com",
-      "count": 457
+      "count": 545
     },
     {
       "domain": "liepaja.lv",
-      "count": 437
+      "count": 526
+    },
+    {
+      "domain": "googletagmanager.com",
+      "count": 522
     },
     {
       "domain": "likumi.lv",
-      "count": 407
-    },
-    {
-      "domain": "iem.gov.lv",
-      "count": 396
+      "count": 458
     },
     {
       "domain": "jsdelivr.net",
-      "count": 359
+      "count": 430
+    },
+    {
+      "domain": "iem.gov.lv",
+      "count": 415
     },
     {
       "domain": "latvija.lv",
-      "count": 345
-    },
-    {
-      "domain": "vugd.gov.lv",
-      "count": 325
+      "count": 385
     },
     {
       "domain": "mk.gov.lv",
-      "count": 314
+      "count": 355
     },
     {
-      "domain": "x.com",
-      "count": 281
-    },
-    {
-      "domain": "vid.gov.lv",
-      "count": 280
-    },
-    {
-      "domain": "europa.eu",
-      "count": 271
+      "domain": "vugd.gov.lv",
+      "count": 327
     },
     {
       "domain": "readspeaker.com",
-      "count": 270
+      "count": 324
     },
     {
-      "domain": "pmlp.gov.lv",
-      "count": 253
+      "domain": "vid.gov.lv",
+      "count": 313
+    },
+    {
+      "domain": "x.com",
+      "count": 310
     },
     {
       "domain": "cloudflare.com",
-      "count": 241
+      "count": 288
+    },
+    {
+      "domain": "europa.eu",
+      "count": 288
     },
     {
       "domain": "knab.gov.lv",
-      "count": 240
+      "count": 283
     },
     {
       "domain": "fid.gov.lv",
-      "count": 235
+      "count": 282
     },
     {
-      "domain": "lgia.gov.lv",
-      "count": 235
-    },
-    {
-      "domain": "viaa.gov.lv",
-      "count": 220
-    },
-    {
-      "domain": "lad.gov.lv",
-      "count": 220
-    },
-    {
-      "domain": "kem.gov.lv",
-      "count": 218
-    },
-    {
-      "domain": "saeima.lv",
-      "count": 217
+      "domain": "pmlp.gov.lv",
+      "count": 265
     },
     {
       "domain": "stat.gov.lv",
-      "count": 214
+      "count": 261
+    },
+    {
+      "domain": "lad.gov.lv",
+      "count": 261
+    },
+    {
+      "domain": "lgia.gov.lv",
+      "count": 260
     },
     {
       "domain": "caa.gov.lv",
-      "count": 210
+      "count": 252
     },
     {
       "domain": "csp.gov.lv",
-      "count": 206
+      "count": 252
     },
     {
-      "domain": "ptac.gov.lv",
-      "count": 205
+      "domain": "kem.gov.lv",
+      "count": 249
     },
     {
-      "domain": "izm.gov.lv",
-      "count": 196
+      "domain": "saeima.lv",
+      "count": 245
     },
     {
       "domain": "daba.gov.lv",
-      "count": 192
+      "count": 231
+    },
+    {
+      "domain": "izm.gov.lv",
+      "count": 229
+    },
+    {
+      "domain": "viaa.gov.lv",
+      "count": 228
     },
     {
       "domain": "eveseliba.gov.lv",
-      "count": 190
+      "count": 226
     },
     {
-      "domain": "spkc.gov.lv",
-      "count": 186
+      "domain": "ptac.gov.lv",
+      "count": 224
     },
     {
       "domain": "iub.gov.lv",
-      "count": 182
-    },
-    {
-      "domain": "varam.gov.lv",
-      "count": 180
-    },
-    {
-      "domain": "siva.gov.lv",
-      "count": 180
+      "count": 216
     },
     {
       "domain": "dreamapply.com",
-      "count": 178
-    },
-    {
-      "domain": "ta.gov.lv",
-      "count": 176
-    },
-    {
-      "domain": "mod.gov.lv",
-      "count": 175
+      "count": 213
     },
     {
       "domain": "ldc.gov.lv",
-      "count": 175
+      "count": 207
     },
     {
-      "domain": "rs.gov.lv",
-      "count": 175
+      "domain": "gstatic.com",
+      "count": 201
+    },
+    {
+      "domain": "siva.gov.lv",
+      "count": 197
+    },
+    {
+      "domain": "ta.gov.lv",
+      "count": 193
+    },
+    {
+      "domain": "vvd.gov.lv",
+      "count": 191
+    },
+    {
+      "domain": "jc.gov.lv",
+      "count": 188
+    },
+    {
+      "domain": "mod.gov.lv",
+      "count": 187
     }
   ],
   "relationship_types": {
-    "editorial_link": 1939,
+    "editorial_link": 1955,
     "image_or_media_dependency": 288,
-    "script_dependency": 424,
-    "stylesheet_dependency": 364,
-    "font_or_preload_dependency": 142,
-    "form_destination": 202
+    "script_dependency": 429,
+    "stylesheet_dependency": 365,
+    "font_or_preload_dependency": 147,
+    "form_destination": 205
   },
-  "generated_at": "2026-12-20T21:55:11.729593+00:00"
+  "generated_at": "2026-12-21T04:51:40.853467+00:00"
 }

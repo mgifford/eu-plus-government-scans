@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T21:55:07.052260+00:00",
+  "generated_at": "2026-12-22T00:54:43.071663+00:00",
   "shard_max_bytes": 33554432,
-  "total_rows": 342302,
-  "total_bytes": 203115155,
+  "total_rows": 342525,
+  "total_bytes": 203224841,
   "shards": [
     {
       "file": "app.001.jsonl",
@@ -55,8 +55,8 @@
     {
       "file": "ch.001.jsonl",
       "group": "ch",
-      "rows": 7166,
-      "bytes": 4501144
+      "rows": 7172,
+      "bytes": 4503042
     },
     {
       "file": "clinic.001.jsonl",
@@ -73,8 +73,8 @@
     {
       "file": "com.001.jsonl",
       "group": "com",
-      "rows": 481,
-      "bytes": 283545
+      "rows": 484,
+      "bytes": 285084
     },
     {
       "file": "cy.001.jsonl",
@@ -97,8 +97,8 @@
     {
       "file": "de.001.jsonl",
       "group": "de",
-      "rows": 22845,
-      "bytes": 15818385
+      "rows": 22889,
+      "bytes": 15840325
     },
     {
       "file": "dk.001.jsonl",
@@ -115,8 +115,8 @@
     {
       "file": "es.001.jsonl",
       "group": "es",
-      "rows": 17933,
-      "bytes": 11449024
+      "rows": 17975,
+      "bytes": 11471684
     },
     {
       "file": "eu.001.jsonl",
@@ -133,8 +133,8 @@
     {
       "file": "fi.001.jsonl",
       "group": "fi",
-      "rows": 976,
-      "bytes": 498819
+      "rows": 990,
+      "bytes": 505102
     },
     {
       "file": "fr.001.jsonl",
@@ -157,14 +157,14 @@
     {
       "file": "gr.001.jsonl",
       "group": "gr",
-      "rows": 9164,
-      "bytes": 5032639
+      "rows": 9181,
+      "bytes": 5041727
     },
     {
       "file": "hr.001.jsonl",
       "group": "hr",
-      "rows": 1388,
-      "bytes": 729045
+      "rows": 1396,
+      "bytes": 733980
     },
     {
       "file": "hu.001.jsonl",
@@ -193,8 +193,8 @@
     {
       "file": "is.001.jsonl",
       "group": "is",
-      "rows": 576,
-      "bytes": 309080
+      "rows": 577,
+      "bytes": 309910
     },
     {
       "file": "it.001.jsonl",
@@ -211,20 +211,20 @@
     {
       "file": "lt.001.jsonl",
       "group": "lt",
-      "rows": 551,
-      "bytes": 280851
+      "rows": 559,
+      "bytes": 285724
     },
     {
       "file": "lu.001.jsonl",
       "group": "lu",
-      "rows": 2208,
-      "bytes": 1351939
+      "rows": 2209,
+      "bytes": 1351452
     },
     {
       "file": "lv.001.jsonl",
       "group": "lv",
-      "rows": 3495,
-      "bytes": 1994867
+      "rows": 3545,
+      "bytes": 2019180
     },
     {
       "file": "madrid.001.jsonl",
@@ -265,26 +265,26 @@
     {
       "file": "nl.001.jsonl",
       "group": "nl",
-      "rows": 3161,
-      "bytes": 1726298
+      "rows": 3179,
+      "bytes": 1734005
     },
     {
       "file": "no.001.jsonl",
       "group": "no",
-      "rows": 902,
-      "bytes": 474112
+      "rows": 911,
+      "bytes": 477125
     },
     {
       "file": "nrw.001.jsonl",
       "group": "nrw",
       "rows": 47,
-      "bytes": 31693
+      "bytes": 31696
     },
     {
       "file": "org.001.jsonl",
       "group": "org",
-      "rows": 1164,
-      "bytes": 578339
+      "rows": 1166,
+      "bytes": 579430
     },
     {
       "file": "other.001.jsonl",

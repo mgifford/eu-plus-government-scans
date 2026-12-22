@@ -1,47 +1,47 @@
 {
   "country_code": "LITHUANIA",
-  "total_relationships": 536,
+  "total_relationships": 538,
   "total_source_domains": 16,
   "top_source_domains": [
     {
       "domain": "kaunas.lt",
-      "count": 1836
+      "count": 2028
     },
     {
       "domain": "smm.lt",
-      "count": 720
+      "count": 809
     },
     {
       "domain": "klaipeda.lt",
-      "count": 655
+      "count": 772
     },
     {
       "domain": "siauliai.lt",
-      "count": 525
+      "count": 612
     },
     {
       "domain": "vmi.lt",
-      "count": 365
+      "count": 446
     },
     {
       "domain": "lrs.lt",
-      "count": 269
+      "count": 273
     },
     {
       "domain": "kaunasin.lt",
       "count": 234
     },
     {
-      "domain": "lnb.lt",
-      "count": 103
+      "domain": "alytus.lt",
+      "count": 116
     },
     {
-      "domain": "alytus.lt",
-      "count": 97
+      "domain": "lnb.lt",
+      "count": 108
     },
     {
       "domain": "panevezys.lt",
-      "count": 94
+      "count": 108
     },
     {
       "domain": "sveikata.lt",
@@ -53,11 +53,11 @@
     },
     {
       "domain": "finmin.lt",
-      "count": 20
+      "count": 24
     },
     {
       "domain": "vilnius.lt",
-      "count": 20
+      "count": 24
     },
     {
       "domain": "stat.gov.lt",
@@ -71,79 +71,79 @@
   "top_target_domains": [
     {
       "domain": "kaunas.lt",
-      "count": 887
+      "count": 977
     },
     {
       "domain": "smm.lt",
-      "count": 430
+      "count": 474
     },
     {
       "domain": "vmi.lt",
-      "count": 284
+      "count": 344
     },
     {
       "domain": "googleapis.com",
-      "count": 257
+      "count": 292
     },
     {
       "domain": "siauliai.lt",
-      "count": 210
+      "count": 235
     },
     {
       "domain": "klaipeda.lt",
-      "count": 186
+      "count": 214
     },
     {
       "domain": "facebook.com",
-      "count": 153
+      "count": 168
     },
     {
       "domain": "lrs.lt",
-      "count": 147
-    },
-    {
-      "domain": "instagram.com",
-      "count": 114
+      "count": 154
     },
     {
       "domain": "cloudflare.com",
-      "count": 103
+      "count": 130
+    },
+    {
+      "domain": "instagram.com",
+      "count": 123
     },
     {
       "domain": "youtube.com",
-      "count": 100
+      "count": 115
     },
     {
       "domain": "googletagmanager.com",
-      "count": 97
-    },
-    {
-      "domain": "google.com",
-      "count": 94
-    },
-    {
-      "domain": "jsdelivr.net",
-      "count": 90
-    },
-    {
-      "domain": "kaunasin.lt",
-      "count": 90
+      "count": 106
     },
     {
       "domain": "linkedin.com",
-      "count": 90
+      "count": 103
+    },
+    {
+      "domain": "google.com",
+      "count": 100
+    },
+    {
+      "domain": "jsdelivr.net",
+      "count": 97
+    },
+    {
+      "domain": "kaunasin.lt",
+      "count": 96
     },
     {
       "domain": "panevezys.lt",
-      "count": 71
+      "count": 82
     },
     {
       "domain": "bootstrapcdn.com",
-      "count": 70
+      "count": 71
     },
     {
       "domain": "arcgis.com",
-      "count": 57
+      "count": 64
     },
     {
       "domain": "sveikata.lt",
@@ -151,34 +151,46 @@
     },
     {
       "domain": "alytus.lt",
-      "count": 41
-    },
-    {
-      "domain": "jquery.com",
-      "count": 37
+      "count": 49
     },
     {
       "domain": "gstatic.com",
-      "count": 35
-    },
-    {
-      "domain": "spis.lt",
-      "count": 35
+      "count": 42
     },
     {
       "domain": "emokykla.lt",
-      "count": 35
+      "count": 42
     },
     {
-      "domain": "lnb.lt",
-      "count": 33
+      "domain": "jquery.com",
+      "count": 39
+    },
+    {
+      "domain": "spis.lt",
+      "count": 37
+    },
+    {
+      "domain": "lrv.lt",
+      "count": 36
     },
     {
       "domain": "heyzine.com",
-      "count": 30
+      "count": 33
     },
     {
       "domain": "planuojustatau.lt",
+      "count": 32
+    },
+    {
+      "domain": "sodra.lt",
+      "count": 32
+    },
+    {
+      "domain": "e-tar.lt",
+      "count": 30
+    },
+    {
+      "domain": "lnb.lt",
       "count": 30
     },
     {
@@ -186,52 +198,40 @@
       "count": 30
     },
     {
-      "domain": "lrv.lt",
-      "count": 30
-    },
-    {
-      "domain": "e-tar.lt",
-      "count": 29
-    },
-    {
       "domain": "fontawesome.com",
       "count": 27
     },
     {
-      "domain": "sodra.lt",
-      "count": 26
+      "domain": "vilnius.lt",
+      "count": 24
     },
     {
       "domain": "epaslaugos.lt",
-      "count": 20
-    },
-    {
-      "domain": "vilnius.lt",
-      "count": 20
+      "count": 22
     },
     {
       "domain": "europa.eu",
-      "count": 19
+      "count": 21
     },
     {
       "domain": "esinvesticijos.lt",
-      "count": 15
+      "count": 18
     },
     {
       "domain": "finmin.lt",
-      "count": 15
+      "count": 18
     },
     {
       "domain": "kaunaspilnasrenginiu.lt",
-      "count": 15
-    },
-    {
-      "domain": "registrucentras.lt",
-      "count": 15
+      "count": 18
     },
     {
       "domain": "sharethis.com",
-      "count": 15
+      "count": 18
+    },
+    {
+      "domain": "registrucentras.lt",
+      "count": 16
     },
     {
       "domain": "vienasaskaita.lt",
@@ -258,25 +258,25 @@
       "count": 15
     },
     {
+      "domain": "spotify.com",
+      "count": 14
+    },
+    {
       "domain": "flickr.com",
       "count": 14
     },
     {
       "domain": "sharepoint.com",
       "count": 14
-    },
-    {
-      "domain": "spotify.com",
-      "count": 11
     }
   ],
   "relationship_types": {
-    "image_or_media_dependency": 49,
-    "form_destination": 31,
-    "font_or_preload_dependency": 9,
-    "script_dependency": 97,
+    "image_or_media_dependency": 48,
+    "form_destination": 32,
+    "font_or_preload_dependency": 8,
+    "script_dependency": 96,
     "stylesheet_dependency": 72,
-    "editorial_link": 278
+    "editorial_link": 282
   },
-  "generated_at": "2026-12-12T06:00:14.824400+00:00"
+  "generated_at": "2026-12-22T00:54:46.247815+00:00"
 }

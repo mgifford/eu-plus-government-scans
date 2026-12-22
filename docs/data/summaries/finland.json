@@ -1,107 +1,115 @@
 {
   "country_code": "FINLAND",
-  "total_relationships": 966,
+  "total_relationships": 959,
   "total_source_domains": 41,
   "top_source_domains": [
     {
       "domain": "syke.fi",
-      "count": 780
+      "count": 931
     },
     {
       "domain": "traficom.fi",
-      "count": 660
+      "count": 789
     },
     {
       "domain": "kela.fi",
-      "count": 565
-    },
-    {
-      "domain": "stat.fi",
-      "count": 446
+      "count": 684
     },
     {
       "domain": "suomi.fi",
-      "count": 443
+      "count": 538
+    },
+    {
+      "domain": "stat.fi",
+      "count": 522
     },
     {
       "domain": "businessfinland.fi",
-      "count": 317
+      "count": 378
     },
     {
       "domain": "oph.fi",
-      "count": 307
-    },
-    {
-      "domain": "vero.fi",
-      "count": 295
+      "count": 351
     },
     {
       "domain": "thl.fi",
-      "count": 284
+      "count": 322
     },
     {
-      "domain": "tulli.fi",
-      "count": 274
+      "domain": "vero.fi",
+      "count": 289
     },
     {
       "domain": "metsakeskus.fi",
-      "count": 240
+      "count": 288
+    },
+    {
+      "domain": "tulli.fi",
+      "count": 285
     },
     {
       "domain": "oikeus.fi",
-      "count": 232
+      "count": 279
+    },
+    {
+      "domain": "eduskunta.fi",
+      "count": 252
+    },
+    {
+      "domain": "presidentti.fi",
+      "count": 228
     },
     {
       "domain": "tem.fi",
       "count": 222
     },
     {
-      "domain": "eduskunta.fi",
+      "domain": "valtioneuvosto.fi",
       "count": 210
     },
     {
       "domain": "fimea.fi",
-      "count": 190
-    },
-    {
-      "domain": "presidentti.fi",
-      "count": 190
-    },
-    {
-      "domain": "valtioneuvosto.fi",
-      "count": 187
+      "count": 198
     },
     {
       "domain": "migri.fi",
-      "count": 177
+      "count": 189
     },
     {
       "domain": "oikeusministerio.fi",
       "count": 174
     },
     {
+      "domain": "suomenpankki.fi",
+      "count": 162
+    },
+    {
       "domain": "intermin.fi",
       "count": 150
+    },
+    {
+      "domain": "um.fi",
+      "count": 145
     },
     {
       "domain": "ym.fi",
       "count": 138
     },
     {
-      "domain": "suomenpankki.fi",
-      "count": 137
+      "domain": "mmm.fi",
+      "count": 128
     },
     {
       "domain": "lvv.fi",
       "count": 126
     },
     {
-      "domain": "mmm.fi",
-      "count": 126
-    },
-    {
       "domain": "okm.fi",
       "count": 114
+    },
+    {
+      "domain": "avi.fi",
+      "count": 102
     },
     {
       "domain": "defmin.fi",
@@ -116,19 +124,23 @@
       "count": 87
     },
     {
-      "domain": "um.fi",
-      "count": 87
-    },
-    {
-      "domain": "avi.fi",
-      "count": 85
-    },
-    {
       "domain": "lvm.fi",
       "count": 75
     },
     {
       "domain": "kho.fi",
+      "count": 72
+    },
+    {
+      "domain": "oikeusrekisterikeskus.fi",
+      "count": 66
+    },
+    {
+      "domain": "turvallisuustutkinta.fi",
+      "count": 66
+    },
+    {
+      "domain": "korkeinoikeus.fi",
       "count": 60
     },
     {
@@ -136,247 +148,235 @@
       "count": 60
     },
     {
-      "domain": "oikeusrekisterikeskus.fi",
-      "count": 55
-    },
-    {
-      "domain": "turvallisuustutkinta.fi",
-      "count": 55
-    },
-    {
-      "domain": "korkeinoikeus.fi",
-      "count": 50
-    },
-    {
       "domain": "poliisi.fi",
-      "count": 45
+      "count": 54
     },
     {
       "domain": "stuk.fi",
       "count": 45
     },
     {
-      "domain": "kuvi.fi",
-      "count": 28
-    },
-    {
       "domain": "supo.fi",
       "count": 27
     },
     {
+      "domain": "kuvi.fi",
+      "count": 26
+    },
+    {
       "domain": "tietosuoja.fi",
-      "count": 21
+      "count": 10
     }
   ],
   "top_target_domains": [
     {
       "domain": "traficom.fi",
-      "count": 538
+      "count": 647
     },
     {
       "domain": "syke.fi",
-      "count": 425
+      "count": 510
     },
     {
       "domain": "suomi.fi",
-      "count": 361
+      "count": 436
     },
     {
       "domain": "stat.fi",
-      "count": 300
+      "count": 357
     },
     {
       "domain": "kela.fi",
-      "count": 294
+      "count": 354
     },
     {
       "domain": "linkedin.com",
-      "count": 290
+      "count": 332
     },
     {
       "domain": "facebook.com",
-      "count": 253
+      "count": 291
     },
     {
       "domain": "instagram.com",
-      "count": 240
+      "count": 272
     },
     {
       "domain": "youtube.com",
-      "count": 205
-    },
-    {
-      "domain": "vero.fi",
-      "count": 198
+      "count": 234
     },
     {
       "domain": "valtioneuvosto.fi",
-      "count": 191
-    },
-    {
-      "domain": "tulli.fi",
-      "count": 169
+      "count": 205
     },
     {
       "domain": "oph.fi",
-      "count": 155
+      "count": 193
+    },
+    {
+      "domain": "tulli.fi",
+      "count": 177
+    },
+    {
+      "domain": "vero.fi",
+      "count": 172
     },
     {
       "domain": "fimea.fi",
-      "count": 154
+      "count": 159
     },
     {
       "domain": "businessfinland.fi",
-      "count": 130
+      "count": 156
     },
     {
       "domain": "oikeus.fi",
-      "count": 128
+      "count": 153
     },
     {
       "domain": "thl.fi",
-      "count": 128
+      "count": 144
     },
     {
       "domain": "twitter.com",
-      "count": 115
-    },
-    {
-      "domain": "ym.fi",
-      "count": 105
+      "count": 125
     },
     {
       "domain": "eduskunta.fi",
-      "count": 100
+      "count": 120
     },
     {
-      "domain": "defmin.fi",
-      "count": 99
-    },
-    {
-      "domain": "tem.fi",
-      "count": 99
+      "domain": "ym.fi",
+      "count": 113
     },
     {
       "domain": "bunny.net",
-      "count": 90
+      "count": 108
+    },
+    {
+      "domain": "defmin.fi",
+      "count": 101
+    },
+    {
+      "domain": "tem.fi",
+      "count": 101
     },
     {
       "domain": "migri.fi",
-      "count": 89
-    },
-    {
-      "domain": "mmm.fi",
-      "count": 85
-    },
-    {
-      "domain": "intermin.fi",
-      "count": 75
-    },
-    {
-      "domain": "oikeusministerio.fi",
-      "count": 75
-    },
-    {
-      "domain": "okm.fi",
-      "count": 75
+      "count": 96
     },
     {
       "domain": "metsakeskus.fi",
-      "count": 75
+      "count": 90
+    },
+    {
+      "domain": "mmm.fi",
+      "count": 89
     },
     {
       "domain": "presidentti.fi",
-      "count": 70
+      "count": 84
     },
     {
-      "domain": "lvm.fi",
-      "count": 69
+      "domain": "intermin.fi",
+      "count": 77
     },
     {
-      "domain": "stm.fi",
-      "count": 68
+      "domain": "oikeusministerio.fi",
+      "count": 77
+    },
+    {
+      "domain": "okm.fi",
+      "count": 77
+    },
+    {
+      "domain": "cludo.com",
+      "count": 75
     },
     {
       "domain": "um.fi",
-      "count": 63
+      "count": 73
+    },
+    {
+      "domain": "lvm.fi",
+      "count": 71
+    },
+    {
+      "domain": "stm.fi",
+      "count": 71
+    },
+    {
+      "domain": "dynamics.com",
+      "count": 69
+    },
+    {
+      "domain": "saavutettavuusvaatimukset.fi",
+      "count": 60
     },
     {
       "domain": "lvv.fi",
       "count": 60
     },
     {
-      "domain": "cludo.com",
+      "domain": "poliisi.fi",
       "count": 60
     },
     {
-      "domain": "dynamics.com",
-      "count": 56
-    },
-    {
-      "domain": "google.com",
-      "count": 52
-    },
-    {
-      "domain": "vm.fi",
-      "count": 51
-    },
-    {
-      "domain": "vnk.fi",
-      "count": 51
-    },
-    {
-      "domain": "saavutettavuusvaatimukset.fi",
-      "count": 50
-    },
-    {
-      "domain": "poliisi.fi",
-      "count": 50
-    },
-    {
       "domain": "ymparisto.fi",
-      "count": 50
-    },
-    {
-      "domain": "cloudflare.com",
-      "count": 45
-    },
-    {
-      "domain": "googleapis.com",
-      "count": 45
+      "count": 55
     },
     {
       "domain": "cookiebot.com",
-      "count": 45
+      "count": 54
     },
     {
       "domain": "webropol.com",
-      "count": 45
+      "count": 54
+    },
+    {
+      "domain": "vm.fi",
+      "count": 53
+    },
+    {
+      "domain": "vnk.fi",
+      "count": 53
+    },
+    {
+      "domain": "google.com",
+      "count": 51
+    },
+    {
+      "domain": "cloudflare.com",
+      "count": 48
     },
     {
       "domain": "oikeusrekisterikeskus.fi",
-      "count": 42
+      "count": 48
     },
     {
       "domain": "x.com",
-      "count": 39
-    },
-    {
-      "domain": "flickr.com",
-      "count": 36
+      "count": 46
     },
     {
       "domain": "jsdelivr.net",
-      "count": 35
+      "count": 44
+    },
+    {
+      "domain": "flickr.com",
+      "count": 42
+    },
+    {
+      "domain": "tuomioistuimet.fi",
+      "count": 42
     }
   ],
   "relationship_types": {
-    "editorial_link": 611,
-    "image_or_media_dependency": 76,
-    "script_dependency": 111,
-    "stylesheet_dependency": 93,
+    "editorial_link": 609,
+    "image_or_media_dependency": 75,
+    "script_dependency": 109,
+    "stylesheet_dependency": 92,
     "font_or_preload_dependency": 22,
-    "form_destination": 53
+    "form_destination": 52
   },
-  "generated_at": "2026-12-20T21:55:12.226134+00:00"
+  "generated_at": "2026-12-22T00:54:46.030045+00:00"
 }

@@ -1,87 +1,95 @@
 {
   "country_code": "NETHERLANDS",
-  "total_relationships": 3003,
+  "total_relationships": 2994,
   "total_source_domains": 75,
   "top_source_domains": [
     {
       "domain": "overheid.nl",
-      "count": 3671
+      "count": 4353
     },
     {
       "domain": "amsterdam.nl",
-      "count": 2737
+      "count": 3183
     },
     {
       "domain": "denhaag.nl",
-      "count": 1934
+      "count": 2296
     },
     {
       "domain": "nijmegen.nl",
-      "count": 1676
-    },
-    {
-      "domain": "venlo.nl",
-      "count": 1499
-    },
-    {
-      "domain": "groningen.nl",
-      "count": 1489
+      "count": 1955
     },
     {
       "domain": "utrecht.nl",
-      "count": 1467
+      "count": 1764
+    },
+    {
+      "domain": "groningen.nl",
+      "count": 1741
     },
     {
       "domain": "rotterdam.nl",
-      "count": 1350
+      "count": 1627
     },
     {
-      "domain": "almere.nl",
-      "count": 1026
-    },
-    {
-      "domain": "drenthe.nl",
-      "count": 930
-    },
-    {
-      "domain": "belastingdienst.nl",
-      "count": 928
+      "domain": "venlo.nl",
+      "count": 1619
     },
     {
       "domain": "zoetermeer.nl",
-      "count": 902
+      "count": 1096
+    },
+    {
+      "domain": "almere.nl",
+      "count": 1028
+    },
+    {
+      "domain": "belastingdienst.nl",
+      "count": 1013
+    },
+    {
+      "domain": "drenthe.nl",
+      "count": 1006
     },
     {
       "domain": "eindhoven.nl",
-      "count": 835
-    },
-    {
-      "domain": "cbs.nl",
-      "count": 773
+      "count": 1005
     },
     {
       "domain": "breda.nl",
-      "count": 767
+      "count": 921
     },
     {
       "domain": "zaanstad.nl",
-      "count": 765
+      "count": 915
+    },
+    {
+      "domain": "cbs.nl",
+      "count": 794
+    },
+    {
+      "domain": "zuid-holland.nl",
+      "count": 690
     },
     {
       "domain": "ede.nl",
       "count": 650
     },
     {
-      "domain": "zuid-holland.nl",
-      "count": 640
+      "domain": "rvo.nl",
+      "count": 605
     },
     {
       "domain": "noord-holland.nl",
       "count": 570
     },
     {
+      "domain": "alphenaandenrijn.nl",
+      "count": 565
+    },
+    {
       "domain": "brabant.nl",
-      "count": 547
+      "count": 558
     },
     {
       "domain": "provincie-utrecht.nl",
@@ -89,39 +97,31 @@
     },
     {
       "domain": "kvk.nl",
-      "count": 516
-    },
-    {
-      "domain": "alphenaandenrijn.nl",
-      "count": 506
+      "count": 528
     },
     {
       "domain": "rechtspraak.nl",
-      "count": 481
-    },
-    {
-      "domain": "rvo.nl",
-      "count": 474
+      "count": 483
     },
     {
       "domain": "tweedekamer.nl",
-      "count": 460
+      "count": 466
     },
     {
       "domain": "leeuwarden.nl",
-      "count": 455
+      "count": 465
     },
     {
       "domain": "leiden.nl",
-      "count": 436
-    },
-    {
-      "domain": "arnhem.nl",
-      "count": 408
+      "count": 445
     },
     {
       "domain": "deventer.nl",
-      "count": 407
+      "count": 435
+    },
+    {
+      "domain": "arnhem.nl",
+      "count": 421
     },
     {
       "domain": "overijssel.nl",
@@ -129,19 +129,23 @@
     },
     {
       "domain": "politie.nl",
-      "count": 380
+      "count": 385
     },
     {
       "domain": "alkmaar.nl",
       "count": 350
     },
     {
-      "domain": "amersfoort.nl",
-      "count": 335
+      "domain": "gov.nl",
+      "count": 348
     },
     {
-      "domain": "gov.nl",
-      "count": 310
+      "domain": "amersfoort.nl",
+      "count": 339
+    },
+    {
+      "domain": "dordrecht.nl",
+      "count": 328
     },
     {
       "domain": "s-hertogenbosch.nl",
@@ -149,11 +153,7 @@
     },
     {
       "domain": "tilburg.nl",
-      "count": 292
-    },
-    {
-      "domain": "dordrecht.nl",
-      "count": 290
+      "count": 297
     },
     {
       "domain": "haarlem.nl",
@@ -169,7 +169,7 @@
     },
     {
       "domain": "zeeland.nl",
-      "count": 257
+      "count": 261
     },
     {
       "domain": "provinciegroningen.nl",
@@ -181,7 +181,7 @@
     },
     {
       "domain": "enschede.nl",
-      "count": 243
+      "count": 247
     },
     {
       "domain": "delft.nl",
@@ -196,223 +196,223 @@
       "count": 185
     },
     {
-      "domain": "eerstekamer.nl",
-      "count": 175
+      "domain": "autoriteitpersoonsgegevens.nl",
+      "count": 176
     },
     {
-      "domain": "raadvanstate.nl",
-      "count": 173
+      "domain": "eerstekamer.nl",
+      "count": 175
     }
   ],
   "top_target_domains": [
     {
       "domain": "overheid.nl",
-      "count": 2530
+      "count": 2993
     },
     {
       "domain": "amsterdam.nl",
-      "count": 1819
+      "count": 2120
     },
     {
       "domain": "facebook.com",
-      "count": 1398
+      "count": 1523
     },
     {
       "domain": "linkedin.com",
-      "count": 1321
+      "count": 1439
     },
     {
       "domain": "instagram.com",
-      "count": 1240
+      "count": 1355
     },
     {
       "domain": "nijmegen.nl",
-      "count": 1026
+      "count": 1197
     },
     {
       "domain": "denhaag.nl",
-      "count": 874
-    },
-    {
-      "domain": "youtube.com",
-      "count": 847
-    },
-    {
-      "domain": "readspeaker.com",
-      "count": 817
+      "count": 1055
     },
     {
       "domain": "utrecht.nl",
-      "count": 795
+      "count": 952
+    },
+    {
+      "domain": "youtube.com",
+      "count": 921
+    },
+    {
+      "domain": "readspeaker.com",
+      "count": 917
     },
     {
       "domain": "rotterdam.nl",
-      "count": 750
-    },
-    {
-      "domain": "almere.nl",
-      "count": 710
+      "count": 900
     },
     {
       "domain": "groningen.nl",
-      "count": 695
+      "count": 825
     },
     {
-      "domain": "venlo.nl",
-      "count": 654
+      "domain": "almere.nl",
+      "count": 712
     },
     {
       "domain": "googleapis.com",
-      "count": 624
+      "count": 704
+    },
+    {
+      "domain": "venlo.nl",
+      "count": 703
     },
     {
       "domain": "belastingdienst.nl",
-      "count": 592
-    },
-    {
-      "domain": "cbs.nl",
-      "count": 535
-    },
-    {
-      "domain": "twitter.com",
-      "count": 527
+      "count": 656
     },
     {
       "domain": "eindhoven.nl",
-      "count": 497
+      "count": 594
+    },
+    {
+      "domain": "twitter.com",
+      "count": 580
+    },
+    {
+      "domain": "cbs.nl",
+      "count": 562
     },
     {
       "domain": "breda.nl",
-      "count": 468
+      "count": 562
     },
     {
       "domain": "rvo.nl",
-      "count": 412
+      "count": 531
     },
     {
       "domain": "x.com",
-      "count": 403
+      "count": 441
     },
     {
       "domain": "kvk.nl",
-      "count": 399
+      "count": 431
+    },
+    {
+      "domain": "zaanstad.nl",
+      "count": 410
+    },
+    {
+      "domain": "rijksoverheid.nl",
+      "count": 380
     },
     {
       "domain": "drenthe.nl",
-      "count": 355
+      "count": 378
     },
     {
       "domain": "ede.nl",
       "count": 341
     },
     {
-      "domain": "zaanstad.nl",
-      "count": 340
-    },
-    {
-      "domain": "rijksoverheid.nl",
-      "count": 338
-    },
-    {
       "domain": "zuid-holland.nl",
-      "count": 310
-    },
-    {
-      "domain": "tweedekamer.nl",
-      "count": 310
-    },
-    {
-      "domain": "rechtspraak.nl",
-      "count": 296
-    },
-    {
-      "domain": "google.com",
-      "count": 292
+      "count": 339
     },
     {
       "domain": "zoetermeer.nl",
-      "count": 280
+      "count": 336
+    },
+    {
+      "domain": "tweedekamer.nl",
+      "count": 316
+    },
+    {
+      "domain": "rechtspraak.nl",
+      "count": 299
+    },
+    {
+      "domain": "google.com",
+      "count": 298
     },
     {
       "domain": "alphenaandenrijn.nl",
-      "count": 258
+      "count": 286
+    },
+    {
+      "domain": "googletagmanager.com",
+      "count": 259
     },
     {
       "domain": "noord-holland.nl",
       "count": 254
     },
     {
+      "domain": "leeuwarden.nl",
+      "count": 250
+    },
+    {
+      "domain": "bsky.app",
+      "count": 247
+    },
+    {
       "domain": "provincie-utrecht.nl",
       "count": 247
     },
     {
-      "domain": "leeuwarden.nl",
-      "count": 245
-    },
-    {
-      "domain": "bsky.app",
-      "count": 232
-    },
-    {
-      "domain": "googletagmanager.com",
-      "count": 225
+      "domain": "gstatic.com",
+      "count": 234
     },
     {
       "domain": "brabant.nl",
-      "count": 224
+      "count": 230
     },
     {
       "domain": "leiden.nl",
-      "count": 221
+      "count": 230
     },
     {
-      "domain": "marechaussee.nl",
-      "count": 220
+      "domain": "sim-cdn.nl",
+      "count": 228
     },
     {
       "domain": "arnhem.nl",
-      "count": 215
+      "count": 227
     },
     {
-      "domain": "gstatic.com",
-      "count": 206
+      "domain": "marechaussee.nl",
+      "count": 221
+    },
+    {
+      "domain": "siteimproveanalytics.com",
+      "count": 217
     },
     {
       "domain": "overijssel.nl",
       "count": 206
     },
     {
-      "domain": "siteimproveanalytics.com",
-      "count": 200
-    },
-    {
-      "domain": "politie.nl",
-      "count": 200
-    },
-    {
       "domain": "deventer.nl",
-      "count": 190
-    },
-    {
-      "domain": "enschede.nl",
-      "count": 186
-    },
-    {
-      "domain": "sim-cdn.nl",
-      "count": 184
+      "count": 204
     },
     {
       "domain": "autoriteitpersoonsgegevens.nl",
-      "count": 183
+      "count": 202
+    },
+    {
+      "domain": "politie.nl",
+      "count": 202
+    },
+    {
+      "domain": "jsdelivr.net",
+      "count": 196
     }
   ],
   "relationship_types": {
-    "editorial_link": 1365,
-    "font_or_preload_dependency": 125,
-    "form_destination": 189,
-    "image_or_media_dependency": 303,
-    "script_dependency": 568,
-    "stylesheet_dependency": 453
+    "editorial_link": 1360,
+    "form_destination": 188,
+    "image_or_media_dependency": 302,
+    "script_dependency": 567,
+    "stylesheet_dependency": 453,
+    "font_or_preload_dependency": 124
   },
-  "generated_at": "2026-12-20T21:55:12.026881+00:00"
+  "generated_at": "2026-12-22T00:54:46.102397+00:00"
 }

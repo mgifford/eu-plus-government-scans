@@ -1,57 +1,32 @@
 {
-  "ICELAND": {
-    "total_relationships": 535,
-    "total_source_domains": 21,
-    "file": "iceland.json"
-  },
-  "LATVIA": {
-    "total_relationships": 3359,
-    "total_source_domains": 146,
-    "file": "latvia.json"
-  },
-  "GREECE": {
-    "total_relationships": 8897,
-    "total_source_domains": 376,
-    "file": "greece.json"
-  },
-  "NORWAY": {
-    "total_relationships": 873,
-    "total_source_domains": 34,
-    "file": "norway.json"
+  "FINLAND": {
+    "total_relationships": 959,
+    "total_source_domains": 41,
+    "file": "finland.json"
   },
   "NETHERLANDS": {
-    "total_relationships": 3003,
+    "total_relationships": 2994,
     "total_source_domains": 75,
     "file": "netherlands.json"
   },
   "SWITZERLAND": {
-    "total_relationships": 6890,
+    "total_relationships": 6893,
     "total_source_domains": 9,
     "file": "switzerland.json"
   },
-  "FINLAND": {
-    "total_relationships": 966,
-    "total_source_domains": 41,
-    "file": "finland.json"
+  "LITHUANIA": {
+    "total_relationships": 538,
+    "total_source_domains": 16,
+    "file": "lithuania.json"
   },
   "LUXEMBOURG": {
-    "total_relationships": 2123,
+    "total_relationships": 2121,
     "total_source_domains": 39,
     "file": "luxembourg.json"
   },
-  "CANADA": {
-    "total_relationships": 327503,
-    "total_source_domains": 9565,
-    "file": "canada.json"
-  },
-  "HUNGARY": {
-    "total_relationships": 1680,
-    "total_source_domains": 29,
-    "file": "hungary.json"
-  },
-  "ROMANIA": {
-    "total_relationships": 1628,
-    "total_source_domains": 23,
-    "file": "romania.json"
+  "SPAIN": {
+    "total_relationships": 17046,
+    "total_source_domains": 244,
+    "file": "spain.json"
   }
 }

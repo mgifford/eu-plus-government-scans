@@ -1,6 +1,6 @@
 {
   "country_code": "SPAIN",
-  "total_relationships": 17028,
+  "total_relationships": 17046,
   "total_source_domains": 244,
   "top_source_domains": [
     {
@@ -9,11 +9,11 @@
     },
     {
       "domain": "castillalamancha.es",
-      "count": 47785
+      "count": 48249
     },
     {
       "domain": "gva.es",
-      "count": 23608
+      "count": 23636
     },
     {
       "domain": "navarra.es",
@@ -37,11 +37,11 @@
     },
     {
       "domain": "sede.gob.es",
-      "count": 3082
+      "count": 3100
     },
     {
       "domain": "ayto-torrejon.es",
-      "count": 2961
+      "count": 3036
     },
     {
       "domain": "sanidad.gob.es",
@@ -49,7 +49,7 @@
     },
     {
       "domain": "defensa.gob.es",
-      "count": 2165
+      "count": 2206
     },
     {
       "domain": "jccm.es",
@@ -61,11 +61,11 @@
     },
     {
       "domain": "inaem.gob.es",
-      "count": 1841
+      "count": 1866
     },
     {
       "domain": "carm.es",
-      "count": 1763
+      "count": 1853
     },
     {
       "domain": "digital.gob.es",
@@ -89,11 +89,11 @@
     },
     {
       "domain": "juntadeandalucia.es",
-      "count": 1337
+      "count": 1339
     },
     {
       "domain": "ayto-fuenlabrada.es",
-      "count": 1276
+      "count": 1307
     },
     {
       "domain": "ayto-alcaladehenares.es",
@@ -144,12 +144,12 @@
       "count": 702
     },
     {
-      "domain": "dgt.gob.es",
-      "count": 670
+      "domain": "ayto-villacanada.es",
+      "count": 686
     },
     {
-      "domain": "ayto-villacanada.es",
-      "count": 629
+      "domain": "dgt.gob.es",
+      "count": 670
     },
     {
       "domain": "administracion.gob.es",
@@ -211,43 +211,43 @@
     },
     {
       "domain": "castillalamancha.es",
-      "count": 23872
+      "count": 24107
     },
     {
       "domain": "gva.es",
-      "count": 14686
+      "count": 14701
     },
     {
       "domain": "facebook.com",
-      "count": 6636
+      "count": 6651
     },
     {
       "domain": "twitter.com",
-      "count": 6051
+      "count": 6070
+    },
+    {
+      "domain": "youtube.com",
+      "count": 5780
     },
     {
       "domain": "navarra.es",
       "count": 5762
     },
     {
-      "domain": "youtube.com",
-      "count": 5747
-    },
-    {
       "domain": "google.com",
-      "count": 5488
+      "count": 5567
     },
     {
       "domain": "googleapis.com",
-      "count": 5366
+      "count": 5454
     },
     {
       "domain": "jccm.es",
-      "count": 4947
+      "count": 4991
     },
     {
       "domain": "instagram.com",
-      "count": 4913
+      "count": 4931
     },
     {
       "domain": "aragon.es",
@@ -259,15 +259,15 @@
     },
     {
       "domain": "w3.org",
-      "count": 2506
+      "count": 2512
     },
     {
       "domain": "googletagmanager.com",
-      "count": 2476
+      "count": 2486
     },
     {
       "domain": "linkedin.com",
-      "count": 2289
+      "count": 2293
     },
     {
       "domain": "educativa.com",
@@ -279,7 +279,7 @@
     },
     {
       "domain": "ayto-torrejon.es",
-      "count": 1942
+      "count": 1995
     },
     {
       "domain": "caib.es",
@@ -287,47 +287,47 @@
     },
     {
       "domain": "gstatic.com",
-      "count": 1661
+      "count": 1671
     },
     {
       "domain": "x.com",
-      "count": 1465
+      "count": 1468
     },
     {
       "domain": "blogspot.com",
-      "count": 1447
+      "count": 1454
     },
     {
       "domain": "redsara.es",
-      "count": 1416
+      "count": 1422
     },
     {
       "domain": "hacienda.gob.es",
-      "count": 1317
+      "count": 1320
     },
     {
       "domain": "europa.eu",
-      "count": 1272
+      "count": 1288
     },
     {
       "domain": "google.es",
-      "count": 1262
+      "count": 1274
     },
     {
       "domain": "cloudflare.com",
-      "count": 1204
+      "count": 1212
     },
     {
       "domain": "flickr.com",
-      "count": 1167
+      "count": 1168
     },
     {
       "domain": "sanidad.gob.es",
-      "count": 1153
+      "count": 1154
     },
     {
       "domain": "boe.es",
-      "count": 1116
+      "count": 1121
     },
     {
       "domain": "fontawesome.com",
@@ -335,15 +335,15 @@
     },
     {
       "domain": "carm.es",
-      "count": 995
+      "count": 1059
+    },
+    {
+      "domain": "aemet.es",
+      "count": 996
     },
     {
       "domain": "jsdelivr.net",
       "count": 991
-    },
-    {
-      "domain": "aemet.es",
-      "count": 988
     },
     {
       "domain": "insuit.net",
@@ -351,11 +351,11 @@
     },
     {
       "domain": "defensa.gob.es",
-      "count": 883
+      "count": 895
     },
     {
       "domain": "juntadeandalucia.es",
-      "count": 879
+      "count": 882
     },
     {
       "domain": "cantabria.es",
@@ -363,27 +363,31 @@
     },
     {
       "domain": "sede.gob.es",
-      "count": 785
-    },
-    {
-      "domain": "administracion.gob.es",
-      "count": 765
+      "count": 788
     },
     {
       "domain": "ayto-fuenlabrada.es",
-      "count": 758
+      "count": 775
+    },
+    {
+      "domain": "administracion.gob.es",
+      "count": 769
     },
     {
       "domain": "readspeaker.com",
-      "count": 701
+      "count": 702
     },
     {
       "domain": "asturias.es",
-      "count": 677
+      "count": 683
     },
     {
       "domain": "blogspot.com.es",
-      "count": 669
+      "count": 677
+    },
+    {
+      "domain": "vimeo.com",
+      "count": 649
     },
     {
       "domain": "ilunionaccede.es",
@@ -399,20 +403,16 @@
     },
     {
       "domain": "transparencia.gob.es",
-      "count": 641
-    },
-    {
-      "domain": "vimeo.com",
-      "count": 638
+      "count": 644
     }
   ],
   "relationship_types": {
-    "script_dependency": 2430,
-    "image_or_media_dependency": 2072,
-    "stylesheet_dependency": 2093,
-    "editorial_link": 8736,
-    "form_destination": 1549,
+    "script_dependency": 2429,
+    "image_or_media_dependency": 2074,
+    "stylesheet_dependency": 2107,
+    "editorial_link": 8738,
+    "form_destination": 1550,
     "font_or_preload_dependency": 148
   },
-  "generated_at": "2026-12-19T12:21:39.757942+00:00"
+  "generated_at": "2026-12-22T00:54:46.393794+00:00"
 }

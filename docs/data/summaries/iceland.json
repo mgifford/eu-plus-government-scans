@@ -1,23 +1,23 @@
 {
   "country_code": "ICELAND",
-  "total_relationships": 535,
+  "total_relationships": 526,
   "total_source_domains": 21,
   "top_source_domains": [
     {
       "domain": "reykjavik.is",
-      "count": 1985
+      "count": 2356
     },
     {
       "domain": "akureyri.is",
-      "count": 935
+      "count": 1123
     },
     {
       "domain": "kopavogur.is",
-      "count": 924
+      "count": 1105
     },
     {
       "domain": "keflavik.is",
-      "count": 644
+      "count": 773
     },
     {
       "domain": "hagstofa.is",
@@ -25,55 +25,55 @@
     },
     {
       "domain": "island.is",
-      "count": 424
+      "count": 517
     },
     {
       "domain": "skatturinn.is",
-      "count": 327
+      "count": 375
     },
     {
       "domain": "vegagerdin.is",
-      "count": 255
+      "count": 306
     },
     {
       "domain": "gardabaer.is",
-      "count": 173
-    },
-    {
-      "domain": "hafnarfjordur.is",
-      "count": 145
+      "count": 220
     },
     {
       "domain": "forseti.is",
-      "count": 135
+      "count": 168
+    },
+    {
+      "domain": "hafnarfjordur.is",
+      "count": 155
     },
     {
       "domain": "landlaeknir.is",
-      "count": 99
+      "count": 118
+    },
+    {
+      "domain": "stjornarradid.is",
+      "count": 89
+    },
+    {
+      "domain": "vinnustund.is",
+      "count": 84
     },
     {
       "domain": "statice.is",
       "count": 75
     },
     {
-      "domain": "stjornarradid.is",
-      "count": 71
-    },
-    {
-      "domain": "vinnustund.is",
-      "count": 70
-    },
-    {
       "domain": "mos.is",
-      "count": 40
+      "count": 46
     },
     {
       "domain": "government.is",
-      "count": 36
+      "count": 43
     },
     {
       "domain": "domstolar.is",
-      "count": 25
+      "count": 30
     },
     {
       "domain": "samgongustofa.is",
@@ -81,7 +81,7 @@
     },
     {
       "domain": "vinnumalastofnun.is",
-      "count": 15
+      "count": 18
     },
     {
       "domain": "althingi.is",
@@ -91,31 +91,31 @@
   "top_target_domains": [
     {
       "domain": "reykjavik.is",
-      "count": 1389
+      "count": 1658
     },
     {
       "domain": "kopavogur.is",
-      "count": 649
+      "count": 774
     },
     {
       "domain": "akureyri.is",
-      "count": 430
+      "count": 516
     },
     {
       "domain": "island.is",
-      "count": 291
-    },
-    {
-      "domain": "googleapis.com",
-      "count": 244
+      "count": 347
     },
     {
       "domain": "keflavik.is",
-      "count": 240
+      "count": 288
+    },
+    {
+      "domain": "googleapis.com",
+      "count": 276
     },
     {
       "domain": "facebook.com",
-      "count": 228
+      "count": 265
     },
     {
       "domain": "hagstofa.is",
@@ -123,126 +123,130 @@
     },
     {
       "domain": "instagram.com",
-      "count": 150
+      "count": 173
     },
     {
       "domain": "vegagerdin.is",
-      "count": 130
+      "count": 156
     },
     {
       "domain": "readspeaker.com",
-      "count": 109
+      "count": 132
     },
     {
       "domain": "gardabaer.is",
-      "count": 100
+      "count": 120
     },
     {
       "domain": "shs.is",
-      "count": 100
+      "count": 120
     },
     {
       "domain": "skatturinn.is",
-      "count": 100
+      "count": 120
     },
     {
       "domain": "landlaeknir.is",
-      "count": 94
-    },
-    {
-      "domain": "youtube.com",
-      "count": 85
+      "count": 112
     },
     {
       "domain": "ctfassets.net",
-      "count": 80
+      "count": 102
+    },
+    {
+      "domain": "youtube.com",
+      "count": 95
+    },
+    {
+      "domain": "tollur.is",
+      "count": 90
+    },
+    {
+      "domain": "vinnustund.is",
+      "count": 84
+    },
+    {
+      "domain": "forseti.is",
+      "count": 82
     },
     {
       "domain": "hafnarfjordur.is",
       "count": 75
     },
     {
-      "domain": "tollur.is",
-      "count": 75
-    },
-    {
-      "domain": "vinnustund.is",
-      "count": 70
-    },
-    {
-      "domain": "forseti.is",
-      "count": 67
-    },
-    {
       "domain": "fontawesome.com",
-      "count": 60
-    },
-    {
-      "domain": "googletagmanager.com",
-      "count": 56
+      "count": 71
     },
     {
       "domain": "plausible.io",
-      "count": 55
+      "count": 66
+    },
+    {
+      "domain": "googletagmanager.com",
+      "count": 65
     },
     {
       "domain": "stjornarradid.is",
-      "count": 52
+      "count": 65
     },
     {
       "domain": "cludo.com",
-      "count": 51
+      "count": 63
+    },
+    {
+      "domain": "siteimproveanalytics.com",
+      "count": 50
     },
     {
       "domain": "google.com",
-      "count": 47
+      "count": 50
     },
     {
       "domain": "linkedin.com",
       "count": 45
     },
     {
-      "domain": "siteimproveanalytics.com",
-      "count": 44
+      "domain": "twitter.com",
+      "count": 43
+    },
+    {
+      "domain": "visitakureyri.is",
+      "count": 42
+    },
+    {
+      "domain": "cloudflare.com",
+      "count": 39
+    },
+    {
+      "domain": "government.is",
+      "count": 39
     },
     {
       "domain": "typekit.net",
       "count": 39
     },
     {
-      "domain": "twitter.com",
-      "count": 38
-    },
-    {
-      "domain": "cloudflare.com",
-      "count": 36
+      "domain": "jsdelivr.net",
+      "count": 39
     },
     {
       "domain": "arcgis.com",
-      "count": 36
-    },
-    {
-      "domain": "visitakureyri.is",
-      "count": 35
-    },
-    {
-      "domain": "jsdelivr.net",
-      "count": 33
-    },
-    {
-      "domain": "government.is",
-      "count": 32
+      "count": 39
     },
     {
       "domain": "stillingar.is",
-      "count": 30
+      "count": 36
     },
     {
       "domain": "tiktok.com",
-      "count": 30
+      "count": 36
     },
     {
       "domain": "mailchi.mp",
+      "count": 31
+    },
+    {
+      "domain": "stefna.is",
       "count": 30
     },
     {
@@ -254,49 +258,45 @@
       "count": 30
     },
     {
-      "domain": "stefna.is",
-      "count": 25
-    },
-    {
       "domain": "isi.is",
-      "count": 25
+      "count": 30
     },
     {
       "domain": "borgarbokasafn.is",
-      "count": 23
+      "count": 30
     },
     {
       "domain": "fristund.is",
-      "count": 23
+      "count": 30
     },
     {
       "domain": "listasafnreykjavikur.is",
-      "count": 23
+      "count": 30
     },
     {
       "domain": "reykjavikcitymuseum.is",
-      "count": 23
+      "count": 30
     },
     {
       "domain": "loftgaedi.is",
-      "count": 20
+      "count": 24
     },
     {
       "domain": "signet.is",
-      "count": 20
+      "count": 24
     },
     {
       "domain": "domstolar.is",
-      "count": 20
+      "count": 24
     }
   ],
   "relationship_types": {
-    "editorial_link": 266,
-    "script_dependency": 89,
-    "stylesheet_dependency": 71,
-    "form_destination": 26,
-    "image_or_media_dependency": 53,
+    "editorial_link": 265,
+    "script_dependency": 85,
+    "stylesheet_dependency": 69,
+    "form_destination": 25,
+    "image_or_media_dependency": 52,
     "font_or_preload_dependency": 30
   },
-  "generated_at": "2026-12-20T21:55:11.630176+00:00"
+  "generated_at": "2026-12-21T04:51:40.749775+00:00"
 }

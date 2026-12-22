@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:55:15.979363+00:00",
+  "generated_at": "2026-12-22T00:54:48.304571+00:00",
   "metric": "Share of a country's scanned government domains that load at least one asset from the service.",
   "dependency_types": [
     "font_or_preload_dependency",
@@ -173,7 +173,7 @@
     {
       "service": "googleapis.com",
       "countries": 32,
-      "domains": 4513
+      "domains": 4526
     },
     {
       "service": "googletagmanager.com",
@@ -183,12 +183,12 @@
     {
       "service": "gstatic.com",
       "countries": 32,
-      "domains": 1773
+      "domains": 1775
     },
     {
       "service": "jsdelivr.net",
       "countries": 32,
-      "domains": 1215
+      "domains": 1219
     },
     {
       "service": "fontawesome.com",
@@ -196,14 +196,14 @@
       "domains": 873
     },
     {
-      "service": "google.com",
-      "countries": 31,
-      "domains": 2190
-    },
-    {
       "service": "cloudflare.com",
       "countries": 31,
-      "domains": 1820
+      "domains": 1819
+    },
+    {
+      "service": "google.com",
+      "countries": 30,
+      "domains": 2187
     },
     {
       "service": "jquery.com",
@@ -223,7 +223,7 @@
     {
       "service": "typekit.net",
       "countries": 26,
-      "domains": 306
+      "domains": 307
     },
     {
       "service": "cookiebot.com",
@@ -315,18 +315,18 @@
     {
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
-      "service": "google.com",
-      "domains": 1226,
-      "scanned_domains": 3403,
-      "percent": 36.0
-    },
-    {
-      "country_code": "UNITED_KINGDOM_UK",
-      "country": "United Kingdom",
       "service": "cloudflare.com",
       "domains": 972,
       "scanned_domains": 3403,
       "percent": 28.6
+    },
+    {
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "service": "google.com",
+      "domains": 1226,
+      "scanned_domains": 3403,
+      "percent": 36.0
     },
     {
       "country_code": "UNITED_KINGDOM_UK",
@@ -475,18 +475,18 @@
     {
       "country_code": "POLAND",
       "country": "Poland",
-      "service": "google.com",
-      "domains": 374,
-      "scanned_domains": 2462,
-      "percent": 15.2
-    },
-    {
-      "country_code": "POLAND",
-      "country": "Poland",
       "service": "cloudflare.com",
       "domains": 252,
       "scanned_domains": 2462,
       "percent": 10.2
+    },
+    {
+      "country_code": "POLAND",
+      "country": "Poland",
+      "service": "google.com",
+      "domains": 374,
+      "scanned_domains": 2462,
+      "percent": 15.2
     },
     {
       "country_code": "POLAND",
@@ -635,18 +635,18 @@
     {
       "country_code": "FRANCE",
       "country": "France",
-      "service": "google.com",
-      "domains": 90,
-      "scanned_domains": 670,
-      "percent": 13.4
-    },
-    {
-      "country_code": "FRANCE",
-      "country": "France",
       "service": "cloudflare.com",
       "domains": 115,
       "scanned_domains": 670,
       "percent": 17.2
+    },
+    {
+      "country_code": "FRANCE",
+      "country": "France",
+      "service": "google.com",
+      "domains": 90,
+      "scanned_domains": 670,
+      "percent": 13.4
     },
     {
       "country_code": "FRANCE",
@@ -795,18 +795,18 @@
     {
       "country_code": "PORTUGAL",
       "country": "Portugal",
-      "service": "google.com",
-      "domains": 133,
-      "scanned_domains": 387,
-      "percent": 34.4
-    },
-    {
-      "country_code": "PORTUGAL",
-      "country": "Portugal",
       "service": "cloudflare.com",
       "domains": 81,
       "scanned_domains": 387,
       "percent": 20.9
+    },
+    {
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "service": "google.com",
+      "domains": 133,
+      "scanned_domains": 387,
+      "percent": 34.4
     },
     {
       "country_code": "PORTUGAL",
@@ -916,9 +916,9 @@
       "country_code": "GREECE",
       "country": "Greece",
       "service": "googleapis.com",
-      "domains": 245,
+      "domains": 244,
       "scanned_domains": 373,
-      "percent": 65.7
+      "percent": 65.4
     },
     {
       "country_code": "GREECE",
@@ -955,18 +955,18 @@
     {
       "country_code": "GREECE",
       "country": "Greece",
-      "service": "google.com",
-      "domains": 63,
+      "service": "cloudflare.com",
+      "domains": 59,
       "scanned_domains": 373,
-      "percent": 16.9
+      "percent": 15.8
     },
     {
       "country_code": "GREECE",
       "country": "Greece",
-      "service": "cloudflare.com",
-      "domains": 60,
+      "service": "google.com",
+      "domains": 63,
       "scanned_domains": 373,
-      "percent": 16.1
+      "percent": 16.9
     },
     {
       "country_code": "GREECE",
@@ -1076,17 +1076,17 @@
       "country_code": "SPAIN",
       "country": "Spain",
       "service": "googleapis.com",
-      "domains": 100,
+      "domains": 114,
       "scanned_domains": 253,
-      "percent": 39.5
+      "percent": 45.1
     },
     {
       "country_code": "SPAIN",
       "country": "Spain",
       "service": "googletagmanager.com",
-      "domains": 89,
+      "domains": 88,
       "scanned_domains": 253,
-      "percent": 35.2
+      "percent": 34.8
     },
     {
       "country_code": "SPAIN",
@@ -1115,18 +1115,18 @@
     {
       "country_code": "SPAIN",
       "country": "Spain",
-      "service": "google.com",
-      "domains": 47,
-      "scanned_domains": 253,
-      "percent": 18.6
-    },
-    {
-      "country_code": "SPAIN",
-      "country": "Spain",
       "service": "cloudflare.com",
       "domains": 60,
       "scanned_domains": 253,
       "percent": 23.7
+    },
+    {
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "service": "google.com",
+      "domains": 47,
+      "scanned_domains": 253,
+      "percent": 18.6
     },
     {
       "country_code": "SPAIN",
@@ -1275,18 +1275,18 @@
     {
       "country_code": "SWEDEN",
       "country": "Sweden",
-      "service": "google.com",
-      "domains": 25,
-      "scanned_domains": 240,
-      "percent": 10.4
-    },
-    {
-      "country_code": "SWEDEN",
-      "country": "Sweden",
       "service": "cloudflare.com",
       "domains": 26,
       "scanned_domains": 240,
       "percent": 10.8
+    },
+    {
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "service": "google.com",
+      "domains": 25,
+      "scanned_domains": 240,
+      "percent": 10.4
     },
     {
       "country_code": "SWEDEN",
@@ -1435,18 +1435,18 @@
     {
       "country_code": "GERMANY",
       "country": "Germany",
-      "service": "google.com",
-      "domains": 4,
-      "scanned_domains": 219,
-      "percent": 1.8
-    },
-    {
-      "country_code": "GERMANY",
-      "country": "Germany",
       "service": "cloudflare.com",
       "domains": 14,
       "scanned_domains": 219,
       "percent": 6.4
+    },
+    {
+      "country_code": "GERMANY",
+      "country": "Germany",
+      "service": "google.com",
+      "domains": 4,
+      "scanned_domains": 219,
+      "percent": 1.8
     },
     {
       "country_code": "GERMANY",
@@ -1595,18 +1595,18 @@
     {
       "country_code": "CANADA",
       "country": "Canada",
-      "service": "google.com",
-      "domains": 51,
-      "scanned_domains": 198,
-      "percent": 25.8
-    },
-    {
-      "country_code": "CANADA",
-      "country": "Canada",
       "service": "cloudflare.com",
       "domains": 42,
       "scanned_domains": 198,
       "percent": 21.2
+    },
+    {
+      "country_code": "CANADA",
+      "country": "Canada",
+      "service": "google.com",
+      "domains": 51,
+      "scanned_domains": 198,
+      "percent": 25.8
     },
     {
       "country_code": "CANADA",
@@ -1755,18 +1755,18 @@
     {
       "country_code": "ITALY",
       "country": "Italy",
-      "service": "google.com",
-      "domains": 36,
-      "scanned_domains": 148,
-      "percent": 24.3
-    },
-    {
-      "country_code": "ITALY",
-      "country": "Italy",
       "service": "cloudflare.com",
       "domains": 38,
       "scanned_domains": 148,
       "percent": 25.7
+    },
+    {
+      "country_code": "ITALY",
+      "country": "Italy",
+      "service": "google.com",
+      "domains": 36,
+      "scanned_domains": 148,
+      "percent": 24.3
     },
     {
       "country_code": "ITALY",
@@ -1884,25 +1884,25 @@
       "country_code": "LATVIA",
       "country": "Latvia",
       "service": "googletagmanager.com",
-      "domains": 26,
+      "domains": 25,
       "scanned_domains": 142,
-      "percent": 18.3
+      "percent": 17.6
     },
     {
       "country_code": "LATVIA",
       "country": "Latvia",
       "service": "gstatic.com",
-      "domains": 14,
+      "domains": 16,
       "scanned_domains": 142,
-      "percent": 9.9
+      "percent": 11.3
     },
     {
       "country_code": "LATVIA",
       "country": "Latvia",
       "service": "jsdelivr.net",
-      "domains": 14,
+      "domains": 17,
       "scanned_domains": 142,
-      "percent": 9.9
+      "percent": 12.0
     },
     {
       "country_code": "LATVIA",
@@ -1915,7 +1915,7 @@
     {
       "country_code": "LATVIA",
       "country": "Latvia",
-      "service": "google.com",
+      "service": "cloudflare.com",
       "domains": 9,
       "scanned_domains": 142,
       "percent": 6.3
@@ -1923,7 +1923,7 @@
     {
       "country_code": "LATVIA",
       "country": "Latvia",
-      "service": "cloudflare.com",
+      "service": "google.com",
       "domains": 9,
       "scanned_domains": 142,
       "percent": 6.3
@@ -2075,18 +2075,18 @@
     {
       "country_code": "IRELAND",
       "country": "Ireland",
-      "service": "google.com",
-      "domains": 22,
-      "scanned_domains": 107,
-      "percent": 20.6
-    },
-    {
-      "country_code": "IRELAND",
-      "country": "Ireland",
       "service": "cloudflare.com",
       "domains": 20,
       "scanned_domains": 107,
       "percent": 18.7
+    },
+    {
+      "country_code": "IRELAND",
+      "country": "Ireland",
+      "service": "google.com",
+      "domains": 22,
+      "scanned_domains": 107,
+      "percent": 20.6
     },
     {
       "country_code": "IRELAND",
@@ -2235,18 +2235,18 @@
     {
       "country_code": "DENMARK",
       "country": "Denmark",
-      "service": "google.com",
-      "domains": 6,
-      "scanned_domains": 79,
-      "percent": 7.6
-    },
-    {
-      "country_code": "DENMARK",
-      "country": "Denmark",
       "service": "cloudflare.com",
       "domains": 13,
       "scanned_domains": 79,
       "percent": 16.5
+    },
+    {
+      "country_code": "DENMARK",
+      "country": "Denmark",
+      "service": "google.com",
+      "domains": 6,
+      "scanned_domains": 79,
+      "percent": 7.6
     },
     {
       "country_code": "DENMARK",
@@ -2395,18 +2395,18 @@
     {
       "country_code": "NETHERLANDS",
       "country": "Netherlands",
-      "service": "google.com",
-      "domains": 18,
-      "scanned_domains": 70,
-      "percent": 25.7
-    },
-    {
-      "country_code": "NETHERLANDS",
-      "country": "Netherlands",
       "service": "cloudflare.com",
       "domains": 10,
       "scanned_domains": 70,
       "percent": 14.3
+    },
+    {
+      "country_code": "NETHERLANDS",
+      "country": "Netherlands",
+      "service": "google.com",
+      "domains": 16,
+      "scanned_domains": 70,
+      "percent": 22.9
     },
     {
       "country_code": "NETHERLANDS",
@@ -2555,18 +2555,18 @@
     {
       "country_code": "BULGARIA",
       "country": "Bulgaria",
-      "service": "google.com",
-      "domains": 16,
-      "scanned_domains": 58,
-      "percent": 27.6
-    },
-    {
-      "country_code": "BULGARIA",
-      "country": "Bulgaria",
       "service": "cloudflare.com",
       "domains": 15,
       "scanned_domains": 58,
       "percent": 25.9
+    },
+    {
+      "country_code": "BULGARIA",
+      "country": "Bulgaria",
+      "service": "google.com",
+      "domains": 16,
+      "scanned_domains": 58,
+      "percent": 27.6
     },
     {
       "country_code": "BULGARIA",
@@ -2715,18 +2715,18 @@
     {
       "country_code": "BELGIUM",
       "country": "Belgium",
-      "service": "google.com",
-      "domains": 6,
-      "scanned_domains": 44,
-      "percent": 13.6
-    },
-    {
-      "country_code": "BELGIUM",
-      "country": "Belgium",
       "service": "cloudflare.com",
       "domains": 16,
       "scanned_domains": 44,
       "percent": 36.4
+    },
+    {
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "service": "google.com",
+      "domains": 6,
+      "scanned_domains": 44,
+      "percent": 13.6
     },
     {
       "country_code": "BELGIUM",
@@ -2860,9 +2860,9 @@
       "country_code": "FINLAND",
       "country": "Finland",
       "service": "jsdelivr.net",
-      "domains": 2,
+      "domains": 3,
       "scanned_domains": 41,
-      "percent": 4.9
+      "percent": 7.3
     },
     {
       "country_code": "FINLAND",
@@ -2875,18 +2875,18 @@
     {
       "country_code": "FINLAND",
       "country": "Finland",
-      "service": "google.com",
-      "domains": 1,
-      "scanned_domains": 41,
-      "percent": 2.4
-    },
-    {
-      "country_code": "FINLAND",
-      "country": "Finland",
       "service": "cloudflare.com",
       "domains": 3,
       "scanned_domains": 41,
       "percent": 7.3
+    },
+    {
+      "country_code": "FINLAND",
+      "country": "Finland",
+      "service": "google.com",
+      "domains": 0,
+      "scanned_domains": 41,
+      "percent": 0.0
     },
     {
       "country_code": "FINLAND",
@@ -2916,9 +2916,9 @@
       "country_code": "FINLAND",
       "country": "Finland",
       "service": "typekit.net",
-      "domains": 1,
+      "domains": 2,
       "scanned_domains": 41,
-      "percent": 2.4
+      "percent": 4.9
     },
     {
       "country_code": "FINLAND",
@@ -3035,18 +3035,18 @@
     {
       "country_code": "LUXEMBOURG",
       "country": "Luxembourg",
-      "service": "google.com",
-      "domains": 5,
-      "scanned_domains": 37,
-      "percent": 13.5
-    },
-    {
-      "country_code": "LUXEMBOURG",
-      "country": "Luxembourg",
       "service": "cloudflare.com",
       "domains": 4,
       "scanned_domains": 37,
       "percent": 10.8
+    },
+    {
+      "country_code": "LUXEMBOURG",
+      "country": "Luxembourg",
+      "service": "google.com",
+      "domains": 5,
+      "scanned_domains": 37,
+      "percent": 13.5
     },
     {
       "country_code": "LUXEMBOURG",
@@ -3195,18 +3195,18 @@
     {
       "country_code": "AUSTRIA",
       "country": "Austria",
-      "service": "google.com",
-      "domains": 4,
-      "scanned_domains": 34,
-      "percent": 11.8
-    },
-    {
-      "country_code": "AUSTRIA",
-      "country": "Austria",
       "service": "cloudflare.com",
       "domains": 2,
       "scanned_domains": 34,
       "percent": 5.9
+    },
+    {
+      "country_code": "AUSTRIA",
+      "country": "Austria",
+      "service": "google.com",
+      "domains": 4,
+      "scanned_domains": 34,
+      "percent": 11.8
     },
     {
       "country_code": "AUSTRIA",
@@ -3324,9 +3324,9 @@
       "country_code": "NORWAY",
       "country": "Norway",
       "service": "googletagmanager.com",
-      "domains": 3,
+      "domains": 4,
       "scanned_domains": 34,
-      "percent": 8.8
+      "percent": 11.8
     },
     {
       "country_code": "NORWAY",
@@ -3355,18 +3355,18 @@
     {
       "country_code": "NORWAY",
       "country": "Norway",
-      "service": "google.com",
-      "domains": 4,
-      "scanned_domains": 34,
-      "percent": 11.8
-    },
-    {
-      "country_code": "NORWAY",
-      "country": "Norway",
       "service": "cloudflare.com",
       "domains": 6,
       "scanned_domains": 34,
       "percent": 17.6
+    },
+    {
+      "country_code": "NORWAY",
+      "country": "Norway",
+      "service": "google.com",
+      "domains": 4,
+      "scanned_domains": 34,
+      "percent": 11.8
     },
     {
       "country_code": "NORWAY",
@@ -3484,9 +3484,9 @@
       "country_code": "CROATIA",
       "country": "Croatia",
       "service": "googletagmanager.com",
-      "domains": 19,
+      "domains": 20,
       "scanned_domains": 31,
-      "percent": 61.3
+      "percent": 64.5
     },
     {
       "country_code": "CROATIA",
@@ -3515,7 +3515,7 @@
     {
       "country_code": "CROATIA",
       "country": "Croatia",
-      "service": "google.com",
+      "service": "cloudflare.com",
       "domains": 8,
       "scanned_domains": 31,
       "percent": 25.8
@@ -3523,7 +3523,7 @@
     {
       "country_code": "CROATIA",
       "country": "Croatia",
-      "service": "cloudflare.com",
+      "service": "google.com",
       "domains": 8,
       "scanned_domains": 31,
       "percent": 25.8
@@ -3675,18 +3675,18 @@
     {
       "country_code": "CZECHIA",
       "country": "Czechia",
-      "service": "google.com",
-      "domains": 9,
-      "scanned_domains": 31,
-      "percent": 29.0
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
       "service": "cloudflare.com",
       "domains": 7,
       "scanned_domains": 31,
       "percent": 22.6
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "google.com",
+      "domains": 9,
+      "scanned_domains": 31,
+      "percent": 29.0
     },
     {
       "country_code": "CZECHIA",
@@ -3835,18 +3835,18 @@
     {
       "country_code": "ESTONIA",
       "country": "Estonia",
-      "service": "google.com",
-      "domains": 3,
-      "scanned_domains": 31,
-      "percent": 9.7
-    },
-    {
-      "country_code": "ESTONIA",
-      "country": "Estonia",
       "service": "cloudflare.com",
       "domains": 7,
       "scanned_domains": 31,
       "percent": 22.6
+    },
+    {
+      "country_code": "ESTONIA",
+      "country": "Estonia",
+      "service": "google.com",
+      "domains": 3,
+      "scanned_domains": 31,
+      "percent": 9.7
     },
     {
       "country_code": "ESTONIA",
@@ -3995,18 +3995,18 @@
     {
       "country_code": "HUNGARY",
       "country": "Hungary",
-      "service": "google.com",
-      "domains": 6,
-      "scanned_domains": 28,
-      "percent": 21.4
-    },
-    {
-      "country_code": "HUNGARY",
-      "country": "Hungary",
       "service": "cloudflare.com",
       "domains": 10,
       "scanned_domains": 28,
       "percent": 35.7
+    },
+    {
+      "country_code": "HUNGARY",
+      "country": "Hungary",
+      "service": "google.com",
+      "domains": 6,
+      "scanned_domains": 28,
+      "percent": 21.4
     },
     {
       "country_code": "HUNGARY",
@@ -4155,18 +4155,18 @@
     {
       "country_code": "ROMANIA",
       "country": "Romania",
-      "service": "google.com",
-      "domains": 6,
-      "scanned_domains": 23,
-      "percent": 26.1
-    },
-    {
-      "country_code": "ROMANIA",
-      "country": "Romania",
       "service": "cloudflare.com",
       "domains": 3,
       "scanned_domains": 23,
       "percent": 13.0
+    },
+    {
+      "country_code": "ROMANIA",
+      "country": "Romania",
+      "service": "google.com",
+      "domains": 6,
+      "scanned_domains": 23,
+      "percent": 26.1
     },
     {
       "country_code": "ROMANIA",
@@ -4315,18 +4315,18 @@
     {
       "country_code": "SLOVAKIA",
       "country": "Slovakia",
-      "service": "google.com",
-      "domains": 9,
-      "scanned_domains": 21,
-      "percent": 42.9
-    },
-    {
-      "country_code": "SLOVAKIA",
-      "country": "Slovakia",
       "service": "cloudflare.com",
       "domains": 4,
       "scanned_domains": 21,
       "percent": 19.0
+    },
+    {
+      "country_code": "SLOVAKIA",
+      "country": "Slovakia",
+      "service": "google.com",
+      "domains": 9,
+      "scanned_domains": 21,
+      "percent": 42.9
     },
     {
       "country_code": "SLOVAKIA",
@@ -4475,18 +4475,18 @@
     {
       "country_code": "ICELAND",
       "country": "Iceland",
-      "service": "google.com",
-      "domains": 0,
-      "scanned_domains": 20,
-      "percent": 0.0
-    },
-    {
-      "country_code": "ICELAND",
-      "country": "Iceland",
       "service": "cloudflare.com",
       "domains": 5,
       "scanned_domains": 20,
       "percent": 25.0
+    },
+    {
+      "country_code": "ICELAND",
+      "country": "Iceland",
+      "service": "google.com",
+      "domains": 0,
+      "scanned_domains": 20,
+      "percent": 0.0
     },
     {
       "country_code": "ICELAND",
@@ -4635,18 +4635,18 @@
     {
       "country_code": "SLOVENIA",
       "country": "Slovenia",
-      "service": "google.com",
-      "domains": 2,
-      "scanned_domains": 17,
-      "percent": 11.8
-    },
-    {
-      "country_code": "SLOVENIA",
-      "country": "Slovenia",
       "service": "cloudflare.com",
       "domains": 7,
       "scanned_domains": 17,
       "percent": 41.2
+    },
+    {
+      "country_code": "SLOVENIA",
+      "country": "Slovenia",
+      "service": "google.com",
+      "domains": 2,
+      "scanned_domains": 17,
+      "percent": 11.8
     },
     {
       "country_code": "SLOVENIA",
@@ -4795,18 +4795,18 @@
     {
       "country_code": "LITHUANIA",
       "country": "Lithuania",
-      "service": "google.com",
-      "domains": 3,
-      "scanned_domains": 15,
-      "percent": 20.0
-    },
-    {
-      "country_code": "LITHUANIA",
-      "country": "Lithuania",
       "service": "cloudflare.com",
       "domains": 5,
       "scanned_domains": 15,
       "percent": 33.3
+    },
+    {
+      "country_code": "LITHUANIA",
+      "country": "Lithuania",
+      "service": "google.com",
+      "domains": 3,
+      "scanned_domains": 15,
+      "percent": 20.0
     },
     {
       "country_code": "LITHUANIA",
@@ -4955,18 +4955,18 @@
     {
       "country_code": "REPUBLIC_OF_CYPRUS",
       "country": "Cyprus",
-      "service": "google.com",
-      "domains": 1,
-      "scanned_domains": 9,
-      "percent": 11.1
-    },
-    {
-      "country_code": "REPUBLIC_OF_CYPRUS",
-      "country": "Cyprus",
       "service": "cloudflare.com",
       "domains": 0,
       "scanned_domains": 9,
       "percent": 0.0
+    },
+    {
+      "country_code": "REPUBLIC_OF_CYPRUS",
+      "country": "Cyprus",
+      "service": "google.com",
+      "domains": 1,
+      "scanned_domains": 9,
+      "percent": 11.1
     },
     {
       "country_code": "REPUBLIC_OF_CYPRUS",
@@ -5115,18 +5115,18 @@
     {
       "country_code": "SWITZERLAND",
       "country": "Switzerland",
-      "service": "google.com",
-      "domains": 2,
-      "scanned_domains": 9,
-      "percent": 22.2
-    },
-    {
-      "country_code": "SWITZERLAND",
-      "country": "Switzerland",
       "service": "cloudflare.com",
       "domains": 5,
       "scanned_domains": 9,
       "percent": 55.6
+    },
+    {
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "service": "google.com",
+      "domains": 2,
+      "scanned_domains": 9,
+      "percent": 22.2
     },
     {
       "country_code": "SWITZERLAND",
@@ -5275,7 +5275,7 @@
     {
       "country_code": "MALTA",
       "country": "Malta",
-      "service": "google.com",
+      "service": "cloudflare.com",
       "domains": 1,
       "scanned_domains": 3,
       "percent": 33.3
@@ -5283,7 +5283,7 @@
     {
       "country_code": "MALTA",
       "country": "Malta",
-      "service": "cloudflare.com",
+      "service": "google.com",
       "domains": 1,
       "scanned_domains": 3,
       "percent": 33.3

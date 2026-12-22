@@ -1,354 +1,354 @@
 {
   "country_code": "NORWAY",
-  "total_relationships": 873,
+  "total_relationships": 868,
   "total_source_domains": 34,
   "top_source_domains": [
     {
       "domain": "miljodirektoratet.no",
-      "count": 1016
+      "count": 1222
     },
     {
       "domain": "udir.no",
-      "count": 916
+      "count": 1073
     },
     {
       "domain": "lovdata.no",
-      "count": 818
+      "count": 943
     },
     {
       "domain": "nve.no",
-      "count": 791
+      "count": 898
     },
     {
       "domain": "vegvesen.no",
-      "count": 610
+      "count": 730
     },
     {
       "domain": "arbeidstilsynet.no",
-      "count": 525
+      "count": 633
     },
     {
       "domain": "brreg.no",
-      "count": 481
-    },
-    {
-      "domain": "nav.no",
-      "count": 429
+      "count": 578
     },
     {
       "domain": "stortinget.no",
-      "count": 425
+      "count": 510
+    },
+    {
+      "domain": "nav.no",
+      "count": 498
     },
     {
       "domain": "skatteetaten.no",
-      "count": 410
+      "count": 492
     },
     {
       "domain": "kystverket.no",
-      "count": 402
+      "count": 483
     },
     {
       "domain": "ssb.no",
-      "count": 320
+      "count": 384
     },
     {
       "domain": "fhi.no",
-      "count": 315
+      "count": 378
     },
     {
       "domain": "forsvaret.no",
-      "count": 275
+      "count": 324
     },
     {
       "domain": "bufdir.no",
-      "count": 254
+      "count": 306
     },
     {
       "domain": "dsa.no",
-      "count": 235
+      "count": 246
     },
     {
       "domain": "mattilsynet.no",
-      "count": 202
+      "count": 242
     },
     {
       "domain": "nupi.no",
-      "count": 190
-    },
-    {
-      "domain": "nkom.no",
-      "count": 175
+      "count": 228
     },
     {
       "domain": "altinn.no",
-      "count": 173
+      "count": 213
+    },
+    {
+      "domain": "nkom.no",
+      "count": 211
     },
     {
       "domain": "norges-bank.no",
-      "count": 155
+      "count": 187
     },
     {
       "domain": "udi.no",
-      "count": 129
+      "count": 168
     },
     {
       "domain": "helsenorge.no",
-      "count": 115
+      "count": 140
     },
     {
       "domain": "regjeringen.no",
-      "count": 78
+      "count": 96
     },
     {
       "domain": "tilsynet.no",
-      "count": 60
+      "count": 72
     },
     {
       "domain": "koro.no",
-      "count": 57
+      "count": 69
     },
     {
       "domain": "datatilsynet.no",
-      "count": 50
+      "count": 63
     },
     {
       "domain": "riksadvokaten.no",
-      "count": 50
+      "count": 60
     },
     {
       "domain": "patentstyret.no",
-      "count": 46
+      "count": 56
     },
     {
       "domain": "pst.no",
-      "count": 45
+      "count": 54
+    },
+    {
+      "domain": "domstol.no",
+      "count": 42
+    },
+    {
+      "domain": "advnemnda.no",
+      "count": 36
+    },
+    {
+      "domain": "riksmekleren.no",
+      "count": 36
+    },
+    {
+      "domain": "generaladvokaten.no",
+      "count": 18
+    }
+  ],
+  "top_target_domains": [
+    {
+      "domain": "miljodirektoratet.no",
+      "count": 735
+    },
+    {
+      "domain": "udir.no",
+      "count": 702
+    },
+    {
+      "domain": "lovdata.no",
+      "count": 579
+    },
+    {
+      "domain": "brreg.no",
+      "count": 546
+    },
+    {
+      "domain": "vegvesen.no",
+      "count": 532
+    },
+    {
+      "domain": "nve.no",
+      "count": 406
+    },
+    {
+      "domain": "uustatus.no",
+      "count": 386
+    },
+    {
+      "domain": "googleapis.com",
+      "count": 371
+    },
+    {
+      "domain": "nav.no",
+      "count": 369
+    },
+    {
+      "domain": "stortinget.no",
+      "count": 330
+    },
+    {
+      "domain": "linkedin.com",
+      "count": 323
+    },
+    {
+      "domain": "arbeidstilsynet.no",
+      "count": 311
+    },
+    {
+      "domain": "fhi.no",
+      "count": 240
+    },
+    {
+      "domain": "facebook.com",
+      "count": 229
+    },
+    {
+      "domain": "kystverket.no",
+      "count": 225
+    },
+    {
+      "domain": "ssb.no",
+      "count": 222
+    },
+    {
+      "domain": "forsvaret.no",
+      "count": 216
+    },
+    {
+      "domain": "bufdir.no",
+      "count": 210
+    },
+    {
+      "domain": "instagram.com",
+      "count": 208
+    },
+    {
+      "domain": "skatteetaten.no",
+      "count": 204
+    },
+    {
+      "domain": "mattilsynet.no",
+      "count": 198
+    },
+    {
+      "domain": "plausible.io",
+      "count": 189
+    },
+    {
+      "domain": "google.com",
+      "count": 155
+    },
+    {
+      "domain": "cookieinformation.com",
+      "count": 146
+    },
+    {
+      "domain": "helsenorge.no",
+      "count": 140
+    },
+    {
+      "domain": "altinn.no",
+      "count": 134
+    },
+    {
+      "domain": "siteimproveanalytics.com",
+      "count": 129
+    },
+    {
+      "domain": "jsdelivr.net",
+      "count": 120
+    },
+    {
+      "domain": "dsa.no",
+      "count": 114
+    },
+    {
+      "domain": "nkom.no",
+      "count": 112
+    },
+    {
+      "domain": "norges-bank.no",
+      "count": 109
+    },
+    {
+      "domain": "udi.no",
+      "count": 106
+    },
+    {
+      "domain": "regjeringen.no",
+      "count": 104
+    },
+    {
+      "domain": "cloudflare.com",
+      "count": 98
+    },
+    {
+      "domain": "youtube.com",
+      "count": 96
+    },
+    {
+      "domain": "altinncdn.no",
+      "count": 79
+    },
+    {
+      "domain": "x.com",
+      "count": 78
+    },
+    {
+      "domain": "skyra.no",
+      "count": 74
+    },
+    {
+      "domain": "gstatic.com",
+      "count": 68
+    },
+    {
+      "domain": "cloudfront.net",
+      "count": 60
+    },
+    {
+      "domain": "googletagmanager.com",
+      "count": 54
+    },
+    {
+      "domain": "ckan.org",
+      "count": 54
+    },
+    {
+      "domain": "patentstyret.no",
+      "count": 50
+    },
+    {
+      "domain": "github.com",
+      "count": 48
+    },
+    {
+      "domain": "nupi.no",
+      "count": 48
+    },
+    {
+      "domain": "europalov.no",
+      "count": 44
+    },
+    {
+      "domain": "cookiebot.com",
+      "count": 42
     },
     {
       "domain": "domstol.no",
       "count": 36
     },
     {
-      "domain": "advnemnda.no",
-      "count": 30
-    },
-    {
-      "domain": "riksmekleren.no",
-      "count": 30
-    },
-    {
-      "domain": "generaladvokaten.no",
-      "count": 15
-    }
-  ],
-  "top_target_domains": [
-    {
-      "domain": "miljodirektoratet.no",
-      "count": 611
-    },
-    {
-      "domain": "udir.no",
-      "count": 611
-    },
-    {
-      "domain": "lovdata.no",
-      "count": 484
-    },
-    {
-      "domain": "brreg.no",
-      "count": 454
-    },
-    {
-      "domain": "vegvesen.no",
-      "count": 445
-    },
-    {
-      "domain": "nve.no",
-      "count": 370
-    },
-    {
-      "domain": "uustatus.no",
-      "count": 321
-    },
-    {
-      "domain": "nav.no",
-      "count": 320
-    },
-    {
-      "domain": "googleapis.com",
-      "count": 310
-    },
-    {
-      "domain": "stortinget.no",
-      "count": 275
-    },
-    {
-      "domain": "linkedin.com",
-      "count": 267
-    },
-    {
-      "domain": "arbeidstilsynet.no",
-      "count": 259
-    },
-    {
-      "domain": "fhi.no",
-      "count": 200
-    },
-    {
-      "domain": "facebook.com",
-      "count": 194
-    },
-    {
-      "domain": "kystverket.no",
-      "count": 187
-    },
-    {
-      "domain": "ssb.no",
-      "count": 185
-    },
-    {
-      "domain": "forsvaret.no",
-      "count": 180
-    },
-    {
-      "domain": "bufdir.no",
-      "count": 175
-    },
-    {
-      "domain": "instagram.com",
-      "count": 170
-    },
-    {
-      "domain": "skatteetaten.no",
-      "count": 170
-    },
-    {
-      "domain": "mattilsynet.no",
-      "count": 165
-    },
-    {
-      "domain": "plausible.io",
-      "count": 160
-    },
-    {
-      "domain": "google.com",
-      "count": 130
-    },
-    {
-      "domain": "dsa.no",
-      "count": 125
-    },
-    {
-      "domain": "cookieinformation.com",
-      "count": 121
-    },
-    {
-      "domain": "helsenorge.no",
-      "count": 115
-    },
-    {
-      "domain": "altinn.no",
-      "count": 110
-    },
-    {
-      "domain": "siteimproveanalytics.com",
-      "count": 106
-    },
-    {
-      "domain": "jsdelivr.net",
-      "count": 100
-    },
-    {
-      "domain": "nkom.no",
-      "count": 94
-    },
-    {
-      "domain": "norges-bank.no",
-      "count": 90
-    },
-    {
-      "domain": "regjeringen.no",
-      "count": 85
-    },
-    {
-      "domain": "cloudflare.com",
-      "count": 84
-    },
-    {
-      "domain": "udi.no",
-      "count": 84
-    },
-    {
-      "domain": "youtube.com",
-      "count": 80
-    },
-    {
-      "domain": "x.com",
-      "count": 65
-    },
-    {
-      "domain": "skyra.no",
-      "count": 61
-    },
-    {
-      "domain": "altinncdn.no",
-      "count": 58
-    },
-    {
-      "domain": "gstatic.com",
-      "count": 56
-    },
-    {
-      "domain": "cloudfront.net",
-      "count": 50
-    },
-    {
-      "domain": "twitter.com",
-      "count": 45
-    },
-    {
-      "domain": "ckan.org",
-      "count": 45
-    },
-    {
-      "domain": "patentstyret.no",
-      "count": 41
-    },
-    {
-      "domain": "googletagmanager.com",
-      "count": 40
-    },
-    {
-      "domain": "github.com",
-      "count": 40
-    },
-    {
-      "domain": "nupi.no",
-      "count": 40
-    },
-    {
-      "domain": "europalov.no",
-      "count": 37
-    },
-    {
-      "domain": "cookiebot.com",
-      "count": 35
-    },
-    {
-      "domain": "domstol.no",
-      "count": 30
-    },
-    {
       "domain": "typekit.net",
-      "count": 30
+      "count": 36
+    },
+    {
+      "domain": "usefathom.com",
+      "count": 36
     }
   ],
   "relationship_types": {
-    "editorial_link": 356,
+    "editorial_link": 351,
     "stylesheet_dependency": 153,
-    "font_or_preload_dependency": 44,
+    "font_or_preload_dependency": 48,
     "image_or_media_dependency": 78,
-    "form_destination": 46,
-    "script_dependency": 196
+    "form_destination": 44,
+    "script_dependency": 194
   },
-  "generated_at": "2026-12-20T21:55:11.929580+00:00"
+  "generated_at": "2026-12-21T04:51:41.067015+00:00"
 }

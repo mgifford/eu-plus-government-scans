@@ -1,11 +1,11 @@
 {
   "country_code": "SWITZERLAND",
-  "total_relationships": 6890,
+  "total_relationships": 6893,
   "total_source_domains": 9,
   "top_source_domains": [
     {
       "domain": "ethz.ch",
-      "count": 118309
+      "count": 120908
     },
     {
       "domain": "admin.ch",
@@ -43,11 +43,11 @@
   "top_target_domains": [
     {
       "domain": "ethz.ch",
-      "count": 100498
+      "count": 102645
     },
     {
       "domain": "admin.ch",
-      "count": 17558
+      "count": 17561
     },
     {
       "domain": "epfl.ch",
@@ -59,35 +59,35 @@
     },
     {
       "domain": "linkedin.com",
-      "count": 3224
+      "count": 3247
     },
     {
       "domain": "youtube.com",
-      "count": 2236
+      "count": 2251
     },
     {
       "domain": "instagram.com",
-      "count": 1882
+      "count": 1899
     },
     {
       "domain": "github.io",
-      "count": 1292
+      "count": 1359
     },
     {
       "domain": "facebook.com",
-      "count": 1241
+      "count": 1247
     },
     {
       "domain": "twitter.com",
-      "count": 1146
+      "count": 1151
     },
     {
       "domain": "x.com",
-      "count": 1125
+      "count": 1133
     },
     {
       "domain": "googleapis.com",
-      "count": 901
+      "count": 918
     },
     {
       "domain": "imgix.net",
@@ -99,59 +99,59 @@
     },
     {
       "domain": "readspeaker.com",
-      "count": 478
+      "count": 488
     },
     {
       "domain": "google.com",
-      "count": 462
+      "count": 468
     },
     {
       "domain": "googletagmanager.com",
-      "count": 449
+      "count": 454
     },
     {
       "domain": "jsdelivr.net",
-      "count": 350
+      "count": 356
     },
     {
       "domain": "github.com",
-      "count": 338
-    },
-    {
-      "domain": "cloudflare.com",
-      "count": 325
+      "count": 344
     },
     {
       "domain": "doi.org",
-      "count": 324
+      "count": 334
+    },
+    {
+      "domain": "cloudflare.com",
+      "count": 330
     },
     {
       "domain": "jquery.com",
-      "count": 318
+      "count": 325
     },
     {
       "domain": "uzh.ch",
-      "count": 300
+      "count": 305
     },
     {
       "domain": "bsky.app",
-      "count": 268
+      "count": 275
     },
     {
       "domain": "cookielaw.org",
       "count": 225
     },
     {
+      "domain": "gstatic.com",
+      "count": 195
+    },
+    {
       "domain": "parlament.ch",
       "count": 195
     },
     {
-      "domain": "gstatic.com",
-      "count": 190
-    },
-    {
       "domain": "bootstrapcdn.com",
-      "count": 188
+      "count": 190
     },
     {
       "domain": "coursera.org",
@@ -159,55 +159,67 @@
     },
     {
       "domain": "arxiv.org",
-      "count": 175
+      "count": 179
+    },
+    {
+      "domain": "mpg.de",
+      "count": 166
     },
     {
       "domain": "siggraph.org",
       "count": 152
     },
     {
-      "domain": "mpg.de",
-      "count": 143
+      "domain": "nature.com",
+      "count": 120
     },
     {
-      "domain": "nature.com",
-      "count": 114
+      "domain": "youtu.be",
+      "count": 108
     },
     {
       "domain": "sharepoint.com",
       "count": 108
     },
     {
-      "domain": "youtu.be",
-      "count": 106
+      "domain": "typekit.net",
+      "count": 102
     },
     {
       "domain": "switch.ch",
       "count": 100
     },
     {
-      "domain": "typekit.net",
-      "count": 100
+      "domain": "stanford.edu",
+      "count": 98
     },
     {
       "domain": "snf.ch",
-      "count": 95
+      "count": 97
     },
     {
       "domain": "vimeo.com",
       "count": 92
     },
     {
-      "domain": "apple.com",
-      "count": 90
-    },
-    {
       "domain": "acm.org",
-      "count": 90
+      "count": 92
     },
     {
-      "domain": "stanford.edu",
-      "count": 90
+      "domain": "apple.com",
+      "count": 91
+    },
+    {
+      "domain": "microsoft.com",
+      "count": 88
+    },
+    {
+      "domain": "wiley.com",
+      "count": 87
+    },
+    {
+      "domain": "europa.eu",
+      "count": 85
     },
     {
       "domain": "cloudfront.net",
@@ -222,33 +234,21 @@
       "count": 84
     },
     {
-      "domain": "wiley.com",
-      "count": 84
-    },
-    {
-      "domain": "microsoft.com",
-      "count": 83
-    },
-    {
-      "domain": "europa.eu",
+      "domain": "sciencedirect.com",
       "count": 82
     },
     {
       "domain": "goo.gl",
       "count": 81
-    },
-    {
-      "domain": "unpkg.com",
-      "count": 80
     }
   ],
   "relationship_types": {
-    "editorial_link": 3621,
+    "editorial_link": 3624,
     "image_or_media_dependency": 818,
     "font_or_preload_dependency": 174,
     "script_dependency": 909,
     "stylesheet_dependency": 893,
     "form_destination": 475
   },
-  "generated_at": "2026-12-20T21:55:12.129596+00:00"
+  "generated_at": "2026-12-22T00:54:46.177502+00:00"
 }
