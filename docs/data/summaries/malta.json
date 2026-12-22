@@ -5,7 +5,7 @@
   "top_source_domains": [
     {
       "domain": "gov.mt",
-      "count": 34306
+      "count": 34576
     },
     {
       "domain": "idpc.org.mt",
@@ -19,27 +19,27 @@
   "top_target_domains": [
     {
       "domain": "gov.mt",
-      "count": 17927
+      "count": 18075
     },
     {
       "domain": "googleapis.com",
-      "count": 1936
+      "count": 1951
     },
     {
       "domain": "jsdelivr.net",
-      "count": 1885
+      "count": 1891
     },
     {
       "domain": "jquery.com",
-      "count": 1424
-    },
-    {
-      "domain": "youtube.com",
-      "count": 1175
+      "count": 1426
     },
     {
       "domain": "googletagmanager.com",
-      "count": 1171
+      "count": 1183
+    },
+    {
+      "domain": "youtube.com",
+      "count": 1179
     },
     {
       "domain": "wordpress.org",
@@ -51,31 +51,31 @@
     },
     {
       "domain": "facebook.com",
-      "count": 699
+      "count": 706
     },
     {
       "domain": "europa.eu",
-      "count": 551
+      "count": 560
     },
     {
       "domain": "gstatic.com",
-      "count": 463
+      "count": 470
     },
     {
       "domain": "instagram.com",
-      "count": 434
+      "count": 437
     },
     {
       "domain": "google.com",
-      "count": 410
+      "count": 416
     },
     {
       "domain": "cloudflare.com",
-      "count": 345
+      "count": 352
     },
     {
       "domain": "linkedin.com",
-      "count": 336
+      "count": 342
     },
     {
       "domain": "wponetap.com",
@@ -83,15 +83,15 @@
     },
     {
       "domain": "twitter.com",
-      "count": 186
+      "count": 189
     },
     {
       "domain": "fontawesome.com",
-      "count": 148
+      "count": 151
     },
     {
       "domain": "bootstrapcdn.com",
-      "count": 105
+      "count": 110
     },
     {
       "domain": "unpkg.com",
@@ -102,20 +102,20 @@
       "count": 91
     },
     {
-      "domain": "goo.gl",
-      "count": 74
+      "domain": "office.com",
+      "count": 77
     },
     {
-      "domain": "office.com",
-      "count": 74
+      "domain": "goo.gl",
+      "count": 75
     },
     {
       "domain": "legislation.mt",
-      "count": 71
+      "count": 72
     },
     {
       "domain": "microsoft.com",
-      "count": 71
+      "count": 72
     },
     {
       "domain": "fbcdn.net",
@@ -131,11 +131,11 @@
     },
     {
       "domain": "cookiedatabase.org",
-      "count": 56
+      "count": 57
     },
     {
       "domain": "um.edu.mt",
-      "count": 51
+      "count": 52
     },
     {
       "domain": "cdnserver.net",
@@ -158,16 +158,20 @@
       "count": 34
     },
     {
+      "domain": "dna.studio",
+      "count": 33
+    },
+    {
+      "domain": "2iltd.com",
+      "count": 32
+    },
+    {
       "domain": "parlament.mt",
       "count": 32
     },
     {
-      "domain": "2iltd.com",
-      "count": 30
-    },
-    {
-      "domain": "dna.studio",
-      "count": 30
+      "domain": "simplybook.me",
+      "count": 31
     },
     {
       "domain": "idpc.org.mt",
@@ -182,15 +186,11 @@
       "count": 30
     },
     {
-      "domain": "simplybook.me",
-      "count": 30
+      "domain": "eventsingozo.com",
+      "count": 29
     },
     {
       "domain": "cookiebot.com",
-      "count": 27
-    },
-    {
-      "domain": "eventsingozo.com",
       "count": 27
     },
     {
@@ -226,5 +226,5 @@
     "font_or_preload_dependency": 16,
     "form_destination": 192
   },
-  "generated_at": "2026-12-17T22:38:41.258408+00:00"
+  "generated_at": "2026-12-22T14:18:45.537384+00:00"
 }

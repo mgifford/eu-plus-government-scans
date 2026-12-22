@@ -1,346 +1,350 @@
 {
   "country_code": "ESTONIA",
-  "total_relationships": 1647,
-  "total_source_domains": 32,
+  "total_relationships": 1659,
+  "total_source_domains": 33,
   "top_source_domains": [
     {
       "domain": "tartu.ee",
-      "count": 4875
+      "count": 5714
     },
     {
       "domain": "tallinn.ee",
-      "count": 2359
+      "count": 2638
     },
     {
       "domain": "agri.ee",
-      "count": 1949
+      "count": 2354
     },
     {
       "domain": "parnu.ee",
-      "count": 1784
+      "count": 1973
     },
     {
       "domain": "kliimaministeerium.ee",
-      "count": 883
+      "count": 1058
     },
     {
       "domain": "sm.ee",
-      "count": 835
+      "count": 998
     },
     {
       "domain": "stat.ee",
-      "count": 777
+      "count": 931
     },
     {
       "domain": "siseministeerium.ee",
-      "count": 775
+      "count": 895
     },
     {
       "domain": "kul.ee",
-      "count": 739
+      "count": 881
     },
     {
       "domain": "valitsus.ee",
-      "count": 728
+      "count": 879
     },
     {
       "domain": "vm.ee",
-      "count": 726
-    },
-    {
-      "domain": "ria.ee",
-      "count": 709
+      "count": 872
     },
     {
       "domain": "hm.ee",
-      "count": 680
+      "count": 816
+    },
+    {
+      "domain": "ria.ee",
+      "count": 812
     },
     {
       "domain": "mkm.ee",
-      "count": 665
+      "count": 796
     },
     {
       "domain": "narva.ee",
-      "count": 660
-    },
-    {
-      "domain": "viljandi.ee",
-      "count": 607
+      "count": 792
     },
     {
       "domain": "kaitseministeerium.ee",
-      "count": 560
+      "count": 675
+    },
+    {
+      "domain": "viljandi.ee",
+      "count": 632
     },
     {
       "domain": "riigikantselei.ee",
-      "count": 466
+      "count": 564
     },
     {
       "domain": "fin.ee",
-      "count": 365
+      "count": 438
     },
     {
       "domain": "riigikogu.ee",
-      "count": 320
+      "count": 368
     },
     {
       "domain": "prokuratuur.ee",
-      "count": 300
+      "count": 342
     },
     {
       "domain": "rakvere.ee",
-      "count": 252
+      "count": 310
     },
     {
       "domain": "riigikohus.ee",
-      "count": 235
-    },
-    {
-      "domain": "just.ee",
-      "count": 195
+      "count": 282
     },
     {
       "domain": "justdigi.ee",
-      "count": 189
+      "count": 228
+    },
+    {
+      "domain": "just.ee",
+      "count": 221
     },
     {
       "domain": "eesti.ee",
-      "count": 146
+      "count": 177
     },
     {
       "domain": "tehik.ee",
-      "count": 129
+      "count": 156
     },
     {
       "domain": "epa.ee",
-      "count": 75
-    },
-    {
-      "domain": "fi.ee",
-      "count": 65
+      "count": 90
     },
     {
       "domain": "aki.ee",
-      "count": 50
+      "count": 60
+    },
+    {
+      "domain": "fi.ee",
+      "count": 52
+    },
+    {
+      "domain": "lipseesti.ee",
+      "count": 38
     },
     {
       "domain": "riigiteataja.ee",
-      "count": 30
+      "count": 36
     },
     {
       "domain": "riigihanked.riik.ee",
-      "count": 15
+      "count": 18
     }
   ],
   "top_target_domains": [
     {
       "domain": "tartu.ee",
-      "count": 2283
+      "count": 2724
     },
     {
       "domain": "tallinn.ee",
-      "count": 1477
+      "count": 1657
     },
     {
       "domain": "facebook.com",
-      "count": 1059
-    },
-    {
-      "domain": "parnu.ee",
-      "count": 789
+      "count": 1250
     },
     {
       "domain": "agri.ee",
-      "count": 765
+      "count": 927
     },
     {
-      "domain": "youtube.com",
-      "count": 629
+      "domain": "parnu.ee",
+      "count": 875
     },
     {
       "domain": "stat.ee",
-      "count": 619
+      "count": 740
+    },
+    {
+      "domain": "youtube.com",
+      "count": 732
     },
     {
       "domain": "vm.ee",
-      "count": 452
+      "count": 541
     },
     {
       "domain": "instagram.com",
-      "count": 450
-    },
-    {
-      "domain": "googleapis.com",
-      "count": 449
+      "count": 533
     },
     {
       "domain": "valitsus.ee",
-      "count": 440
+      "count": 528
     },
     {
       "domain": "linkedin.com",
-      "count": 438
+      "count": 527
+    },
+    {
+      "domain": "googleapis.com",
+      "count": 504
     },
     {
       "domain": "sm.ee",
-      "count": 406
+      "count": 484
     },
     {
       "domain": "eesti.ee",
-      "count": 348
-    },
-    {
-      "domain": "flickr.com",
-      "count": 342
+      "count": 420
     },
     {
       "domain": "riigikantselei.ee",
-      "count": 339
+      "count": 407
+    },
+    {
+      "domain": "flickr.com",
+      "count": 406
     },
     {
       "domain": "ria.ee",
-      "count": 332
+      "count": 396
     },
     {
       "domain": "hm.ee",
-      "count": 328
+      "count": 391
     },
     {
       "domain": "kliimaministeerium.ee",
-      "count": 295
-    },
-    {
-      "domain": "siseministeerium.ee",
-      "count": 287
+      "count": 353
     },
     {
       "domain": "twitter.com",
-      "count": 281
-    },
-    {
-      "domain": "googletagmanager.com",
-      "count": 265
+      "count": 330
     },
     {
       "domain": "kriis.ee",
-      "count": 263
+      "count": 316
     },
     {
-      "domain": "viljandi.ee",
-      "count": 260
-    },
-    {
-      "domain": "kul.ee",
-      "count": 257
+      "domain": "siseministeerium.ee",
+      "count": 310
     },
     {
       "domain": "mkm.ee",
-      "count": 257
+      "count": 307
     },
     {
       "domain": "kaitseministeerium.ee",
-      "count": 254
+      "count": 306
+    },
+    {
+      "domain": "kul.ee",
+      "count": 306
+    },
+    {
+      "domain": "googletagmanager.com",
+      "count": 306
     },
     {
       "domain": "fin.ee",
-      "count": 242
+      "count": 289
+    },
+    {
+      "domain": "viljandi.ee",
+      "count": 275
     },
     {
       "domain": "riigikogu.ee",
-      "count": 188
+      "count": 222
     },
     {
       "domain": "ope.ee",
-      "count": 168
-    },
-    {
-      "domain": "cloudflare.com",
-      "count": 160
+      "count": 200
     },
     {
       "domain": "riigikohus.ee",
-      "count": 160
-    },
-    {
-      "domain": "just.ee",
-      "count": 158
+      "count": 192
     },
     {
       "domain": "riigiteataja.ee",
-      "count": 155
+      "count": 186
     },
     {
-      "domain": "google.com",
-      "count": 149
+      "domain": "just.ee",
+      "count": 185
     },
     {
       "domain": "prokuratuur.ee",
-      "count": 145
+      "count": 174
+    },
+    {
+      "domain": "cloudflare.com",
+      "count": 169
     },
     {
       "domain": "narva.ee",
-      "count": 130
+      "count": 156
+    },
+    {
+      "domain": "google.com",
+      "count": 155
     },
     {
       "domain": "justdigi.ee",
-      "count": 123
+      "count": 151
     },
     {
       "domain": "europa.eu",
-      "count": 120
+      "count": 139
     },
     {
       "domain": "envir.ee",
-      "count": 105
-    },
-    {
-      "domain": "fontawesome.com",
-      "count": 96
+      "count": 126
     },
     {
       "domain": "tehik.ee",
-      "count": 95
+      "count": 114
     },
     {
       "domain": "politsei.ee",
-      "count": 94
+      "count": 112
     },
     {
       "domain": "vportal.ee",
-      "count": 93
-    },
-    {
-      "domain": "edupage.org",
-      "count": 92
+      "count": 112
     },
     {
       "domain": "jsdelivr.net",
-      "count": 91
+      "count": 108
     },
     {
-      "domain": "gstatic.com",
-      "count": 82
-    },
-    {
-      "domain": "blogspot.com",
-      "count": 75
+      "domain": "edupage.org",
+      "count": 107
     },
     {
       "domain": "keskkonnainfo.ee",
-      "count": 70
+      "count": 84
     },
     {
-      "domain": "addtoany.com",
-      "count": 66
+      "domain": "gstatic.com",
+      "count": 81
+    },
+    {
+      "domain": "rakvere.ee",
+      "count": 80
+    },
+    {
+      "domain": "realtimeeconomy.ee",
+      "count": 78
+    },
+    {
+      "domain": "piksel.ee",
+      "count": 76
     }
   ],
   "relationship_types": {
-    "editorial_link": 965,
-    "form_destination": 102,
-    "image_or_media_dependency": 156,
-    "script_dependency": 213,
+    "editorial_link": 978,
+    "form_destination": 104,
+    "image_or_media_dependency": 158,
+    "script_dependency": 210,
     "stylesheet_dependency": 186,
-    "font_or_preload_dependency": 25
+    "font_or_preload_dependency": 23
   },
-  "generated_at": "2026-12-19T04:47:28.023756+00:00"
+  "generated_at": "2026-12-22T23:35:43.366827+00:00"
 }

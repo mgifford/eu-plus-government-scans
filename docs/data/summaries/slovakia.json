@@ -1,228 +1,240 @@
 {
   "country_code": "SLOVAKIA",
-  "total_relationships": 1706,
-  "total_source_domains": 22,
+  "total_relationships": 1652,
+  "total_source_domains": 23,
   "top_source_domains": [
     {
       "domain": "gov.sk",
-      "count": 13535
+      "count": 14838
     },
     {
       "domain": "zilina.sk",
-      "count": 1503
+      "count": 1784
     },
     {
       "domain": "slovensko.sk",
-      "count": 1164
+      "count": 1370
     },
     {
       "domain": "bratislava.sk",
-      "count": 1142
+      "count": 1339
     },
     {
       "domain": "trnava.sk",
-      "count": 1013
+      "count": 1185
     },
     {
       "domain": "kosice.sk",
-      "count": 826
+      "count": 913
     },
     {
       "domain": "banskabystrica.sk",
-      "count": 695
-    },
-    {
-      "domain": "poprad.sk",
-      "count": 486
+      "count": 840
     },
     {
       "domain": "trencin.sk",
-      "count": 473
+      "count": 569
+    },
+    {
+      "domain": "poprad.sk",
+      "count": 549
     },
     {
       "domain": "presov.sk",
-      "count": 395
+      "count": 447
     },
     {
       "domain": "martin.sk",
-      "count": 370
+      "count": 396
     },
     {
       "domain": "mlba.sk",
-      "count": 270
+      "count": 324
     },
     {
       "domain": "minv.sk",
-      "count": 257
+      "count": 291
+    },
+    {
+      "domain": "nbs.sk",
+      "count": 132
     },
     {
       "domain": "mfsr.sk",
       "count": 130
     },
     {
-      "domain": "nbs.sk",
-      "count": 111
-    },
-    {
       "domain": "nitra.sk",
-      "count": 110
+      "count": 113
     },
     {
       "domain": "mindop.sk",
-      "count": 70
+      "count": 84
     },
     {
       "domain": "minzp.sk",
-      "count": 63
-    },
-    {
-      "domain": "mincrs.sk",
-      "count": 60
+      "count": 77
     },
     {
       "domain": "ustavnysud.sk",
-      "count": 60
+      "count": 72
+    },
+    {
+      "domain": "mincrs.sk",
+      "count": 69
     },
     {
       "domain": "nrsr.sk",
-      "count": 32
+      "count": 27
     },
     {
       "domain": "mpsr.sk",
       "count": 20
+    },
+    {
+      "domain": "mzv.sk",
+      "count": 4
     }
   ],
   "top_target_domains": [
     {
       "domain": "gov.sk",
-      "count": 7363
+      "count": 7838
     },
     {
       "domain": "slovensko.sk",
-      "count": 1131
+      "count": 1339
     },
     {
       "domain": "facebook.com",
-      "count": 825
+      "count": 962
     },
     {
       "domain": "googleapis.com",
-      "count": 825
+      "count": 948
     },
     {
       "domain": "zilina.sk",
-      "count": 731
+      "count": 864
     },
     {
       "domain": "bratislava.sk",
-      "count": 680
+      "count": 807
     },
     {
       "domain": "googletagmanager.com",
-      "count": 582
+      "count": 667
     },
     {
       "domain": "trnava.sk",
-      "count": 545
+      "count": 646
     },
     {
       "domain": "instagram.com",
-      "count": 524
+      "count": 616
     },
     {
       "domain": "google.com",
-      "count": 481
+      "count": 556
     },
     {
       "domain": "youtube.com",
-      "count": 399
+      "count": 457
     },
     {
       "domain": "kosice.sk",
-      "count": 392
+      "count": 437
     },
     {
       "domain": "linkedin.com",
-      "count": 370
-    },
-    {
-      "domain": "europa.eu",
-      "count": 309
+      "count": 424
     },
     {
       "domain": "banskabystrica.sk",
-      "count": 269
+      "count": 329
+    },
+    {
+      "domain": "europa.eu",
+      "count": 327
     },
     {
       "domain": "gstatic.com",
-      "count": 230
+      "count": 268
     },
     {
       "domain": "jsdelivr.net",
-      "count": 218
+      "count": 251
     },
     {
       "domain": "presov.sk",
-      "count": 215
+      "count": 251
     },
     {
       "domain": "poprad.sk",
-      "count": 175
-    },
-    {
-      "domain": "martin.sk",
-      "count": 156
+      "count": 210
     },
     {
       "domain": "syscom.sk",
-      "count": 153
-    },
-    {
-      "domain": "minv.sk",
-      "count": 145
-    },
-    {
-      "domain": "aglo.sk",
-      "count": 143
+      "count": 172
     },
     {
       "domain": "trencin.sk",
-      "count": 141
+      "count": 169
+    },
+    {
+      "domain": "martin.sk",
+      "count": 168
+    },
+    {
+      "domain": "aglo.sk",
+      "count": 160
+    },
+    {
+      "domain": "minv.sk",
+      "count": 159
     },
     {
       "domain": "mlba.sk",
-      "count": 120
+      "count": 144
     },
     {
       "domain": "cloudflare.com",
-      "count": 116
+      "count": 133
     },
     {
       "domain": "cookiedatabase.org",
-      "count": 112
+      "count": 128
     },
     {
       "domain": "jquery.com",
-      "count": 95
+      "count": 111
     },
     {
       "domain": "twitter.com",
-      "count": 93
+      "count": 105
     },
     {
       "domain": "arcgis.com",
-      "count": 72
+      "count": 86
     },
     {
       "domain": "windows.net",
-      "count": 68
+      "count": 81
     },
     {
       "domain": "cinemaware.eu",
-      "count": 68
+      "count": 76
+    },
+    {
+      "domain": "tiktok.com",
+      "count": 67
     },
     {
       "domain": "nitra.sk",
+      "count": 67
+    },
+    {
+      "domain": "mpsvr.sk",
       "count": 65
     },
     {
@@ -230,77 +242,69 @@
       "count": 63
     },
     {
-      "domain": "plausible.io",
-      "count": 60
-    },
-    {
       "domain": "x.com",
-      "count": 58
-    },
-    {
-      "domain": "tiktok.com",
-      "count": 55
-    },
-    {
-      "domain": "mpsvr.sk",
-      "count": 55
+      "count": 62
     },
     {
       "domain": "slov-lex.sk",
-      "count": 51
-    },
-    {
-      "domain": "microsoft.com",
-      "count": 50
+      "count": 60
     },
     {
       "domain": "nbs.sk",
-      "count": 50
+      "count": 60
     },
     {
       "domain": "apple.com",
-      "count": 49
+      "count": 58
+    },
+    {
+      "domain": "microsoft.com",
+      "count": 58
+    },
+    {
+      "domain": "plausible.io",
+      "count": 48
     },
     {
       "domain": "bootstrapcdn.com",
+      "count": 48
+    },
+    {
+      "domain": "eures.sk",
+      "count": 48
+    },
+    {
+      "domain": "pohladavkystatu.sk",
+      "count": 47
+    },
+    {
+      "domain": "google-analytics.com",
+      "count": 46
+    },
+    {
+      "domain": "ustavnysud.sk",
+      "count": 46
+    },
+    {
+      "domain": "mindop.sk",
       "count": 45
     },
     {
       "domain": "pomosam.sk",
-      "count": 40
+      "count": 44
     },
     {
-      "domain": "eures.sk",
-      "count": 40
-    },
-    {
-      "domain": "mindop.sk",
-      "count": 40
-    },
-    {
-      "domain": "pohladavkystatu.sk",
-      "count": 40
-    },
-    {
-      "domain": "mfsr.sk",
-      "count": 40
-    },
-    {
-      "domain": "ustavnysud.sk",
-      "count": 39
-    },
-    {
-      "domain": "google-analytics.com",
-      "count": 38
+      "domain": "mam.sk",
+      "count": 43
     }
   ],
   "relationship_types": {
-    "editorial_link": 955,
-    "image_or_media_dependency": 160,
-    "script_dependency": 239,
-    "stylesheet_dependency": 194,
-    "form_destination": 110,
-    "font_or_preload_dependency": 48
+    "editorial_link": 932,
+    "font_or_preload_dependency": 51,
+    "image_or_media_dependency": 154,
+    "script_dependency": 226,
+    "stylesheet_dependency": 186,
+    "form_destination": 103
   },
-  "generated_at": "2026-12-18T18:29:42.926518+00:00"
+  "generated_at": "2026-12-22T14:18:45.742605+00:00"
 }

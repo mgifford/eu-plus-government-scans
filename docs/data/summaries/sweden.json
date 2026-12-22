@@ -1,6 +1,6 @@
 {
   "country_code": "SWEDEN",
-  "total_relationships": 6186,
+  "total_relationships": 6193,
   "total_source_domains": 245,
   "top_source_domains": [
     {
@@ -16,20 +16,24 @@
       "count": 2371
     },
     {
+      "domain": "vaxjo.se",
+      "count": 2233
+    },
+    {
       "domain": "regionorebrolan.se",
       "count": 2053
     },
     {
-      "domain": "vaxjo.se",
-      "count": 1996
+      "domain": "norrkoping.se",
+      "count": 1789
+    },
+    {
+      "domain": "eskilstuna.se",
+      "count": 1514
     },
     {
       "domain": "vgregion.se",
       "count": 1494
-    },
-    {
-      "domain": "norrkoping.se",
-      "count": 1476
     },
     {
       "domain": "stockholm.se",
@@ -38,10 +42,6 @@
     {
       "domain": "goteborg.se",
       "count": 1410
-    },
-    {
-      "domain": "eskilstuna.se",
-      "count": 1345
     },
     {
       "domain": "gotland.se",
@@ -60,12 +60,12 @@
       "count": 1010
     },
     {
-      "domain": "trafikverket.se",
-      "count": 938
+      "domain": "jonkoping.se",
+      "count": 955
     },
     {
-      "domain": "jonkoping.se",
-      "count": 935
+      "domain": "trafikverket.se",
+      "count": 938
     },
     {
       "domain": "regionjh.se",
@@ -80,6 +80,10 @@
       "count": 699
     },
     {
+      "domain": "regionhalland.se",
+      "count": 697
+    },
+    {
       "domain": "huddinge.se",
       "count": 677
     },
@@ -88,8 +92,8 @@
       "count": 669
     },
     {
-      "domain": "regionhalland.se",
-      "count": 629
+      "domain": "vasteras.se",
+      "count": 632
     },
     {
       "domain": "malmo.se",
@@ -104,8 +108,8 @@
       "count": 609
     },
     {
-      "domain": "vasteras.se",
-      "count": 604
+      "domain": "kalmar.se",
+      "count": 588
     },
     {
       "domain": "regionvarmland.se",
@@ -128,12 +132,16 @@
       "count": 535
     },
     {
-      "domain": "kalmar.se",
-      "count": 515
+      "domain": "lund.se",
+      "count": 514
     },
     {
       "domain": "ostersund.se",
       "count": 511
+    },
+    {
+      "domain": "regionostergotland.se",
+      "count": 510
     },
     {
       "domain": "skelleftea.se",
@@ -144,8 +152,8 @@
       "count": 487
     },
     {
-      "domain": "lund.se",
-      "count": 473
+      "domain": "karlstad.se",
+      "count": 479
     },
     {
       "domain": "boras.se",
@@ -164,12 +172,12 @@
       "count": 452
     },
     {
-      "domain": "regiondalarna.se",
-      "count": 449
+      "domain": "scb.se",
+      "count": 450
     },
     {
-      "domain": "scb.se",
-      "count": 443
+      "domain": "regiondalarna.se",
+      "count": 449
     },
     {
       "domain": "skane.se",
@@ -184,19 +192,11 @@
       "count": 419
     },
     {
-      "domain": "regionostergotland.se",
-      "count": 419
-    },
-    {
       "domain": "riksbank.se",
       "count": 419
     },
     {
       "domain": "1177.se",
-      "count": 417
-    },
-    {
-      "domain": "karlstad.se",
       "count": 417
     },
     {
@@ -211,15 +211,15 @@
     },
     {
       "domain": "facebook.com",
-      "count": 2419
+      "count": 2496
     },
     {
       "domain": "linkedin.com",
-      "count": 2108
+      "count": 2167
     },
     {
       "domain": "instagram.com",
-      "count": 1980
+      "count": 2048
     },
     {
       "domain": "regionstockholm.se",
@@ -231,11 +231,15 @@
     },
     {
       "domain": "vaxjo.se",
-      "count": 1423
+      "count": 1601
     },
     {
       "domain": "1177.se",
-      "count": 1161
+      "count": 1170
+    },
+    {
+      "domain": "norrkoping.se",
+      "count": 1135
     },
     {
       "domain": "regionorebrolan.se",
@@ -243,15 +247,15 @@
     },
     {
       "domain": "youtube.com",
-      "count": 998
+      "count": 1019
+    },
+    {
+      "domain": "eskilstuna.se",
+      "count": 1015
     },
     {
       "domain": "vgregion.se",
       "count": 950
-    },
-    {
-      "domain": "norrkoping.se",
-      "count": 946
     },
     {
       "domain": "goteborg.se",
@@ -259,19 +263,15 @@
     },
     {
       "domain": "googleapis.com",
-      "count": 927
-    },
-    {
-      "domain": "eskilstuna.se",
-      "count": 897
+      "count": 932
     },
     {
       "domain": "readspeaker.com",
-      "count": 824
+      "count": 862
     },
     {
       "domain": "google.com",
-      "count": 785
+      "count": 816
     },
     {
       "domain": "stockholm.se",
@@ -295,43 +295,43 @@
     },
     {
       "domain": "jonkoping.se",
-      "count": 612
+      "count": 626
     },
     {
       "domain": "orebro.se",
       "count": 604
     },
     {
-      "domain": "axiell.com",
-      "count": 515
+      "domain": "regionhalland.se",
+      "count": 523
     },
     {
-      "domain": "regionhalland.se",
-      "count": 478
+      "domain": "axiell.com",
+      "count": 515
     },
     {
       "domain": "regionjh.se",
       "count": 475
     },
     {
+      "domain": "rekai.se",
+      "count": 463
+    },
+    {
       "domain": "huddinge.se",
       "count": 461
     },
     {
-      "domain": "rekai.se",
-      "count": 449
+      "domain": "vasteras.se",
+      "count": 431
     },
     {
       "domain": "malmo.se",
       "count": 423
     },
     {
-      "domain": "vasteras.se",
-      "count": 415
-    },
-    {
       "domain": "lantmateriet.se",
-      "count": 414
+      "count": 415
     },
     {
       "domain": "konsumentverket.se",
@@ -339,15 +339,23 @@
     },
     {
       "domain": "scb.se",
-      "count": 395
+      "count": 401
     },
     {
       "domain": "pts.se",
-      "count": 394
+      "count": 398
+    },
+    {
+      "domain": "kalmar.se",
+      "count": 398
     },
     {
       "domain": "kronofogden.se",
       "count": 394
+    },
+    {
+      "domain": "twitter.com",
+      "count": 389
     },
     {
       "domain": "skolverket.se",
@@ -358,16 +366,8 @@
       "count": 376
     },
     {
-      "domain": "twitter.com",
-      "count": 373
-    },
-    {
       "domain": "boverket.se",
       "count": 368
-    },
-    {
-      "domain": "kalmar.se",
-      "count": 354
     },
     {
       "domain": "skane.se",
@@ -378,16 +378,16 @@
       "count": 345
     },
     {
+      "domain": "cloudflare.com",
+      "count": 336
+    },
+    {
       "domain": "sundsvall.se",
       "count": 333
     },
     {
       "domain": "ostersund.se",
       "count": 331
-    },
-    {
-      "domain": "cloudflare.com",
-      "count": 328
     },
     {
       "domain": "lulea.se",
@@ -407,12 +407,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 2700,
-    "script_dependency": 1132,
-    "stylesheet_dependency": 866,
+    "editorial_link": 2704,
+    "script_dependency": 1135,
+    "stylesheet_dependency": 867,
     "form_destination": 490,
-    "image_or_media_dependency": 680,
+    "image_or_media_dependency": 679,
     "font_or_preload_dependency": 318
   },
-  "generated_at": "2026-12-18T18:29:42.790334+00:00"
+  "generated_at": "2026-12-22T23:35:43.470208+00:00"
 }

@@ -2,9 +2,9 @@
 UNITED_KINGDOM_UK,United Kingdom,googleapis.com,1604,3403,47.1
 UNITED_KINGDOM_UK,United Kingdom,googletagmanager.com,1211,3403,35.6
 UNITED_KINGDOM_UK,United Kingdom,gstatic.com,610,3403,17.9
+UNITED_KINGDOM_UK,United Kingdom,cloudflare.com,972,3403,28.6
 UNITED_KINGDOM_UK,United Kingdom,jsdelivr.net,488,3403,14.3
 UNITED_KINGDOM_UK,United Kingdom,fontawesome.com,408,3403,12.0
-UNITED_KINGDOM_UK,United Kingdom,cloudflare.com,972,3403,28.6
 UNITED_KINGDOM_UK,United Kingdom,google.com,1226,3403,36.0
 UNITED_KINGDOM_UK,United Kingdom,jquery.com,178,3403,5.2
 UNITED_KINGDOM_UK,United Kingdom,unpkg.com,339,3403,10.0
@@ -22,14 +22,14 @@ UNITED_KINGDOM_UK,United Kingdom,cloudfront.net,364,3403,10.7
 POLAND,Poland,googleapis.com,1476,2462,60.0
 POLAND,Poland,googletagmanager.com,688,2462,27.9
 POLAND,Poland,gstatic.com,524,2462,21.3
+POLAND,Poland,cloudflare.com,252,2462,10.2
 POLAND,Poland,jsdelivr.net,186,2462,7.6
 POLAND,Poland,fontawesome.com,145,2462,5.9
-POLAND,Poland,cloudflare.com,252,2462,10.2
 POLAND,Poland,google.com,374,2462,15.2
 POLAND,Poland,jquery.com,128,2462,5.2
 POLAND,Poland,unpkg.com,67,2462,2.7
 POLAND,Poland,bootstrapcdn.com,160,2462,6.5
-POLAND,Poland,typekit.net,29,2462,1.2
+POLAND,Poland,typekit.net,28,2462,1.1
 POLAND,Poland,cookiebot.com,25,2462,1.0
 POLAND,Poland,facebook.com,120,2462,4.9
 POLAND,Poland,amazonaws.com,9,2462,0.4
@@ -42,9 +42,9 @@ POLAND,Poland,cloudfront.net,27,2462,1.1
 FRANCE,France,googleapis.com,226,670,33.7
 FRANCE,France,googletagmanager.com,90,670,13.4
 FRANCE,France,gstatic.com,114,670,17.0
+FRANCE,France,cloudflare.com,115,670,17.2
 FRANCE,France,jsdelivr.net,88,670,13.1
 FRANCE,France,fontawesome.com,57,670,8.5
-FRANCE,France,cloudflare.com,115,670,17.2
 FRANCE,France,google.com,90,670,13.4
 FRANCE,France,jquery.com,47,670,7.0
 FRANCE,France,unpkg.com,68,670,10.1
@@ -62,9 +62,9 @@ FRANCE,France,cloudfront.net,12,670,1.8
 PORTUGAL,Portugal,googleapis.com,232,387,59.9
 PORTUGAL,Portugal,googletagmanager.com,207,387,53.5
 PORTUGAL,Portugal,gstatic.com,96,387,24.8
+PORTUGAL,Portugal,cloudflare.com,81,387,20.9
 PORTUGAL,Portugal,jsdelivr.net,70,387,18.1
 PORTUGAL,Portugal,fontawesome.com,39,387,10.1
-PORTUGAL,Portugal,cloudflare.com,81,387,20.9
 PORTUGAL,Portugal,google.com,133,387,34.4
 PORTUGAL,Portugal,jquery.com,47,387,12.1
 PORTUGAL,Portugal,unpkg.com,54,387,14.0
@@ -82,9 +82,9 @@ PORTUGAL,Portugal,cloudfront.net,0,387,0.0
 GREECE,Greece,googleapis.com,244,373,65.4
 GREECE,Greece,googletagmanager.com,143,373,38.3
 GREECE,Greece,gstatic.com,110,373,29.5
+GREECE,Greece,cloudflare.com,59,373,15.8
 GREECE,Greece,jsdelivr.net,61,373,16.4
 GREECE,Greece,fontawesome.com,24,373,6.4
-GREECE,Greece,cloudflare.com,59,373,15.8
 GREECE,Greece,google.com,63,373,16.9
 GREECE,Greece,jquery.com,26,373,7.0
 GREECE,Greece,unpkg.com,23,373,6.2
@@ -102,9 +102,9 @@ GREECE,Greece,cloudfront.net,2,373,0.5
 SPAIN,Spain,googleapis.com,114,253,45.1
 SPAIN,Spain,googletagmanager.com,88,253,34.8
 SPAIN,Spain,gstatic.com,50,253,19.8
+SPAIN,Spain,cloudflare.com,60,253,23.7
 SPAIN,Spain,jsdelivr.net,50,253,19.8
 SPAIN,Spain,fontawesome.com,33,253,13.0
-SPAIN,Spain,cloudflare.com,60,253,23.7
 SPAIN,Spain,google.com,47,253,18.6
 SPAIN,Spain,jquery.com,24,253,9.5
 SPAIN,Spain,unpkg.com,23,253,9.1
@@ -122,9 +122,9 @@ SPAIN,Spain,cloudfront.net,4,253,1.6
 SWEDEN,Sweden,googleapis.com,60,240,25.0
 SWEDEN,Sweden,googletagmanager.com,15,240,6.2
 SWEDEN,Sweden,gstatic.com,18,240,7.5
+SWEDEN,Sweden,cloudflare.com,26,240,10.8
 SWEDEN,Sweden,jsdelivr.net,16,240,6.7
 SWEDEN,Sweden,fontawesome.com,7,240,2.9
-SWEDEN,Sweden,cloudflare.com,26,240,10.8
 SWEDEN,Sweden,google.com,25,240,10.4
 SWEDEN,Sweden,jquery.com,12,240,5.0
 SWEDEN,Sweden,unpkg.com,2,240,0.8
@@ -142,9 +142,9 @@ SWEDEN,Sweden,cloudfront.net,1,240,0.4
 GERMANY,Germany,googleapis.com,16,219,7.3
 GERMANY,Germany,googletagmanager.com,6,219,2.7
 GERMANY,Germany,gstatic.com,9,219,4.1
+GERMANY,Germany,cloudflare.com,14,219,6.4
 GERMANY,Germany,jsdelivr.net,13,219,5.9
 GERMANY,Germany,fontawesome.com,3,219,1.4
-GERMANY,Germany,cloudflare.com,14,219,6.4
 GERMANY,Germany,google.com,4,219,1.8
 GERMANY,Germany,jquery.com,9,219,4.1
 GERMANY,Germany,unpkg.com,4,219,1.8
@@ -162,9 +162,9 @@ GERMANY,Germany,cloudfront.net,0,219,0.0
 CANADA,Canada,googleapis.com,111,198,56.1
 CANADA,Canada,googletagmanager.com,85,198,42.9
 CANADA,Canada,gstatic.com,36,198,18.2
+CANADA,Canada,cloudflare.com,42,198,21.2
 CANADA,Canada,jsdelivr.net,43,198,21.7
 CANADA,Canada,fontawesome.com,57,198,28.8
-CANADA,Canada,cloudflare.com,42,198,21.2
 CANADA,Canada,google.com,51,198,25.8
 CANADA,Canada,jquery.com,23,198,11.6
 CANADA,Canada,unpkg.com,21,198,10.6
@@ -182,9 +182,9 @@ CANADA,Canada,cloudfront.net,11,198,5.6
 ITALY,Italy,googleapis.com,90,148,60.8
 ITALY,Italy,googletagmanager.com,34,148,23.0
 ITALY,Italy,gstatic.com,32,148,21.6
+ITALY,Italy,cloudflare.com,38,148,25.7
 ITALY,Italy,jsdelivr.net,55,148,37.2
 ITALY,Italy,fontawesome.com,25,148,16.9
-ITALY,Italy,cloudflare.com,38,148,25.7
 ITALY,Italy,google.com,36,148,24.3
 ITALY,Italy,jquery.com,41,148,27.7
 ITALY,Italy,unpkg.com,15,148,10.1
@@ -202,9 +202,9 @@ ITALY,Italy,cloudfront.net,1,148,0.7
 LATVIA,Latvia,googleapis.com,38,142,26.8
 LATVIA,Latvia,googletagmanager.com,25,142,17.6
 LATVIA,Latvia,gstatic.com,16,142,11.3
+LATVIA,Latvia,cloudflare.com,9,142,6.3
 LATVIA,Latvia,jsdelivr.net,17,142,12.0
 LATVIA,Latvia,fontawesome.com,2,142,1.4
-LATVIA,Latvia,cloudflare.com,9,142,6.3
 LATVIA,Latvia,google.com,9,142,6.3
 LATVIA,Latvia,jquery.com,6,142,4.2
 LATVIA,Latvia,unpkg.com,4,142,2.8
@@ -222,9 +222,9 @@ LATVIA,Latvia,cloudfront.net,1,142,0.7
 IRELAND,Ireland,googleapis.com,53,107,49.5
 IRELAND,Ireland,googletagmanager.com,31,107,29.0
 IRELAND,Ireland,gstatic.com,21,107,19.6
+IRELAND,Ireland,cloudflare.com,20,107,18.7
 IRELAND,Ireland,jsdelivr.net,21,107,19.6
 IRELAND,Ireland,fontawesome.com,11,107,10.3
-IRELAND,Ireland,cloudflare.com,20,107,18.7
 IRELAND,Ireland,google.com,22,107,20.6
 IRELAND,Ireland,jquery.com,12,107,11.2
 IRELAND,Ireland,unpkg.com,3,107,2.8
@@ -242,9 +242,9 @@ IRELAND,Ireland,cloudfront.net,2,107,1.9
 DENMARK,Denmark,googleapis.com,26,79,32.9
 DENMARK,Denmark,googletagmanager.com,1,79,1.3
 DENMARK,Denmark,gstatic.com,14,79,17.7
+DENMARK,Denmark,cloudflare.com,13,79,16.5
 DENMARK,Denmark,jsdelivr.net,6,79,7.6
 DENMARK,Denmark,fontawesome.com,2,79,2.5
-DENMARK,Denmark,cloudflare.com,13,79,16.5
 DENMARK,Denmark,google.com,6,79,7.6
 DENMARK,Denmark,jquery.com,9,79,11.4
 DENMARK,Denmark,unpkg.com,9,79,11.4
@@ -262,9 +262,9 @@ DENMARK,Denmark,cloudfront.net,1,79,1.3
 NETHERLANDS,Netherlands,googleapis.com,20,70,28.6
 NETHERLANDS,Netherlands,googletagmanager.com,10,70,14.3
 NETHERLANDS,Netherlands,gstatic.com,17,70,24.3
+NETHERLANDS,Netherlands,cloudflare.com,10,70,14.3
 NETHERLANDS,Netherlands,jsdelivr.net,9,70,12.9
 NETHERLANDS,Netherlands,fontawesome.com,5,70,7.1
-NETHERLANDS,Netherlands,cloudflare.com,10,70,14.3
 NETHERLANDS,Netherlands,google.com,16,70,22.9
 NETHERLANDS,Netherlands,jquery.com,5,70,7.1
 NETHERLANDS,Netherlands,unpkg.com,4,70,5.7
@@ -282,9 +282,9 @@ NETHERLANDS,Netherlands,cloudfront.net,0,70,0.0
 BULGARIA,Bulgaria,googleapis.com,33,58,56.9
 BULGARIA,Bulgaria,googletagmanager.com,13,58,22.4
 BULGARIA,Bulgaria,gstatic.com,14,58,24.1
+BULGARIA,Bulgaria,cloudflare.com,15,58,25.9
 BULGARIA,Bulgaria,jsdelivr.net,7,58,12.1
 BULGARIA,Bulgaria,fontawesome.com,6,58,10.3
-BULGARIA,Bulgaria,cloudflare.com,15,58,25.9
 BULGARIA,Bulgaria,google.com,16,58,27.6
 BULGARIA,Bulgaria,jquery.com,9,58,15.5
 BULGARIA,Bulgaria,unpkg.com,5,58,8.6
@@ -302,9 +302,9 @@ BULGARIA,Bulgaria,cloudfront.net,1,58,1.7
 BELGIUM,Belgium,googleapis.com,22,44,50.0
 BELGIUM,Belgium,googletagmanager.com,13,44,29.5
 BELGIUM,Belgium,gstatic.com,15,44,34.1
+BELGIUM,Belgium,cloudflare.com,16,44,36.4
 BELGIUM,Belgium,jsdelivr.net,11,44,25.0
 BELGIUM,Belgium,fontawesome.com,6,44,13.6
-BELGIUM,Belgium,cloudflare.com,16,44,36.4
 BELGIUM,Belgium,google.com,6,44,13.6
 BELGIUM,Belgium,jquery.com,7,44,15.9
 BELGIUM,Belgium,unpkg.com,10,44,22.7
@@ -322,9 +322,9 @@ BELGIUM,Belgium,cloudfront.net,3,44,6.8
 FINLAND,Finland,googleapis.com,4,41,9.8
 FINLAND,Finland,googletagmanager.com,1,41,2.4
 FINLAND,Finland,gstatic.com,2,41,4.9
+FINLAND,Finland,cloudflare.com,3,41,7.3
 FINLAND,Finland,jsdelivr.net,3,41,7.3
 FINLAND,Finland,fontawesome.com,1,41,2.4
-FINLAND,Finland,cloudflare.com,3,41,7.3
 FINLAND,Finland,google.com,0,41,0.0
 FINLAND,Finland,jquery.com,1,41,2.4
 FINLAND,Finland,unpkg.com,0,41,0.0
@@ -342,9 +342,9 @@ FINLAND,Finland,cloudfront.net,0,41,0.0
 LUXEMBOURG,Luxembourg,googleapis.com,16,37,43.2
 LUXEMBOURG,Luxembourg,googletagmanager.com,4,37,10.8
 LUXEMBOURG,Luxembourg,gstatic.com,9,37,24.3
+LUXEMBOURG,Luxembourg,cloudflare.com,4,37,10.8
 LUXEMBOURG,Luxembourg,jsdelivr.net,11,37,29.7
 LUXEMBOURG,Luxembourg,fontawesome.com,6,37,16.2
-LUXEMBOURG,Luxembourg,cloudflare.com,4,37,10.8
 LUXEMBOURG,Luxembourg,google.com,5,37,13.5
 LUXEMBOURG,Luxembourg,jquery.com,2,37,5.4
 LUXEMBOURG,Luxembourg,unpkg.com,5,37,13.5
@@ -362,9 +362,9 @@ LUXEMBOURG,Luxembourg,cloudfront.net,1,37,2.7
 AUSTRIA,Austria,googleapis.com,8,34,23.5
 AUSTRIA,Austria,googletagmanager.com,1,34,2.9
 AUSTRIA,Austria,gstatic.com,3,34,8.8
+AUSTRIA,Austria,cloudflare.com,2,34,5.9
 AUSTRIA,Austria,jsdelivr.net,4,34,11.8
 AUSTRIA,Austria,fontawesome.com,2,34,5.9
-AUSTRIA,Austria,cloudflare.com,2,34,5.9
 AUSTRIA,Austria,google.com,4,34,11.8
 AUSTRIA,Austria,jquery.com,1,34,2.9
 AUSTRIA,Austria,unpkg.com,1,34,2.9
@@ -382,9 +382,9 @@ AUSTRIA,Austria,cloudfront.net,0,34,0.0
 NORWAY,Norway,googleapis.com,11,34,32.4
 NORWAY,Norway,googletagmanager.com,4,34,11.8
 NORWAY,Norway,gstatic.com,4,34,11.8
+NORWAY,Norway,cloudflare.com,6,34,17.6
 NORWAY,Norway,jsdelivr.net,5,34,14.7
 NORWAY,Norway,fontawesome.com,1,34,2.9
-NORWAY,Norway,cloudflare.com,6,34,17.6
 NORWAY,Norway,google.com,4,34,11.8
 NORWAY,Norway,jquery.com,4,34,11.8
 NORWAY,Norway,unpkg.com,2,34,5.9
@@ -402,9 +402,9 @@ NORWAY,Norway,cloudfront.net,2,34,5.9
 CROATIA,Croatia,googleapis.com,14,31,45.2
 CROATIA,Croatia,googletagmanager.com,20,31,64.5
 CROATIA,Croatia,gstatic.com,5,31,16.1
+CROATIA,Croatia,cloudflare.com,8,31,25.8
 CROATIA,Croatia,jsdelivr.net,8,31,25.8
 CROATIA,Croatia,fontawesome.com,5,31,16.1
-CROATIA,Croatia,cloudflare.com,8,31,25.8
 CROATIA,Croatia,google.com,8,31,25.8
 CROATIA,Croatia,jquery.com,2,31,6.5
 CROATIA,Croatia,unpkg.com,1,31,3.2
@@ -422,9 +422,9 @@ CROATIA,Croatia,cloudfront.net,0,31,0.0
 CZECHIA,Czechia,googleapis.com,19,31,61.3
 CZECHIA,Czechia,googletagmanager.com,14,31,45.2
 CZECHIA,Czechia,gstatic.com,13,31,41.9
+CZECHIA,Czechia,cloudflare.com,7,31,22.6
 CZECHIA,Czechia,jsdelivr.net,9,31,29.0
 CZECHIA,Czechia,fontawesome.com,4,31,12.9
-CZECHIA,Czechia,cloudflare.com,7,31,22.6
 CZECHIA,Czechia,google.com,9,31,29.0
 CZECHIA,Czechia,jquery.com,8,31,25.8
 CZECHIA,Czechia,unpkg.com,5,31,16.1
@@ -441,11 +441,11 @@ CZECHIA,Czechia,fbcdn.net,1,31,3.2
 CZECHIA,Czechia,cloudfront.net,1,31,3.2
 ESTONIA,Estonia,googleapis.com,10,31,32.3
 ESTONIA,Estonia,googletagmanager.com,9,31,29.0
-ESTONIA,Estonia,gstatic.com,5,31,16.1
-ESTONIA,Estonia,jsdelivr.net,4,31,12.9
-ESTONIA,Estonia,fontawesome.com,5,31,16.1
-ESTONIA,Estonia,cloudflare.com,7,31,22.6
-ESTONIA,Estonia,google.com,3,31,9.7
+ESTONIA,Estonia,gstatic.com,4,31,12.9
+ESTONIA,Estonia,cloudflare.com,6,31,19.4
+ESTONIA,Estonia,jsdelivr.net,5,31,16.1
+ESTONIA,Estonia,fontawesome.com,4,31,12.9
+ESTONIA,Estonia,google.com,2,31,6.5
 ESTONIA,Estonia,jquery.com,2,31,6.5
 ESTONIA,Estonia,unpkg.com,0,31,0.0
 ESTONIA,Estonia,bootstrapcdn.com,1,31,3.2
@@ -462,9 +462,9 @@ ESTONIA,Estonia,cloudfront.net,0,31,0.0
 HUNGARY,Hungary,googleapis.com,18,28,64.3
 HUNGARY,Hungary,googletagmanager.com,11,28,39.3
 HUNGARY,Hungary,gstatic.com,6,28,21.4
+HUNGARY,Hungary,cloudflare.com,10,28,35.7
 HUNGARY,Hungary,jsdelivr.net,5,28,17.9
 HUNGARY,Hungary,fontawesome.com,3,28,10.7
-HUNGARY,Hungary,cloudflare.com,10,28,35.7
 HUNGARY,Hungary,google.com,6,28,21.4
 HUNGARY,Hungary,jquery.com,3,28,10.7
 HUNGARY,Hungary,unpkg.com,1,28,3.6
@@ -482,9 +482,9 @@ HUNGARY,Hungary,cloudfront.net,0,28,0.0
 ROMANIA,Romania,googleapis.com,12,23,52.2
 ROMANIA,Romania,googletagmanager.com,10,23,43.5
 ROMANIA,Romania,gstatic.com,8,23,34.8
+ROMANIA,Romania,cloudflare.com,3,23,13.0
 ROMANIA,Romania,jsdelivr.net,6,23,26.1
 ROMANIA,Romania,fontawesome.com,1,23,4.3
-ROMANIA,Romania,cloudflare.com,3,23,13.0
 ROMANIA,Romania,google.com,6,23,26.1
 ROMANIA,Romania,jquery.com,5,23,21.7
 ROMANIA,Romania,unpkg.com,1,23,4.3
@@ -499,32 +499,32 @@ ROMANIA,Romania,arcgis.com,0,23,0.0
 ROMANIA,Romania,cdn-cookieyes.com,0,23,0.0
 ROMANIA,Romania,fbcdn.net,0,23,0.0
 ROMANIA,Romania,cloudfront.net,0,23,0.0
-SLOVAKIA,Slovakia,googleapis.com,13,21,61.9
-SLOVAKIA,Slovakia,googletagmanager.com,11,21,52.4
-SLOVAKIA,Slovakia,gstatic.com,7,21,33.3
-SLOVAKIA,Slovakia,jsdelivr.net,4,21,19.0
-SLOVAKIA,Slovakia,fontawesome.com,2,21,9.5
-SLOVAKIA,Slovakia,cloudflare.com,4,21,19.0
-SLOVAKIA,Slovakia,google.com,9,21,42.9
-SLOVAKIA,Slovakia,jquery.com,3,21,14.3
-SLOVAKIA,Slovakia,unpkg.com,3,21,14.3
-SLOVAKIA,Slovakia,bootstrapcdn.com,1,21,4.8
-SLOVAKIA,Slovakia,typekit.net,0,21,0.0
-SLOVAKIA,Slovakia,cookiebot.com,0,21,0.0
-SLOVAKIA,Slovakia,facebook.com,3,21,14.3
-SLOVAKIA,Slovakia,amazonaws.com,1,21,4.8
-SLOVAKIA,Slovakia,facebook.net,2,21,9.5
-SLOVAKIA,Slovakia,addtoany.com,1,21,4.8
-SLOVAKIA,Slovakia,arcgis.com,2,21,9.5
-SLOVAKIA,Slovakia,cdn-cookieyes.com,1,21,4.8
-SLOVAKIA,Slovakia,fbcdn.net,1,21,4.8
-SLOVAKIA,Slovakia,cloudfront.net,0,21,0.0
+SLOVAKIA,Slovakia,googleapis.com,13,22,59.1
+SLOVAKIA,Slovakia,googletagmanager.com,11,22,50.0
+SLOVAKIA,Slovakia,gstatic.com,8,22,36.4
+SLOVAKIA,Slovakia,cloudflare.com,4,22,18.2
+SLOVAKIA,Slovakia,jsdelivr.net,4,22,18.2
+SLOVAKIA,Slovakia,fontawesome.com,2,22,9.1
+SLOVAKIA,Slovakia,google.com,8,22,36.4
+SLOVAKIA,Slovakia,jquery.com,3,22,13.6
+SLOVAKIA,Slovakia,unpkg.com,2,22,9.1
+SLOVAKIA,Slovakia,bootstrapcdn.com,1,22,4.5
+SLOVAKIA,Slovakia,typekit.net,0,22,0.0
+SLOVAKIA,Slovakia,cookiebot.com,0,22,0.0
+SLOVAKIA,Slovakia,facebook.com,3,22,13.6
+SLOVAKIA,Slovakia,amazonaws.com,1,22,4.5
+SLOVAKIA,Slovakia,facebook.net,2,22,9.1
+SLOVAKIA,Slovakia,addtoany.com,1,22,4.5
+SLOVAKIA,Slovakia,arcgis.com,2,22,9.1
+SLOVAKIA,Slovakia,cdn-cookieyes.com,1,22,4.5
+SLOVAKIA,Slovakia,fbcdn.net,2,22,9.1
+SLOVAKIA,Slovakia,cloudfront.net,0,22,0.0
 ICELAND,Iceland,googleapis.com,9,20,45.0
 ICELAND,Iceland,googletagmanager.com,5,20,25.0
 ICELAND,Iceland,gstatic.com,1,20,5.0
+ICELAND,Iceland,cloudflare.com,5,20,25.0
 ICELAND,Iceland,jsdelivr.net,2,20,10.0
 ICELAND,Iceland,fontawesome.com,3,20,15.0
-ICELAND,Iceland,cloudflare.com,5,20,25.0
 ICELAND,Iceland,google.com,0,20,0.0
 ICELAND,Iceland,jquery.com,0,20,0.0
 ICELAND,Iceland,unpkg.com,1,20,5.0
@@ -542,9 +542,9 @@ ICELAND,Iceland,cloudfront.net,0,20,0.0
 SLOVENIA,Slovenia,googleapis.com,6,17,35.3
 SLOVENIA,Slovenia,googletagmanager.com,6,17,35.3
 SLOVENIA,Slovenia,gstatic.com,2,17,11.8
+SLOVENIA,Slovenia,cloudflare.com,7,17,41.2
 SLOVENIA,Slovenia,jsdelivr.net,5,17,29.4
 SLOVENIA,Slovenia,fontawesome.com,3,17,17.6
-SLOVENIA,Slovenia,cloudflare.com,7,17,41.2
 SLOVENIA,Slovenia,google.com,2,17,11.8
 SLOVENIA,Slovenia,jquery.com,2,17,11.8
 SLOVENIA,Slovenia,unpkg.com,1,17,5.9
@@ -562,9 +562,9 @@ SLOVENIA,Slovenia,cloudfront.net,0,17,0.0
 LITHUANIA,Lithuania,googleapis.com,8,15,53.3
 LITHUANIA,Lithuania,googletagmanager.com,6,15,40.0
 LITHUANIA,Lithuania,gstatic.com,4,15,26.7
+LITHUANIA,Lithuania,cloudflare.com,5,15,33.3
 LITHUANIA,Lithuania,jsdelivr.net,5,15,33.3
 LITHUANIA,Lithuania,fontawesome.com,2,15,13.3
-LITHUANIA,Lithuania,cloudflare.com,5,15,33.3
 LITHUANIA,Lithuania,google.com,3,15,20.0
 LITHUANIA,Lithuania,jquery.com,3,15,20.0
 LITHUANIA,Lithuania,unpkg.com,1,15,6.7
@@ -580,11 +580,11 @@ LITHUANIA,Lithuania,cdn-cookieyes.com,0,15,0.0
 LITHUANIA,Lithuania,fbcdn.net,1,15,6.7
 LITHUANIA,Lithuania,cloudfront.net,0,15,0.0
 REPUBLIC_OF_CYPRUS,Cyprus,googleapis.com,6,9,66.7
-REPUBLIC_OF_CYPRUS,Cyprus,googletagmanager.com,4,9,44.4
+REPUBLIC_OF_CYPRUS,Cyprus,googletagmanager.com,5,9,55.6
 REPUBLIC_OF_CYPRUS,Cyprus,gstatic.com,4,9,44.4
-REPUBLIC_OF_CYPRUS,Cyprus,jsdelivr.net,1,9,11.1
-REPUBLIC_OF_CYPRUS,Cyprus,fontawesome.com,1,9,11.1
 REPUBLIC_OF_CYPRUS,Cyprus,cloudflare.com,0,9,0.0
+REPUBLIC_OF_CYPRUS,Cyprus,jsdelivr.net,0,9,0.0
+REPUBLIC_OF_CYPRUS,Cyprus,fontawesome.com,0,9,0.0
 REPUBLIC_OF_CYPRUS,Cyprus,google.com,1,9,11.1
 REPUBLIC_OF_CYPRUS,Cyprus,jquery.com,0,9,0.0
 REPUBLIC_OF_CYPRUS,Cyprus,unpkg.com,0,9,0.0
@@ -602,9 +602,9 @@ REPUBLIC_OF_CYPRUS,Cyprus,cloudfront.net,0,9,0.0
 SWITZERLAND,Switzerland,googleapis.com,5,9,55.6
 SWITZERLAND,Switzerland,googletagmanager.com,4,9,44.4
 SWITZERLAND,Switzerland,gstatic.com,4,9,44.4
+SWITZERLAND,Switzerland,cloudflare.com,5,9,55.6
 SWITZERLAND,Switzerland,jsdelivr.net,5,9,55.6
 SWITZERLAND,Switzerland,fontawesome.com,2,9,22.2
-SWITZERLAND,Switzerland,cloudflare.com,5,9,55.6
 SWITZERLAND,Switzerland,google.com,2,9,22.2
 SWITZERLAND,Switzerland,jquery.com,4,9,44.4
 SWITZERLAND,Switzerland,unpkg.com,2,9,22.2
@@ -622,9 +622,9 @@ SWITZERLAND,Switzerland,cloudfront.net,2,9,22.2
 MALTA,Malta,googleapis.com,2,3,66.7
 MALTA,Malta,googletagmanager.com,1,3,33.3
 MALTA,Malta,gstatic.com,2,3,66.7
+MALTA,Malta,cloudflare.com,1,3,33.3
 MALTA,Malta,jsdelivr.net,1,3,33.3
 MALTA,Malta,fontawesome.com,2,3,66.7
-MALTA,Malta,cloudflare.com,1,3,33.3
 MALTA,Malta,google.com,1,3,33.3
 MALTA,Malta,jquery.com,1,3,33.3
 MALTA,Malta,unpkg.com,1,3,33.3
