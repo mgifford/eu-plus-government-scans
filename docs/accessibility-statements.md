@@ -5,14 +5,14 @@ layout: page
 
 <!-- ACCESSIBILITY_STATS_START -->
 
-_Stats as of 2026-12-22 16:37 UTC — last scan: 2026-12-22_
+_Stats as of 2026-12-22 17:09 UTC — last scan: 2026-12-22_
 
-**653** scan batches run
+**655** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
-**82,716** of **87,690** scanned pages were reachable (**94.3%**)
-**43,242** of **82,716** reachable pages have an accessibility statement (**52.3%**)
-**38,222** pages have the statement link in the footer (**88.4%** of pages with a statement)
+**82,725** of **87,690** scanned pages were reachable (**94.3%**)
+**43,252** of **82,725** reachable pages have an accessibility statement (**52.3%**)
+**38,227** pages have the statement link in the footer (**88.4%** of pages with a statement)
 
 📥 Machine-readable results are available as the [accessibility-data.json artifact (machine-readable JSON)](https://github.com/mgifford/eu-plus-government-scans/actions/workflows/generate-scan-progress.yml).
 
@@ -27,7 +27,7 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 | Country | Scanned | Available | Reachable | Has Statement | In Footer | Statement % | Scan Period |
 |---------|---------|-----------|-----------|--------------|-----------|------------|-------------|
 | Austria | 822 | 822 | 789 | 562 | 535 | 71.2% | Aug 2026 – Dec 2026 |
-| Belgium | 1,329 | 1,329 | 1,240 | 593 | 539 | 47.8% | Aug 2026 – Dec 2026 |
+| Belgium | 1,329 | 1,329 | 1,240 | 595 | 542 | 48.0% | Aug 2026 – Dec 2026 |
 | Bulgaria | 353 | 353 | 308 | 105 | 96 | 34.1% | Aug 2026 – Dec 2026 |
 | Canada | 4,469 | 4,469 | 4,296 | 1,116 | 919 | 26.0% | Aug 2026 – Dec 2026 |
 | Croatia | 257 | 257 | 254 | 105 | 80 | 41.3% | Aug 2026 – Dec 2026 |
@@ -57,8 +57,8 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 | Spain | 6,091 | 6,091 | 5,657 | 2,593 | 2,294 | 45.8% | Aug 2026 – Dec 2026 |
 | Sweden | 1,702 | 1,702 | 1,633 | 977 | 892 | 59.8% | Aug 2026 – Dec 2026 |
 | Switzerland | 2,123 | 2,123 | 2,085 | 1,038 | 1,037 | 49.8% | Aug 2026 – Dec 2026 |
-| United Kingdom | 19,511 | 19,511 | 18,750 | 11,870 | 11,237 | 63.3% | Aug 2026 – Dec 2026 |
-| **Total** | **87,696** | **87,696** | **82,722** | **43,248** | **38,228** | **52.3%** | — |
+| United Kingdom | 19,511 | 19,511 | 18,759 | 11,878 | 11,239 | 63.3% | Aug 2026 – Dec 2026 |
+| **Total** | **87,696** | **87,696** | **82,731** | **43,258** | **38,233** | **52.3%** | — |
 
 > **Statement %** is the percentage of *reachable* pages that contain at least one link to an accessibility statement.
 
