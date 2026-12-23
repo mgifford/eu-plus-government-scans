@@ -5,12 +5,12 @@ layout: page
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-23 06:20 UTC — last scan: 2026-12-22_
+_Stats as of 2026-12-23 06:53 UTC — last scan: 2026-12-23_
 
-**560** scan batches run
+**563** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
-**82,537** pages with technology detections (**94.1%** of scanned)
+**82,539** pages with technology detections (**94.1%** of scanned)
 **480** unique technologies identified
 
 ---
@@ -28,13 +28,13 @@ _Stats as of 2026-12-23 06:20 UTC — last scan: 2026-12-22_
 | Denmark | 1,536 | 1,507 | 1,536 | 2026-12-21 |
 | Estonia | 401 | 384 | 401 | 2026-12-12 |
 | Finland | 199 | 191 | 199 | 2026-12-12 |
-| France | 10,009 | 9,395 | 10,009 | 2026-12-20 |
+| France | 10,009 | 9,395 | 10,009 | 2026-12-23 |
 | Germany | 6,599 | 6,499 | 6,599 | 2026-12-22 |
 | Greece | 1,752 | 1,665 | 1,752 | 2026-12-22 |
 | Hungary | 392 | 384 | 392 | 2026-12-12 |
 | Iceland | 145 | 143 | 145 | 2026-12-12 |
 | Ireland | 536 | 511 | 536 | 2026-12-12 |
-| Italy | 5,351 | 4,863 | 5,351 | 2026-12-20 |
+| Italy | 5,351 | 4,865 | 5,351 | 2026-12-23 |
 | Latvia | 803 | 765 | 803 | 2026-12-19 |
 | Lithuania | 122 | 114 | 122 | 2026-12-12 |
 | Luxembourg | 573 | 546 | 573 | 2026-12-19 |
@@ -47,7 +47,7 @@ _Stats as of 2026-12-23 06:20 UTC — last scan: 2026-12-22_
 | Romania | 807 | 352 | 807 | 2026-12-22 |
 | Slovakia | 442 | 418 | 442 | 2026-12-19 |
 | Slovenia | 214 | 209 | 214 | 2026-12-14 |
-| Spain | 6,091 | 5,599 | 6,091 | 2026-12-20 |
+| Spain | 6,091 | 5,599 | 6,091 | 2026-12-23 |
 | Sweden | 1,702 | 1,629 | 1,702 | 2026-12-22 |
 | Switzerland | 2,123 | 2,082 | 2,123 | 2026-12-19 |
 | United Kingdom | 19,511 | 18,721 | 19,511 | 2026-12-20 |
@@ -60,46 +60,46 @@ _Stats as of 2026-12-23 06:20 UTC — last scan: 2026-12-22_
 
 | # | Technology | Pages | Categories |
 |--:|-----------|------:|-----------|
-| 1 | jQuery | **43,893** | JavaScript libraries |
-| 2 | PHP | **26,861** | Programming languages |
-| 3 | Apache | **21,767** | Web servers |
-| 4 | Font Awesome | **20,043** | Font scripts |
-| 5 | Bootstrap | **19,663** | UI frameworks |
-| 6 | Google Font API | **17,493** | Font scripts |
-| 7 | Google Tag Manager | **17,338** | Tag managers |
-| 8 | MySQL | **15,618** | Databases |
-| 9 | WordPress | **15,503** | Blogs, CMS |
-| 10 | Nginx | **13,910** | Reverse proxies, Web servers |
-| 11 | jQuery Migrate | **13,196** | JavaScript libraries |
+| 1 | jQuery | **43,880** | JavaScript libraries |
+| 2 | PHP | **26,849** | Programming languages |
+| 3 | Apache | **21,765** | Web servers |
+| 4 | Font Awesome | **20,030** | Font scripts |
+| 5 | Bootstrap | **19,659** | UI frameworks |
+| 6 | Google Font API | **17,475** | Font scripts |
+| 7 | Google Tag Manager | **17,325** | Tag managers |
+| 8 | MySQL | **15,606** | Databases |
+| 9 | WordPress | **15,491** | Blogs, CMS |
+| 10 | Nginx | **13,915** | Reverse proxies, Web servers |
+| 11 | jQuery Migrate | **13,179** | JavaScript libraries |
 | 12 | Cloudflare | **8,003** | CDN |
-| 13 | Windows Server | **6,931** | Operating systems |
-| 14 | IIS | **6,828** | Web servers |
-| 15 | jQuery UI | **6,343** | JavaScript libraries |
-| 16 | Microsoft ASP.NET | **6,034** | Web frameworks |
-| 17 | Drupal | **5,736** | CMS |
-| 18 | reCAPTCHA | **5,009** | Security |
-| 19 | Yoast SEO | **4,972** | SEO |
-| 20 | jsDelivr | **4,596** | CDN |
+| 13 | Windows Server | **6,932** | Operating systems |
+| 14 | IIS | **6,829** | Web servers |
+| 15 | jQuery UI | **6,333** | JavaScript libraries |
+| 16 | Microsoft ASP.NET | **6,035** | Web frameworks |
+| 17 | Drupal | **5,738** | CMS |
+| 18 | reCAPTCHA | **4,997** | Security |
+| 19 | Yoast SEO | **4,966** | SEO |
+| 20 | jsDelivr | **4,599** | CDN |
 
 ### Top Technology Categories
 
 | # | Category | Pages |
 |--:|---------|------:|
-| 1 | JavaScript libraries | **85,904** |
-| 2 | Web servers | **48,241** |
-| 3 | Font scripts | **38,815** |
-| 4 | Programming languages | **33,740** |
-| 5 | CMS | **28,358** |
-| 6 | UI frameworks | **25,651** |
-| 7 | Tag managers | **17,369** |
-| 8 | CDN | **17,015** |
-| 9 | Databases | **16,374** |
-| 10 | Blogs | **15,654** |
-| 11 | Reverse proxies | **14,501** |
-| 12 | Operating systems | **11,102** |
-| 13 | Web frameworks | **9,275** |
-| 14 | JavaScript frameworks | **8,009** |
-| 15 | Miscellaneous | **5,927** |
+| 1 | JavaScript libraries | **85,853** |
+| 2 | Web servers | **48,245** |
+| 3 | Font scripts | **38,782** |
+| 4 | Programming languages | **33,732** |
+| 5 | CMS | **28,352** |
+| 6 | UI frameworks | **25,641** |
+| 7 | Tag managers | **17,356** |
+| 8 | CDN | **17,018** |
+| 9 | Databases | **16,368** |
+| 10 | Blogs | **15,642** |
+| 11 | Reverse proxies | **14,495** |
+| 12 | Operating systems | **11,100** |
+| 13 | Web frameworks | **9,274** |
+| 14 | JavaScript frameworks | **8,014** |
+| 15 | Miscellaneous | **5,915** |
 
 📥 Machine-readable results: [Download machine-readable technology data (JSON)](technology-data.json)
 
