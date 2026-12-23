@@ -5,14 +5,14 @@ layout: page
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-23 14:25 UTC — last scan: 2026-12-23_
+_Stats as of 2026-12-23 16:34 UTC — last scan: 2026-12-23_
 
-**647** scan batches run
+**648** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
-**82,534** of **87,690** scanned pages were reachable (**94.1%**)
-**40,413** reachable pages loaded at least one third-party script (**49.0%** of reachable)
-**45,701** known third-party service loads identified
+**82,540** of **87,690** scanned pages were reachable (**94.1%**)
+**40,416** reachable pages loaded at least one third-party script (**49.0%** of reachable)
+**45,698** known third-party service loads identified
 **26** unique known services across **17** categories
 
 ---
@@ -36,7 +36,7 @@ _Stats as of 2026-12-23 14:25 UTC — last scan: 2026-12-23_
 | Hungary | 392 | 392 | 381 | 199 | 228 | 52.2 | 59.8 | 2026-11-27 |
 | Iceland | 145 | 145 | 143 | 81 | 47 | 56.6 | 32.9 | 2026-11-27 |
 | Ireland | 536 | 536 | 511 | 285 | 709 | 55.8 | 138.7 | 2026-12-01 |
-| Italy | 5,351 | 5,351 | 4,921 | 1,724 | 1,633 | 35.0 | 33.2 | 2026-12-20 |
+| Italy | 5,351 | 5,351 | 4,927 | 1,727 | 1,630 | 35.1 | 33.1 | 2026-12-23 |
 | Latvia | 803 | 803 | 766 | 264 | 281 | 34.5 | 36.7 | 2026-12-19 |
 | Lithuania | 122 | 122 | 114 | 57 | 102 | 50.0 | 89.5 | 2026-11-27 |
 | Luxembourg | 573 | 573 | 538 | 405 | 352 | 75.3 | 65.4 | 2026-12-06 |
@@ -62,17 +62,17 @@ _Stats as of 2026-12-23 14:25 UTC — last scan: 2026-12-23_
 
 | # | Service | Loads |
 |--:|---------|------:|
-| 1 | Google Analytics (GA4) | **8,478** |
+| 1 | Google Analytics (GA4) | **8,477** |
 | 2 | cdnjs (Cloudflare CDN) | **7,662** |
 | 3 | jsDelivr CDN | **5,963** |
-| 4 | Google reCAPTCHA | **4,872** |
+| 4 | Google reCAPTCHA | **4,875** |
 | 5 | Google Tag Manager | **4,227** |
 | 6 | Google Hosted Libraries | **3,185** |
 | 7 | unpkg CDN | **2,860** |
-| 8 | jQuery | **2,288** |
+| 8 | jQuery | **2,285** |
 | 9 | Font Awesome | **2,014** |
 | 10 | Bootstrap | **902** |
-| 11 | Cookiebot | **807** |
+| 11 | Cookiebot | **806** |
 | 12 | Adobe Dynamic Tag Management / Launch | **508** |
 | 13 | Facebook Pixel | **436** |
 | 14 | CookieInformation | **396** |
@@ -87,17 +87,17 @@ _Stats as of 2026-12-23 14:25 UTC — last scan: 2026-12-23_
 
 | # | Service | Reachable Pages | Prevalence of Reachable Pages |
 |--:|---------|----------------:|------------------------------:|
-| 1 | Google Analytics (GA4) | **8,273** | **44.1%** |
-| 2 | Google reCAPTCHA | **4,598** | **24.5%** |
+| 1 | Google Analytics (GA4) | **8,272** | **44.1%** |
+| 2 | Google reCAPTCHA | **4,601** | **24.5%** |
 | 3 | Google Tag Manager | **4,048** | **21.6%** |
 | 4 | jsDelivr CDN | **4,048** | **21.6%** |
 | 5 | cdnjs (Cloudflare CDN) | **3,864** | **20.6%** |
 | 6 | Google Hosted Libraries | **2,905** | **15.5%** |
 | 7 | unpkg CDN | **2,189** | **11.7%** |
-| 8 | jQuery | **1,926** | **10.3%** |
+| 8 | jQuery | **1,924** | **10.3%** |
 | 9 | Font Awesome | **1,645** | **8.8%** |
 | 10 | Bootstrap | **895** | **4.8%** |
-| 11 | Cookiebot | **790** | **4.2%** |
+| 11 | Cookiebot | **789** | **4.2%** |
 | 12 | Adobe Dynamic Tag Management / Launch | **505** | **2.7%** |
 | 13 | Facebook Pixel | **422** | **2.3%** |
 | 14 | CookieInformation | **396** | **2.1%** |
@@ -113,19 +113,19 @@ _Stats as of 2026-12-23 14:25 UTC — last scan: 2026-12-23_
 | # | Category | Loads |
 |--:|----------|------:|
 | 1 | CDN | **19,670** |
-| 2 | Analytics | **9,589** |
-| 3 | JavaScript Library | **5,473** |
-| 4 | Security | **5,136** |
-| 5 | CAPTCHA | **4,872** |
+| 2 | Analytics | **9,588** |
+| 3 | JavaScript Library | **5,470** |
+| 4 | Security | **5,139** |
+| 5 | CAPTCHA | **4,875** |
 | 6 | Tag Manager | **4,735** |
 | 7 | Icon Library | **2,014** |
-| 8 | Cookie Consent | **1,567** |
+| 8 | Cookie Consent | **1,566** |
 | 9 | UI Framework | **902** |
 | 10 | Advertising | **436** |
 | 11 | Error Tracking | **225** |
 | 12 | Payments | **43** |
-| 13 | Customer Support | **29** |
-| 14 | Chat | **29** |
+| 13 | Customer Support | **28** |
+| 14 | Chat | **28** |
 | 15 | CRM | **11** |
 
 ### Category Balance
@@ -135,7 +135,7 @@ Infrastructure-heavy categories (CDNs, core libraries, and UI assets):
 | # | Infrastructure Category | Loads |
 |--:|--------------------------|------:|
 | 1 | CDN | **19,670** |
-| 2 | JavaScript Library | **5,473** |
+| 2 | JavaScript Library | **5,470** |
 | 3 | Icon Library | **2,014** |
 | 4 | UI Framework | **902** |
 
@@ -143,16 +143,16 @@ Policy-relevant categories (tracking, consent, support, and security tooling):
 
 | # | Policy-Relevant Category | Loads |
 |--:|--------------------------|------:|
-| 1 | Analytics | **9,589** |
-| 2 | Security | **5,136** |
-| 3 | CAPTCHA | **4,872** |
+| 1 | Analytics | **9,588** |
+| 2 | Security | **5,139** |
+| 3 | CAPTCHA | **4,875** |
 | 4 | Tag Manager | **4,735** |
-| 5 | Cookie Consent | **1,567** |
+| 5 | Cookie Consent | **1,566** |
 | 6 | Advertising | **436** |
 | 7 | Error Tracking | **225** |
 | 8 | Payments | **43** |
-| 9 | Customer Support | **29** |
-| 10 | Chat | **29** |
+| 9 | Customer Support | **28** |
+| 10 | Chat | **28** |
 | 11 | CRM | **11** |
 | 12 | Marketing | **11** |
 | 13 | Heatmaps | **6** |
