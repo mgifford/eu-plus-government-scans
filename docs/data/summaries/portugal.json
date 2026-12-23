@@ -1,6 +1,6 @@
 {
   "country_code": "PORTUGAL",
-  "total_relationships": 13985,
+  "total_relationships": 13993,
   "total_source_domains": 406,
   "top_source_domains": [
     {
@@ -12,32 +12,32 @@
       "count": 4932
     },
     {
-      "domain": "azores.gov.pt",
-      "count": 2807
+      "domain": "cm-porto.pt",
+      "count": 3118
     },
     {
-      "domain": "cm-porto.pt",
-      "count": 2655
+      "domain": "azores.gov.pt",
+      "count": 2807
     },
     {
       "domain": "ipdj.gov.pt",
       "count": 2187
     },
     {
-      "domain": "cm-alcobaca.pt",
-      "count": 1816
-    },
-    {
       "domain": "cm-tvedras.pt",
-      "count": 1775
+      "count": 2084
     },
     {
       "domain": "cmjornal.pt",
-      "count": 1657
+      "count": 1976
     },
     {
       "domain": "cm-braga.pt",
-      "count": 1633
+      "count": 1920
+    },
+    {
+      "domain": "cm-alcobaca.pt",
+      "count": 1816
     },
     {
       "domain": "edu.gov.pt",
@@ -45,27 +45,27 @@
     },
     {
       "domain": "cm-olhao.pt",
-      "count": 1532
+      "count": 1571
+    },
+    {
+      "domain": "cm-estarreja.pt",
+      "count": 1511
     },
     {
       "domain": "bnportugal.gov.pt",
-      "count": 1459
+      "count": 1468
     },
     {
       "domain": "cm-loule.pt",
       "count": 1439
     },
     {
+      "domain": "dglab.gov.pt",
+      "count": 1375
+    },
+    {
       "domain": "cm-pontedelima.pt",
       "count": 1374
-    },
-    {
-      "domain": "dglab.gov.pt",
-      "count": 1369
-    },
-    {
-      "domain": "cm-estarreja.pt",
-      "count": 1332
     },
     {
       "domain": "parlamento.pt",
@@ -80,6 +80,10 @@
       "count": 1273
     },
     {
+      "domain": "cm-portimao.pt",
+      "count": 1256
+    },
+    {
       "domain": "dgterritorio.gov.pt",
       "count": 1228
     },
@@ -89,7 +93,11 @@
     },
     {
       "domain": "cm-sardoal.pt",
-      "count": 1115
+      "count": 1136
+    },
+    {
+      "domain": "cm-fundao.pt",
+      "count": 1127
     },
     {
       "domain": "espap.gov.pt",
@@ -116,16 +124,12 @@
       "count": 1073
     },
     {
-      "domain": "cm-portimao.pt",
-      "count": 1047
+      "domain": "cm-faro.pt",
+      "count": 1051
     },
     {
       "domain": "cm-moncao.pt",
       "count": 1034
-    },
-    {
-      "domain": "cm-faro.pt",
-      "count": 1030
     },
     {
       "domain": "cm-barcelos.pt",
@@ -134,10 +138,6 @@
     {
       "domain": "arte.gov.pt",
       "count": 1014
-    },
-    {
-      "domain": "cm-fundao.pt",
-      "count": 973
     },
     {
       "domain": "dgeg.gov.pt",
@@ -196,38 +196,38 @@
       "count": 823
     },
     {
-      "domain": "cm-viladoconde.pt",
-      "count": 789
+      "domain": "cm-castromarim.pt",
+      "count": 820
     },
     {
-      "domain": "cm-tomar.pt",
-      "count": 774
+      "domain": "cm-viladoconde.pt",
+      "count": 789
     }
   ],
   "top_target_domains": [
     {
       "domain": "googleapis.com",
-      "count": 5310
+      "count": 5431
     },
     {
       "domain": "facebook.com",
-      "count": 5047
+      "count": 5154
     },
     {
       "domain": "youtube.com",
-      "count": 4115
+      "count": 4195
     },
     {
       "domain": "instagram.com",
-      "count": 3963
+      "count": 4040
     },
     {
       "domain": "googletagmanager.com",
-      "count": 3550
+      "count": 3612
     },
     {
       "domain": "google.com",
-      "count": 3326
+      "count": 3403
     },
     {
       "domain": "madeira.gov.pt",
@@ -235,63 +235,63 @@
     },
     {
       "domain": "justica.gov.pt",
-      "count": 2618
+      "count": 2619
     },
     {
       "domain": "livroreclamacoes.pt",
-      "count": 2153
+      "count": 2210
     },
     {
       "domain": "portugal.gov.pt",
-      "count": 1946
+      "count": 1959
     },
     {
       "domain": "cloudflare.com",
-      "count": 1864
+      "count": 1906
     },
     {
       "domain": "wiremaze.com",
-      "count": 1852
+      "count": 1876
     },
     {
       "domain": "parlamento.pt",
-      "count": 1827
+      "count": 1840
     },
     {
       "domain": "presidencia.pt",
-      "count": 1728
+      "count": 1741
     },
     {
       "domain": "twitter.com",
-      "count": 1690
+      "count": 1737
     },
     {
       "domain": "jsdelivr.net",
-      "count": 1673
+      "count": 1725
     },
     {
       "domain": "azores.gov.pt",
       "count": 1531
     },
     {
+      "domain": "cm-porto.pt",
+      "count": 1434
+    },
+    {
       "domain": "gstatic.com",
-      "count": 1384
+      "count": 1413
     },
     {
       "domain": "linkedin.com",
-      "count": 1378
-    },
-    {
-      "domain": "cm-porto.pt",
-      "count": 1223
+      "count": 1394
     },
     {
       "domain": "europa.eu",
-      "count": 1171
+      "count": 1180
     },
     {
       "domain": "anmp.pt",
-      "count": 1108
+      "count": 1121
     },
     {
       "domain": "mne.gov.pt",
@@ -299,19 +299,23 @@
     },
     {
       "domain": "w3.org",
-      "count": 879
+      "count": 881
     },
     {
       "domain": "cm-alcobaca.pt",
       "count": 832
     },
     {
+      "domain": "cm-braga.pt",
+      "count": 827
+    },
+    {
       "domain": "dglab.gov.pt",
-      "count": 807
+      "count": 812
     },
     {
       "domain": "unpkg.com",
-      "count": 793
+      "count": 808
     },
     {
       "domain": "cm-loule.pt",
@@ -319,75 +323,79 @@
     },
     {
       "domain": "dgterritorio.gov.pt",
-      "count": 761
+      "count": 768
     },
     {
       "domain": "ipdj.gov.pt",
-      "count": 760
-    },
-    {
-      "domain": "bnportugal.gov.pt",
-      "count": 723
+      "count": 761
     },
     {
       "domain": "cm-olhao.pt",
-      "count": 721
+      "count": 737
+    },
+    {
+      "domain": "bnportugal.gov.pt",
+      "count": 728
     },
     {
       "domain": "cm-sintra.pt",
       "count": 711
     },
     {
-      "domain": "cm-braga.pt",
-      "count": 705
-    },
-    {
       "domain": "edu.gov.pt",
       "count": 699
     },
     {
-      "domain": "bootstrapcdn.com",
-      "count": 689
+      "domain": "jquery.com",
+      "count": 696
     },
     {
-      "domain": "jquery.com",
-      "count": 689
+      "domain": "bootstrapcdn.com",
+      "count": 694
     },
     {
       "domain": "recuperarportugal.gov.pt",
-      "count": 651
+      "count": 656
+    },
+    {
+      "domain": "cm-portimao.pt",
+      "count": 646
+    },
+    {
+      "domain": "usabilidade.gov.pt",
+      "count": 644
+    },
+    {
+      "domain": "cm-estarreja.pt",
+      "count": 642
     },
     {
       "domain": "cm-camaradelobos.pt",
       "count": 636
     },
     {
-      "domain": "usabilidade.gov.pt",
-      "count": 634
-    },
-    {
       "domain": "portaldasfinancas.gov.pt",
-      "count": 627
+      "count": 628
     },
     {
       "domain": "cm-vfxira.pt",
       "count": 603
     },
     {
+      "domain": "cm-tvedras.pt",
+      "count": 598
+    },
+    {
       "domain": "cm-almada.pt",
       "count": 590
     },
     {
-      "domain": "cm-estarreja.pt",
-      "count": 562
+      "domain": "portugal2020.pt",
+      "count": 559
     },
     {
       "domain": "cm-gondomar.pt",
       "count": 558
-    },
-    {
-      "domain": "portugal2020.pt",
-      "count": 556
     },
     {
       "domain": "cm-pontedelima.pt",
@@ -395,24 +403,16 @@
     },
     {
       "domain": "autarquia360.com",
-      "count": 537
-    },
-    {
-      "domain": "cm-feira.pt",
-      "count": 537
-    },
-    {
-      "domain": "cm-portimao.pt",
-      "count": 537
+      "count": 539
     }
   ],
   "relationship_types": {
-    "font_or_preload_dependency": 458,
-    "script_dependency": 2183,
-    "editorial_link": 7815,
+    "font_or_preload_dependency": 460,
+    "script_dependency": 2184,
+    "editorial_link": 7821,
     "stylesheet_dependency": 1600,
     "form_destination": 762,
-    "image_or_media_dependency": 1167
+    "image_or_media_dependency": 1166
   },
-  "generated_at": "2026-12-19T21:44:37.848193+00:00"
+  "generated_at": "2026-12-23T05:41:31.083388+00:00"
 }

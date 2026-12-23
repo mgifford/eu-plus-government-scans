@@ -1,17 +1,17 @@
 {
-  "ESTONIA": {
-    "total_relationships": 1659,
-    "total_source_domains": 33,
-    "file": "estonia.json"
+  "ICELAND": {
+    "total_relationships": 526,
+    "total_source_domains": 21,
+    "file": "iceland.json"
   },
-  "SWEDEN": {
-    "total_relationships": 6193,
-    "total_source_domains": 245,
-    "file": "sweden.json"
+  "IRELAND": {
+    "total_relationships": 2239,
+    "total_source_domains": 109,
+    "file": "ireland.json"
   },
-  "POLAND": {
-    "total_relationships": 62930,
-    "total_source_domains": 2532,
-    "file": "poland.json"
+  "UNITED_KINGDOM_UK": {
+    "total_relationships": 327558,
+    "total_source_domains": 9573,
+    "file": "united_kingdom_uk.json"
   }
 }

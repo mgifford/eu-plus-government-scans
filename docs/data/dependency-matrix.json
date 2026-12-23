@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:35:46.692578+00:00",
+  "generated_at": "2026-12-23T23:26:01.244293+00:00",
   "metric": "Share of a country's scanned government domains that load at least one asset from the service.",
   "dependency_types": [
     "font_or_preload_dependency",
@@ -178,17 +178,17 @@
     {
       "service": "googletagmanager.com",
       "countries": 32,
-      "domains": 2772
+      "domains": 2767
     },
     {
       "service": "gstatic.com",
       "countries": 32,
-      "domains": 1775
+      "domains": 1774
     },
     {
       "service": "cloudflare.com",
       "countries": 31,
-      "domains": 1818
+      "domains": 1817
     },
     {
       "service": "jsdelivr.net",
@@ -198,7 +198,7 @@
     {
       "service": "fontawesome.com",
       "countries": 31,
-      "domains": 871
+      "domains": 870
     },
     {
       "service": "google.com",
@@ -208,7 +208,7 @@
     {
       "service": "jquery.com",
       "countries": 30,
-      "domains": 624
+      "domains": 625
     },
     {
       "service": "unpkg.com",
@@ -223,7 +223,7 @@
     {
       "service": "typekit.net",
       "countries": 26,
-      "domains": 306
+      "domains": 307
     },
     {
       "service": "cookiebot.com",
@@ -236,14 +236,14 @@
       "domains": 225
     },
     {
-      "service": "amazonaws.com",
-      "countries": 22,
-      "domains": 232
-    },
-    {
       "service": "facebook.net",
       "countries": 22,
       "domains": 192
+    },
+    {
+      "service": "amazonaws.com",
+      "countries": 21,
+      "domains": 231
     },
     {
       "service": "addtoany.com",
@@ -258,7 +258,7 @@
     {
       "service": "cdn-cookieyes.com",
       "countries": 18,
-      "domains": 189
+      "domains": 190
     },
     {
       "service": "fbcdn.net",
@@ -284,9 +284,9 @@
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "googletagmanager.com",
-      "domains": 1211,
+      "domains": 1206,
       "scanned_domains": 3403,
-      "percent": 35.6
+      "percent": 35.4
     },
     {
       "country_code": "UNITED_KINGDOM_UK",
@@ -308,9 +308,9 @@
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "jsdelivr.net",
-      "domains": 488,
+      "domains": 489,
       "scanned_domains": 3403,
-      "percent": 14.3
+      "percent": 14.4
     },
     {
       "country_code": "UNITED_KINGDOM_UK",
@@ -324,17 +324,17 @@
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "google.com",
-      "domains": 1226,
+      "domains": 1227,
       "scanned_domains": 3403,
-      "percent": 36.0
+      "percent": 36.1
     },
     {
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "jquery.com",
-      "domains": 178,
+      "domains": 179,
       "scanned_domains": 3403,
-      "percent": 5.2
+      "percent": 5.3
     },
     {
       "country_code": "UNITED_KINGDOM_UK",
@@ -348,7 +348,7 @@
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "bootstrapcdn.com",
-      "domains": 153,
+      "domains": 154,
       "scanned_domains": 3403,
       "percent": 4.5
     },
@@ -356,7 +356,7 @@
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "typekit.net",
-      "domains": 167,
+      "domains": 168,
       "scanned_domains": 3403,
       "percent": 4.9
     },
@@ -379,18 +379,18 @@
     {
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
-      "service": "amazonaws.com",
-      "domains": 140,
-      "scanned_domains": 3403,
-      "percent": 4.1
-    },
-    {
-      "country_code": "UNITED_KINGDOM_UK",
-      "country": "United Kingdom",
       "service": "facebook.net",
       "domains": 60,
       "scanned_domains": 3403,
       "percent": 1.8
+    },
+    {
+      "country_code": "UNITED_KINGDOM_UK",
+      "country": "United Kingdom",
+      "service": "amazonaws.com",
+      "domains": 140,
+      "scanned_domains": 3403,
+      "percent": 4.1
     },
     {
       "country_code": "UNITED_KINGDOM_UK",
@@ -539,18 +539,18 @@
     {
       "country_code": "POLAND",
       "country": "Poland",
-      "service": "amazonaws.com",
-      "domains": 9,
-      "scanned_domains": 2462,
-      "percent": 0.4
-    },
-    {
-      "country_code": "POLAND",
-      "country": "Poland",
       "service": "facebook.net",
       "domains": 66,
       "scanned_domains": 2462,
       "percent": 2.7
+    },
+    {
+      "country_code": "POLAND",
+      "country": "Poland",
+      "service": "amazonaws.com",
+      "domains": 9,
+      "scanned_domains": 2462,
+      "percent": 0.4
     },
     {
       "country_code": "POLAND",
@@ -699,18 +699,18 @@
     {
       "country_code": "FRANCE",
       "country": "France",
-      "service": "amazonaws.com",
-      "domains": 12,
-      "scanned_domains": 670,
-      "percent": 1.8
-    },
-    {
-      "country_code": "FRANCE",
-      "country": "France",
       "service": "facebook.net",
       "domains": 11,
       "scanned_domains": 670,
       "percent": 1.6
+    },
+    {
+      "country_code": "FRANCE",
+      "country": "France",
+      "service": "amazonaws.com",
+      "domains": 12,
+      "scanned_domains": 670,
+      "percent": 1.8
     },
     {
       "country_code": "FRANCE",
@@ -859,18 +859,18 @@
     {
       "country_code": "PORTUGAL",
       "country": "Portugal",
-      "service": "amazonaws.com",
-      "domains": 9,
-      "scanned_domains": 387,
-      "percent": 2.3
-    },
-    {
-      "country_code": "PORTUGAL",
-      "country": "Portugal",
       "service": "facebook.net",
       "domains": 4,
       "scanned_domains": 387,
       "percent": 1.0
+    },
+    {
+      "country_code": "PORTUGAL",
+      "country": "Portugal",
+      "service": "amazonaws.com",
+      "domains": 9,
+      "scanned_domains": 387,
+      "percent": 2.3
     },
     {
       "country_code": "PORTUGAL",
@@ -1019,18 +1019,18 @@
     {
       "country_code": "GREECE",
       "country": "Greece",
-      "service": "amazonaws.com",
-      "domains": 0,
-      "scanned_domains": 373,
-      "percent": 0.0
-    },
-    {
-      "country_code": "GREECE",
-      "country": "Greece",
       "service": "facebook.net",
       "domains": 8,
       "scanned_domains": 373,
       "percent": 2.1
+    },
+    {
+      "country_code": "GREECE",
+      "country": "Greece",
+      "service": "amazonaws.com",
+      "domains": 0,
+      "scanned_domains": 373,
+      "percent": 0.0
     },
     {
       "country_code": "GREECE",
@@ -1179,18 +1179,18 @@
     {
       "country_code": "SPAIN",
       "country": "Spain",
-      "service": "amazonaws.com",
-      "domains": 4,
-      "scanned_domains": 253,
-      "percent": 1.6
-    },
-    {
-      "country_code": "SPAIN",
-      "country": "Spain",
       "service": "facebook.net",
       "domains": 10,
       "scanned_domains": 253,
       "percent": 4.0
+    },
+    {
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "service": "amazonaws.com",
+      "domains": 4,
+      "scanned_domains": 253,
+      "percent": 1.6
     },
     {
       "country_code": "SPAIN",
@@ -1339,18 +1339,18 @@
     {
       "country_code": "SWEDEN",
       "country": "Sweden",
-      "service": "amazonaws.com",
-      "domains": 3,
-      "scanned_domains": 240,
-      "percent": 1.2
-    },
-    {
-      "country_code": "SWEDEN",
-      "country": "Sweden",
       "service": "facebook.net",
       "domains": 1,
       "scanned_domains": 240,
       "percent": 0.4
+    },
+    {
+      "country_code": "SWEDEN",
+      "country": "Sweden",
+      "service": "amazonaws.com",
+      "domains": 3,
+      "scanned_domains": 240,
+      "percent": 1.2
     },
     {
       "country_code": "SWEDEN",
@@ -1499,18 +1499,18 @@
     {
       "country_code": "GERMANY",
       "country": "Germany",
-      "service": "amazonaws.com",
-      "domains": 5,
-      "scanned_domains": 219,
-      "percent": 2.3
-    },
-    {
-      "country_code": "GERMANY",
-      "country": "Germany",
       "service": "facebook.net",
       "domains": 0,
       "scanned_domains": 219,
       "percent": 0.0
+    },
+    {
+      "country_code": "GERMANY",
+      "country": "Germany",
+      "service": "amazonaws.com",
+      "domains": 5,
+      "scanned_domains": 219,
+      "percent": 2.3
     },
     {
       "country_code": "GERMANY",
@@ -1659,18 +1659,18 @@
     {
       "country_code": "CANADA",
       "country": "Canada",
-      "service": "amazonaws.com",
-      "domains": 15,
-      "scanned_domains": 198,
-      "percent": 7.6
-    },
-    {
-      "country_code": "CANADA",
-      "country": "Canada",
       "service": "facebook.net",
       "domains": 5,
       "scanned_domains": 198,
       "percent": 2.5
+    },
+    {
+      "country_code": "CANADA",
+      "country": "Canada",
+      "service": "amazonaws.com",
+      "domains": 15,
+      "scanned_domains": 198,
+      "percent": 7.6
     },
     {
       "country_code": "CANADA",
@@ -1819,18 +1819,18 @@
     {
       "country_code": "ITALY",
       "country": "Italy",
-      "service": "amazonaws.com",
-      "domains": 7,
-      "scanned_domains": 148,
-      "percent": 4.7
-    },
-    {
-      "country_code": "ITALY",
-      "country": "Italy",
       "service": "facebook.net",
       "domains": 6,
       "scanned_domains": 148,
       "percent": 4.1
+    },
+    {
+      "country_code": "ITALY",
+      "country": "Italy",
+      "service": "amazonaws.com",
+      "domains": 7,
+      "scanned_domains": 148,
+      "percent": 4.7
     },
     {
       "country_code": "ITALY",
@@ -1979,7 +1979,7 @@
     {
       "country_code": "LATVIA",
       "country": "Latvia",
-      "service": "amazonaws.com",
+      "service": "facebook.net",
       "domains": 0,
       "scanned_domains": 142,
       "percent": 0.0
@@ -1987,7 +1987,7 @@
     {
       "country_code": "LATVIA",
       "country": "Latvia",
-      "service": "facebook.net",
+      "service": "amazonaws.com",
       "domains": 0,
       "scanned_domains": 142,
       "percent": 0.0
@@ -2060,6 +2060,14 @@
       "country_code": "IRELAND",
       "country": "Ireland",
       "service": "cloudflare.com",
+      "domains": 19,
+      "scanned_domains": 107,
+      "percent": 17.8
+    },
+    {
+      "country_code": "IRELAND",
+      "country": "Ireland",
+      "service": "jsdelivr.net",
       "domains": 20,
       "scanned_domains": 107,
       "percent": 18.7
@@ -2067,18 +2075,10 @@
     {
       "country_code": "IRELAND",
       "country": "Ireland",
-      "service": "jsdelivr.net",
-      "domains": 21,
-      "scanned_domains": 107,
-      "percent": 19.6
-    },
-    {
-      "country_code": "IRELAND",
-      "country": "Ireland",
       "service": "fontawesome.com",
-      "domains": 11,
+      "domains": 10,
       "scanned_domains": 107,
-      "percent": 10.3
+      "percent": 9.3
     },
     {
       "country_code": "IRELAND",
@@ -2139,18 +2139,18 @@
     {
       "country_code": "IRELAND",
       "country": "Ireland",
-      "service": "amazonaws.com",
-      "domains": 8,
-      "scanned_domains": 107,
-      "percent": 7.5
-    },
-    {
-      "country_code": "IRELAND",
-      "country": "Ireland",
       "service": "facebook.net",
       "domains": 1,
       "scanned_domains": 107,
       "percent": 0.9
+    },
+    {
+      "country_code": "IRELAND",
+      "country": "Ireland",
+      "service": "amazonaws.com",
+      "domains": 8,
+      "scanned_domains": 107,
+      "percent": 7.5
     },
     {
       "country_code": "IRELAND",
@@ -2172,9 +2172,9 @@
       "country_code": "IRELAND",
       "country": "Ireland",
       "service": "cdn-cookieyes.com",
-      "domains": 3,
+      "domains": 4,
       "scanned_domains": 107,
-      "percent": 2.8
+      "percent": 3.7
     },
     {
       "country_code": "IRELAND",
@@ -2299,7 +2299,7 @@
     {
       "country_code": "DENMARK",
       "country": "Denmark",
-      "service": "amazonaws.com",
+      "service": "facebook.net",
       "domains": 1,
       "scanned_domains": 79,
       "percent": 1.3
@@ -2307,7 +2307,7 @@
     {
       "country_code": "DENMARK",
       "country": "Denmark",
-      "service": "facebook.net",
+      "service": "amazonaws.com",
       "domains": 1,
       "scanned_domains": 79,
       "percent": 1.3
@@ -2459,18 +2459,18 @@
     {
       "country_code": "NETHERLANDS",
       "country": "Netherlands",
-      "service": "amazonaws.com",
-      "domains": 2,
-      "scanned_domains": 70,
-      "percent": 2.9
-    },
-    {
-      "country_code": "NETHERLANDS",
-      "country": "Netherlands",
       "service": "facebook.net",
       "domains": 1,
       "scanned_domains": 70,
       "percent": 1.4
+    },
+    {
+      "country_code": "NETHERLANDS",
+      "country": "Netherlands",
+      "service": "amazonaws.com",
+      "domains": 2,
+      "scanned_domains": 70,
+      "percent": 2.9
     },
     {
       "country_code": "NETHERLANDS",
@@ -2532,9 +2532,9 @@
       "country_code": "BULGARIA",
       "country": "Bulgaria",
       "service": "gstatic.com",
-      "domains": 14,
+      "domains": 13,
       "scanned_domains": 58,
-      "percent": 24.1
+      "percent": 22.4
     },
     {
       "country_code": "BULGARIA",
@@ -2564,9 +2564,9 @@
       "country_code": "BULGARIA",
       "country": "Bulgaria",
       "service": "google.com",
-      "domains": 16,
+      "domains": 15,
       "scanned_domains": 58,
-      "percent": 27.6
+      "percent": 25.9
     },
     {
       "country_code": "BULGARIA",
@@ -2588,9 +2588,9 @@
       "country_code": "BULGARIA",
       "country": "Bulgaria",
       "service": "bootstrapcdn.com",
-      "domains": 6,
+      "domains": 5,
       "scanned_domains": 58,
-      "percent": 10.3
+      "percent": 8.6
     },
     {
       "country_code": "BULGARIA",
@@ -2619,7 +2619,7 @@
     {
       "country_code": "BULGARIA",
       "country": "Bulgaria",
-      "service": "amazonaws.com",
+      "service": "facebook.net",
       "domains": 1,
       "scanned_domains": 58,
       "percent": 1.7
@@ -2627,7 +2627,7 @@
     {
       "country_code": "BULGARIA",
       "country": "Bulgaria",
-      "service": "facebook.net",
+      "service": "amazonaws.com",
       "domains": 1,
       "scanned_domains": 58,
       "percent": 1.7
@@ -2779,18 +2779,18 @@
     {
       "country_code": "BELGIUM",
       "country": "Belgium",
-      "service": "amazonaws.com",
-      "domains": 6,
-      "scanned_domains": 44,
-      "percent": 13.6
-    },
-    {
-      "country_code": "BELGIUM",
-      "country": "Belgium",
       "service": "facebook.net",
       "domains": 0,
       "scanned_domains": 44,
       "percent": 0.0
+    },
+    {
+      "country_code": "BELGIUM",
+      "country": "Belgium",
+      "service": "amazonaws.com",
+      "domains": 6,
+      "scanned_domains": 44,
+      "percent": 13.6
     },
     {
       "country_code": "BELGIUM",
@@ -2939,7 +2939,7 @@
     {
       "country_code": "FINLAND",
       "country": "Finland",
-      "service": "amazonaws.com",
+      "service": "facebook.net",
       "domains": 0,
       "scanned_domains": 41,
       "percent": 0.0
@@ -2947,7 +2947,7 @@
     {
       "country_code": "FINLAND",
       "country": "Finland",
-      "service": "facebook.net",
+      "service": "amazonaws.com",
       "domains": 0,
       "scanned_domains": 41,
       "percent": 0.0
@@ -3099,18 +3099,18 @@
     {
       "country_code": "LUXEMBOURG",
       "country": "Luxembourg",
-      "service": "amazonaws.com",
-      "domains": 1,
-      "scanned_domains": 37,
-      "percent": 2.7
-    },
-    {
-      "country_code": "LUXEMBOURG",
-      "country": "Luxembourg",
       "service": "facebook.net",
       "domains": 0,
       "scanned_domains": 37,
       "percent": 0.0
+    },
+    {
+      "country_code": "LUXEMBOURG",
+      "country": "Luxembourg",
+      "service": "amazonaws.com",
+      "domains": 1,
+      "scanned_domains": 37,
+      "percent": 2.7
     },
     {
       "country_code": "LUXEMBOURG",
@@ -3259,18 +3259,18 @@
     {
       "country_code": "AUSTRIA",
       "country": "Austria",
-      "service": "amazonaws.com",
-      "domains": 0,
-      "scanned_domains": 34,
-      "percent": 0.0
-    },
-    {
-      "country_code": "AUSTRIA",
-      "country": "Austria",
       "service": "facebook.net",
       "domains": 1,
       "scanned_domains": 34,
       "percent": 2.9
+    },
+    {
+      "country_code": "AUSTRIA",
+      "country": "Austria",
+      "service": "amazonaws.com",
+      "domains": 0,
+      "scanned_domains": 34,
+      "percent": 0.0
     },
     {
       "country_code": "AUSTRIA",
@@ -3419,18 +3419,18 @@
     {
       "country_code": "NORWAY",
       "country": "Norway",
-      "service": "amazonaws.com",
-      "domains": 2,
-      "scanned_domains": 34,
-      "percent": 5.9
-    },
-    {
-      "country_code": "NORWAY",
-      "country": "Norway",
       "service": "facebook.net",
       "domains": 0,
       "scanned_domains": 34,
       "percent": 0.0
+    },
+    {
+      "country_code": "NORWAY",
+      "country": "Norway",
+      "service": "amazonaws.com",
+      "domains": 2,
+      "scanned_domains": 34,
+      "percent": 5.9
     },
     {
       "country_code": "NORWAY",
@@ -3579,18 +3579,18 @@
     {
       "country_code": "CROATIA",
       "country": "Croatia",
-      "service": "amazonaws.com",
-      "domains": 0,
-      "scanned_domains": 31,
-      "percent": 0.0
-    },
-    {
-      "country_code": "CROATIA",
-      "country": "Croatia",
       "service": "facebook.net",
       "domains": 2,
       "scanned_domains": 31,
       "percent": 6.5
+    },
+    {
+      "country_code": "CROATIA",
+      "country": "Croatia",
+      "service": "amazonaws.com",
+      "domains": 0,
+      "scanned_domains": 31,
+      "percent": 0.0
     },
     {
       "country_code": "CROATIA",
@@ -3739,18 +3739,18 @@
     {
       "country_code": "CZECHIA",
       "country": "Czechia",
-      "service": "amazonaws.com",
-      "domains": 1,
-      "scanned_domains": 31,
-      "percent": 3.2
-    },
-    {
-      "country_code": "CZECHIA",
-      "country": "Czechia",
       "service": "facebook.net",
       "domains": 3,
       "scanned_domains": 31,
       "percent": 9.7
+    },
+    {
+      "country_code": "CZECHIA",
+      "country": "Czechia",
+      "service": "amazonaws.com",
+      "domains": 1,
+      "scanned_domains": 31,
+      "percent": 3.2
     },
     {
       "country_code": "CZECHIA",
@@ -3899,18 +3899,18 @@
     {
       "country_code": "ESTONIA",
       "country": "Estonia",
-      "service": "amazonaws.com",
-      "domains": 0,
-      "scanned_domains": 31,
-      "percent": 0.0
-    },
-    {
-      "country_code": "ESTONIA",
-      "country": "Estonia",
       "service": "facebook.net",
       "domains": 3,
       "scanned_domains": 31,
       "percent": 9.7
+    },
+    {
+      "country_code": "ESTONIA",
+      "country": "Estonia",
+      "service": "amazonaws.com",
+      "domains": 0,
+      "scanned_domains": 31,
+      "percent": 0.0
     },
     {
       "country_code": "ESTONIA",
@@ -4059,18 +4059,18 @@
     {
       "country_code": "HUNGARY",
       "country": "Hungary",
-      "service": "amazonaws.com",
-      "domains": 1,
-      "scanned_domains": 28,
-      "percent": 3.6
-    },
-    {
-      "country_code": "HUNGARY",
-      "country": "Hungary",
       "service": "facebook.net",
       "domains": 2,
       "scanned_domains": 28,
       "percent": 7.1
+    },
+    {
+      "country_code": "HUNGARY",
+      "country": "Hungary",
+      "service": "amazonaws.com",
+      "domains": 0,
+      "scanned_domains": 28,
+      "percent": 0.0
     },
     {
       "country_code": "HUNGARY",
@@ -4219,18 +4219,18 @@
     {
       "country_code": "ROMANIA",
       "country": "Romania",
-      "service": "amazonaws.com",
-      "domains": 0,
-      "scanned_domains": 23,
-      "percent": 0.0
-    },
-    {
-      "country_code": "ROMANIA",
-      "country": "Romania",
       "service": "facebook.net",
       "domains": 2,
       "scanned_domains": 23,
       "percent": 8.7
+    },
+    {
+      "country_code": "ROMANIA",
+      "country": "Romania",
+      "service": "amazonaws.com",
+      "domains": 0,
+      "scanned_domains": 23,
+      "percent": 0.0
     },
     {
       "country_code": "ROMANIA",
@@ -4379,18 +4379,18 @@
     {
       "country_code": "SLOVAKIA",
       "country": "Slovakia",
-      "service": "amazonaws.com",
-      "domains": 1,
-      "scanned_domains": 22,
-      "percent": 4.5
-    },
-    {
-      "country_code": "SLOVAKIA",
-      "country": "Slovakia",
       "service": "facebook.net",
       "domains": 2,
       "scanned_domains": 22,
       "percent": 9.1
+    },
+    {
+      "country_code": "SLOVAKIA",
+      "country": "Slovakia",
+      "service": "amazonaws.com",
+      "domains": 1,
+      "scanned_domains": 22,
+      "percent": 4.5
     },
     {
       "country_code": "SLOVAKIA",
@@ -4539,7 +4539,7 @@
     {
       "country_code": "ICELAND",
       "country": "Iceland",
-      "service": "amazonaws.com",
+      "service": "facebook.net",
       "domains": 0,
       "scanned_domains": 20,
       "percent": 0.0
@@ -4547,7 +4547,7 @@
     {
       "country_code": "ICELAND",
       "country": "Iceland",
-      "service": "facebook.net",
+      "service": "amazonaws.com",
       "domains": 0,
       "scanned_domains": 20,
       "percent": 0.0
@@ -4699,7 +4699,7 @@
     {
       "country_code": "SLOVENIA",
       "country": "Slovenia",
-      "service": "amazonaws.com",
+      "service": "facebook.net",
       "domains": 0,
       "scanned_domains": 17,
       "percent": 0.0
@@ -4707,7 +4707,7 @@
     {
       "country_code": "SLOVENIA",
       "country": "Slovenia",
-      "service": "facebook.net",
+      "service": "amazonaws.com",
       "domains": 0,
       "scanned_domains": 17,
       "percent": 0.0
@@ -4859,7 +4859,7 @@
     {
       "country_code": "LITHUANIA",
       "country": "Lithuania",
-      "service": "amazonaws.com",
+      "service": "facebook.net",
       "domains": 1,
       "scanned_domains": 15,
       "percent": 6.7
@@ -4867,7 +4867,7 @@
     {
       "country_code": "LITHUANIA",
       "country": "Lithuania",
-      "service": "facebook.net",
+      "service": "amazonaws.com",
       "domains": 1,
       "scanned_domains": 15,
       "percent": 6.7
@@ -5019,7 +5019,7 @@
     {
       "country_code": "REPUBLIC_OF_CYPRUS",
       "country": "Cyprus",
-      "service": "amazonaws.com",
+      "service": "facebook.net",
       "domains": 0,
       "scanned_domains": 9,
       "percent": 0.0
@@ -5027,7 +5027,7 @@
     {
       "country_code": "REPUBLIC_OF_CYPRUS",
       "country": "Cyprus",
-      "service": "facebook.net",
+      "service": "amazonaws.com",
       "domains": 0,
       "scanned_domains": 9,
       "percent": 0.0
@@ -5179,18 +5179,18 @@
     {
       "country_code": "SWITZERLAND",
       "country": "Switzerland",
-      "service": "amazonaws.com",
-      "domains": 2,
-      "scanned_domains": 9,
-      "percent": 22.2
-    },
-    {
-      "country_code": "SWITZERLAND",
-      "country": "Switzerland",
       "service": "facebook.net",
       "domains": 0,
       "scanned_domains": 9,
       "percent": 0.0
+    },
+    {
+      "country_code": "SWITZERLAND",
+      "country": "Switzerland",
+      "service": "amazonaws.com",
+      "domains": 2,
+      "scanned_domains": 9,
+      "percent": 22.2
     },
     {
       "country_code": "SWITZERLAND",
@@ -5339,7 +5339,7 @@
     {
       "country_code": "MALTA",
       "country": "Malta",
-      "service": "amazonaws.com",
+      "service": "facebook.net",
       "domains": 1,
       "scanned_domains": 3,
       "percent": 33.3
@@ -5347,7 +5347,7 @@
     {
       "country_code": "MALTA",
       "country": "Malta",
-      "service": "facebook.net",
+      "service": "amazonaws.com",
       "domains": 1,
       "scanned_domains": 3,
       "percent": 33.3

@@ -5,71 +5,71 @@
   "top_source_domains": [
     {
       "domain": "sofia.bg",
-      "count": 2301
+      "count": 2862
     },
     {
       "domain": "government.bg",
-      "count": 2007
+      "count": 2375
     },
     {
       "domain": "gabrovo.bg",
-      "count": 1474
-    },
-    {
-      "domain": "varna.bg",
-      "count": 1399
+      "count": 1727
     },
     {
       "domain": "burgas.bg",
-      "count": 1016
+      "count": 1226
     },
     {
       "domain": "pleven.bg",
-      "count": 968
+      "count": 1166
     },
     {
       "domain": "pernik.bg",
-      "count": 695
+      "count": 834
     },
     {
       "domain": "shumen.bg",
-      "count": 590
-    },
-    {
-      "domain": "nsi.bg",
-      "count": 578
+      "count": 708
     },
     {
       "domain": "sliven.bg",
-      "count": 572
+      "count": 686
     },
     {
-      "domain": "lovech.bg",
-      "count": 448
+      "domain": "nsi.bg",
+      "count": 669
     },
     {
-      "domain": "haskovo.bg",
-      "count": 446
+      "domain": "varna.bg",
+      "count": 669
     },
     {
       "domain": "plovdiv.bg",
-      "count": 439
+      "count": 625
+    },
+    {
+      "domain": "lovech.bg",
+      "count": 540
+    },
+    {
+      "domain": "haskovo.bg",
+      "count": 537
     },
     {
       "domain": "president.bg",
-      "count": 380
+      "count": 456
     },
     {
       "domain": "pazardzhik.bg",
-      "count": 330
-    },
-    {
-      "domain": "dobrich.bg",
-      "count": 313
+      "count": 396
     },
     {
       "domain": "yambol.bg",
-      "count": 284
+      "count": 341
+    },
+    {
+      "domain": "dobrich.bg",
+      "count": 318
     },
     {
       "domain": "silistra.bg",
@@ -77,94 +77,102 @@
     },
     {
       "domain": "iag.bg",
-      "count": 160
+      "count": 192
+    },
+    {
+      "domain": "bnb.bg",
+      "count": 162
+    },
+    {
+      "domain": "cem.bg",
+      "count": 158
+    },
+    {
+      "domain": "mrrb.bg",
+      "count": 156
     },
     {
       "domain": "crc.bg",
       "count": 155
     },
     {
-      "domain": "bnb.bg",
-      "count": 140
-    },
-    {
-      "domain": "cem.bg",
-      "count": 131
-    },
-    {
-      "domain": "mrrb.bg",
-      "count": 130
-    },
-    {
       "domain": "ombudsman.bg",
-      "count": 120
+      "count": 150
+    },
+    {
+      "domain": "kzp.bg",
+      "count": 113
     },
     {
       "domain": "iamn.bg",
       "count": 110
     },
     {
-      "domain": "kzp.bg",
-      "count": 93
+      "domain": "mod.bg",
+      "count": 102
     },
     {
       "domain": "parliament.bg",
-      "count": 82
+      "count": 100
+    },
+    {
+      "domain": "constcourt.bg",
+      "count": 90
+    },
+    {
+      "domain": "nab-bas.bg",
+      "count": 90
+    },
+    {
+      "domain": "gov.bg",
+      "count": 84
+    },
+    {
+      "domain": "nipa.bg",
+      "count": 84
     },
     {
       "domain": "nhif.bg",
       "count": 80
     },
     {
-      "domain": "mod.bg",
-      "count": 79
-    },
-    {
-      "domain": "constcourt.bg",
-      "count": 75
-    },
-    {
-      "domain": "nab-bas.bg",
-      "count": 75
-    },
-    {
-      "domain": "gov.bg",
-      "count": 70
-    },
-    {
-      "domain": "nipa.bg",
-      "count": 70
-    },
-    {
       "domain": "fsc.bg",
-      "count": 65
+      "count": 78
     },
     {
       "domain": "bda.bg",
-      "count": 60
+      "count": 72
     },
     {
       "domain": "nssi.bg",
-      "count": 57
+      "count": 70
     },
     {
       "domain": "cadastre.bg",
-      "count": 56
+      "count": 67
     },
     {
       "domain": "statereserve.bg",
-      "count": 56
-    },
-    {
-      "domain": "cposa.bg",
-      "count": 50
+      "count": 67
     },
     {
       "domain": "dar.bg",
-      "count": 50
+      "count": 60
+    },
+    {
+      "domain": "mfa.bg",
+      "count": 57
+    },
+    {
+      "domain": "nbksrs.bg",
+      "count": 54
     },
     {
       "domain": "registryagency.bg",
+      "count": 54
+    },
+    {
+      "domain": "cposa.bg",
       "count": 50
     },
     {
@@ -172,247 +180,239 @@
       "count": 48
     },
     {
-      "domain": "mfa.bg",
-      "count": 47
-    },
-    {
-      "domain": "nbksrs.bg",
-      "count": 45
-    },
-    {
       "domain": "nra.bg",
-      "count": 40
-    },
-    {
-      "domain": "dato.bg",
-      "count": 35
-    },
-    {
-      "domain": "caaf.bg",
-      "count": 30
-    },
-    {
-      "domain": "comdos.bg",
-      "count": 25
-    },
-    {
-      "domain": "egov.bg",
-      "count": 25
+      "count": 48
     },
     {
       "domain": "aop.bg",
-      "count": 23
+      "count": 46
+    },
+    {
+      "domain": "nfc.bg",
+      "count": 46
+    },
+    {
+      "domain": "dato.bg",
+      "count": 42
+    },
+    {
+      "domain": "caaf.bg",
+      "count": 36
+    },
+    {
+      "domain": "comdos.bg",
+      "count": 30
     }
   ],
   "top_target_domains": [
     {
       "domain": "sofia.bg",
-      "count": 1054
+      "count": 1359
     },
     {
       "domain": "government.bg",
-      "count": 995
-    },
-    {
-      "domain": "varna.bg",
-      "count": 685
+      "count": 1167
     },
     {
       "domain": "gabrovo.bg",
-      "count": 658
+      "count": 772
     },
     {
       "domain": "facebook.com",
-      "count": 588
+      "count": 702
     },
     {
       "domain": "pleven.bg",
-      "count": 558
+      "count": 670
     },
     {
       "domain": "googleapis.com",
-      "count": 552
+      "count": 590
     },
     {
       "domain": "burgas.bg",
-      "count": 470
+      "count": 567
     },
     {
       "domain": "google.com",
-      "count": 457
+      "count": 530
     },
     {
       "domain": "nsi.bg",
-      "count": 380
+      "count": 439
+    },
+    {
+      "domain": "varna.bg",
+      "count": 368
     },
     {
       "domain": "youtube.com",
-      "count": 314
+      "count": 361
     },
     {
       "domain": "lovech.bg",
-      "count": 270
+      "count": 324
     },
     {
       "domain": "sliven.bg",
-      "count": 265
+      "count": 318
     },
     {
       "domain": "pernik.bg",
-      "count": 250
+      "count": 300
     },
     {
       "domain": "haskovo.bg",
-      "count": 221
-    },
-    {
-      "domain": "nksoftware.net",
-      "count": 210
+      "count": 267
     },
     {
       "domain": "shumen.bg",
-      "count": 210
+      "count": 252
+    },
+    {
+      "domain": "nksoftware.net",
+      "count": 250
     },
     {
       "domain": "egov.bg",
-      "count": 203
-    },
-    {
-      "domain": "googletagmanager.com",
-      "count": 193
-    },
-    {
-      "domain": "cloudflare.com",
-      "count": 189
-    },
-    {
-      "domain": "instagram.com",
-      "count": 187
-    },
-    {
-      "domain": "dobrich.bg",
-      "count": 183
-    },
-    {
-      "domain": "president.bg",
-      "count": 180
-    },
-    {
-      "domain": "gstatic.com",
-      "count": 166
-    },
-    {
-      "domain": "pazardzhik.bg",
-      "count": 160
+      "count": 243
     },
     {
       "domain": "plovdiv.bg",
-      "count": 160
+      "count": 242
+    },
+    {
+      "domain": "googletagmanager.com",
+      "count": 232
+    },
+    {
+      "domain": "cloudflare.com",
+      "count": 225
+    },
+    {
+      "domain": "president.bg",
+      "count": 215
+    },
+    {
+      "domain": "instagram.com",
+      "count": 205
+    },
+    {
+      "domain": "pazardzhik.bg",
+      "count": 192
+    },
+    {
+      "domain": "dobrich.bg",
+      "count": 182
     },
     {
       "domain": "jsdelivr.net",
-      "count": 148
-    },
-    {
-      "domain": "bnb.bg",
-      "count": 130
+      "count": 178
     },
     {
       "domain": "europa.eu",
-      "count": 127
+      "count": 152
+    },
+    {
+      "domain": "bnb.bg",
+      "count": 150
+    },
+    {
+      "domain": "gstatic.com",
+      "count": 148
     },
     {
       "domain": "parliament.bg",
-      "count": 122
+      "count": 146
+    },
+    {
+      "domain": "uslugi.io",
+      "count": 133
+    },
+    {
+      "domain": "twitter.com",
+      "count": 127
+    },
+    {
+      "domain": "yambol.bg",
+      "count": 120
+    },
+    {
+      "domain": "eop.bg",
+      "count": 118
     },
     {
       "domain": "silistra.bg",
       "count": 115
     },
     {
-      "domain": "uslugi.io",
-      "count": 110
-    },
-    {
-      "domain": "twitter.com",
-      "count": 109
-    },
-    {
-      "domain": "yambol.bg",
-      "count": 100
-    },
-    {
-      "domain": "eop.bg",
-      "count": 96
-    },
-    {
       "domain": "imeon.bg",
-      "count": 95
-    },
-    {
-      "domain": "116111.bg",
-      "count": 84
+      "count": 114
     },
     {
       "domain": "linkedin.com",
-      "count": 81
-    },
-    {
-      "domain": "bootstrapcdn.com",
-      "count": 75
+      "count": 99
     },
     {
       "domain": "iag.bg",
-      "count": 75
+      "count": 90
     },
     {
       "domain": "ombudsman.bg",
-      "count": 75
+      "count": 90
     },
     {
       "domain": "evroto.bg",
-      "count": 73
+      "count": 87
     },
     {
       "domain": "jquery.com",
-      "count": 72
+      "count": 85
     },
     {
       "domain": "mfa.bg",
-      "count": 60
+      "count": 72
     },
     {
       "domain": "sliven.net",
-      "count": 60
+      "count": 72
+    },
+    {
+      "domain": "116111.bg",
+      "count": 66
     },
     {
       "domain": "cadastre.bg",
-      "count": 55
-    },
-    {
-      "domain": "nra.bg",
-      "count": 55
-    },
-    {
-      "domain": "nhif.bg",
-      "count": 55
+      "count": 66
     },
     {
       "domain": "itservice-bg.net",
-      "count": 55
+      "count": 66
+    },
+    {
+      "domain": "nra.bg",
+      "count": 64
     },
     {
       "domain": "eufunds.bg",
-      "count": 50
+      "count": 61
+    },
+    {
+      "domain": "smartburgas.eu",
+      "count": 60
+    },
+    {
+      "domain": "gov.bg",
+      "count": 59
     }
   ],
   "relationship_types": {
-    "editorial_link": 1100,
+    "editorial_link": 1106,
     "form_destination": 112,
-    "image_or_media_dependency": 166,
+    "image_or_media_dependency": 164,
     "script_dependency": 241,
-    "stylesheet_dependency": 213,
-    "font_or_preload_dependency": 26
+    "stylesheet_dependency": 210,
+    "font_or_preload_dependency": 25
   },
-  "generated_at": "2026-12-08T18:32:15.758957+00:00"
+  "generated_at": "2026-12-23T05:41:30.898714+00:00"
 }

@@ -1,6 +1,6 @@
 {
   "country_code": "AUSTRIA",
-  "total_relationships": 2970,
+  "total_relationships": 2968,
   "total_source_domains": 38,
   "top_source_domains": [
     {
@@ -9,11 +9,11 @@
     },
     {
       "domain": "ooe.gv.at",
-      "count": 19402
+      "count": 19834
     },
     {
       "domain": "wien.gv.at",
-      "count": 3881
+      "count": 3968
     },
     {
       "domain": "noe.gv.at",
@@ -49,19 +49,31 @@
     },
     {
       "domain": "bmeia.gv.at",
-      "count": 504
+      "count": 507
+    },
+    {
+      "domain": "tirol.gv.at",
+      "count": 447
     },
     {
       "domain": "salzburg.gv.at",
-      "count": 418
+      "count": 422
     },
     {
       "domain": "bmi.gv.at",
       "count": 384
     },
     {
-      "domain": "tirol.gv.at",
-      "count": 384
+      "domain": "bmbwf.gv.at",
+      "count": 364
+    },
+    {
+      "domain": "bgld.gv.at",
+      "count": 354
+    },
+    {
+      "domain": "burgenland.at",
+      "count": 348
     },
     {
       "domain": "statistik.at",
@@ -69,23 +81,11 @@
     },
     {
       "domain": "usp.gv.at",
-      "count": 306
-    },
-    {
-      "domain": "bmbwf.gv.at",
-      "count": 303
-    },
-    {
-      "domain": "bgld.gv.at",
-      "count": 301
+      "count": 330
     },
     {
       "domain": "oesterreich.gv.at",
       "count": 300
-    },
-    {
-      "domain": "burgenland.at",
-      "count": 290
     },
     {
       "domain": "fma.gv.at",
@@ -113,11 +113,15 @@
     },
     {
       "domain": "vfgh.gv.at",
-      "count": 120
+      "count": 144
     },
     {
       "domain": "rtr.at",
-      "count": 102
+      "count": 120
+    },
+    {
+      "domain": "vwgh.gv.at",
+      "count": 108
     },
     {
       "domain": "land-oberoesterreich.gv.at",
@@ -125,10 +129,6 @@
     },
     {
       "domain": "id-austria.gv.at",
-      "count": 90
-    },
-    {
-      "domain": "vwgh.gv.at",
       "count": 90
     },
     {
@@ -159,19 +159,19 @@
   "top_target_domains": [
     {
       "domain": "steiermark.at",
-      "count": 12746
+      "count": 12747
     },
     {
       "domain": "ooe.gv.at",
-      "count": 7129
+      "count": 7290
     },
     {
       "domain": "wien.gv.at",
-      "count": 2571
+      "count": 2615
     },
     {
       "domain": "facebook.com",
-      "count": 2267
+      "count": 2289
     },
     {
       "domain": "stmk.gv.at",
@@ -179,23 +179,23 @@
     },
     {
       "domain": "instagram.com",
-      "count": 1661
+      "count": 1673
     },
     {
       "domain": "youtube.com",
-      "count": 1499
+      "count": 1506
     },
     {
       "domain": "linkedin.com",
-      "count": 1222
+      "count": 1230
     },
     {
       "domain": "gem2go.at",
-      "count": 1044
+      "count": 1068
     },
     {
       "domain": "datareporter.eu",
-      "count": 963
+      "count": 964
     },
     {
       "domain": "vorarlberg.at",
@@ -203,27 +203,27 @@
     },
     {
       "domain": "readspeaker.com",
-      "count": 886
+      "count": 892
     },
     {
       "domain": "bundesheer.at",
-      "count": 635
+      "count": 634
     },
     {
       "domain": "oesterreich.gv.at",
-      "count": 511
+      "count": 514
     },
     {
       "domain": "ams.at",
-      "count": 478
+      "count": 480
     },
     {
       "domain": "bka.gv.at",
-      "count": 474
+      "count": 480
     },
     {
       "domain": "bmf.gv.at",
-      "count": 450
+      "count": 456
     },
     {
       "domain": "noe.gv.at",
@@ -238,6 +238,14 @@
       "count": 342
     },
     {
+      "domain": "usp.gv.at",
+      "count": 330
+    },
+    {
+      "domain": "bgld.gv.at",
+      "count": 326
+    },
+    {
       "domain": "justiz.gv.at",
       "count": 324
     },
@@ -246,44 +254,36 @@
       "count": 312
     },
     {
-      "domain": "usp.gv.at",
-      "count": 307
-    },
-    {
       "domain": "salzburg.gv.at",
-      "count": 297
+      "count": 308
     },
     {
       "domain": "land-oberoesterreich.gv.at",
-      "count": 292
+      "count": 300
     },
     {
       "domain": "bmi.gv.at",
-      "count": 288
-    },
-    {
-      "domain": "bgld.gv.at",
-      "count": 277
-    },
-    {
-      "domain": "google.com",
-      "count": 252
-    },
-    {
-      "domain": "tirol.gv.at",
-      "count": 242
-    },
-    {
-      "domain": "doris.at",
-      "count": 239
+      "count": 290
     },
     {
       "domain": "bmbwf.gv.at",
-      "count": 235
+      "count": 282
+    },
+    {
+      "domain": "tirol.gv.at",
+      "count": 276
+    },
+    {
+      "domain": "google.com",
+      "count": 258
+    },
+    {
+      "domain": "doris.at",
+      "count": 245
     },
     {
       "domain": "wko.at",
-      "count": 230
+      "count": 236
     },
     {
       "domain": "bfvfb.at",
@@ -299,27 +299,27 @@
     },
     {
       "domain": "dioezese-linz.at",
-      "count": 210
+      "count": 214
     },
     {
       "domain": "altstoffsammelzentrum.at",
-      "count": 207
+      "count": 210
     },
     {
       "domain": "twitter.com",
-      "count": 190
+      "count": 192
     },
     {
       "domain": "salzkammergut.at",
-      "count": 181
+      "count": 187
     },
     {
       "domain": "bmeia.gv.at",
-      "count": 164
+      "count": 167
     },
     {
       "domain": "fundamt.gv.at",
-      "count": 158
+      "count": 160
     },
     {
       "domain": "polizei.gv.at",
@@ -328,6 +328,10 @@
     {
       "domain": "fdisk.at",
       "count": 156
+    },
+    {
+      "domain": "standortooe.at",
+      "count": 152
     },
     {
       "domain": "fma.gv.at",
@@ -339,11 +343,7 @@
     },
     {
       "domain": "gem2go.info",
-      "count": 148
-    },
-    {
-      "domain": "standortooe.at",
-      "count": 146
+      "count": 150
     },
     {
       "domain": "bkms-system.net",
@@ -354,17 +354,17 @@
       "count": 139
     },
     {
-      "domain": "gesundheit.gv.at",
-      "count": 132
+      "domain": "ooevv.at",
+      "count": 133
     }
   ],
   "relationship_types": {
-    "editorial_link": 1558,
+    "editorial_link": 1556,
     "form_destination": 292,
     "image_or_media_dependency": 342,
     "script_dependency": 382,
     "stylesheet_dependency": 355,
     "font_or_preload_dependency": 41
   },
-  "generated_at": "2026-12-20T04:36:08.936850+00:00"
+  "generated_at": "2026-12-23T05:41:30.989532+00:00"
 }

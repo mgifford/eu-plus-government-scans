@@ -1,6 +1,6 @@
 {
   "country_code": "IRELAND",
-  "total_relationships": 2242,
+  "total_relationships": 2239,
   "total_source_domains": 109,
   "top_source_domains": [
     {
@@ -20,6 +20,10 @@
       "count": 1174
     },
     {
+      "domain": "cavancoco.ie",
+      "count": 999
+    },
+    {
       "domain": "dublincity.ie",
       "count": 987
     },
@@ -32,10 +36,6 @@
       "count": 867
     },
     {
-      "domain": "cavancoco.ie",
-      "count": 855
-    },
-    {
       "domain": "dlrcoco.ie",
       "count": 801
     },
@@ -45,11 +45,11 @@
     },
     {
       "domain": "kildarecoco.ie",
-      "count": 726
+      "count": 770
     },
     {
       "domain": "enterprise.gov.ie",
-      "count": 694
+      "count": 745
     },
     {
       "domain": "cso.ie",
@@ -60,20 +60,24 @@
       "count": 688
     },
     {
+      "domain": "ipoi.gov.ie",
+      "count": 684
+    },
+    {
+      "domain": "roscommoncoco.ie",
+      "count": 674
+    },
+    {
       "domain": "kerrycoco.ie",
       "count": 669
     },
     {
-      "domain": "ipoi.gov.ie",
-      "count": 646
+      "domain": "corkcity.ie",
+      "count": 633
     },
     {
       "domain": "teachingcouncil.ie",
       "count": 621
-    },
-    {
-      "domain": "roscommoncoco.ie",
-      "count": 614
     },
     {
       "domain": "artscouncil.ie",
@@ -84,16 +88,16 @@
       "count": 567
     },
     {
-      "domain": "corkcity.ie",
-      "count": 556
+      "domain": "medicalcouncil.ie",
+      "count": 546
     },
     {
       "domain": "wexfordcoco.ie",
       "count": 508
     },
     {
-      "domain": "medicalcouncil.ie",
-      "count": 502
+      "domain": "donegalcoco.ie",
+      "count": 498
     },
     {
       "domain": "galwaycity.ie",
@@ -104,24 +108,24 @@
       "count": 471
     },
     {
-      "domain": "donegalcoco.ie",
-      "count": 418
-    },
-    {
       "domain": "waterfordcouncil.ie",
-      "count": 408
+      "count": 456
     },
     {
       "domain": "westmeathcoco.ie",
-      "count": 365
-    },
-    {
-      "domain": "oireachtas.ie",
-      "count": 354
+      "count": 408
     },
     {
       "domain": "longfordcoco.ie",
-      "count": 334
+      "count": 405
+    },
+    {
+      "domain": "oireachtas.ie",
+      "count": 392
+    },
+    {
+      "domain": "irishstatutebook.ie",
+      "count": 294
     },
     {
       "domain": "meath.ie",
@@ -132,7 +136,15 @@
       "count": 286
     },
     {
+      "domain": "tipperarycoco.ie",
+      "count": 279
+    },
+    {
       "domain": "carrentalcouncil.ie",
+      "count": 276
+    },
+    {
+      "domain": "creativeireland.gov.ie",
       "count": 276
     },
     {
@@ -140,36 +152,48 @@
       "count": 265
     },
     {
+      "domain": "climatecouncil.ie",
+      "count": 264
+    },
+    {
       "domain": "rococo.ie",
       "count": 259
     },
     {
-      "domain": "irishstatutebook.ie",
-      "count": 245
+      "domain": "growingup.gov.ie",
+      "count": 256
     },
     {
-      "domain": "growingup.gov.ie",
-      "count": 240
+      "domain": "revenue.ie",
+      "count": 246
     },
     {
       "domain": "president.ie",
       "count": 232
     },
     {
-      "domain": "creativeireland.gov.ie",
-      "count": 230
+      "domain": "whatworks.gov.ie",
+      "count": 204
     },
     {
-      "domain": "climatecouncil.ie",
-      "count": 220
-    },
-    {
-      "domain": "revenue.ie",
-      "count": 210
-    },
-    {
-      "domain": "tipperarycoco.ie",
+      "domain": "irishrefugeecouncil.ie",
       "count": 198
+    },
+    {
+      "domain": "treecouncil.ie",
+      "count": 198
+    },
+    {
+      "domain": "neh.gov.ie",
+      "count": 193
+    },
+    {
+      "domain": "dentalcouncil.ie",
+      "count": 186
+    },
+    {
+      "domain": "whereyourmoneygoes.gov.ie",
+      "count": 183
     },
     {
       "domain": "fairycouncil.ie",
@@ -178,60 +202,36 @@
     {
       "domain": "monaghancoco.ie",
       "count": 177
-    },
-    {
-      "domain": "whatworks.gov.ie",
-      "count": 170
-    },
-    {
-      "domain": "data.gov.ie",
-      "count": 169
-    },
-    {
-      "domain": "irishrefugeecouncil.ie",
-      "count": 165
-    },
-    {
-      "domain": "treecouncil.ie",
-      "count": 165
-    },
-    {
-      "domain": "cwmf.gov.ie",
-      "count": 159
-    },
-    {
-      "domain": "dentalcouncil.ie",
-      "count": 155
     }
   ],
   "top_target_domains": [
     {
       "domain": "facebook.com",
-      "count": 1301
+      "count": 1361
     },
     {
       "domain": "googleapis.com",
-      "count": 1130
+      "count": 1196
     },
     {
       "domain": "instagram.com",
-      "count": 974
+      "count": 1017
     },
     {
       "domain": "youtube.com",
-      "count": 947
-    },
-    {
-      "domain": "linkedin.com",
-      "count": 853
+      "count": 989
     },
     {
       "domain": "twitter.com",
-      "count": 853
+      "count": 897
+    },
+    {
+      "domain": "linkedin.com",
+      "count": 891
     },
     {
       "domain": "hse.ie",
-      "count": 791
+      "count": 794
     },
     {
       "domain": "fingal.ie",
@@ -242,40 +242,44 @@
       "count": 569
     },
     {
+      "domain": "google.com",
+      "count": 519
+    },
+    {
       "domain": "kilkennycoco.ie",
       "count": 515
+    },
+    {
+      "domain": "googletagmanager.com",
+      "count": 505
     },
     {
       "domain": "dublincity.ie",
       "count": 485
     },
     {
-      "domain": "googletagmanager.com",
-      "count": 481
-    },
-    {
-      "domain": "google.com",
-      "count": 480
-    },
-    {
       "domain": "jsdelivr.net",
-      "count": 455
+      "count": 456
     },
     {
       "domain": "ipoi.gov.ie",
-      "count": 394
+      "count": 414
+    },
+    {
+      "domain": "cloudflare.com",
+      "count": 388
     },
     {
       "domain": "limerick.ie",
       "count": 387
     },
     {
-      "domain": "cloudflare.com",
-      "count": 378
-    },
-    {
       "domain": "louthcoco.ie",
       "count": 368
+    },
+    {
+      "domain": "arcgis.com",
+      "count": 363
     },
     {
       "domain": "agriculture.gov.ie",
@@ -286,16 +290,12 @@
       "count": 339
     },
     {
-      "domain": "arcgis.com",
-      "count": 336
+      "domain": "gstatic.com",
+      "count": 323
     },
     {
       "domain": "cookiebot.com",
-      "count": 308
-    },
-    {
-      "domain": "gstatic.com",
-      "count": 308
+      "count": 319
     },
     {
       "domain": "dlrcoco.ie",
@@ -306,6 +306,10 @@
       "count": 282
     },
     {
+      "domain": "kildarecoco.ie",
+      "count": 281
+    },
+    {
       "domain": "wexfordcoco.ie",
       "count": 278
     },
@@ -314,105 +318,101 @@
       "count": 270
     },
     {
-      "domain": "kildarecoco.ie",
-      "count": 266
+      "domain": "enterprise.gov.ie",
+      "count": 270
     },
     {
       "domain": "cso.ie",
-      "count": 255
+      "count": 256
     },
     {
       "domain": "teachingcouncil.ie",
       "count": 255
     },
     {
-      "domain": "enterprise.gov.ie",
-      "count": 254
+      "domain": "corkcity.ie",
+      "count": 248
     },
     {
       "domain": "x.com",
-      "count": 231
+      "count": 238
     },
     {
-      "domain": "corkcity.ie",
-      "count": 226
+      "domain": "roscommoncoco.ie",
+      "count": 234
+    },
+    {
+      "domain": "oireachtas.ie",
+      "count": 224
     },
     {
       "domain": "galwaycity.ie",
       "count": 218
     },
     {
-      "domain": "roscommoncoco.ie",
-      "count": 215
+      "domain": "jquery.com",
+      "count": 217
     },
     {
       "domain": "civiq.eu",
       "count": 213
     },
     {
-      "domain": "oireachtas.ie",
-      "count": 207
-    },
-    {
-      "domain": "jquery.com",
-      "count": 206
-    },
-    {
       "domain": "www.gov.ie",
-      "count": 190
+      "count": 212
+    },
+    {
+      "domain": "medicalcouncil.ie",
+      "count": 198
     },
     {
       "domain": "meath.ie",
       "count": 183
     },
     {
-      "domain": "medicalcouncil.ie",
-      "count": 183
+      "domain": "cavancoco.ie",
+      "count": 180
     },
     {
       "domain": "kilkenny.ie",
       "count": 180
     },
     {
+      "domain": "waterfordcouncil.ie",
+      "count": 177
+    },
+    {
       "domain": "fontawesome.com",
-      "count": 167
+      "count": 171
+    },
+    {
+      "domain": "europa.eu",
+      "count": 170
+    },
+    {
+      "domain": "creativeireland.gov.ie",
+      "count": 168
+    },
+    {
+      "domain": "westmeathcoco.ie",
+      "count": 168
     },
     {
       "domain": "bootstrapcdn.com",
       "count": 165
     },
     {
-      "domain": "europa.eu",
-      "count": 163
-    },
-    {
-      "domain": "waterfordcouncil.ie",
-      "count": 163
-    },
-    {
-      "domain": "cavancoco.ie",
-      "count": 162
-    },
-    {
-      "domain": "corkcoco.ie",
-      "count": 158
-    },
-    {
       "domain": "cookielaw.org",
-      "count": 156
-    },
-    {
-      "domain": "westmeathcoco.ie",
-      "count": 156
+      "count": 165
     }
   ],
   "relationship_types": {
-    "editorial_link": 1079,
-    "form_destination": 144,
-    "script_dependency": 432,
-    "stylesheet_dependency": 313,
-    "image_or_media_dependency": 204,
+    "editorial_link": 1081,
+    "form_destination": 143,
+    "script_dependency": 431,
+    "stylesheet_dependency": 311,
+    "image_or_media_dependency": 203,
     "font_or_preload_dependency": 70
   },
-  "generated_at": "2026-12-20T17:42:04.331815+00:00"
+  "generated_at": "2026-12-23T23:25:57.630550+00:00"
 }

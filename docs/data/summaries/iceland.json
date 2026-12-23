@@ -21,7 +21,7 @@
     },
     {
       "domain": "hagstofa.is",
-      "count": 525
+      "count": 628
     },
     {
       "domain": "island.is",
@@ -45,11 +45,15 @@
     },
     {
       "domain": "hafnarfjordur.is",
-      "count": 155
+      "count": 157
     },
     {
       "domain": "landlaeknir.is",
       "count": 118
+    },
+    {
+      "domain": "statice.is",
+      "count": 90
     },
     {
       "domain": "stjornarradid.is",
@@ -58,10 +62,6 @@
     {
       "domain": "vinnustund.is",
       "count": 84
-    },
-    {
-      "domain": "statice.is",
-      "count": 75
     },
     {
       "domain": "mos.is",
@@ -106,24 +106,24 @@
       "count": 347
     },
     {
+      "domain": "googleapis.com",
+      "count": 289
+    },
+    {
       "domain": "keflavik.is",
       "count": 288
     },
     {
-      "domain": "googleapis.com",
-      "count": 276
-    },
-    {
       "domain": "facebook.com",
-      "count": 265
+      "count": 274
     },
     {
       "domain": "hagstofa.is",
-      "count": 215
+      "count": 257
     },
     {
       "domain": "instagram.com",
-      "count": 173
+      "count": 180
     },
     {
       "domain": "vegagerdin.is",
@@ -150,12 +150,12 @@
       "count": 112
     },
     {
-      "domain": "ctfassets.net",
+      "domain": "youtube.com",
       "count": 102
     },
     {
-      "domain": "youtube.com",
-      "count": 95
+      "domain": "ctfassets.net",
+      "count": 102
     },
     {
       "domain": "tollur.is",
@@ -175,7 +175,7 @@
     },
     {
       "domain": "fontawesome.com",
-      "count": 71
+      "count": 72
     },
     {
       "domain": "plausible.io",
@@ -194,6 +194,10 @@
       "count": 63
     },
     {
+      "domain": "linkedin.com",
+      "count": 54
+    },
+    {
       "domain": "siteimproveanalytics.com",
       "count": 50
     },
@@ -202,12 +206,12 @@
       "count": 50
     },
     {
-      "domain": "linkedin.com",
-      "count": 45
+      "domain": "twitter.com",
+      "count": 46
     },
     {
-      "domain": "twitter.com",
-      "count": 43
+      "domain": "typekit.net",
+      "count": 46
     },
     {
       "domain": "visitakureyri.is",
@@ -215,14 +219,10 @@
     },
     {
       "domain": "cloudflare.com",
-      "count": 39
+      "count": 41
     },
     {
       "domain": "government.is",
-      "count": 39
-    },
-    {
-      "domain": "typekit.net",
       "count": 39
     },
     {
@@ -243,18 +243,18 @@
     },
     {
       "domain": "mailchi.mp",
-      "count": 31
-    },
-    {
-      "domain": "stefna.is",
-      "count": 30
+      "count": 36
     },
     {
       "domain": "statice.is",
-      "count": 30
+      "count": 36
     },
     {
       "domain": "x.com",
+      "count": 36
+    },
+    {
+      "domain": "stefna.is",
       "count": 30
     },
     {
@@ -298,5 +298,5 @@
     "image_or_media_dependency": 52,
     "font_or_preload_dependency": 30
   },
-  "generated_at": "2026-12-21T04:51:40.749775+00:00"
+  "generated_at": "2026-12-23T23:25:57.526482+00:00"
 }

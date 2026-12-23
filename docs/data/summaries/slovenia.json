@@ -1,35 +1,35 @@
 {
   "country_code": "SLOVENIA",
-  "total_relationships": 924,
+  "total_relationships": 917,
   "total_source_domains": 17,
   "top_source_domains": [
     {
       "domain": "gov.si",
-      "count": 5810
-    },
-    {
-      "domain": "maribor.si",
-      "count": 646
+      "count": 6666
     },
     {
       "domain": "ptuj.si",
-      "count": 630
+      "count": 760
+    },
+    {
+      "domain": "maribor.si",
+      "count": 757
     },
     {
       "domain": "ds-rs.si",
-      "count": 606
+      "count": 675
+    },
+    {
+      "domain": "ljubljana.si",
+      "count": 597
     },
     {
       "domain": "kamnik.si",
       "count": 577
     },
     {
-      "domain": "ljubljana.si",
-      "count": 520
-    },
-    {
       "domain": "celje.si",
-      "count": 469
+      "count": 497
     },
     {
       "domain": "trbovlje.si",
@@ -56,66 +56,66 @@
       "count": 71
     },
     {
+      "domain": "dvk-rs.si",
+      "count": 59
+    },
+    {
       "domain": "nova-gorica.si",
       "count": 51
     },
     {
-      "domain": "dvk-rs.si",
-      "count": 49
-    },
-    {
       "domain": "vlada.si",
-      "count": 39
+      "count": 40
     },
     {
       "domain": "ip-rs.si",
-      "count": 14
+      "count": 25
     }
   ],
   "top_target_domains": [
     {
       "domain": "gov.si",
-      "count": 3974
+      "count": 4572
     },
     {
       "domain": "facebook.com",
-      "count": 331
+      "count": 371
     },
     {
       "domain": "maribor.si",
-      "count": 294
+      "count": 348
     },
     {
       "domain": "ljubljana.si",
-      "count": 277
+      "count": 326
     },
     {
       "domain": "ptuj.si",
-      "count": 240
+      "count": 288
     },
     {
       "domain": "youtube.com",
-      "count": 233
+      "count": 257
     },
     {
       "domain": "google.com",
-      "count": 223
+      "count": 255
     },
     {
       "domain": "googleapis.com",
-      "count": 218
+      "count": 247
     },
     {
       "domain": "celje.si",
-      "count": 206
+      "count": 222
     },
     {
       "domain": "ds-rs.si",
-      "count": 176
+      "count": 198
     },
     {
       "domain": "instagram.com",
-      "count": 172
+      "count": 190
     },
     {
       "domain": "kamnik.si",
@@ -123,27 +123,27 @@
     },
     {
       "domain": "europa.eu",
-      "count": 123
+      "count": 143
     },
     {
       "domain": "twitter.com",
-      "count": 121
+      "count": 138
     },
     {
       "domain": "pisrs.si",
-      "count": 115
+      "count": 128
     },
     {
       "domain": "googletagmanager.com",
-      "count": 95
+      "count": 107
     },
     {
       "domain": "linkedin.com",
-      "count": 80
+      "count": 94
     },
     {
       "domain": "vlada.si",
-      "count": 80
+      "count": 91
     },
     {
       "domain": "trbovlje.si",
@@ -155,14 +155,26 @@
     },
     {
       "domain": "geoprostor.net",
-      "count": 66
+      "count": 72
     },
     {
       "domain": "dz-rs.si",
-      "count": 60
+      "count": 69
+    },
+    {
+      "domain": "dvk-rs.si",
+      "count": 68
+    },
+    {
+      "domain": "ip-rs.si",
+      "count": 66
     },
     {
       "domain": "sodisce.si",
+      "count": 63
+    },
+    {
+      "domain": "evropskasredstva.si",
       "count": 60
     },
     {
@@ -170,19 +182,11 @@
       "count": 60
     },
     {
-      "domain": "dvk-rs.si",
-      "count": 59
-    },
-    {
-      "domain": "ip-rs.si",
-      "count": 56
-    },
-    {
-      "domain": "evropskasredstva.si",
+      "domain": "jsdelivr.net",
       "count": 54
     },
     {
-      "domain": "jsdelivr.net",
+      "domain": "arcgis.com",
       "count": 51
     },
     {
@@ -194,93 +198,89 @@
       "count": 46
     },
     {
-      "domain": "cloudflare.com",
-      "count": 44
-    },
-    {
       "domain": "rs-rs.si",
-      "count": 40
+      "count": 45
     },
     {
       "domain": "up-rs.si",
-      "count": 40
+      "count": 45
     },
     {
       "domain": "us-rs.si",
-      "count": 40
+      "count": 45
     },
     {
-      "domain": "osmrtnice.si",
-      "count": 40
-    },
-    {
-      "domain": "x.com",
-      "count": 35
+      "domain": "cloudflare.com",
+      "count": 45
     },
     {
       "domain": "wa.me",
-      "count": 34
+      "count": 42
+    },
+    {
+      "domain": "osmrtnice.si",
+      "count": 42
+    },
+    {
+      "domain": "x.com",
+      "count": 38
+    },
+    {
+      "domain": "visitptuj.eu",
+      "count": 38
+    },
+    {
+      "domain": "sitranet.si",
+      "count": 36
+    },
+    {
+      "domain": "ekosklad.si",
+      "count": 36
+    },
+    {
+      "domain": "europeanbestdestinations.com",
+      "count": 36
+    },
+    {
+      "domain": "skupnostobcin.si",
+      "count": 36
+    },
+    {
+      "domain": "traffistat.si",
+      "count": 36
+    },
+    {
+      "domain": "zlatikamen.si",
+      "count": 36
+    },
+    {
+      "domain": "zmos.si",
+      "count": 36
+    },
+    {
+      "domain": "varuh-rs.si",
+      "count": 33
+    },
+    {
+      "domain": "apple.com",
+      "count": 30
     },
     {
       "domain": "cloudinary.com",
       "count": 30
     },
     {
-      "domain": "varuh-rs.si",
-      "count": 30
-    },
-    {
-      "domain": "sitranet.si",
-      "count": 30
-    },
-    {
       "domain": "consulta.si",
-      "count": 30
-    },
-    {
-      "domain": "jzkk.si",
-      "count": 30
-    },
-    {
-      "domain": "kamkolo.si",
-      "count": 30
-    },
-    {
-      "domain": "velikaplanina.si",
-      "count": 30
-    },
-    {
-      "domain": "visitkamnik.com",
-      "count": 30
-    },
-    {
-      "domain": "arcgis.com",
-      "count": 30
-    },
-    {
-      "domain": "ekosklad.si",
-      "count": 30
-    },
-    {
-      "domain": "europeanbestdestinations.com",
-      "count": 30
-    },
-    {
-      "domain": "skupnostobcin.si",
-      "count": 30
-    },
-    {
-      "domain": "traffistat.si",
       "count": 30
     }
   ],
   "relationship_types": {
-    "editorial_link": 554,
+    "editorial_link": 551,
     "image_or_media_dependency": 92,
     "font_or_preload_dependency": 16,
-    "script_dependency": 116,
-    "stylesheet_dependency": 100,
-    "form_destination": 46
+    "script_dependency": 115,
+    "stylesheet_dependency": 98,
+    "form_destination": 45
   },
-  "generated_at": "2026-12-19T17:23:55.195272+00:00"
+  "generated_at": "2026-12-23T05:41:31.172260+00:00"
 }
