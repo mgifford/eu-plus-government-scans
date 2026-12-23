@@ -5,14 +5,14 @@ layout: page
 
 <!-- ACCESSIBILITY_STATS_START -->
 
-_Stats as of 2026-12-23 16:34 UTC — last scan: 2026-12-23_
+_Stats as of 2026-12-23 17:08 UTC — last scan: 2026-12-23_
 
-**662** scan batches run
+**663** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
 **82,735** of **87,690** scanned pages were reachable (**94.3%**)
-**43,260** of **82,735** reachable pages have an accessibility statement (**52.3%**)
-**38,235** pages have the statement link in the footer (**88.4%** of pages with a statement)
+**43,261** of **82,735** reachable pages have an accessibility statement (**52.3%**)
+**38,242** pages have the statement link in the footer (**88.4%** of pages with a statement)
 
 📥 Machine-readable results are available as the [accessibility-data.json artifact (machine-readable JSON)](https://github.com/mgifford/eu-plus-government-scans/actions/workflows/generate-scan-progress.yml).
 
@@ -36,7 +36,7 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 | Estonia | 401 | 401 | 390 | 153 | 80 | 39.2% | Aug 2026 – Nov 2026 |
 | Finland | 199 | 199 | 189 | 135 | 128 | 71.4% | Aug 2026 – Nov 2026 |
 | France | 10,009 | 10,009 | 9,281 | 5,238 | 5,108 | 56.4% | Aug 2026 – Dec 2026 |
-| Germany | 6,599 | 6,599 | 6,507 | 4,725 | 4,001 | 72.6% | Aug 2026 – Dec 2026 |
+| Germany | 6,599 | 6,599 | 6,507 | 4,726 | 4,008 | 72.6% | Aug 2026 – Dec 2026 |
 | Greece | 1,752 | 1,752 | 1,659 | 473 | 320 | 28.5% | Aug 2026 – Dec 2026 |
 | Hungary | 392 | 392 | 381 | 74 | 61 | 19.4% | Aug 2026 – Nov 2026 |
 | Iceland | 145 | 145 | 143 | 15 | 5 | 10.5% | Aug 2026 – Nov 2026 |
@@ -58,7 +58,7 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 | Sweden | 1,702 | 1,702 | 1,633 | 977 | 892 | 59.8% | Aug 2026 – Dec 2026 |
 | Switzerland | 2,123 | 2,123 | 2,085 | 1,038 | 1,037 | 49.8% | Aug 2026 – Dec 2026 |
 | United Kingdom | 19,511 | 19,511 | 18,759 | 11,878 | 11,239 | 63.3% | Aug 2026 – Dec 2026 |
-| **Total** | **87,696** | **87,696** | **82,741** | **43,266** | **38,241** | **52.3%** | — |
+| **Total** | **87,696** | **87,696** | **82,741** | **43,267** | **38,248** | **52.3%** | — |
 
 > **Statement %** is the percentage of *reachable* pages that contain at least one link to an accessibility statement.
 
