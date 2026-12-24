@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:26:01.244293+00:00",
+  "generated_at": "2026-12-24T23:20:28.349724+00:00",
   "metric": "Share of a country's scanned government domains that load at least one asset from the service.",
   "dependency_types": [
     "font_or_preload_dependency",
@@ -21,7 +21,7 @@
     {
       "country_code": "FRANCE",
       "country": "France",
-      "scanned_domains": 670
+      "scanned_domains": 671
     },
     {
       "country_code": "PORTUGAL",
@@ -71,7 +71,7 @@
     {
       "country_code": "DENMARK",
       "country": "Denmark",
-      "scanned_domains": 79
+      "scanned_domains": 78
     },
     {
       "country_code": "NETHERLANDS",
@@ -178,7 +178,7 @@
     {
       "service": "googletagmanager.com",
       "countries": 32,
-      "domains": 2767
+      "domains": 2766
     },
     {
       "service": "gstatic.com",
@@ -193,7 +193,7 @@
     {
       "service": "jsdelivr.net",
       "countries": 31,
-      "domains": 1219
+      "domains": 1220
     },
     {
       "service": "fontawesome.com",
@@ -208,12 +208,12 @@
     {
       "service": "jquery.com",
       "countries": 30,
-      "domains": 625
+      "domains": 624
     },
     {
       "service": "unpkg.com",
       "countries": 29,
-      "domains": 675
+      "domains": 674
     },
     {
       "service": "bootstrapcdn.com",
@@ -263,7 +263,7 @@
     {
       "service": "fbcdn.net",
       "countries": 18,
-      "domains": 107
+      "domains": 108
     },
     {
       "service": "cloudfront.net",
@@ -597,7 +597,7 @@
       "country": "France",
       "service": "googleapis.com",
       "domains": 226,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 33.7
     },
     {
@@ -605,7 +605,7 @@
       "country": "France",
       "service": "googletagmanager.com",
       "domains": 90,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 13.4
     },
     {
@@ -613,7 +613,7 @@
       "country": "France",
       "service": "gstatic.com",
       "domains": 114,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 17.0
     },
     {
@@ -621,15 +621,15 @@
       "country": "France",
       "service": "cloudflare.com",
       "domains": 115,
-      "scanned_domains": 670,
-      "percent": 17.2
+      "scanned_domains": 671,
+      "percent": 17.1
     },
     {
       "country_code": "FRANCE",
       "country": "France",
       "service": "jsdelivr.net",
       "domains": 88,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 13.1
     },
     {
@@ -637,7 +637,7 @@
       "country": "France",
       "service": "fontawesome.com",
       "domains": 57,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 8.5
     },
     {
@@ -645,7 +645,7 @@
       "country": "France",
       "service": "google.com",
       "domains": 90,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 13.4
     },
     {
@@ -653,7 +653,7 @@
       "country": "France",
       "service": "jquery.com",
       "domains": 47,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 7.0
     },
     {
@@ -661,7 +661,7 @@
       "country": "France",
       "service": "unpkg.com",
       "domains": 68,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 10.1
     },
     {
@@ -669,7 +669,7 @@
       "country": "France",
       "service": "bootstrapcdn.com",
       "domains": 71,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 10.6
     },
     {
@@ -677,7 +677,7 @@
       "country": "France",
       "service": "typekit.net",
       "domains": 31,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 4.6
     },
     {
@@ -685,7 +685,7 @@
       "country": "France",
       "service": "cookiebot.com",
       "domains": 4,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 0.6
     },
     {
@@ -693,7 +693,7 @@
       "country": "France",
       "service": "facebook.com",
       "domains": 10,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 1.5
     },
     {
@@ -701,7 +701,7 @@
       "country": "France",
       "service": "facebook.net",
       "domains": 11,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 1.6
     },
     {
@@ -709,7 +709,7 @@
       "country": "France",
       "service": "amazonaws.com",
       "domains": 12,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 1.8
     },
     {
@@ -717,7 +717,7 @@
       "country": "France",
       "service": "addtoany.com",
       "domains": 29,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 4.3
     },
     {
@@ -725,7 +725,7 @@
       "country": "France",
       "service": "arcgis.com",
       "domains": 5,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 0.7
     },
     {
@@ -733,7 +733,7 @@
       "country": "France",
       "service": "cdn-cookieyes.com",
       "domains": 1,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 0.1
     },
     {
@@ -741,7 +741,7 @@
       "country": "France",
       "service": "fbcdn.net",
       "domains": 12,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 1.8
     },
     {
@@ -749,7 +749,7 @@
       "country": "France",
       "service": "cloudfront.net",
       "domains": 12,
-      "scanned_domains": 670,
+      "scanned_domains": 671,
       "percent": 1.8
     },
     {
@@ -924,9 +924,9 @@
       "country_code": "GREECE",
       "country": "Greece",
       "service": "googletagmanager.com",
-      "domains": 143,
+      "domains": 142,
       "scanned_domains": 373,
-      "percent": 38.3
+      "percent": 38.1
     },
     {
       "country_code": "GREECE",
@@ -948,9 +948,9 @@
       "country_code": "GREECE",
       "country": "Greece",
       "service": "jsdelivr.net",
-      "domains": 61,
+      "domains": 60,
       "scanned_domains": 373,
-      "percent": 16.4
+      "percent": 16.1
     },
     {
       "country_code": "GREECE",
@@ -980,9 +980,9 @@
       "country_code": "GREECE",
       "country": "Greece",
       "service": "unpkg.com",
-      "domains": 23,
+      "domains": 22,
       "scanned_domains": 373,
-      "percent": 6.2
+      "percent": 5.9
     },
     {
       "country_code": "GREECE",
@@ -1060,9 +1060,9 @@
       "country_code": "GREECE",
       "country": "Greece",
       "service": "fbcdn.net",
-      "domains": 1,
+      "domains": 2,
       "scanned_domains": 373,
-      "percent": 0.3
+      "percent": 0.5
     },
     {
       "country_code": "GREECE",
@@ -1612,9 +1612,9 @@
       "country_code": "CANADA",
       "country": "Canada",
       "service": "jquery.com",
-      "domains": 23,
+      "domains": 22,
       "scanned_domains": 198,
-      "percent": 11.6
+      "percent": 11.1
     },
     {
       "country_code": "CANADA",
@@ -1908,9 +1908,9 @@
       "country_code": "LATVIA",
       "country": "Latvia",
       "service": "jsdelivr.net",
-      "domains": 17,
+      "domains": 19,
       "scanned_domains": 142,
-      "percent": 12.0
+      "percent": 13.4
     },
     {
       "country_code": "LATVIA",
@@ -2196,80 +2196,80 @@
       "country_code": "DENMARK",
       "country": "Denmark",
       "service": "googleapis.com",
-      "domains": 26,
-      "scanned_domains": 79,
-      "percent": 32.9
+      "domains": 25,
+      "scanned_domains": 78,
+      "percent": 32.1
     },
     {
       "country_code": "DENMARK",
       "country": "Denmark",
       "service": "googletagmanager.com",
       "domains": 1,
-      "scanned_domains": 79,
+      "scanned_domains": 78,
       "percent": 1.3
     },
     {
       "country_code": "DENMARK",
       "country": "Denmark",
       "service": "gstatic.com",
-      "domains": 14,
-      "scanned_domains": 79,
-      "percent": 17.7
+      "domains": 13,
+      "scanned_domains": 78,
+      "percent": 16.7
     },
     {
       "country_code": "DENMARK",
       "country": "Denmark",
       "service": "cloudflare.com",
       "domains": 13,
-      "scanned_domains": 79,
-      "percent": 16.5
+      "scanned_domains": 78,
+      "percent": 16.7
     },
     {
       "country_code": "DENMARK",
       "country": "Denmark",
       "service": "jsdelivr.net",
       "domains": 6,
-      "scanned_domains": 79,
-      "percent": 7.6
+      "scanned_domains": 78,
+      "percent": 7.7
     },
     {
       "country_code": "DENMARK",
       "country": "Denmark",
       "service": "fontawesome.com",
       "domains": 2,
-      "scanned_domains": 79,
-      "percent": 2.5
+      "scanned_domains": 78,
+      "percent": 2.6
     },
     {
       "country_code": "DENMARK",
       "country": "Denmark",
       "service": "google.com",
       "domains": 6,
-      "scanned_domains": 79,
-      "percent": 7.6
+      "scanned_domains": 78,
+      "percent": 7.7
     },
     {
       "country_code": "DENMARK",
       "country": "Denmark",
       "service": "jquery.com",
       "domains": 9,
-      "scanned_domains": 79,
-      "percent": 11.4
+      "scanned_domains": 78,
+      "percent": 11.5
     },
     {
       "country_code": "DENMARK",
       "country": "Denmark",
       "service": "unpkg.com",
       "domains": 9,
-      "scanned_domains": 79,
-      "percent": 11.4
+      "scanned_domains": 78,
+      "percent": 11.5
     },
     {
       "country_code": "DENMARK",
       "country": "Denmark",
       "service": "bootstrapcdn.com",
       "domains": 3,
-      "scanned_domains": 79,
+      "scanned_domains": 78,
       "percent": 3.8
     },
     {
@@ -2277,7 +2277,7 @@
       "country": "Denmark",
       "service": "typekit.net",
       "domains": 4,
-      "scanned_domains": 79,
+      "scanned_domains": 78,
       "percent": 5.1
     },
     {
@@ -2285,15 +2285,15 @@
       "country": "Denmark",
       "service": "cookiebot.com",
       "domains": 9,
-      "scanned_domains": 79,
-      "percent": 11.4
+      "scanned_domains": 78,
+      "percent": 11.5
     },
     {
       "country_code": "DENMARK",
       "country": "Denmark",
       "service": "facebook.com",
       "domains": 0,
-      "scanned_domains": 79,
+      "scanned_domains": 78,
       "percent": 0.0
     },
     {
@@ -2301,7 +2301,7 @@
       "country": "Denmark",
       "service": "facebook.net",
       "domains": 1,
-      "scanned_domains": 79,
+      "scanned_domains": 78,
       "percent": 1.3
     },
     {
@@ -2309,7 +2309,7 @@
       "country": "Denmark",
       "service": "amazonaws.com",
       "domains": 1,
-      "scanned_domains": 79,
+      "scanned_domains": 78,
       "percent": 1.3
     },
     {
@@ -2317,7 +2317,7 @@
       "country": "Denmark",
       "service": "addtoany.com",
       "domains": 0,
-      "scanned_domains": 79,
+      "scanned_domains": 78,
       "percent": 0.0
     },
     {
@@ -2325,7 +2325,7 @@
       "country": "Denmark",
       "service": "arcgis.com",
       "domains": 0,
-      "scanned_domains": 79,
+      "scanned_domains": 78,
       "percent": 0.0
     },
     {
@@ -2333,7 +2333,7 @@
       "country": "Denmark",
       "service": "cdn-cookieyes.com",
       "domains": 0,
-      "scanned_domains": 79,
+      "scanned_domains": 78,
       "percent": 0.0
     },
     {
@@ -2341,7 +2341,7 @@
       "country": "Denmark",
       "service": "fbcdn.net",
       "domains": 1,
-      "scanned_domains": 79,
+      "scanned_domains": 78,
       "percent": 1.3
     },
     {
@@ -2349,16 +2349,16 @@
       "country": "Denmark",
       "service": "cloudfront.net",
       "domains": 1,
-      "scanned_domains": 79,
+      "scanned_domains": 78,
       "percent": 1.3
     },
     {
       "country_code": "NETHERLANDS",
       "country": "Netherlands",
       "service": "googleapis.com",
-      "domains": 20,
+      "domains": 21,
       "scanned_domains": 70,
-      "percent": 28.6
+      "percent": 30.0
     },
     {
       "country_code": "NETHERLANDS",
@@ -2372,9 +2372,9 @@
       "country_code": "NETHERLANDS",
       "country": "Netherlands",
       "service": "gstatic.com",
-      "domains": 17,
+      "domains": 18,
       "scanned_domains": 70,
-      "percent": 24.3
+      "percent": 25.7
     },
     {
       "country_code": "NETHERLANDS",

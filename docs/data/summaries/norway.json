@@ -17,7 +17,7 @@
     },
     {
       "domain": "nve.no",
-      "count": 898
+      "count": 903
     },
     {
       "domain": "vegvesen.no",
@@ -163,7 +163,7 @@
     },
     {
       "domain": "nve.no",
-      "count": 406
+      "count": 409
     },
     {
       "domain": "uustatus.no",
@@ -171,7 +171,7 @@
     },
     {
       "domain": "googleapis.com",
-      "count": 371
+      "count": 372
     },
     {
       "domain": "nav.no",
@@ -227,7 +227,7 @@
     },
     {
       "domain": "plausible.io",
-      "count": 189
+      "count": 190
     },
     {
       "domain": "google.com",
@@ -350,5 +350,5 @@
     "form_destination": 44,
     "script_dependency": 194
   },
-  "generated_at": "2026-12-21T04:51:41.067015+00:00"
+  "generated_at": "2026-12-24T05:48:21.062159+00:00"
 }

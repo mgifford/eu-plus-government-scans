@@ -5,7 +5,7 @@
   "top_source_domains": [
     {
       "domain": "zagreb.hr",
-      "count": 3003
+      "count": 3089
     },
     {
       "domain": "gov.hr",
@@ -33,7 +33,7 @@
     },
     {
       "domain": "sabor.hr",
-      "count": 563
+      "count": 588
     },
     {
       "domain": "pozega.hr",
@@ -126,12 +126,12 @@
   ],
   "top_target_domains": [
     {
-      "domain": "gov.hr",
-      "count": 1484
+      "domain": "zagreb.hr",
+      "count": 1497
     },
     {
-      "domain": "zagreb.hr",
-      "count": 1455
+      "domain": "gov.hr",
+      "count": 1490
     },
     {
       "domain": "rijeka.hr",
@@ -139,11 +139,11 @@
     },
     {
       "domain": "facebook.com",
-      "count": 641
+      "count": 642
     },
     {
       "domain": "googletagmanager.com",
-      "count": 561
+      "count": 566
     },
     {
       "domain": "skole.hr",
@@ -155,19 +155,19 @@
     },
     {
       "domain": "youtube.com",
-      "count": 410
+      "count": 411
     },
     {
       "domain": "hzjz.hr",
       "count": 400
     },
     {
-      "domain": "instagram.com",
-      "count": 336
+      "domain": "sabor.hr",
+      "count": 344
     },
     {
-      "domain": "sabor.hr",
-      "count": 330
+      "domain": "instagram.com",
+      "count": 337
     },
     {
       "domain": "hzzo.hr",
@@ -191,7 +191,7 @@
     },
     {
       "domain": "arcgis.com",
-      "count": 234
+      "count": 240
     },
     {
       "domain": "jsdelivr.net",
@@ -203,11 +203,11 @@
     },
     {
       "domain": "google.com",
-      "count": 210
+      "count": 211
     },
     {
       "domain": "linkedin.com",
-      "count": 205
+      "count": 206
     },
     {
       "domain": "koprivnica.hr",
@@ -251,7 +251,7 @@
     },
     {
       "domain": "tiktok.com",
-      "count": 107
+      "count": 108
     },
     {
       "domain": "split.hr",
@@ -282,32 +282,32 @@
       "count": 72
     },
     {
+      "domain": "nn.hr",
+      "count": 70
+    },
+    {
       "domain": "flickr.com",
       "count": 69
     },
     {
       "domain": "x.com",
-      "count": 68
-    },
-    {
-      "domain": "nn.hr",
-      "count": 68
+      "count": 69
     },
     {
       "domain": "usud.hr",
-      "count": 67
+      "count": 69
     },
     {
       "domain": "pravosudje.hr",
       "count": 66
     },
     {
-      "domain": "mingo.hr",
-      "count": 65
+      "domain": "omoguru.com",
+      "count": 66
     },
     {
-      "domain": "omoguru.com",
-      "count": 64
+      "domain": "mingo.hr",
+      "count": 66
     },
     {
       "domain": "gtranslate.net",
@@ -334,5 +334,5 @@
     "script_dependency": 165,
     "stylesheet_dependency": 122
   },
-  "generated_at": "2026-12-21T15:09:07.238246+00:00"
+  "generated_at": "2026-12-24T14:08:24.074308+00:00"
 }

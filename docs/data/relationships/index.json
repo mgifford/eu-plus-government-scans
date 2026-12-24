@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T23:25:53.147234+00:00",
+  "generated_at": "2026-12-24T23:20:22.799584+00:00",
   "shard_max_bytes": 33554432,
-  "total_rows": 342935,
-  "total_bytes": 203404520,
+  "total_rows": 343382,
+  "total_bytes": 203533984,
   "shards": [
     {
       "file": "app.001.jsonl",
@@ -43,8 +43,8 @@
     {
       "file": "ca.001.jsonl",
       "group": "ca",
-      "rows": 13798,
-      "bytes": 8557578
+      "rows": 13850,
+      "bytes": 8464819
     },
     {
       "file": "cat.001.jsonl",
@@ -74,7 +74,7 @@
       "file": "com.001.jsonl",
       "group": "com",
       "rows": 484,
-      "bytes": 285186
+      "bytes": 285712
     },
     {
       "file": "cy.001.jsonl",
@@ -103,8 +103,8 @@
     {
       "file": "dk.001.jsonl",
       "group": "dk",
-      "rows": 4586,
-      "bytes": 2692950
+      "rows": 4620,
+      "bytes": 2709273
     },
     {
       "file": "ee.001.jsonl",
@@ -139,14 +139,14 @@
     {
       "file": "fr.001.jsonl",
       "group": "fr",
-      "rows": 32356,
-      "bytes": 21232728
+      "rows": 32658,
+      "bytes": 21410656
     },
     {
       "file": "frl.001.jsonl",
       "group": "frl",
-      "rows": 20,
-      "bytes": 10178
+      "rows": 21,
+      "bytes": 10629
     },
     {
       "file": "gal.001.jsonl",
@@ -157,14 +157,14 @@
     {
       "file": "gr.001.jsonl",
       "group": "gr",
-      "rows": 9181,
-      "bytes": 5041727
+      "rows": 9215,
+      "bytes": 5060359
     },
     {
       "file": "hr.001.jsonl",
       "group": "hr",
       "rows": 1396,
-      "bytes": 733980
+      "bytes": 730843
     },
     {
       "file": "hu.001.jsonl",
@@ -223,8 +223,8 @@
     {
       "file": "lv.001.jsonl",
       "group": "lv",
-      "rows": 3545,
-      "bytes": 2019180
+      "rows": 3549,
+      "bytes": 2021413
     },
     {
       "file": "madrid.001.jsonl",
@@ -254,7 +254,7 @@
       "file": "nc.001.jsonl",
       "group": "nc",
       "rows": 12,
-      "bytes": 6215
+      "bytes": 6217
     },
     {
       "file": "net.001.jsonl",
@@ -265,8 +265,8 @@
     {
       "file": "nl.001.jsonl",
       "group": "nl",
-      "rows": 3179,
-      "bytes": 1734005
+      "rows": 3199,
+      "bytes": 1743217
     },
     {
       "file": "no.001.jsonl",
@@ -314,7 +314,7 @@
       "file": "ro.001.jsonl",
       "group": "ro",
       "rows": 1664,
-      "bytes": 982714
+      "bytes": 982767
     },
     {
       "file": "sap.001.jsonl",

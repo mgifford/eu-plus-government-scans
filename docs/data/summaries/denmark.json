@@ -1,6 +1,6 @@
 {
   "country_code": "DENMARK",
-  "total_relationships": 4264,
+  "total_relationships": 4272,
   "total_source_domains": 87,
   "top_source_domains": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "domain": "aarhus.dk",
-      "count": 14455
+      "count": 14499
     },
     {
       "domain": "um.dk",
@@ -17,7 +17,7 @@
     },
     {
       "domain": "rm.dk",
-      "count": 5802
+      "count": 5807
     },
     {
       "domain": "vejle.dk",
@@ -45,7 +45,7 @@
     },
     {
       "domain": "viborg.dk",
-      "count": 1603
+      "count": 1609
     },
     {
       "domain": "roskilde.dk",
@@ -57,23 +57,27 @@
     },
     {
       "domain": "ballerup.dk",
-      "count": 1329
+      "count": 1440
     },
     {
       "domain": "randers.dk",
-      "count": 1314
+      "count": 1316
     },
     {
       "domain": "hjoerring.dk",
       "count": 1187
     },
     {
-      "domain": "holbaek.dk",
-      "count": 1124
+      "domain": "forsvaret.dk",
+      "count": 1178
     },
     {
-      "domain": "forsvaret.dk",
-      "count": 987
+      "domain": "holbaek.dk",
+      "count": 1166
+    },
+    {
+      "domain": "sonderborg.dk",
+      "count": 809
     },
     {
       "domain": "fredericia.dk",
@@ -81,19 +85,19 @@
     },
     {
       "domain": "digst.dk",
-      "count": 720
-    },
-    {
-      "domain": "sonderborg.dk",
-      "count": 697
+      "count": 732
     },
     {
       "domain": "skanderborg.dk",
-      "count": 625
+      "count": 732
     },
     {
       "domain": "politi.dk",
-      "count": 579
+      "count": 657
+    },
+    {
+      "domain": "em.dk",
+      "count": 565
     },
     {
       "domain": "borger.dk",
@@ -101,107 +105,103 @@
     },
     {
       "domain": "holstebro.dk",
-      "count": 477
-    },
-    {
-      "domain": "em.dk",
-      "count": 463
+      "count": 555
     },
     {
       "domain": "skat.dk",
-      "count": 462
+      "count": 555
     },
     {
       "domain": "uvm.dk",
-      "count": 455
+      "count": 547
     },
     {
       "domain": "fm.dk",
-      "count": 428
-    },
-    {
-      "domain": "slagelse.dk",
-      "count": 413
+      "count": 468
     },
     {
       "domain": "svendborg.dk",
-      "count": 401
+      "count": 452
     },
     {
-      "domain": "rsyd.dk",
-      "count": 395
+      "domain": "slagelse.dk",
+      "count": 442
     },
     {
       "domain": "fmn.dk",
-      "count": 345
+      "count": 414
     },
     {
-      "domain": "bm.dk",
-      "count": 333
+      "domain": "rsyd.dk",
+      "count": 398
     },
     {
       "domain": "esbjerg.dk",
-      "count": 330
-    },
-    {
-      "domain": "at.dk",
-      "count": 329
+      "count": 396
     },
     {
       "domain": "naestved.dk",
-      "count": 327
+      "count": 381
+    },
+    {
+      "domain": "bm.dk",
+      "count": 370
     },
     {
       "domain": "fvm.dk",
-      "count": 318
+      "count": 368
     },
     {
       "domain": "stps.dk",
-      "count": 308
+      "count": 361
+    },
+    {
+      "domain": "at.dk",
+      "count": 354
+    },
+    {
+      "domain": "stm.dk",
+      "count": 342
+    },
+    {
+      "domain": "aalborg.dk",
+      "count": 322
+    },
+    {
+      "domain": "mssb.dk",
+      "count": 303
     },
     {
       "domain": "odense.dk",
       "count": 296
     },
     {
-      "domain": "stm.dk",
-      "count": 285
-    },
-    {
-      "domain": "aalborg.dk",
-      "count": 275
-    },
-    {
-      "domain": "mssb.dk",
-      "count": 250
-    },
-    {
-      "domain": "virk.dk",
-      "count": 238
-    },
-    {
       "domain": "svmn.dk",
-      "count": 232
-    },
-    {
-      "domain": "nemkonto.dk",
-      "count": 230
-    },
-    {
-      "domain": "koege.dk",
-      "count": 229
+      "count": 290
     },
     {
       "domain": "bltm.dk",
-      "count": 228
+      "count": 288
     },
     {
-      "domain": "aabenraa.dk",
-      "count": 225
+      "domain": "nemkonto.dk",
+      "count": 276
+    },
+    {
+      "domain": "koege.dk",
+      "count": 267
     },
     {
       "domain": "regionsjaelland.dk",
-      "count": 220
+      "count": 264
+    },
+    {
+      "domain": "sikkerdigital.dk",
+      "count": 258
+    },
+    {
+      "domain": "mitid.dk",
+      "count": 254
     }
   ],
   "top_target_domains": [
@@ -211,11 +211,11 @@
     },
     {
       "domain": "aarhus.dk",
-      "count": 7010
+      "count": 7031
     },
     {
       "domain": "digst.dk",
-      "count": 5528
+      "count": 5672
     },
     {
       "domain": "um.dk",
@@ -223,35 +223,35 @@
     },
     {
       "domain": "rm.dk",
-      "count": 3050
+      "count": 3055
     },
     {
       "domain": "facebook.com",
-      "count": 2958
+      "count": 3029
     },
     {
       "domain": "cookieinformation.com",
-      "count": 2587
+      "count": 2623
     },
     {
       "domain": "linkedin.com",
-      "count": 2372
+      "count": 2458
     },
     {
       "domain": "cloudflare.com",
-      "count": 2177
+      "count": 2200
     },
     {
       "domain": "cludo.com",
-      "count": 1950
+      "count": 1977
     },
     {
       "domain": "borger.dk",
-      "count": 1677
+      "count": 1704
     },
     {
       "domain": "aspnetcdn.com",
-      "count": 1559
+      "count": 1573
     },
     {
       "domain": "rn.dk",
@@ -259,7 +259,7 @@
     },
     {
       "domain": "instagram.com",
-      "count": 1505
+      "count": 1546
     },
     {
       "domain": "vejle.dk",
@@ -275,7 +275,7 @@
     },
     {
       "domain": "cookiebot.com",
-      "count": 1132
+      "count": 1144
     },
     {
       "domain": "gentofte.dk",
@@ -286,28 +286,28 @@
       "count": 1102
     },
     {
-      "domain": "google.com",
-      "count": 1063
+      "domain": "googleapis.com",
+      "count": 1081
     },
     {
-      "domain": "googleapis.com",
-      "count": 1043
+      "domain": "google.com",
+      "count": 1080
     },
     {
       "domain": "dreambroker.com",
-      "count": 1032
-    },
-    {
-      "domain": "viborg.dk",
-      "count": 944
+      "count": 1033
     },
     {
       "domain": "twitter.com",
-      "count": 912
+      "count": 959
+    },
+    {
+      "domain": "viborg.dk",
+      "count": 947
     },
     {
       "domain": "cookiebot.eu",
-      "count": 789
+      "count": 816
     },
     {
       "domain": "hjoerring.dk",
@@ -323,7 +323,7 @@
     },
     {
       "domain": "silktide.com",
-      "count": 705
+      "count": 713
     },
     {
       "domain": "typekit.net",
@@ -331,31 +331,35 @@
     },
     {
       "domain": "apple.com",
-      "count": 688
-    },
-    {
-      "domain": "gstatic.com",
-      "count": 614
-    },
-    {
-      "domain": "randers.dk",
-      "count": 595
+      "count": 690
     },
     {
       "domain": "ballerup.dk",
-      "count": 585
+      "count": 636
+    },
+    {
+      "domain": "gstatic.com",
+      "count": 624
+    },
+    {
+      "domain": "randers.dk",
+      "count": 597
     },
     {
       "domain": "monsido.com",
-      "count": 502
+      "count": 510
     },
     {
       "domain": "siteimproveanalytics.com",
-      "count": 493
+      "count": 507
+    },
+    {
+      "domain": "forsvaret.dk",
+      "count": 489
     },
     {
       "domain": "unpkg.com",
-      "count": 471
+      "count": 480
     },
     {
       "domain": "twentythree.com",
@@ -363,15 +367,15 @@
     },
     {
       "domain": "holbaek.dk",
-      "count": 432
-    },
-    {
-      "domain": "forsvaret.dk",
-      "count": 410
+      "count": 441
     },
     {
       "domain": "gopublic.dk",
-      "count": 364
+      "count": 435
+    },
+    {
+      "domain": "skat.dk",
+      "count": 378
     },
     {
       "domain": "denmark.dk",
@@ -379,40 +383,36 @@
     },
     {
       "domain": "virk.dk",
-      "count": 320
-    },
-    {
-      "domain": "skat.dk",
-      "count": 315
-    },
-    {
-      "domain": "siteimprove.com",
-      "count": 294
+      "count": 336
     },
     {
       "domain": "skanderborg.dk",
-      "count": 287
+      "count": 328
+    },
+    {
+      "domain": "siteimprove.com",
+      "count": 306
     },
     {
       "domain": "aula.dk",
-      "count": 281
+      "count": 282
+    },
+    {
+      "domain": "politi.dk",
+      "count": 282
     },
     {
       "domain": "microsoft.com",
       "count": 269
-    },
-    {
-      "domain": "septima.dk",
-      "count": 264
     }
   ],
   "relationship_types": {
-    "editorial_link": 1983,
-    "form_destination": 339,
-    "image_or_media_dependency": 481,
-    "script_dependency": 758,
-    "stylesheet_dependency": 579,
-    "font_or_preload_dependency": 124
+    "editorial_link": 1990,
+    "form_destination": 340,
+    "image_or_media_dependency": 482,
+    "script_dependency": 759,
+    "stylesheet_dependency": 578,
+    "font_or_preload_dependency": 123
   },
-  "generated_at": "2026-12-20T17:42:04.550710+00:00"
+  "generated_at": "2026-12-24T05:48:21.150983+00:00"
 }
