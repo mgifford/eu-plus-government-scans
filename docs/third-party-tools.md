@@ -5,14 +5,14 @@ layout: page
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-25 07:18 UTC — last scan: 2026-12-24_
+_Stats as of 2026-12-25 07:51 UTC — last scan: 2026-12-25_
 
-**652** scan batches run
+**653** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
 **82,579** of **87,690** scanned pages were reachable (**94.2%**)
 **40,476** reachable pages loaded at least one third-party script (**49.0%** of reachable)
-**45,782** known third-party service loads identified
+**45,756** known third-party service loads identified
 **26** unique known services across **17** categories
 
 ---
@@ -43,7 +43,7 @@ _Stats as of 2026-12-25 07:18 UTC — last scan: 2026-12-24_
 | Malta | 610 | 610 | 595 | 467 | 124 | 78.5 | 20.8 | 2026-11-28 |
 | Netherlands | 945 | 945 | 916 | 378 | 269 | 41.3 | 29.4 | 2026-12-07 |
 | Norway | 249 | 249 | 244 | 137 | 106 | 56.1 | 43.4 | 2026-11-28 |
-| Poland | 14,951 | 14,951 | 13,777 | 7,338 | 9,748 | 53.3 | 70.8 | 2026-12-22 |
+| Poland | 14,951 | 14,951 | 13,777 | 7,338 | 9,722 | 53.3 | 70.6 | 2026-12-25 |
 | Portugal | 3,508 | 3,508 | 3,252 | 1,376 | 2,140 | 42.3 | 65.8 | 2026-12-21 |
 | Cyprus | 29 | 29 | 29 | 19 | 21 | 65.5 | 72.4 | 2026-11-28 |
 | Romania | 807 | 807 | 352 | 256 | 255 | 72.7 | 72.4 | 2026-12-14 |
@@ -62,11 +62,11 @@ _Stats as of 2026-12-25 07:18 UTC — last scan: 2026-12-24_
 
 | # | Service | Loads |
 |--:|---------|------:|
-| 1 | Google Analytics (GA4) | **8,477** |
-| 2 | cdnjs (Cloudflare CDN) | **7,696** |
-| 3 | jsDelivr CDN | **5,987** |
-| 4 | Google reCAPTCHA | **4,890** |
-| 5 | Google Tag Manager | **4,236** |
+| 1 | Google Analytics (GA4) | **8,474** |
+| 2 | cdnjs (Cloudflare CDN) | **7,693** |
+| 3 | jsDelivr CDN | **5,985** |
+| 4 | Google reCAPTCHA | **4,886** |
+| 5 | Google Tag Manager | **4,234** |
 | 6 | Google Hosted Libraries | **3,196** |
 | 7 | unpkg CDN | **2,868** |
 | 8 | jQuery | **2,280** |
@@ -77,7 +77,7 @@ _Stats as of 2026-12-25 07:18 UTC — last scan: 2026-12-24_
 | 13 | Facebook Pixel | **435** |
 | 14 | CookieInformation | **396** |
 | 15 | OneTrust | **304** |
-| 16 | Cloudflare Turnstile / Challenge | **263** |
+| 16 | Cloudflare Turnstile / Challenge | **251** |
 | 17 | Sentry | **225** |
 | 18 | Google Analytics (Universal) | **85** |
 | 19 | Usercentrics | **58** |
@@ -87,11 +87,11 @@ _Stats as of 2026-12-25 07:18 UTC — last scan: 2026-12-24_
 
 | # | Service | Reachable Pages | Prevalence of Reachable Pages |
 |--:|---------|----------------:|------------------------------:|
-| 1 | Google Analytics (GA4) | **8,272** | **44.1%** |
-| 2 | Google reCAPTCHA | **4,619** | **24.6%** |
+| 1 | Google Analytics (GA4) | **8,269** | **44.1%** |
+| 2 | Google reCAPTCHA | **4,613** | **24.6%** |
 | 3 | Google Tag Manager | **4,057** | **21.6%** |
-| 4 | jsDelivr CDN | **4,056** | **21.6%** |
-| 5 | cdnjs (Cloudflare CDN) | **3,874** | **20.7%** |
+| 4 | jsDelivr CDN | **4,054** | **21.6%** |
+| 5 | cdnjs (Cloudflare CDN) | **3,871** | **20.6%** |
 | 6 | Google Hosted Libraries | **2,913** | **15.5%** |
 | 7 | unpkg CDN | **2,194** | **11.7%** |
 | 8 | jQuery | **1,919** | **10.2%** |
@@ -101,7 +101,7 @@ _Stats as of 2026-12-25 07:18 UTC — last scan: 2026-12-24_
 | 12 | Adobe Dynamic Tag Management / Launch | **505** | **2.7%** |
 | 13 | Facebook Pixel | **421** | **2.2%** |
 | 14 | CookieInformation | **396** | **2.1%** |
-| 15 | Cloudflare Turnstile / Challenge | **260** | **1.4%** |
+| 15 | Cloudflare Turnstile / Challenge | **248** | **1.3%** |
 | 16 | Sentry | **210** | **1.1%** |
 | 17 | OneTrust | **206** | **1.1%** |
 | 18 | Google Analytics (Universal) | **84** | **0.4%** |
@@ -112,12 +112,12 @@ _Stats as of 2026-12-25 07:18 UTC — last scan: 2026-12-24_
 
 | # | Category | Loads |
 |--:|----------|------:|
-| 1 | CDN | **19,747** |
-| 2 | Analytics | **9,585** |
+| 1 | CDN | **19,742** |
+| 2 | Analytics | **9,582** |
 | 3 | JavaScript Library | **5,476** |
-| 4 | Security | **5,153** |
-| 5 | CAPTCHA | **4,890** |
-| 6 | Tag Manager | **4,744** |
+| 4 | Security | **5,137** |
+| 5 | CAPTCHA | **4,886** |
+| 6 | Tag Manager | **4,742** |
 | 7 | Icon Library | **2,012** |
 | 8 | Cookie Consent | **1,560** |
 | 9 | UI Framework | **902** |
@@ -134,7 +134,7 @@ Infrastructure-heavy categories (CDNs, core libraries, and UI assets):
 
 | # | Infrastructure Category | Loads |
 |--:|--------------------------|------:|
-| 1 | CDN | **19,747** |
+| 1 | CDN | **19,742** |
 | 2 | JavaScript Library | **5,476** |
 | 3 | Icon Library | **2,012** |
 | 4 | UI Framework | **902** |
@@ -143,10 +143,10 @@ Policy-relevant categories (tracking, consent, support, and security tooling):
 
 | # | Policy-Relevant Category | Loads |
 |--:|--------------------------|------:|
-| 1 | Analytics | **9,585** |
-| 2 | Security | **5,153** |
-| 3 | CAPTCHA | **4,890** |
-| 4 | Tag Manager | **4,744** |
+| 1 | Analytics | **9,582** |
+| 2 | Security | **5,137** |
+| 3 | CAPTCHA | **4,886** |
+| 4 | Tag Manager | **4,742** |
 | 5 | Cookie Consent | **1,560** |
 | 6 | Advertising | **435** |
 | 7 | Error Tracking | **225** |
