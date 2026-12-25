@@ -5,7 +5,7 @@
   "top_source_domains": [
     {
       "domain": "ostrava.cz",
-      "count": 12275
+      "count": 12376
     },
     {
       "domain": "brno.cz",
@@ -207,7 +207,7 @@
   "top_target_domains": [
     {
       "domain": "ostrava.cz",
-      "count": 6116
+      "count": 6173
     },
     {
       "domain": "brno.cz",
@@ -219,15 +219,15 @@
     },
     {
       "domain": "facebook.com",
-      "count": 1024
+      "count": 1026
     },
     {
       "domain": "googleapis.com",
-      "count": 962
+      "count": 963
     },
     {
       "domain": "instagram.com",
-      "count": 530
+      "count": 531
     },
     {
       "domain": "plzensky-kraj.cz",
@@ -239,15 +239,15 @@
     },
     {
       "domain": "youtube.com",
-      "count": 456
+      "count": 457
+    },
+    {
+      "domain": "mpsv.cz",
+      "count": 455
     },
     {
       "domain": "twitter.com",
       "count": 455
-    },
-    {
-      "domain": "mpsv.cz",
-      "count": 454
     },
     {
       "domain": "psp.cz",
@@ -295,7 +295,7 @@
     },
     {
       "domain": "ovanet.cz",
-      "count": 281
+      "count": 284
     },
     {
       "domain": "mf.gov.cz",
@@ -311,7 +311,7 @@
     },
     {
       "domain": "ostravainfo.cz",
-      "count": 247
+      "count": 248
     },
     {
       "domain": "mfcr.cz",
@@ -326,20 +326,20 @@
       "count": 218
     },
     {
+      "domain": "cookiedatabase.org",
+      "count": 218
+    },
+    {
       "domain": "md.gov.cz",
       "count": 217
     },
     {
-      "domain": "cookiedatabase.org",
-      "count": 216
-    },
-    {
       "domain": "smlouvy.gov.cz",
-      "count": 201
+      "count": 202
     },
     {
       "domain": "portal.gov.cz",
-      "count": 200
+      "count": 202
     },
     {
       "domain": "usti.cz",
@@ -367,7 +367,7 @@
     },
     {
       "domain": "fajnova.cz",
-      "count": 142
+      "count": 144
     },
     {
       "domain": "x.com",
@@ -383,7 +383,7 @@
     },
     {
       "domain": "tenderarena.cz",
-      "count": 123
+      "count": 125
     },
     {
       "domain": "uradprace.cz",
@@ -398,12 +398,12 @@
       "count": 110
     },
     {
-      "domain": "mapbox.com",
-      "count": 104
+      "domain": "cdn-cookieyes.com",
+      "count": 105
     },
     {
-      "domain": "cdn-cookieyes.com",
-      "count": 102
+      "domain": "mapbox.com",
+      "count": 104
     }
   ],
   "relationship_types": {
@@ -414,5 +414,5 @@
     "image_or_media_dependency": 236,
     "font_or_preload_dependency": 75
   },
-  "generated_at": "2026-12-22T14:18:45.844128+00:00"
+  "generated_at": "2026-12-25T23:20:00.254058+00:00"
 }

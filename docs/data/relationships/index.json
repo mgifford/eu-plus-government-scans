@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T23:20:22.799584+00:00",
+  "generated_at": "2026-12-25T23:19:56.838540+00:00",
   "shard_max_bytes": 33554432,
-  "total_rows": 343382,
-  "total_bytes": 203533984,
+  "total_rows": 343471,
+  "total_bytes": 203580794,
   "shards": [
     {
       "file": "app.001.jsonl",
@@ -49,14 +49,14 @@
     {
       "file": "cat.001.jsonl",
       "group": "cat",
-      "rows": 2075,
-      "bytes": 1436523
+      "rows": 2081,
+      "bytes": 1440255
     },
     {
       "file": "ch.001.jsonl",
       "group": "ch",
-      "rows": 7172,
-      "bytes": 4503042
+      "rows": 7206,
+      "bytes": 4523673
     },
     {
       "file": "clinic.001.jsonl",
@@ -92,13 +92,13 @@
       "file": "cz.001.jsonl",
       "group": "cz",
       "rows": 2735,
-      "bytes": 1447490
+      "bytes": 1447492
     },
     {
       "file": "de.001.jsonl",
       "group": "de",
-      "rows": 22889,
-      "bytes": 15840325
+      "rows": 22918,
+      "bytes": 15853353
     },
     {
       "file": "dk.001.jsonl",
@@ -115,8 +115,8 @@
     {
       "file": "es.001.jsonl",
       "group": "es",
-      "rows": 17975,
-      "bytes": 11471684
+      "rows": 17993,
+      "bytes": 11481169
     },
     {
       "file": "eu.001.jsonl",
@@ -127,8 +127,8 @@
     {
       "file": "eus.001.jsonl",
       "group": "eus",
-      "rows": 651,
-      "bytes": 448685
+      "rows": 653,
+      "bytes": 448956
     },
     {
       "file": "fi.001.jsonl",
@@ -200,7 +200,7 @@
       "file": "it.001.jsonl",
       "group": "it",
       "rows": 17000,
-      "bytes": 10996071
+      "bytes": 10996069
     },
     {
       "file": "kh.001.jsonl",
@@ -212,13 +212,13 @@
       "file": "lt.001.jsonl",
       "group": "lt",
       "rows": 559,
-      "bytes": 285724
+      "bytes": 285772
     },
     {
       "file": "lu.001.jsonl",
       "group": "lu",
       "rows": 2209,
-      "bytes": 1351452
+      "bytes": 1351088
     },
     {
       "file": "lv.001.jsonl",
@@ -284,7 +284,7 @@
       "file": "org.001.jsonl",
       "group": "org",
       "rows": 1167,
-      "bytes": 579879
+      "bytes": 579891
     },
     {
       "file": "other.001.jsonl",
@@ -362,7 +362,7 @@
       "file": "swiss.001.jsonl",
       "group": "swiss",
       "rows": 14,
-      "bytes": 8198
+      "bytes": 8165
     },
     {
       "file": "uk.001.jsonl",

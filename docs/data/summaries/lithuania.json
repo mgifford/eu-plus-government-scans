@@ -5,7 +5,7 @@
   "top_source_domains": [
     {
       "domain": "kaunas.lt",
-      "count": 2028
+      "count": 2030
     },
     {
       "domain": "smm.lt",
@@ -71,7 +71,7 @@
   "top_target_domains": [
     {
       "domain": "kaunas.lt",
-      "count": 977
+      "count": 978
     },
     {
       "domain": "smm.lt",
@@ -103,7 +103,7 @@
     },
     {
       "domain": "cloudflare.com",
-      "count": 130
+      "count": 131
     },
     {
       "domain": "instagram.com",
@@ -278,5 +278,5 @@
     "stylesheet_dependency": 72,
     "editorial_link": 282
   },
-  "generated_at": "2026-12-22T00:54:46.247815+00:00"
+  "generated_at": "2026-12-25T23:20:00.424530+00:00"
 }

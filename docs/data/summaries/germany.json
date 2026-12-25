@@ -1,23 +1,23 @@
 {
   "country_code": "GERMANY",
-  "total_relationships": 22038,
+  "total_relationships": 22036,
   "total_source_domains": 232,
   "top_source_domains": [
     {
       "domain": "sachsen.de",
-      "count": 119363
+      "count": 137770
     },
     {
       "domain": "rlp.de",
-      "count": 55434
+      "count": 59470
     },
     {
       "domain": "bayern.de",
-      "count": 52776
+      "count": 52797
     },
     {
       "domain": "niedersachsen.de",
-      "count": 46579
+      "count": 46696
     },
     {
       "domain": "nrw.de",
@@ -25,7 +25,7 @@
     },
     {
       "domain": "hamburg.de",
-      "count": 24979
+      "count": 25133
     },
     {
       "domain": "diplo.de",
@@ -41,11 +41,11 @@
     },
     {
       "domain": "bund.de",
-      "count": 10237
+      "count": 10479
     },
     {
       "domain": "thueringen.de",
-      "count": 8135
+      "count": 8175
     },
     {
       "domain": "baden-wuerttemberg.de",
@@ -77,19 +77,19 @@
     },
     {
       "domain": "brandenburg.de",
-      "count": 1860
+      "count": 1898
     },
     {
       "domain": "stuttgart.de",
       "count": 1843
     },
     {
-      "domain": "stadt-koeln.de",
-      "count": 890
+      "domain": "dortmund.de",
+      "count": 910
     },
     {
-      "domain": "dortmund.de",
-      "count": 881
+      "domain": "stadt-koeln.de",
+      "count": 895
     },
     {
       "domain": "jena.de",
@@ -124,20 +124,20 @@
       "count": 751
     },
     {
+      "domain": "rki.de",
+      "count": 701
+    },
+    {
       "domain": "bundesimmobilien.de",
       "count": 692
     },
     {
-      "domain": "rki.de",
-      "count": 688
+      "domain": "bsh.de",
+      "count": 576
     },
     {
       "domain": "dwd.de",
       "count": 571
-    },
-    {
-      "domain": "bsh.de",
-      "count": 559
     },
     {
       "domain": "bundestag.de",
@@ -164,12 +164,16 @@
       "count": 495
     },
     {
+      "domain": "koeln.de",
+      "count": 480
+    },
+    {
       "domain": "bfn.de",
       "count": 474
     },
     {
-      "domain": "koeln.de",
-      "count": 474
+      "domain": "frankfurt.de",
+      "count": 398
     },
     {
       "domain": "ptb.de",
@@ -178,10 +182,6 @@
     {
       "domain": "zoll.de",
       "count": 375
-    },
-    {
-      "domain": "frankfurt.de",
-      "count": 367
     },
     {
       "domain": "neuharlingersiel.de",
@@ -207,19 +207,19 @@
   "top_target_domains": [
     {
       "domain": "sachsen.de",
-      "count": 104869
+      "count": 121065
     },
     {
       "domain": "rlp.de",
-      "count": 44216
+      "count": 47030
     },
     {
       "domain": "niedersachsen.de",
-      "count": 41969
+      "count": 42080
     },
     {
       "domain": "bayern.de",
-      "count": 33699
+      "count": 33718
     },
     {
       "domain": "nrw.de",
@@ -227,11 +227,11 @@
     },
     {
       "domain": "hessen.de",
-      "count": 15881
+      "count": 15884
     },
     {
       "domain": "hamburg.de",
-      "count": 15232
+      "count": 15340
     },
     {
       "domain": "diplo.de",
@@ -239,39 +239,39 @@
     },
     {
       "domain": "sachsen-anhalt.de",
-      "count": 9435
+      "count": 9438
     },
     {
       "domain": "facebook.com",
-      "count": 8430
+      "count": 8709
     },
     {
       "domain": "instagram.com",
-      "count": 8171
+      "count": 8337
     },
     {
       "domain": "bund.de",
-      "count": 7049
+      "count": 7166
     },
     {
       "domain": "thueringen.de",
-      "count": 6640
+      "count": 6680
     },
     {
       "domain": "twitter.com",
-      "count": 5392
+      "count": 5596
     },
     {
       "domain": "youtube.com",
-      "count": 5195
+      "count": 5321
     },
     {
       "domain": "bremen.de",
-      "count": 4991
+      "count": 4993
     },
     {
       "domain": "linkedin.com",
-      "count": 4323
+      "count": 4440
     },
     {
       "domain": "baden-wuerttemberg.de",
@@ -279,7 +279,7 @@
     },
     {
       "domain": "berlin.de",
-      "count": 3782
+      "count": 3786
     },
     {
       "domain": "justiz.nrw",
@@ -287,31 +287,31 @@
     },
     {
       "domain": "auswaertiges-amt.de",
-      "count": 3128
+      "count": 3129
     },
     {
       "domain": "etracker.com",
-      "count": 2277
-    },
-    {
-      "domain": "readspeaker.com",
-      "count": 2006
+      "count": 2547
     },
     {
       "domain": "zvg-portal.de",
-      "count": 1896
+      "count": 2154
+    },
+    {
+      "domain": "readspeaker.com",
+      "count": 2011
     },
     {
       "domain": "enable-javascript.com",
-      "count": 1711
+      "count": 1956
     },
     {
       "domain": "lehrer-werden-in-sachsen.de",
-      "count": 1658
+      "count": 1913
     },
     {
       "domain": "polyplanet.de",
-      "count": 1555
+      "count": 1566
     },
     {
       "domain": "muenchen.de",
@@ -322,6 +322,10 @@
       "count": 1382
     },
     {
+      "domain": "google.com",
+      "count": 1346
+    },
+    {
       "domain": "duesseldorf.de",
       "count": 1344
     },
@@ -330,64 +334,60 @@
       "count": 1342
     },
     {
-      "domain": "google.com",
-      "count": 1331
+      "domain": "brandenburg.de",
+      "count": 1310
     },
     {
-      "domain": "brandenburg.de",
-      "count": 1286
+      "domain": "schulcms.net",
+      "count": 1280
     },
     {
       "domain": "justiz-karriere.nrw",
       "count": 1272
     },
     {
-      "domain": "schulcms.net",
-      "count": 1269
-    },
-    {
       "domain": "dguv.de",
       "count": 1122
     },
     {
+      "domain": "usercentrics.eu",
+      "count": 1113
+    },
+    {
       "domain": "wordpress.org",
-      "count": 1062
+      "count": 1067
     },
     {
       "domain": "jsdelivr.net",
-      "count": 1052
-    },
-    {
-      "domain": "usercentrics.eu",
-      "count": 1038
+      "count": 1059
     },
     {
       "domain": "dwd.de",
-      "count": 1028
+      "count": 1032
     },
     {
       "domain": "justiz.de",
-      "count": 997
+      "count": 1004
     },
     {
       "domain": "xing.com",
-      "count": 923
+      "count": 939
     },
     {
       "domain": "x.com",
-      "count": 914
+      "count": 930
     },
     {
       "domain": "eye-able.com",
-      "count": 899
+      "count": 905
     },
     {
       "domain": "deutschland.de",
-      "count": 889
+      "count": 890
     },
     {
       "domain": "europa.eu",
-      "count": 850
+      "count": 877
     },
     {
       "domain": "stuttgart.de",
@@ -395,11 +395,11 @@
     },
     {
       "domain": "arbeitsagentur.de",
-      "count": 725
+      "count": 729
     },
     {
       "domain": "tiktok.com",
-      "count": 681
+      "count": 720
     },
     {
       "domain": "jena.de",
@@ -407,12 +407,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 11199,
-    "font_or_preload_dependency": 378,
-    "image_or_media_dependency": 2749,
-    "script_dependency": 2868,
-    "stylesheet_dependency": 2707,
-    "form_destination": 2137
+    "editorial_link": 11195,
+    "font_or_preload_dependency": 382,
+    "image_or_media_dependency": 2750,
+    "script_dependency": 2867,
+    "stylesheet_dependency": 2706,
+    "form_destination": 2136
   },
-  "generated_at": "2026-12-21T15:09:07.418414+00:00"
+  "generated_at": "2026-12-25T05:35:27.759245+00:00"
 }

@@ -5,11 +5,11 @@
   "top_source_domains": [
     {
       "domain": "gouvernement.lu",
-      "count": 12170
+      "count": 12470
     },
     {
       "domain": "public.lu",
-      "count": 11135
+      "count": 11236
     },
     {
       "domain": "uni.lu",
@@ -163,19 +163,19 @@
   "top_target_domains": [
     {
       "domain": "public.lu",
-      "count": 10618
+      "count": 10778
     },
     {
       "domain": "gouvernement.lu",
-      "count": 5408
+      "count": 5513
     },
     {
       "domain": "facebook.com",
-      "count": 1332
+      "count": 1352
     },
     {
       "domain": "linkedin.com",
-      "count": 1227
+      "count": 1249
     },
     {
       "domain": "uni.lu",
@@ -183,31 +183,31 @@
     },
     {
       "domain": "twitter.com",
-      "count": 900
+      "count": 917
     },
     {
       "domain": "adobedtm.com",
-      "count": 811
+      "count": 828
     },
     {
       "domain": "bsky.app",
-      "count": 738
+      "count": 755
     },
     {
       "domain": "instagram.com",
-      "count": 714
+      "count": 721
     },
     {
       "domain": "etat.lu",
-      "count": 494
+      "count": 498
     },
     {
       "domain": "youtube.com",
-      "count": 485
+      "count": 487
     },
     {
       "domain": "europa.eu",
-      "count": 398
+      "count": 406
     },
     {
       "domain": "googleapis.com",
@@ -255,7 +255,7 @@
     },
     {
       "domain": "google.com",
-      "count": 124
+      "count": 126
     },
     {
       "domain": "chem.lu",
@@ -295,7 +295,7 @@
     },
     {
       "domain": "geoportail.lu",
-      "count": 87
+      "count": 88
     },
     {
       "domain": "fontawesome.com",
@@ -370,5 +370,5 @@
     "stylesheet_dependency": 248,
     "font_or_preload_dependency": 30
   },
-  "generated_at": "2026-12-22T00:54:46.316987+00:00"
+  "generated_at": "2026-12-25T05:35:27.649618+00:00"
 }

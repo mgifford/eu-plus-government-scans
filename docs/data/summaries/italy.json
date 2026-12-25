@@ -1,11 +1,11 @@
 {
   "country_code": "ITALY",
-  "total_relationships": 16492,
+  "total_relationships": 16491,
   "total_source_domains": 152,
   "top_source_domains": [
     {
       "domain": "esteri.it",
-      "count": 66323
+      "count": 70541
     },
     {
       "domain": "giustizia.it",
@@ -207,7 +207,7 @@
   "top_target_domains": [
     {
       "domain": "esteri.it",
-      "count": 28921
+      "count": 30841
     },
     {
       "domain": "giustizia.it",
@@ -215,7 +215,7 @@
     },
     {
       "domain": "facebook.com",
-      "count": 12864
+      "count": 13061
     },
     {
       "domain": "cultura.gov.it",
@@ -223,19 +223,19 @@
     },
     {
       "domain": "youtube.com",
-      "count": 10214
+      "count": 10320
     },
     {
       "domain": "twitter.com",
-      "count": 10053
+      "count": 10267
     },
     {
       "domain": "agid.gov.it",
-      "count": 8418
+      "count": 8642
     },
     {
       "domain": "instagram.com",
-      "count": 8051
+      "count": 8236
     },
     {
       "domain": "regione.lombardia.it",
@@ -243,7 +243,7 @@
     },
     {
       "domain": "governo.it",
-      "count": 5346
+      "count": 5570
     },
     {
       "domain": "regione.emilia-romagna.it",
@@ -251,7 +251,7 @@
     },
     {
       "domain": "europa.eu",
-      "count": 4638
+      "count": 4863
     },
     {
       "domain": "googleapis.com",
@@ -259,11 +259,11 @@
     },
     {
       "domain": "viaggiaresicuri.it",
-      "count": 3463
+      "count": 3687
     },
     {
       "domain": "dovesiamonelmondo.it",
-      "count": 3458
+      "count": 3682
     },
     {
       "domain": "regione.veneto.it",
@@ -271,15 +271,15 @@
     },
     {
       "domain": "whatsapp.com",
-      "count": 3290
+      "count": 3401
+    },
+    {
+      "domain": "linkedin.com",
+      "count": 3131
     },
     {
       "domain": "comune.parma.it",
       "count": 3105
-    },
-    {
-      "domain": "linkedin.com",
-      "count": 3104
     },
     {
       "domain": "regione.campania.it",
@@ -339,7 +339,7 @@
     },
     {
       "domain": "interno.gov.it",
-      "count": 1545
+      "count": 1546
     },
     {
       "domain": "comune.genova.it",
@@ -387,11 +387,15 @@
     },
     {
       "domain": "italea.com",
-      "count": 903
+      "count": 967
+    },
+    {
+      "domain": "opportunitaly.gov.it",
+      "count": 867
     },
     {
       "domain": "italia.it",
-      "count": 856
+      "count": 861
     },
     {
       "domain": "quirinale.it",
@@ -400,19 +404,15 @@
     {
       "domain": "comune.messina.it",
       "count": 851
-    },
-    {
-      "domain": "regione.piemonte.it",
-      "count": 843
     }
   ],
   "relationship_types": {
     "script_dependency": 2654,
-    "editorial_link": 7682,
+    "editorial_link": 7681,
     "image_or_media_dependency": 2071,
     "stylesheet_dependency": 2355,
     "form_destination": 1460,
     "font_or_preload_dependency": 270
   },
-  "generated_at": "2026-12-22T14:18:45.643983+00:00"
+  "generated_at": "2026-12-25T23:20:00.594404+00:00"
 }

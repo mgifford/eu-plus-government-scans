@@ -1,35 +1,35 @@
 {
   "country_code": "SWITZERLAND",
-  "total_relationships": 6893,
+  "total_relationships": 6861,
   "total_source_domains": 9,
   "top_source_domains": [
     {
       "domain": "ethz.ch",
-      "count": 120908
+      "count": 141572
     },
     {
       "domain": "admin.ch",
-      "count": 24567
+      "count": 29071
     },
     {
       "domain": "epfl.ch",
-      "count": 10972
+      "count": 11702
     },
     {
       "domain": "unige.ch",
-      "count": 8166
+      "count": 8278
     },
     {
       "domain": "bfh.ch",
-      "count": 1162
+      "count": 1193
     },
     {
       "domain": "parlament.ch",
-      "count": 286
+      "count": 287
     },
     {
       "domain": "finma.ch",
-      "count": 50
+      "count": 60
     },
     {
       "domain": "bstger.ch",
@@ -43,212 +43,212 @@
   "top_target_domains": [
     {
       "domain": "ethz.ch",
-      "count": 102645
+      "count": 120347
     },
     {
       "domain": "admin.ch",
-      "count": 17561
+      "count": 20642
     },
     {
       "domain": "epfl.ch",
-      "count": 5977
+      "count": 6404
     },
     {
       "domain": "unige.ch",
-      "count": 5058
+      "count": 5145
     },
     {
       "domain": "linkedin.com",
-      "count": 3247
+      "count": 3778
     },
     {
       "domain": "youtube.com",
-      "count": 2251
+      "count": 2595
     },
     {
       "domain": "instagram.com",
-      "count": 1899
+      "count": 2181
     },
     {
       "domain": "github.io",
-      "count": 1359
+      "count": 1465
     },
     {
       "domain": "facebook.com",
-      "count": 1247
-    },
-    {
-      "domain": "twitter.com",
-      "count": 1151
+      "count": 1404
     },
     {
       "domain": "x.com",
-      "count": 1133
+      "count": 1317
     },
     {
-      "domain": "googleapis.com",
-      "count": 918
+      "domain": "twitter.com",
+      "count": 1292
     },
     {
       "domain": "imgix.net",
-      "count": 884
+      "count": 1049
+    },
+    {
+      "domain": "googleapis.com",
+      "count": 1032
     },
     {
       "domain": "bfh.ch",
-      "count": 620
+      "count": 649
     },
     {
       "domain": "readspeaker.com",
-      "count": 488
+      "count": 572
     },
     {
       "domain": "google.com",
-      "count": 468
+      "count": 537
     },
     {
       "domain": "googletagmanager.com",
-      "count": 454
+      "count": 497
     },
     {
       "domain": "jsdelivr.net",
-      "count": 356
+      "count": 401
     },
     {
       "domain": "github.com",
-      "count": 344
+      "count": 393
     },
     {
       "domain": "doi.org",
-      "count": 334
-    },
-    {
-      "domain": "cloudflare.com",
-      "count": 330
+      "count": 379
     },
     {
       "domain": "jquery.com",
-      "count": 325
+      "count": 366
+    },
+    {
+      "domain": "cloudflare.com",
+      "count": 365
     },
     {
       "domain": "uzh.ch",
-      "count": 305
+      "count": 358
     },
     {
       "domain": "bsky.app",
-      "count": 275
+      "count": 321
     },
     {
       "domain": "cookielaw.org",
-      "count": 225
+      "count": 226
     },
     {
       "domain": "gstatic.com",
-      "count": 195
-    },
-    {
-      "domain": "parlament.ch",
-      "count": 195
+      "count": 219
     },
     {
       "domain": "bootstrapcdn.com",
-      "count": 190
+      "count": 214
+    },
+    {
+      "domain": "parlament.ch",
+      "count": 208
+    },
+    {
+      "domain": "arxiv.org",
+      "count": 204
+    },
+    {
+      "domain": "siggraph.org",
+      "count": 183
     },
     {
       "domain": "coursera.org",
       "count": 181
     },
     {
-      "domain": "arxiv.org",
-      "count": 179
-    },
-    {
       "domain": "mpg.de",
-      "count": 166
-    },
-    {
-      "domain": "siggraph.org",
-      "count": 152
+      "count": 171
     },
     {
       "domain": "nature.com",
-      "count": 120
+      "count": 135
     },
     {
       "domain": "youtu.be",
-      "count": 108
+      "count": 123
     },
     {
       "domain": "sharepoint.com",
-      "count": 108
-    },
-    {
-      "domain": "typekit.net",
-      "count": 102
-    },
-    {
-      "domain": "switch.ch",
-      "count": 100
-    },
-    {
-      "domain": "stanford.edu",
-      "count": 98
-    },
-    {
-      "domain": "snf.ch",
-      "count": 97
+      "count": 123
     },
     {
       "domain": "vimeo.com",
-      "count": 92
+      "count": 111
     },
     {
       "domain": "acm.org",
-      "count": 92
+      "count": 108
     },
     {
-      "domain": "apple.com",
-      "count": 91
+      "domain": "snf.ch",
+      "count": 105
     },
     {
-      "domain": "microsoft.com",
-      "count": 88
+      "domain": "stanford.edu",
+      "count": 104
     },
     {
-      "domain": "wiley.com",
-      "count": 87
-    },
-    {
-      "domain": "europa.eu",
-      "count": 85
+      "domain": "switch.ch",
+      "count": 101
     },
     {
       "domain": "cloudfront.net",
-      "count": 85
+      "count": 100
     },
     {
-      "domain": "nih.gov",
-      "count": 85
+      "domain": "wiley.com",
+      "count": 100
     },
     {
-      "domain": "swissuniversities.ch",
-      "count": 84
+      "domain": "europa.eu",
+      "count": 98
+    },
+    {
+      "domain": "microsoft.com",
+      "count": 98
+    },
+    {
+      "domain": "atlassian.com",
+      "count": 96
+    },
+    {
+      "domain": "apple.com",
+      "count": 94
     },
     {
       "domain": "sciencedirect.com",
-      "count": 82
+      "count": 94
+    },
+    {
+      "domain": "typekit.net",
+      "count": 94
     },
     {
       "domain": "goo.gl",
-      "count": 81
+      "count": 93
+    },
+    {
+      "domain": "opendata.swiss",
+      "count": 93
     }
   ],
   "relationship_types": {
-    "editorial_link": 3624,
-    "image_or_media_dependency": 818,
-    "font_or_preload_dependency": 174,
-    "script_dependency": 909,
-    "stylesheet_dependency": 893,
-    "form_destination": 475
+    "editorial_link": 3614,
+    "font_or_preload_dependency": 170,
+    "script_dependency": 905,
+    "stylesheet_dependency": 887,
+    "image_or_media_dependency": 812,
+    "form_destination": 473
   },
-  "generated_at": "2026-12-22T00:54:46.177502+00:00"
+  "generated_at": "2026-12-25T13:56:09.498873+00:00"
 }
