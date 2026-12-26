@@ -5,12 +5,12 @@ layout: page
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-26 13:01 UTC — last scan: 2026-12-26_
+_Stats as of 2026-12-26 13:42 UTC — last scan: 2026-12-26_
 
-**577** scan batches run
+**578** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
-**82,621** pages with technology detections (**94.2%** of scanned)
+**82,622** pages with technology detections (**94.2%** of scanned)
 **478** unique technologies identified
 
 ---
@@ -34,7 +34,7 @@ _Stats as of 2026-12-26 13:01 UTC — last scan: 2026-12-26_
 | Hungary | 392 | 384 | 392 | 2026-12-12 |
 | Iceland | 145 | 143 | 145 | 2026-12-12 |
 | Ireland | 536 | 511 | 536 | 2026-12-12 |
-| Italy | 5,351 | 4,865 | 5,351 | 2026-12-23 |
+| Italy | 5,351 | 4,866 | 5,351 | 2026-12-26 |
 | Latvia | 803 | 765 | 803 | 2026-12-19 |
 | Lithuania | 122 | 114 | 122 | 2026-12-12 |
 | Luxembourg | 573 | 546 | 573 | 2026-12-19 |
@@ -60,46 +60,46 @@ _Stats as of 2026-12-26 13:01 UTC — last scan: 2026-12-26_
 
 | # | Technology | Pages | Categories |
 |--:|-----------|------:|-----------|
-| 1 | jQuery | **43,907** | JavaScript libraries |
-| 2 | PHP | **26,872** | Programming languages |
-| 3 | Apache | **21,793** | Web servers |
-| 4 | Font Awesome | **20,024** | Font scripts |
-| 5 | Bootstrap | **19,640** | UI frameworks |
-| 6 | Google Font API | **17,389** | Font scripts |
-| 7 | Google Tag Manager | **17,278** | Tag managers |
-| 8 | MySQL | **15,629** | Databases |
-| 9 | WordPress | **15,514** | Blogs, CMS |
-| 10 | Nginx | **13,895** | Reverse proxies, Web servers |
-| 11 | jQuery Migrate | **13,187** | JavaScript libraries |
+| 1 | jQuery | **43,900** | JavaScript libraries |
+| 2 | PHP | **26,874** | Programming languages |
+| 3 | Apache | **21,795** | Web servers |
+| 4 | Font Awesome | **20,023** | Font scripts |
+| 5 | Bootstrap | **19,636** | UI frameworks |
+| 6 | Google Font API | **17,381** | Font scripts |
+| 7 | Google Tag Manager | **17,277** | Tag managers |
+| 8 | MySQL | **15,632** | Databases |
+| 9 | WordPress | **15,517** | Blogs, CMS |
+| 10 | Nginx | **13,888** | Reverse proxies, Web servers |
+| 11 | jQuery Migrate | **13,185** | JavaScript libraries |
 | 12 | Cloudflare | **8,044** | CDN |
-| 13 | Windows Server | **6,912** | Operating systems |
-| 14 | IIS | **6,809** | Web servers |
-| 15 | jQuery UI | **6,318** | JavaScript libraries |
-| 16 | Microsoft ASP.NET | **6,021** | Web frameworks |
-| 17 | Drupal | **5,740** | CMS |
+| 13 | Windows Server | **6,909** | Operating systems |
+| 14 | IIS | **6,806** | Web servers |
+| 15 | jQuery UI | **6,317** | JavaScript libraries |
+| 16 | Microsoft ASP.NET | **6,018** | Web frameworks |
+| 17 | Drupal | **5,739** | CMS |
 | 18 | reCAPTCHA | **5,025** | Security |
-| 19 | Yoast SEO | **4,964** | SEO |
-| 20 | jsDelivr | **4,656** | CDN |
+| 19 | Yoast SEO | **4,965** | SEO |
+| 20 | jsDelivr | **4,651** | CDN |
 
 ### Top Technology Categories
 
 | # | Category | Pages |
 |--:|---------|------:|
-| 1 | JavaScript libraries | **85,871** |
-| 2 | Web servers | **48,195** |
-| 3 | Font scripts | **38,697** |
+| 1 | JavaScript libraries | **85,851** |
+| 2 | Web servers | **48,188** |
+| 3 | Font scripts | **38,686** |
 | 4 | Programming languages | **33,737** |
-| 5 | CMS | **28,375** |
+| 5 | CMS | **28,377** |
 | 6 | UI frameworks | **25,625** |
-| 7 | Tag managers | **17,309** |
-| 8 | CDN | **17,133** |
-| 9 | Databases | **16,401** |
-| 10 | Blogs | **15,665** |
-| 11 | Reverse proxies | **14,463** |
-| 12 | Operating systems | **11,086** |
-| 13 | Web frameworks | **9,264** |
-| 14 | JavaScript frameworks | **8,018** |
-| 15 | Miscellaneous | **5,914** |
+| 7 | Tag managers | **17,308** |
+| 8 | CDN | **17,128** |
+| 9 | Databases | **16,404** |
+| 10 | Blogs | **15,668** |
+| 11 | Reverse proxies | **14,461** |
+| 12 | Operating systems | **11,081** |
+| 13 | Web frameworks | **9,259** |
+| 14 | JavaScript frameworks | **8,017** |
+| 15 | Miscellaneous | **5,915** |
 
 📥 Machine-readable results: [Download machine-readable technology data (JSON)](technology-data.json)
 
