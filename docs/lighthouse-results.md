@@ -5,9 +5,9 @@ layout: page
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-12-26 22:35 UTC — last scan: 2026-12-26_
+_Stats as of 2026-12-26 23:08 UTC — last scan: 2026-12-26_
 
-**2,511** scan batches run
+**2,516** scan batches run
 
 **87,690** of **87,696** available pages audited (**100.0%** coverage)
 **76,534** successful audits (**87.3%** of audited)
@@ -44,7 +44,7 @@ _Stats as of 2026-12-26 22:35 UTC — last scan: 2026-12-26_
 | Lithuania | 122 | 122 | 86 | 82 | 87 | 83 | 2026-12-26 |
 | Luxembourg | 573 | 573 | 91 | 93 | 95 | 91 | 2026-12-26 |
 | Malta | 610 | 610 | 90 | 86 | 81 | 77 | 2026-12-25 |
-| Netherlands | 945 | 945 | 91 | 94 | 94 | 88 | 2026-12-25 |
+| Netherlands | 945 | 945 | 91 | 94 | 94 | 88 | 2026-12-26 |
 | Norway | 249 | 249 | 91 | 93 | 93 | 89 | 2026-12-24 |
 | Poland | 14,951 | 14,951 | 89 | 86 | 88 | 90 | 2026-12-26 |
 | Portugal | 3,508 | 3,508 | 86 | 86 | 88 | 85 | 2026-12-26 |
