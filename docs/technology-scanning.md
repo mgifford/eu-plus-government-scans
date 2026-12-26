@@ -5,12 +5,12 @@ layout: page
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-26 21:29 UTC — last scan: 2026-12-26_
+_Stats as of 2026-12-26 22:34 UTC — last scan: 2026-12-26_
 
-**578** scan batches run
+**580** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
-**82,622** pages with technology detections (**94.2%** of scanned)
+**82,627** pages with technology detections (**94.2%** of scanned)
 **478** unique technologies identified
 
 ---
@@ -28,7 +28,7 @@ _Stats as of 2026-12-26 21:29 UTC — last scan: 2026-12-26_
 | Denmark | 1,536 | 1,507 | 1,536 | 2026-12-21 |
 | Estonia | 401 | 384 | 401 | 2026-12-12 |
 | Finland | 199 | 191 | 199 | 2026-12-12 |
-| France | 10,009 | 9,395 | 10,009 | 2026-12-25 |
+| France | 10,009 | 9,397 | 10,009 | 2026-12-26 |
 | Germany | 6,599 | 6,499 | 6,599 | 2026-12-26 |
 | Greece | 1,752 | 1,665 | 1,752 | 2026-12-22 |
 | Hungary | 392 | 384 | 392 | 2026-12-12 |
@@ -47,7 +47,7 @@ _Stats as of 2026-12-26 21:29 UTC — last scan: 2026-12-26_
 | Romania | 807 | 352 | 807 | 2026-12-25 |
 | Slovakia | 442 | 418 | 442 | 2026-12-19 |
 | Slovenia | 214 | 209 | 214 | 2026-12-14 |
-| Spain | 6,091 | 5,627 | 6,091 | 2026-12-25 |
+| Spain | 6,091 | 5,630 | 6,091 | 2026-12-26 |
 | Sweden | 1,702 | 1,629 | 1,702 | 2026-12-24 |
 | Switzerland | 2,123 | 2,082 | 2,123 | 2026-12-19 |
 | United Kingdom | 19,511 | 18,732 | 19,511 | 2026-12-25 |
@@ -60,46 +60,46 @@ _Stats as of 2026-12-26 21:29 UTC — last scan: 2026-12-26_
 
 | # | Technology | Pages | Categories |
 |--:|-----------|------:|-----------|
-| 1 | jQuery | **43,900** | JavaScript libraries |
-| 2 | PHP | **26,874** | Programming languages |
-| 3 | Apache | **21,795** | Web servers |
-| 4 | Font Awesome | **20,023** | Font scripts |
-| 5 | Bootstrap | **19,636** | UI frameworks |
-| 6 | Google Font API | **17,381** | Font scripts |
-| 7 | Google Tag Manager | **17,277** | Tag managers |
-| 8 | MySQL | **15,632** | Databases |
-| 9 | WordPress | **15,517** | Blogs, CMS |
+| 1 | jQuery | **43,890** | JavaScript libraries |
+| 2 | PHP | **26,868** | Programming languages |
+| 3 | Apache | **21,794** | Web servers |
+| 4 | Font Awesome | **20,020** | Font scripts |
+| 5 | Bootstrap | **19,631** | UI frameworks |
+| 6 | Google Font API | **17,380** | Font scripts |
+| 7 | Google Tag Manager | **17,274** | Tag managers |
+| 8 | MySQL | **15,636** | Databases |
+| 9 | WordPress | **15,521** | Blogs, CMS |
 | 10 | Nginx | **13,888** | Reverse proxies, Web servers |
-| 11 | jQuery Migrate | **13,185** | JavaScript libraries |
+| 11 | jQuery Migrate | **13,188** | JavaScript libraries |
 | 12 | Cloudflare | **8,044** | CDN |
 | 13 | Windows Server | **6,909** | Operating systems |
 | 14 | IIS | **6,806** | Web servers |
-| 15 | jQuery UI | **6,317** | JavaScript libraries |
+| 15 | jQuery UI | **6,311** | JavaScript libraries |
 | 16 | Microsoft ASP.NET | **6,018** | Web frameworks |
-| 17 | Drupal | **5,739** | CMS |
-| 18 | reCAPTCHA | **5,025** | Security |
-| 19 | Yoast SEO | **4,965** | SEO |
-| 20 | jsDelivr | **4,651** | CDN |
+| 17 | Drupal | **5,732** | CMS |
+| 18 | reCAPTCHA | **5,031** | Security |
+| 19 | Yoast SEO | **4,963** | SEO |
+| 20 | jsDelivr | **4,646** | CDN |
 
 ### Top Technology Categories
 
 | # | Category | Pages |
 |--:|---------|------:|
-| 1 | JavaScript libraries | **85,851** |
-| 2 | Web servers | **48,188** |
-| 3 | Font scripts | **38,686** |
-| 4 | Programming languages | **33,737** |
-| 5 | CMS | **28,377** |
-| 6 | UI frameworks | **25,625** |
-| 7 | Tag managers | **17,308** |
-| 8 | CDN | **17,128** |
-| 9 | Databases | **16,404** |
-| 10 | Blogs | **15,668** |
+| 1 | JavaScript libraries | **85,836** |
+| 2 | Web servers | **48,186** |
+| 3 | Font scripts | **38,680** |
+| 4 | Programming languages | **33,729** |
+| 5 | CMS | **28,373** |
+| 6 | UI frameworks | **25,623** |
+| 7 | Tag managers | **17,305** |
+| 8 | CDN | **17,119** |
+| 9 | Databases | **16,409** |
+| 10 | Blogs | **15,672** |
 | 11 | Reverse proxies | **14,461** |
-| 12 | Operating systems | **11,081** |
-| 13 | Web frameworks | **9,259** |
-| 14 | JavaScript frameworks | **8,017** |
-| 15 | Miscellaneous | **5,915** |
+| 12 | Operating systems | **11,075** |
+| 13 | Web frameworks | **9,257** |
+| 14 | JavaScript frameworks | **8,014** |
+| 15 | Miscellaneous | **5,913** |
 
 📥 Machine-readable results: [Download machine-readable technology data (JSON)](technology-data.json)
 
