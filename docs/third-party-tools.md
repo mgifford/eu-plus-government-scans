@@ -5,14 +5,14 @@ layout: page
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-26 17:55 UTC — last scan: 2026-12-26_
+_Stats as of 2026-12-26 18:49 UTC — last scan: 2026-12-26_
 
-**657** scan batches run
+**658** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
 **82,589** of **87,690** scanned pages were reachable (**94.2%**)
 **40,486** reachable pages loaded at least one third-party script (**49.0%** of reachable)
-**45,745** known third-party service loads identified
+**45,742** known third-party service loads identified
 **26** unique known services across **17** categories
 
 ---
@@ -31,7 +31,7 @@ _Stats as of 2026-12-26 17:55 UTC — last scan: 2026-12-26_
 | Estonia | 401 | 401 | 385 | 143 | 112 | 37.1 | 29.1 | 2026-11-26 |
 | Finland | 199 | 199 | 189 | 47 | 26 | 24.9 | 13.8 | 2026-11-27 |
 | France | 10,009 | 10,009 | 9,368 | 4,300 | 2,206 | 45.9 | 23.5 | 2026-12-25 |
-| Germany | 6,599 | 6,599 | 6,500 | 1,744 | 339 | 26.8 | 5.2 | 2026-12-24 |
+| Germany | 6,599 | 6,599 | 6,500 | 1,744 | 336 | 26.8 | 5.2 | 2026-12-26 |
 | Greece | 1,752 | 1,752 | 1,658 | 855 | 1,069 | 51.6 | 64.5 | 2026-12-23 |
 | Hungary | 392 | 392 | 381 | 199 | 228 | 52.2 | 59.8 | 2026-11-27 |
 | Iceland | 145 | 145 | 143 | 81 | 47 | 56.6 | 32.9 | 2026-11-27 |
@@ -69,7 +69,7 @@ _Stats as of 2026-12-26 17:55 UTC — last scan: 2026-12-26_
 | 5 | Google Tag Manager | **4,234** |
 | 6 | Google Hosted Libraries | **3,196** |
 | 7 | unpkg CDN | **2,866** |
-| 8 | jQuery | **2,287** |
+| 8 | jQuery | **2,284** |
 | 9 | Font Awesome | **2,012** |
 | 10 | Bootstrap | **902** |
 | 11 | Cookiebot | **800** |
@@ -94,7 +94,7 @@ _Stats as of 2026-12-26 17:55 UTC — last scan: 2026-12-26_
 | 5 | cdnjs (Cloudflare CDN) | **3,873** | **20.7%** |
 | 6 | Google Hosted Libraries | **2,913** | **15.5%** |
 | 7 | unpkg CDN | **2,192** | **11.7%** |
-| 8 | jQuery | **1,923** | **10.3%** |
+| 8 | jQuery | **1,920** | **10.2%** |
 | 9 | Font Awesome | **1,643** | **8.8%** |
 | 10 | Bootstrap | **895** | **4.8%** |
 | 11 | Cookiebot | **785** | **4.2%** |
@@ -114,7 +114,7 @@ _Stats as of 2026-12-26 17:55 UTC — last scan: 2026-12-26_
 |--:|----------|------:|
 | 1 | CDN | **19,733** |
 | 2 | Analytics | **9,575** |
-| 3 | JavaScript Library | **5,483** |
+| 3 | JavaScript Library | **5,480** |
 | 4 | Security | **5,134** |
 | 5 | CAPTCHA | **4,883** |
 | 6 | Tag Manager | **4,743** |
@@ -135,7 +135,7 @@ Infrastructure-heavy categories (CDNs, core libraries, and UI assets):
 | # | Infrastructure Category | Loads |
 |--:|--------------------------|------:|
 | 1 | CDN | **19,733** |
-| 2 | JavaScript Library | **5,483** |
+| 2 | JavaScript Library | **5,480** |
 | 3 | Icon Library | **2,012** |
 | 4 | UI Framework | **902** |
 
