@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:20:02.527752+00:00",
+  "generated_at": "2026-12-26T22:15:09.549203+00:00",
   "metric": "Share of a country's scanned government domains that load at least one asset from the service.",
   "dependency_types": [
     "font_or_preload_dependency",
@@ -26,7 +26,7 @@
     {
       "country_code": "PORTUGAL",
       "country": "Portugal",
-      "scanned_domains": 387
+      "scanned_domains": 388
     },
     {
       "country_code": "GREECE",
@@ -173,12 +173,12 @@
     {
       "service": "googleapis.com",
       "countries": 32,
-      "domains": 4526
+      "domains": 4525
     },
     {
       "service": "googletagmanager.com",
       "countries": 32,
-      "domains": 2766
+      "domains": 2763
     },
     {
       "service": "gstatic.com",
@@ -193,7 +193,7 @@
     {
       "service": "jsdelivr.net",
       "countries": 31,
-      "domains": 1220
+      "domains": 1223
     },
     {
       "service": "fontawesome.com",
@@ -208,7 +208,7 @@
     {
       "service": "jquery.com",
       "countries": 30,
-      "domains": 624
+      "domains": 623
     },
     {
       "service": "unpkg.com",
@@ -223,7 +223,7 @@
     {
       "service": "typekit.net",
       "countries": 26,
-      "domains": 307
+      "domains": 309
     },
     {
       "service": "cookiebot.com",
@@ -243,7 +243,7 @@
     {
       "service": "amazonaws.com",
       "countries": 21,
-      "domains": 231
+      "domains": 232
     },
     {
       "service": "addtoany.com",
@@ -258,7 +258,7 @@
     {
       "service": "cdn-cookieyes.com",
       "countries": 18,
-      "domains": 190
+      "domains": 191
     },
     {
       "service": "fbcdn.net",
@@ -276,15 +276,15 @@
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "googleapis.com",
-      "domains": 1604,
+      "domains": 1605,
       "scanned_domains": 3403,
-      "percent": 47.1
+      "percent": 47.2
     },
     {
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "googletagmanager.com",
-      "domains": 1206,
+      "domains": 1205,
       "scanned_domains": 3403,
       "percent": 35.4
     },
@@ -300,17 +300,17 @@
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "cloudflare.com",
-      "domains": 972,
+      "domains": 971,
       "scanned_domains": 3403,
-      "percent": 28.6
+      "percent": 28.5
     },
     {
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "jsdelivr.net",
-      "domains": 489,
+      "domains": 492,
       "scanned_domains": 3403,
-      "percent": 14.4
+      "percent": 14.5
     },
     {
       "country_code": "UNITED_KINGDOM_UK",
@@ -324,7 +324,7 @@
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "google.com",
-      "domains": 1227,
+      "domains": 1228,
       "scanned_domains": 3403,
       "percent": 36.1
     },
@@ -356,9 +356,9 @@
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "typekit.net",
-      "domains": 168,
+      "domains": 170,
       "scanned_domains": 3403,
-      "percent": 4.9
+      "percent": 5.0
     },
     {
       "country_code": "UNITED_KINGDOM_UK",
@@ -388,7 +388,7 @@
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "amazonaws.com",
-      "domains": 140,
+      "domains": 141,
       "scanned_domains": 3403,
       "percent": 4.1
     },
@@ -412,7 +412,7 @@
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "cdn-cookieyes.com",
-      "domains": 65,
+      "domains": 66,
       "scanned_domains": 3403,
       "percent": 1.9
     },
@@ -596,17 +596,17 @@
       "country_code": "FRANCE",
       "country": "France",
       "service": "googleapis.com",
-      "domains": 226,
+      "domains": 224,
       "scanned_domains": 671,
-      "percent": 33.7
+      "percent": 33.4
     },
     {
       "country_code": "FRANCE",
       "country": "France",
       "service": "googletagmanager.com",
-      "domains": 90,
+      "domains": 88,
       "scanned_domains": 671,
-      "percent": 13.4
+      "percent": 13.1
     },
     {
       "country_code": "FRANCE",
@@ -620,9 +620,9 @@
       "country_code": "FRANCE",
       "country": "France",
       "service": "cloudflare.com",
-      "domains": 115,
+      "domains": 116,
       "scanned_domains": 671,
-      "percent": 17.1
+      "percent": 17.3
     },
     {
       "country_code": "FRANCE",
@@ -652,9 +652,9 @@
       "country_code": "FRANCE",
       "country": "France",
       "service": "jquery.com",
-      "domains": 47,
+      "domains": 46,
       "scanned_domains": 671,
-      "percent": 7.0
+      "percent": 6.9
     },
     {
       "country_code": "FRANCE",
@@ -757,31 +757,31 @@
       "country": "Portugal",
       "service": "googleapis.com",
       "domains": 232,
-      "scanned_domains": 387,
-      "percent": 59.9
+      "scanned_domains": 388,
+      "percent": 59.8
     },
     {
       "country_code": "PORTUGAL",
       "country": "Portugal",
       "service": "googletagmanager.com",
       "domains": 207,
-      "scanned_domains": 387,
-      "percent": 53.5
+      "scanned_domains": 388,
+      "percent": 53.4
     },
     {
       "country_code": "PORTUGAL",
       "country": "Portugal",
       "service": "gstatic.com",
       "domains": 96,
-      "scanned_domains": 387,
-      "percent": 24.8
+      "scanned_domains": 388,
+      "percent": 24.7
     },
     {
       "country_code": "PORTUGAL",
       "country": "Portugal",
       "service": "cloudflare.com",
       "domains": 81,
-      "scanned_domains": 387,
+      "scanned_domains": 388,
       "percent": 20.9
     },
     {
@@ -789,31 +789,31 @@
       "country": "Portugal",
       "service": "jsdelivr.net",
       "domains": 70,
-      "scanned_domains": 387,
-      "percent": 18.1
+      "scanned_domains": 388,
+      "percent": 18.0
     },
     {
       "country_code": "PORTUGAL",
       "country": "Portugal",
       "service": "fontawesome.com",
       "domains": 39,
-      "scanned_domains": 387,
+      "scanned_domains": 388,
       "percent": 10.1
     },
     {
       "country_code": "PORTUGAL",
       "country": "Portugal",
       "service": "google.com",
-      "domains": 133,
-      "scanned_domains": 387,
-      "percent": 34.4
+      "domains": 132,
+      "scanned_domains": 388,
+      "percent": 34.0
     },
     {
       "country_code": "PORTUGAL",
       "country": "Portugal",
       "service": "jquery.com",
       "domains": 47,
-      "scanned_domains": 387,
+      "scanned_domains": 388,
       "percent": 12.1
     },
     {
@@ -821,15 +821,15 @@
       "country": "Portugal",
       "service": "unpkg.com",
       "domains": 54,
-      "scanned_domains": 387,
-      "percent": 14.0
+      "scanned_domains": 388,
+      "percent": 13.9
     },
     {
       "country_code": "PORTUGAL",
       "country": "Portugal",
       "service": "bootstrapcdn.com",
       "domains": 31,
-      "scanned_domains": 387,
+      "scanned_domains": 388,
       "percent": 8.0
     },
     {
@@ -837,7 +837,7 @@
       "country": "Portugal",
       "service": "typekit.net",
       "domains": 8,
-      "scanned_domains": 387,
+      "scanned_domains": 388,
       "percent": 2.1
     },
     {
@@ -845,7 +845,7 @@
       "country": "Portugal",
       "service": "cookiebot.com",
       "domains": 2,
-      "scanned_domains": 387,
+      "scanned_domains": 388,
       "percent": 0.5
     },
     {
@@ -853,7 +853,7 @@
       "country": "Portugal",
       "service": "facebook.com",
       "domains": 7,
-      "scanned_domains": 387,
+      "scanned_domains": 388,
       "percent": 1.8
     },
     {
@@ -861,7 +861,7 @@
       "country": "Portugal",
       "service": "facebook.net",
       "domains": 4,
-      "scanned_domains": 387,
+      "scanned_domains": 388,
       "percent": 1.0
     },
     {
@@ -869,7 +869,7 @@
       "country": "Portugal",
       "service": "amazonaws.com",
       "domains": 9,
-      "scanned_domains": 387,
+      "scanned_domains": 388,
       "percent": 2.3
     },
     {
@@ -877,7 +877,7 @@
       "country": "Portugal",
       "service": "addtoany.com",
       "domains": 10,
-      "scanned_domains": 387,
+      "scanned_domains": 388,
       "percent": 2.6
     },
     {
@@ -885,7 +885,7 @@
       "country": "Portugal",
       "service": "arcgis.com",
       "domains": 3,
-      "scanned_domains": 387,
+      "scanned_domains": 388,
       "percent": 0.8
     },
     {
@@ -893,7 +893,7 @@
       "country": "Portugal",
       "service": "cdn-cookieyes.com",
       "domains": 5,
-      "scanned_domains": 387,
+      "scanned_domains": 388,
       "percent": 1.3
     },
     {
@@ -901,7 +901,7 @@
       "country": "Portugal",
       "service": "fbcdn.net",
       "domains": 2,
-      "scanned_domains": 387,
+      "scanned_domains": 388,
       "percent": 0.5
     },
     {
@@ -909,7 +909,7 @@
       "country": "Portugal",
       "service": "cloudfront.net",
       "domains": 0,
-      "scanned_domains": 387,
+      "scanned_domains": 388,
       "percent": 0.0
     },
     {

@@ -89,7 +89,7 @@
     },
     {
       "domain": "fma.gv.at",
-      "count": 246
+      "count": 260
     },
     {
       "domain": "bka.gv.at",
@@ -275,7 +275,7 @@
     },
     {
       "domain": "google.com",
-      "count": 258
+      "count": 260
     },
     {
       "domain": "doris.at",
@@ -318,6 +318,10 @@
       "count": 167
     },
     {
+      "domain": "fma.gv.at",
+      "count": 163
+    },
+    {
       "domain": "fundamt.gv.at",
       "count": 160
     },
@@ -332,10 +336,6 @@
     {
       "domain": "standortooe.at",
       "count": 152
-    },
-    {
-      "domain": "fma.gv.at",
-      "count": 151
     },
     {
       "domain": "umweltprofis.at",
@@ -366,5 +366,5 @@
     "stylesheet_dependency": 355,
     "font_or_preload_dependency": 41
   },
-  "generated_at": "2026-12-23T05:41:30.989532+00:00"
+  "generated_at": "2026-12-26T13:19:41.223105+00:00"
 }
