@@ -5,12 +5,12 @@ layout: page
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-12-26 07:46 UTC — last scan: 2026-12-26_
+_Stats as of 2026-12-26 12:26 UTC — last scan: 2026-12-26_
 
-**2,494** scan batches run
+**2,501** scan batches run
 
 **87,690** of **87,696** available pages audited (**100.0%** coverage)
-**76,503** successful audits (**87.2%** of audited)
+**76,511** successful audits (**87.3%** of audited)
 
 **Overall average Lighthouse scores** (0–100 scale):
 
@@ -41,21 +41,21 @@ _Stats as of 2026-12-26 07:46 UTC — last scan: 2026-12-26_
 | Ireland | 536 | 536 | 92 | 92 | 90 | 87 | 2026-12-25 |
 | Italy | 5,351 | 5,351 | 89 | 89 | 93 | 88 | 2026-12-26 |
 | Latvia | 803 | 803 | 88 | 86 | 92 | 85 | 2026-12-25 |
-| Lithuania | 122 | 122 | 86 | 82 | 87 | 83 | 2026-12-25 |
-| Luxembourg | 573 | 573 | 91 | 93 | 95 | 91 | 2026-12-25 |
+| Lithuania | 122 | 122 | 86 | 82 | 87 | 83 | 2026-12-26 |
+| Luxembourg | 573 | 573 | 91 | 93 | 95 | 91 | 2026-12-26 |
 | Malta | 610 | 610 | 90 | 86 | 81 | 77 | 2026-12-25 |
 | Netherlands | 945 | 945 | 91 | 94 | 94 | 88 | 2026-12-25 |
 | Norway | 249 | 249 | 91 | 93 | 93 | 89 | 2026-12-24 |
 | Poland | 14,951 | 14,951 | 89 | 86 | 88 | 90 | 2026-12-26 |
-| Portugal | 3,508 | 3,508 | 86 | 86 | 88 | 85 | 2026-12-25 |
+| Portugal | 3,508 | 3,508 | 86 | 86 | 88 | 85 | 2026-12-26 |
 | Cyprus | 29 | 29 | 81 | 87 | 83 | 86 | 2026-12-23 |
-| Romania | 807 | 807 | 89 | 78 | 90 | 84 | 2026-12-25 |
+| Romania | 807 | 807 | 89 | 78 | 90 | 84 | 2026-12-26 |
 | Slovakia | 442 | 442 | 91 | 88 | 90 | 88 | 2026-12-26 |
 | Slovenia | 214 | 214 | 88 | 80 | 90 | 85 | 2026-12-25 |
 | Spain | 6,091 | 6,091 | 85 | 80 | 82 | 84 | 2026-12-26 |
 | Sweden | 1,702 | 1,702 | 91 | 93 | 93 | 87 | 2026-12-26 |
-| Switzerland | 2,123 | 2,123 | 85 | 91 | 96 | 88 | 2026-12-25 |
-| United Kingdom | 19,511 | 19,511 | 91 | 94 | 92 | 86 | 2026-12-26 |
+| Switzerland | 2,123 | 2,123 | 85 | 91 | 96 | 88 | 2026-12-26 |
+| United Kingdom | 19,511 | 19,511 | 92 | 94 | 92 | 87 | 2026-12-26 |
 
 > Scores are averages across all successfully audited URLs, displayed as 0–100 (Lighthouse stores scores as 0.0–1.0 internally).
 
