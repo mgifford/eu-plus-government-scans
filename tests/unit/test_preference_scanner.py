@@ -96,6 +96,15 @@ class TestOverrideRisks:
     def test_other_values_are_not_risks(self) -> None:
         assert _find_override_risks("a { forced-color-adjust: preserve; }") == []
 
+    def test_override_only_page_is_not_positive_preference_support(self) -> None:
+        html = "<style>.swatch { forced-color-adjust: none; }</style>"
+        result = PreferenceScanner().scan_html("https://example.gov/", html)
+        assert result.override_signals == ["forced-color-adjust: none"]
+        assert result.has_override_risk
+        assert result.positive_features == []
+        assert not result.has_preference_support
+        assert result.feature_sources["forced-color-adjust"]["html"] == 1
+
 
 class TestHtmlExtraction:
     """Meta tags, stylesheet links, and script-side theme hints."""
@@ -234,6 +243,8 @@ class TestCssTier:
 
         assert result.override_signals == ["forced-color-adjust: none"]
         assert result.feature_sources["forced-color-adjust"]["third_party_css"] == 1
+        assert result.positive_features == []
+        assert not result.has_preference_support
 
     @pytest.mark.asyncio
     async def test_stylesheet_fetch_failure_keeps_html_tier(self) -> None:

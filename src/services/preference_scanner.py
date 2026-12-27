@@ -34,6 +34,28 @@ implemented here:
    computed styles.  That is the only way to catch JS-driven theming and to
    prove *effective* support rather than the mere presence of a query.
 
+**Known limitations (P0 audit, issue #168):**
+
+- Detection uses regex matching over raw HTML and CSS text rather than an
+  HTML/CSS AST parser. Comments, escaped code samples, prose mentioning a
+  feature name, data attributes, and unused or vendor framework rules can all
+  produce false-positive tokens.
+- ``_find_features`` includes ``OVERRIDE_PROPERTY`` (``forced-color-adjust``)
+  alongside the six ``PREFERENCE_FEATURES`` so origin attribution stays
+  available in ``feature_sources``. Override evidence is **not** a positive
+  preference signal: :attr:`PreferenceScanResult.has_preference_support`
+  checks only ``PREFERENCE_FEATURES``, and ``forced-color-adjust: none`` is
+  reported separately in ``override_signals``.
+- ``_same_origin`` strips a leading ``www.`` prefix and compares hostnames
+  only, ignoring scheme and effective port. It is a same-host heuristic, not
+  a true web-origin comparison.
+- ``_apply_css_tier`` slices ``response.text[: self.max_css_bytes]`` after
+  downloading the response body; it caps inspected text rather than bytes
+  transferred over the network.
+- No detector version or completeness metadata is persisted yet in
+  ``url_preference_results``. Additive migration and shared Open Scans rule
+  integration are tracked in issue #169.
+
 **A positive result is a signal, not a conformance verdict.**  Clause 9.7 is
 a "do not override" rule: a page with no media queries at all can still pass
 it, and a page whose stylesheet mentions ``prefers-color-scheme`` may still
@@ -57,13 +79,16 @@ import httpx
 from src.lib.design_system_registry import DesignSystemRegistry
 
 # ---------------------------------------------------------------------------
-# Feature inventory
+# Feature inventory (6 positive media/property signals)
 # ---------------------------------------------------------------------------
 
 # Media features and CSS properties that indicate a page responds to a
 # browser/OS-level user preference.  Kept as exact strings; matching uses
-# word-ish boundaries (see _compile_feature_regex) so that "color-scheme"
+# word-ish boundaries (see _FEATURE_REGEXES) so that "color-scheme"
 # does not match inside "prefers-color-scheme".
+#
+# Note: regex matching over raw HTML/CSS does not skip comments, prose, or
+# escaped code samples.  Do not treat raw token hits as verified support.
 PREFERENCE_FEATURES: tuple[str, ...] = (
     "prefers-color-scheme",
     "prefers-reduced-motion",
@@ -73,8 +98,11 @@ PREFERENCE_FEATURES: tuple[str, ...] = (
     "color-scheme",
 )
 
-# The override property named in NOTE 4 of EN 301 549 clause 9.7.  Any use is
-# recorded; use with the value ``none`` is what removes user colours.
+# The override property named in NOTE 4 of EN 301 549 clause 9.7.  It is
+# kept separate from PREFERENCE_FEATURES: any occurrence may be attributed in
+# ``feature_sources``, while ``forced-color-adjust: none`` is recorded as an
+# override candidate in ``override_signals``.  It must not count as positive
+# preference support.
 OVERRIDE_PROPERTY = "forced-color-adjust"
 _OVERRIDE_NONE_RE = re.compile(
     rf"{re.escape(OVERRIDE_PROPERTY)}\s*:\s*none", re.IGNORECASE
@@ -175,10 +203,12 @@ def _find_theme_hints(html: str) -> list[str]:
 
 
 def _same_origin(page_url: str, asset_url: str) -> bool:
-    """Whether *asset_url* shares the registrable host of *page_url*.
+    """Whether *asset_url* shares the host of *page_url* (ignoring ``www.``).
 
-    The ``www.`` prefix is ignored so ``www.example.gov`` and ``example.gov``
-    count as the same origin for attribution purposes.
+    Limitations (audited in issue #168): this compares only lower-cased
+    hostnames after stripping a leading ``www.`` prefix. It ignores scheme
+    (``http`` vs ``https``) and effective port, so it is a same-host
+    attribution heuristic rather than a true web-origin comparison.
     """
     page_host = (urlparse(page_url).hostname or "").lower().removeprefix("www.")
     asset_host = (urlparse(asset_url).hostname or "").lower().removeprefix("www.")
@@ -218,9 +248,22 @@ class PreferenceScanResult:
     scanned_at: Optional[str] = None
 
     @property
+    def positive_features(self) -> list[str]:
+        """Return detected features belonging to ``PREFERENCE_FEATURES``.
+
+        Excludes ``OVERRIDE_PROPERTY`` (``forced-color-adjust``), which is
+        override evidence rather than a positive preference signal.
+        """
+        return [f for f in self.features if f in PREFERENCE_FEATURES]
+
+    @property
     def has_preference_support(self) -> bool:
-        """True when at least one preference feature/property was detected."""
-        return bool(self.features)
+        """True when at least one positive preference feature was detected.
+
+        Override-only evidence (such as ``forced-color-adjust: none``) does
+        not count as positive preference support.
+        """
+        return bool(self.positive_features)
 
     @property
     def has_override_risk(self) -> bool:

@@ -154,6 +154,7 @@ not committed to the repository.
 
 ## Related pages
 
+- [User-Preference Integration Design (P0)](user-preferences-integration.md) — shared Open Scans detector audit, benchmarks, and migration plan
 - [Accessibility Statements](accessibility-statements.md) — which pages publish an accessibility statement
 - [Lighthouse Results](lighthouse-results.md) — automated accessibility scores
 - [Dependency Matrix](dependency-matrix.md) — third-party dependencies by country
