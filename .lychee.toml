@@ -32,6 +32,8 @@ user_agent = "Mozilla/5.0 (compatible; lychee/2.x; +https://github.com/lycheever
 #                            time and uploaded as artifacts, not committed, so
 #                            the "download the data" links in the generated doc
 #                            pages point to files absent from the repo.
+# - antwerpen / DSFR URLs  : live design-system sites returning HTTP 403 to
+#                            automated link-checker clients (verified 2026-12-26).
 exclude = [
     "http://127\\.0\\.0\\.1",
     "http://localhost",
@@ -41,6 +43,8 @@ exclude = [
     "https://img\\.shields\\.io",
     "technology-data\\.json",
     "tech-lighthouse-data\\.json",
+    "^https://digitalehuisstijl\\.antwerpen\\.be/$",
+    "^https://www\\.systeme-de-design\\.gouv\\.fr/version-courante/fr$",
 ]
 
 # Exclude specific files that are machine-generated scan reports containing

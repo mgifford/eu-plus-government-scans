@@ -76,7 +76,7 @@ Counts are pages where the signal appeared in the page HTML **or** a fetched sty
 | [Sharing Sweden Brand Identity](https://sharingsweden.se/the-sweden-brand/brand-visual-identity) | Sweden | brand_identity | not curated | 0 |
 | [GOV.UK Design System](https://design-system.service.gov.uk/) | United Kingdom | design_system | ✓ | 8 |
 | [EU Web Guide Design System](https://op.europa.eu/en/web/webguide/design-system) | — | design_system | not curated | 0 |
-| [EUAA Design System](https://www.euaa.europa.eu/design_system/index.html) | — | design_system | not curated | 0 |
+| [EUAA Design System](https://www.euaa.europa.eu/design-system/) | — | design_system | not curated | 0 |
 | [European Commission Component Library](https://ec.europa.eu/component-library/) | — | design_system | not curated | 0 |
 | [zeroheight design systems documentation](https://zeroheight.com/1be481dc2/p/218cab-design-systems) ⚠ | — | design_system | not curated | 0 |
 
