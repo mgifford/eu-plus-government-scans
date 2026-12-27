@@ -5,14 +5,14 @@ layout: page
 
 <!-- ACCESSIBILITY_STATS_START -->
 
-_Stats as of 2026-12-27 21:25 UTC — last scan: 2026-12-27_
+_Stats as of 2026-12-27 21:59 UTC — last scan: 2026-12-27_
 
-**691** scan batches run
+**692** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
-**82,797** of **87,690** scanned pages were reachable (**94.4%**)
-**43,312** of **82,797** reachable pages have an accessibility statement (**52.3%**)
-**38,290** pages have the statement link in the footer (**88.4%** of pages with a statement)
+**82,816** of **87,690** scanned pages were reachable (**94.4%**)
+**43,333** of **82,816** reachable pages have an accessibility statement (**52.3%**)
+**38,305** pages have the statement link in the footer (**88.4%** of pages with a statement)
 
 📥 Machine-readable results are available as the [accessibility-data.json artifact (machine-readable JSON)](https://github.com/mgifford/eu-plus-government-scans/actions/workflows/generate-scan-progress.yml).
 
@@ -57,8 +57,8 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 | Spain | 6,091 | 6,091 | 5,690 | 2,608 | 2,308 | 45.8% | Aug 2026 – Dec 2026 |
 | Sweden | 1,702 | 1,702 | 1,633 | 977 | 892 | 59.8% | Aug 2026 – Dec 2026 |
 | Switzerland | 2,123 | 2,123 | 2,087 | 1,038 | 1,037 | 49.7% | Aug 2026 – Dec 2026 |
-| United Kingdom | 19,511 | 19,511 | 18,766 | 11,881 | 11,242 | 63.3% | Aug 2026 – Dec 2026 |
-| **Total** | **87,696** | **87,696** | **82,803** | **43,318** | **38,296** | **52.3%** | — |
+| United Kingdom | 19,511 | 19,511 | 18,785 | 11,902 | 11,257 | 63.4% | Aug 2026 – Dec 2026 |
+| **Total** | **87,696** | **87,696** | **82,822** | **43,339** | **38,311** | **52.3%** | — |
 
 > **Statement %** is the percentage of *reachable* pages that contain at least one link to an accessibility statement.
 
