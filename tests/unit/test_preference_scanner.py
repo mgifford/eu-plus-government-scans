@@ -284,6 +284,60 @@ class TestCssTier:
         assert result.stylesheets_checked == 3
 
     @pytest.mark.asyncio
+    async def test_css_fetch_stops_streaming_at_max_bytes(self) -> None:
+        html = '<link rel="stylesheet" href="/huge.css">'
+        chunks_yielded = 0
+
+        class _CountingStream(httpx.AsyncByteStream):
+            async def __aiter__(self):
+                nonlocal chunks_yielded
+                chunks = [
+                    b"a { color-scheme: dark; } ",
+                    b"b { color: red; } " * 10,
+                    b"@media (prefers-reduced-motion: reduce) {}",
+                ]
+                for chunk in chunks:
+                    chunks_yielded += 1
+                    yield chunk
+
+        def handler(request: httpx.Request) -> httpx.Response:
+            if request.url.path == "/huge.css":
+                return httpx.Response(200, stream=_CountingStream())
+            return httpx.Response(200, text=html)
+
+        async with self._client(handler) as client:
+            scanner = PreferenceScanner(max_css_bytes=40)
+            result = await scanner.scan_url("https://example.gov/", client=client)
+
+        assert result.stylesheets_checked == 1
+        assert "color-scheme" in result.features
+        # Trailing media query sits beyond the 40-byte cap and must not be read.
+        assert "prefers-reduced-motion" not in result.features
+        assert chunks_yielded == 2
+
+    @pytest.mark.asyncio
+    async def test_css_fetch_handles_split_utf8_at_byte_cap(self) -> None:
+        html = '<link rel="stylesheet" href="/utf8.css">'
+        payload = "/* ééé */ @media (forced-colors: active) {}".encode("utf-8")
+
+        def handler(request: httpx.Request) -> httpx.Response:
+            if request.url.path == "/utf8.css":
+                return httpx.Response(
+                    200,
+                    headers={"content-type": "text/css; charset=utf-8"},
+                    content=payload,
+                )
+            return httpx.Response(200, text=html)
+
+        async with self._client(handler) as client:
+            # Cut right through a 2-byte UTF-8 sequence.
+            scanner = PreferenceScanner(max_css_bytes=4)
+            result = await scanner.scan_url("https://example.gov/", client=client)
+
+        assert result.stylesheets_checked == 1
+        assert result.error_message is None
+
+    @pytest.mark.asyncio
     async def test_css_cache_reuses_first_fetch(self) -> None:
         html = '<link rel="stylesheet" href="/shared.css">'
         calls: list[str] = []

@@ -49,9 +49,11 @@ implemented here:
 - ``_same_origin`` strips a leading ``www.`` prefix and compares hostnames
   only, ignoring scheme and effective port. It is a same-host heuristic, not
   a true web-origin comparison.
-- ``_apply_css_tier`` slices ``response.text[: self.max_css_bytes]`` after
-  downloading the response body; it caps inspected text rather than bytes
-  transferred over the network.
+- ``_apply_css_tier`` streams linked stylesheets and stops reading after
+  ``self.max_css_bytes`` raw bytes before decoding (invalid trailing UTF-8
+  sequences from truncation are replaced rather than raising). Byte truncation
+  is not yet persisted as a separate completeness field in
+  ``url_preference_results`` (tracked in issue #169).
 - No detector version or completeness metadata is persisted yet in
   ``url_preference_results``. Additive migration and shared Open Scans rule
   integration are tracked in issue #169.
@@ -226,6 +228,38 @@ def _bump_source(
     sources[feature][origin] = sources[feature].get(origin, 0) + count
 
 
+async def _fetch_capped_css(
+    client: httpx.AsyncClient,
+    css_url: str,
+    max_bytes: int,
+) -> Optional[str]:
+    """Stream *css_url* and decode at most *max_bytes* raw bytes.
+
+    Stops reading once *max_bytes* have been received so oversized stylesheets
+    are not downloaded or decoded in full. Returns ``None`` for non-200
+    responses or HTTP errors.
+    """
+    try:
+        async with client.stream("GET", css_url) as response:
+            if response.status_code != 200:
+                return None
+            chunks: list[bytes] = []
+            received = 0
+            async for chunk in response.aiter_bytes():
+                remaining = max_bytes - received
+                if remaining <= 0:
+                    break
+                if len(chunk) > remaining:
+                    chunks.append(chunk[:remaining])
+                    break
+                chunks.append(chunk)
+                received += len(chunk)
+            encoding = response.encoding or "utf-8"
+            return b"".join(chunks).decode(encoding, errors="replace")
+    except httpx.HTTPError:
+        return None
+
+
 # ---------------------------------------------------------------------------
 # Result type
 # ---------------------------------------------------------------------------
@@ -383,12 +417,8 @@ class PreferenceScanner:
         for css_url in hrefs[: self.max_stylesheets]:
             cached = self._css_cache.get(css_url)
             if cached is None:
-                try:
-                    response = await client.get(css_url)
-                    if response.status_code != 200:
-                        continue
-                    body = response.text[: self.max_css_bytes]
-                except httpx.HTTPError:
+                body = await _fetch_capped_css(client, css_url, self.max_css_bytes)
+                if body is None:
                     continue
                 cached = (_find_features(body), bool(_find_override_risks(body)))
                 self._css_cache[css_url] = cached
