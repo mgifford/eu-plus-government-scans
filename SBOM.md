@@ -14,7 +14,6 @@ This file tracks the primary software used in this repository to support securit
 |---|---|---:|---|---|---|
 | Python | runtime | 3.12 | PSF | `.github/workflows/*`, docs | Primary language runtime |
 | Node.js | runtime/tooling | 20.x | MIT-style | `.github/workflows/*`, docs | Required for Lighthouse/Playwright tooling |
-| fastapi | pip | `0.115.6` | UNKNOWN | `requirements.txt` | API framework |
 | httpx | pip | `0.28.1` | BSD-3-Clause | `requirements.txt` | Async HTTP client |
 | pydantic | pip | `2.10.5` | UNKNOWN | `requirements.txt` | Data validation |
 | pydantic-settings | pip | `2.7.1` | UNKNOWN | `requirements.txt` | Settings management |
