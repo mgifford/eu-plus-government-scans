@@ -9,22 +9,38 @@ This document records the P0 audit and integration plan for reusing the shared
 Open Scans user-preference detector in `eu-plus-government-scans` (roadmap
 issue `#167`, P0 issue `#168`, upstream `mgifford/open-scans#554` and `#555`).
 
-**Status:** design and P0 report-semantics correction complete. No upstream
-prototype code has been copied into this repository, and P1 (`#169`) remains
-blocked on a reviewed, immutable Open Scans contract and registry release.
+**Status:** P0 (`#168`, PR `#172`) is merged on `main` (`454f3043`). Upstream
+`open-scans#555` is now closed via `open-scans#567` (`0a868300`), publishing a
+repository-local P0 contract (`user-preferences/1` and
+`user-preference-evidence/1`) with no prototype code copied. P1 (`#169`) still
+waits on `open-scans#556` and `#557` plus an agreed cross-repository package
+and ownership boundary.
 
-## Pinned upstream reference
+## Pinned upstream references
+
+### Released P0 contract (clean-room, no prototype code)
+
+- **Repository and commit:** `mgifford/open-scans@0a868300` (PR `#567`, closes `#555`, merged 2026-12-27)
+- **Registry:** `scanner/data/user-preferences.json` (`schemaVersion: "user-preference-registry/1"`, `registryVersion: "user-preferences/1"`, 20 stable preference rows)
+- **Evidence schema:** `scanner/schemas/user-preference-evidence.schema.json` (`user-preference-evidence/1`, JSON Schema 2020-12)
+- **Validator/normalizer:** `scanner/user-preference-evidence.mjs` (pure ESM module, repo-local only per `docs/adr/ADR-001-user-preference-evidence-contract.md`)
+- **Guide:** `docs/USER-PREFERENCE-EVIDENCE.md`
+- **Controlled vocabularies:**
+  - `preferenceId` (20): `colorScheme`, `forcedColors`, `contrast`, `reducedMotion`, `reducedTransparency`, `reducedData`, `monochrome`, `typography`, `zoom`, `textSpacing`, `focus`, `pointer`, `textCursor`, `colorFilters`, `autoplay`, `language`, `regionalFormatting`, `units`, `readingMode`, `personalization`
+  - `confidenceLevels`: `observed`, `candidate`
+  - `inspectionOutcomes`: `observed`, `not-observed`, `partial`, `not-run`, `unsupported`, `error`, `not-applicable`
+  - `mechanisms`: `css-media`, `css-declaration`, `css-source`, `html-attribute`, `html-control`, `script-token`, `runtime-call`, `http-request`, `http-response`, `browser-environment`, `platform-setting`, `manual-observation`
+- **Key ADR-001 constraints:** EN 301 549 v4.1.1 clause 9.7/C.9.7 is recorded once as clause-wide context, not per preference; no pass/fail/score/severity fields; `observationId` stays separate from `a11y/pattern/v1` and `a11y/occurrence/v1` fingerprints; `redaction` tracks removed `userinfo`, `query`, and `fragment` components.
+- **Upstream tracker status (checked 2026-12-27):** `open-scans#555` is closed; `#554`, `#556` (passive detector), and `#557` (language/locale) remain open with no open PRs.
+
+### Earlier prototype archive (reference only, do not copy)
 
 - **Repository and revision:** `mgifford/open-scans@32c4f47304fc88621defed068af7925edc08046b`
 - **Prototype directory:** `docs/research/user-preferences-2026`
   (contains `README.md` and `user-preference-detector-2026.zip`)
 - **Archive URL:** `https://github.com/mgifford/open-scans/raw/32c4f47304fc88621defed068af7925edc08046b/docs/research/user-preferences-2026/user-preference-detector-2026.zip`
 - **Verified SHA-256:** `9dd81a21fd6728cd313ce734e1a55a06ef93793fc95ccfc72d2ac669748e23ef`
-- **Upstream tracker status (checked 2026-12-26):** `open-scans#554` through
-  `#562` are open. The reviewed shared registry
-  (`scanner/data/user-preferences.json`) and validator/normalizer
-  (`scanner/user-preference-evidence.mjs`) described in `open-scans#555` are
-  not yet released.
+- **License status:** `ADR-001` confirms the archive has no license file and no external-distribution permission; `open-scans#567` explicitly did not reuse its code (`codeReused: false`).
 
 The ZIP contains 8 files (87 KB uncompressed): `signals.mjs` (15.5 KB pure
 detector), `probe.mjs` (Playwright runner), `fixtures.mjs` (local HTTP fixture
@@ -103,6 +119,62 @@ committed in git):
 Because `data/metadata.db` lives only in GitHub Actions artifacts, the next run
 of `generate-scan-progress.yml` will publish the first live P0 comparison
 table showing latest-attempt counts alongside `legacy_union_summary`.
+
+### Verified P0 dry run on live `preference-metadata` artifact (2026-12-24 DB)
+
+Running the merged P0 `generate_preference_report.py` locally against the
+`preference-metadata/metadata.db` artifact from `scan-preferences.yml` run
+`51579094814` (7.8 MB SQLite, output kept out of git) produced:
+
+| Metric | Pre-P0 union (`legacy_union_summary`) | P0 latest usable attempt | Delta |
+| --- | ---: | ---: | ---: |
+| Distinct URLs attempted | 15,987 | 15,987 | 0 (0 multi-attempt URLs yet) |
+| Reachable / usable latest | 14,812 | 14,812 | 0 (`stale_unconfirmed`: 0; `unreachable_no_prior`: 1,175) |
+| CSS tier checked | 12,738 | 12,738 | 0 |
+| Positive signal pages | 7,631 (51.5%) | 7,478 (50.5%) | -153 (152 France, 1 Canada; all `forced-color-adjust` only) |
+| Override candidate pages | 2,019 | 2,019 | 0 |
+| Design-system pages | 517 | 517 | 0 |
+
+CSS tier status breakdown (new in P0, `completeness` remains `unknown_legacy`):
+
+- `all_listed_checked`: 7,751 (48.5%)
+- `partial_or_capped`: 4,987 (31.2%)
+- `not_applicable_no_stylesheets`: 1,946 (12.2%)
+- `not_run` (unreachable): 1,175 (7.3%)
+- `not_checked` (stylesheets listed, none fetched): 128 (0.8%)
+
+### France override concentration (input for `#170`)
+
+Of 2,019 `forced-color-adjust: none` pages corpus-wide, 1,914 (94.8%) are in
+France across 766 distinct domains and 54 three-label parent host groups:
+
+- **Source attribution:** 1,523 (79.6%) from `third_party_css` only, 382 from
+  `first_party_css`, 6 from `html`, and 3 from both `first_party_css` and
+  `html`.
+- **Co-occurring positive signals:** 1,701 (88.9%) also carry `forced-colors`
+  and 1,592 (83.2%) carry `prefers-color-scheme`. Only 282 (14.7%) matched
+  the curated `Système de Design de l'État` HTML signature.
+- **Top parent host groups (1,681 / 1,914 = 87.8%):**
+  - `*.ent.auvergnerhonealpes.fr`: 1,303 pages across 507 domains (68.1% of France)
+  - `*.ecollege.haute-garonne.fr`: 213 pages across 80 domains (11.1% of France)
+  - `*.agriculture.gouv.fr`: 58 pages across 22 domains (also 56 of the 152 France override-only pages dropped from positive signal counts)
+  - `*.gouv.fr`: 54 pages across 22 domains
+  - `*.beta.gouv.fr`: 53 pages across 24 domains
+
+The two regional school-portal platforms (`*.ent.auvergnerhonealpes.fr` and
+`*.ecollege.haute-garonne.fr`) account for 1,516 of 1,914 France hits (79.2%)
+and 75.1% of the entire corpus, matching the 1,523 `third_party_css`-only hits.
+Do not treat these page counts as 1,914 independent defects or lower French
+compliance.
+
+### Pre-existing `check-links` failures noted on PR `#172`
+
+`check-links` run `52038647899` reported 3 pre-existing external link errors in
+`docs/user-preferences.md` (none introduced by PR `#172`):
+
+- `https://digitalehuisstijl.antwerpen.be/` (403 Forbidden)
+- `https://www.euaa.europa.eu/design_system/index.html` (404 Not Found)
+- `https://www.systeme-de-design.gouv.fr/version-courante/fr` (403 Forbidden)
 
 ### Before/after fixture comparison
 
