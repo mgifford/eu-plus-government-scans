@@ -132,6 +132,10 @@
       "count": 290
     },
     {
+      "domain": "growingup.gov.ie",
+      "count": 288
+    },
+    {
       "domain": "rtb.ie",
       "count": 286
     },
@@ -158,10 +162,6 @@
     {
       "domain": "rococo.ie",
       "count": 259
-    },
-    {
-      "domain": "growingup.gov.ie",
-      "count": 256
     },
     {
       "domain": "revenue.ie",
@@ -196,12 +196,12 @@
       "count": 183
     },
     {
-      "domain": "fairycouncil.ie",
-      "count": 178
+      "domain": "yourcouncil.ie",
+      "count": 180
     },
     {
-      "domain": "monaghancoco.ie",
-      "count": 177
+      "domain": "fairycouncil.ie",
+      "count": 178
     }
   ],
   "top_target_domains": [
@@ -211,11 +211,11 @@
     },
     {
       "domain": "googleapis.com",
-      "count": 1196
+      "count": 1198
     },
     {
       "domain": "instagram.com",
-      "count": 1017
+      "count": 1019
     },
     {
       "domain": "youtube.com",
@@ -223,7 +223,7 @@
     },
     {
       "domain": "twitter.com",
-      "count": 897
+      "count": 899
     },
     {
       "domain": "linkedin.com",
@@ -243,7 +243,7 @@
     },
     {
       "domain": "google.com",
-      "count": 519
+      "count": 525
     },
     {
       "domain": "kilkennycoco.ie",
@@ -251,7 +251,7 @@
     },
     {
       "domain": "googletagmanager.com",
-      "count": 505
+      "count": 509
     },
     {
       "domain": "dublincity.ie",
@@ -267,7 +267,7 @@
     },
     {
       "domain": "cloudflare.com",
-      "count": 388
+      "count": 390
     },
     {
       "domain": "limerick.ie",
@@ -323,7 +323,7 @@
     },
     {
       "domain": "cso.ie",
-      "count": 256
+      "count": 258
     },
     {
       "domain": "teachingcouncil.ie",
@@ -354,12 +354,12 @@
       "count": 217
     },
     {
-      "domain": "civiq.eu",
-      "count": 213
+      "domain": "www.gov.ie",
+      "count": 214
     },
     {
-      "domain": "www.gov.ie",
-      "count": 212
+      "domain": "civiq.eu",
+      "count": 213
     },
     {
       "domain": "medicalcouncil.ie",
@@ -414,5 +414,5 @@
     "image_or_media_dependency": 203,
     "font_or_preload_dependency": 70
   },
-  "generated_at": "2026-12-23T23:25:57.630550+00:00"
+  "generated_at": "2026-12-27T22:43:53.859521+00:00"
 }

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T22:15:01.748342+00:00",
+  "generated_at": "2026-12-27T22:43:50.050952+00:00",
   "shard_max_bytes": 33554432,
-  "total_rows": 343834,
-  "total_bytes": 203247366,
+  "total_rows": 343941,
+  "total_bytes": 203301447,
   "shards": [
     {
       "file": "app.001.jsonl",
@@ -19,8 +19,8 @@
     {
       "file": "be.001.jsonl",
       "group": "be",
-      "rows": 4145,
-      "bytes": 2453282
+      "rows": 4203,
+      "bytes": 2482370
     },
     {
       "file": "bg.001.jsonl",
@@ -43,20 +43,20 @@
     {
       "file": "ca.001.jsonl",
       "group": "ca",
-      "rows": 13850,
-      "bytes": 8464819
+      "rows": 13877,
+      "bytes": 8476057
     },
     {
       "file": "cat.001.jsonl",
       "group": "cat",
       "rows": 2081,
-      "bytes": 1440255
+      "bytes": 1440783
     },
     {
       "file": "ch.001.jsonl",
       "group": "ch",
-      "rows": 7206,
-      "bytes": 4523673
+      "rows": 7212,
+      "bytes": 4528083
     },
     {
       "file": "clinic.001.jsonl",
@@ -74,7 +74,7 @@
       "file": "com.001.jsonl",
       "group": "com",
       "rows": 514,
-      "bytes": 302374
+      "bytes": 302533
     },
     {
       "file": "cy.001.jsonl",
@@ -97,8 +97,8 @@
     {
       "file": "de.001.jsonl",
       "group": "de",
-      "rows": 22918,
-      "bytes": 15853353
+      "rows": 22929,
+      "bytes": 15861778
     },
     {
       "file": "dk.001.jsonl",
@@ -115,8 +115,8 @@
     {
       "file": "es.001.jsonl",
       "group": "es",
-      "rows": 17993,
-      "bytes": 11481169
+      "rows": 17994,
+      "bytes": 11481086
     },
     {
       "file": "eu.001.jsonl",
@@ -157,8 +157,8 @@
     {
       "file": "gr.001.jsonl",
       "group": "gr",
-      "rows": 9215,
-      "bytes": 5060359
+      "rows": 9219,
+      "bytes": 5060679
     },
     {
       "file": "hr.001.jsonl",
@@ -200,7 +200,7 @@
       "file": "it.001.jsonl",
       "group": "it",
       "rows": 17000,
-      "bytes": 10996069
+      "bytes": 10996065
     },
     {
       "file": "kh.001.jsonl",

@@ -5,7 +5,7 @@
   "top_source_domains": [
     {
       "domain": "gov.sk",
-      "count": 14838
+      "count": 14854
     },
     {
       "domain": "zilina.sk",
@@ -25,7 +25,7 @@
     },
     {
       "domain": "kosice.sk",
-      "count": 913
+      "count": 951
     },
     {
       "domain": "banskabystrica.sk",
@@ -99,19 +99,19 @@
   "top_target_domains": [
     {
       "domain": "gov.sk",
-      "count": 7838
+      "count": 7845
     },
     {
       "domain": "slovensko.sk",
-      "count": 1339
+      "count": 1340
     },
     {
       "domain": "facebook.com",
-      "count": 962
+      "count": 965
     },
     {
       "domain": "googleapis.com",
-      "count": 948
+      "count": 949
     },
     {
       "domain": "zilina.sk",
@@ -123,7 +123,7 @@
     },
     {
       "domain": "googletagmanager.com",
-      "count": 667
+      "count": 668
     },
     {
       "domain": "trnava.sk",
@@ -135,19 +135,19 @@
     },
     {
       "domain": "google.com",
-      "count": 556
+      "count": 559
     },
     {
       "domain": "youtube.com",
-      "count": 457
+      "count": 458
     },
     {
       "domain": "kosice.sk",
-      "count": 437
+      "count": 450
     },
     {
       "domain": "linkedin.com",
-      "count": 424
+      "count": 426
     },
     {
       "domain": "banskabystrica.sk",
@@ -155,7 +155,7 @@
     },
     {
       "domain": "europa.eu",
-      "count": 327
+      "count": 329
     },
     {
       "domain": "gstatic.com",
@@ -211,7 +211,7 @@
     },
     {
       "domain": "twitter.com",
-      "count": 105
+      "count": 106
     },
     {
       "domain": "arcgis.com",
@@ -306,5 +306,5 @@
     "stylesheet_dependency": 186,
     "form_destination": 103
   },
-  "generated_at": "2026-12-22T14:18:45.742605+00:00"
+  "generated_at": "2026-12-27T22:43:54.031619+00:00"
 }

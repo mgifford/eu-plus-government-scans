@@ -93,7 +93,7 @@
     },
     {
       "domain": "politi.dk",
-      "count": 657
+      "count": 673
     },
     {
       "domain": "em.dk",
@@ -394,11 +394,11 @@
       "count": 306
     },
     {
-      "domain": "aula.dk",
-      "count": 282
+      "domain": "politi.dk",
+      "count": 292
     },
     {
-      "domain": "politi.dk",
+      "domain": "aula.dk",
       "count": 282
     },
     {
@@ -414,5 +414,5 @@
     "stylesheet_dependency": 578,
     "font_or_preload_dependency": 123
   },
-  "generated_at": "2026-12-24T05:48:21.150983+00:00"
+  "generated_at": "2026-12-27T22:43:54.111105+00:00"
 }
