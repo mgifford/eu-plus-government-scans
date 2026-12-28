@@ -71,7 +71,7 @@ design_systems:
     country_code: ""
     type: design_system
     scope: european-union
-    url: https://www.euaa.europa.eu/design_system/index.html
+    url: https://www.euaa.europa.eu/design-system
     adoption_signatures: []
     confidence: high
     needs_review: false
