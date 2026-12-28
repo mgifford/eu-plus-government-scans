@@ -3,7 +3,7 @@ title: Scan Progress Report
 layout: page
 ---
 
-_Generated: 2026-12-27 16:07 UTC_
+_Generated: 2026-12-28 10:42 UTC_
 
 This report tracks how far along each scan type is across all countries. It is regenerated automatically after every scan run.
 
@@ -13,11 +13,11 @@ Coverage is measured as pages scanned out of **87,696** pages available in the s
 
 | Scan Type | Pages Scanned | Available | Coverage | Avg Age |
 |-----------|--------------|-----------|----------|---------|
-| **Combined Reachability** | **82,747 confirmed reachable** | 87,696 | **<span role="img" aria-label="94.4% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:113px;"></span></span><span class="sm-bar__label">94.4%</span></span>** | — |
-| Social Media | 87,696 scanned (82,745 reachable) | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 74.0 days |
-| Technology | 87,696 scanned | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 74.1 days |
-| Lighthouse | 76,567 scanned | 87,696 | <span role="img" aria-label="87.3% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:105px;"></span></span><span class="sm-bar__label">87.3%</span></span> | 62.4 days |
-| Accessibility Statements | 87,696 scanned | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 80.6 days |
+| **Combined Reachability** | **82,755 confirmed reachable** | 87,696 | **<span role="img" aria-label="94.4% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:113px;"></span></span><span class="sm-bar__label">94.4%</span></span>** | — |
+| Social Media | 87,696 scanned (82,753 reachable) | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 74.4 days |
+| Technology | 87,696 scanned | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 74.5 days |
+| Lighthouse | 76,620 scanned | 87,696 | <span role="img" aria-label="87.4% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:105px;"></span></span><span class="sm-bar__label">87.4%</span></span> | 62.5 days |
+| Accessibility Statements | 87,696 scanned | 87,696 | <span role="img" aria-label="100.0% complete" class="sm-bar"><span class="sm-bar__track" style="width:120px;"><span class="sm-bar__fill sm-bar__fill--green" style="width:120px;"></span></span><span class="sm-bar__label">100.0%</span></span> | 80.9 days |
 
 > **Combined Reachability** counts each URL once if it was confirmed reachable by any scan type. **Avg Age** shows the mean number of days (or hours) since each URL in that scan type was last scanned — lower is fresher.
 
@@ -84,10 +84,10 @@ Coverage is measured as pages scanned out of **87,696** pages available in the s
 | Romania | 807 | 807 | 352 | 138 | 3 | 0 | 211 | 42 | 8 | 0 | 3 | Aug 2026 – Dec 2026 |
 | Slovakia | 442 | 442 | 418 | 162 | 0 | 1 | 255 | 19 | 10 | 1 | 0 | Aug 2026 – Dec 2026 |
 | Slovenia | 214 | 214 | 208 | 78 | 0 | 1 | 129 | 25 | 7 | 1 | 0 | Aug 2026 – Dec 2026 |
-| Spain | 6,091 | 6,091 | 5,631 | 2,572 | 2 | 86 | 2,971 | 1,679 | 550 | 78 | 10 | Aug 2026 – Dec 2026 |
+| Spain | 6,091 | 6,091 | 5,633 | 2,573 | 2 | 86 | 2,972 | 1,674 | 550 | 78 | 10 | Aug 2026 – Dec 2026 |
 | Sweden | 1,702 | 1,702 | 1,633 | 609 | 1 | 17 | 1,006 | 82 | 22 | 17 | 1 | Aug 2026 – Dec 2026 |
 | Switzerland | 2,123 | 2,123 | 2,087 | 705 | 9 | 78 | 1,295 | 188 | 238 | 57 | 32 | Aug 2026 – Dec 2026 |
-| United Kingdom | 19,511 | 19,511 | 18,766 | 7,055 | 7 | 134 | 11,570 | 3,683 | 1,049 | 136 | 5 | Aug 2026 – Dec 2026 |
+| United Kingdom | 19,511 | 19,511 | 18,772 | 7,074 | 7 | 137 | 11,554 | 3,689 | 1,057 | 139 | 5 | Aug 2026 – Dec 2026 |
 
 > **Tier columns** (Twitter-only / Modern / Mixed / No Social) classify each page by its overall social media presence. **Platform columns** (Twitter / X / Bluesky / Mastodon) count pages with at least one link to that platform; a page may appear in more than one platform column. Both use each page's most recent successful scan, so a page that removed a link no longer counts.
 
@@ -106,8 +106,8 @@ Coverage is measured as pages scanned out of **87,696** pages available in the s
 | Denmark | 1,536 | 2026-12-21 |
 | Estonia | 401 | 2026-12-12 |
 | Finland | 199 | 2026-12-12 |
-| France | 10,009 | 2026-12-26 |
-| Germany | 6,599 | 2026-12-26 |
+| France | 10,009 | 2026-12-28 |
+| Germany | 6,599 | 2026-12-27 |
 | Greece | 1,752 | 2026-12-22 |
 | Hungary | 392 | 2026-12-12 |
 | Iceland | 145 | 2026-12-12 |
@@ -125,7 +125,7 @@ Coverage is measured as pages scanned out of **87,696** pages available in the s
 | Romania | 807 | 2026-12-25 |
 | Slovakia | 442 | 2026-12-19 |
 | Slovenia | 214 | 2026-12-14 |
-| Spain | 6,091 | 2026-12-26 |
+| Spain | 6,091 | 2026-12-28 |
 | Sweden | 1,702 | 2026-12-24 |
 | Switzerland | 2,123 | 2026-12-19 |
 | United Kingdom | 19,511 | 2026-12-27 |
@@ -135,37 +135,37 @@ Coverage is measured as pages scanned out of **87,696** pages available in the s
 | Country | URLs | Perf | A11y | Best Practices | SEO | Last Scan |
 |---------|------|------|------|----------------|-----|----------|
 | Austria | 764 | 89 | 90 | 92 | 88 | 2026-12-25 |
-| Belgium | 1,234 | 87 | 92 | 92 | 90 | 2026-12-27 |
+| Belgium | 1,234 | 87 | 92 | 92 | 90 | 2026-12-28 |
 | Bulgaria | 318 | 87 | 81 | 88 | 88 | 2026-12-24 |
 | Canada | 4,117 | 94 | 89 | 89 | 88 | 2026-12-26 |
 | Croatia | 253 | 92 | 72 | 92 | 89 | 2026-12-25 |
-| Czechia | 825 | 90 | 87 | 92 | 88 | 2026-12-26 |
-| Denmark | 1,367 | 88 | 95 | 95 | 90 | 2026-12-26 |
+| Czechia | 825 | 90 | 87 | 92 | 88 | 2026-12-28 |
+| Denmark | 1,367 | 88 | 95 | 95 | 90 | 2026-12-28 |
 | Estonia | 365 | 91 | 88 | 86 | 86 | 2026-12-24 |
 | Finland | 185 | 89 | 94 | 96 | 84 | 2026-12-24 |
-| France | 8,397 | 92 | 90 | 93 | 90 | 2026-12-27 |
+| France | 8,411 | 92 | 90 | 93 | 90 | 2026-12-28 |
 | Germany | 6,241 | 88 | 90 | 95 | 88 | 2026-12-26 |
 | Greece | 1,578 | 87 | 86 | 90 | 88 | 2026-12-26 |
-| Hungary | 384 | 89 | 78 | 85 | 86 | 2026-12-26 |
+| Hungary | 384 | 89 | 78 | 85 | 86 | 2026-12-28 |
 | Iceland | 133 | 92 | 92 | 92 | 91 | 2026-12-24 |
-| Ireland | 494 | 92 | 92 | 90 | 87 | 2026-12-23 |
-| Italy | 4,647 | 89 | 89 | 93 | 88 | 2026-12-27 |
-| Latvia | 476 | 88 | 86 | 92 | 85 | 2026-12-25 |
-| Lithuania | 111 | 86 | 82 | 87 | 83 | 2026-12-24 |
-| Luxembourg | 559 | 91 | 93 | 95 | 91 | 2026-12-25 |
-| Malta | 588 | 90 | 86 | 81 | 77 | 2026-12-24 |
+| Ireland | 494 | 92 | 92 | 90 | 87 | 2026-12-28 |
+| Italy | 4,647 | 89 | 88 | 93 | 88 | 2026-12-28 |
+| Latvia | 476 | 88 | 86 | 92 | 85 | 2026-12-27 |
+| Lithuania | 111 | 86 | 82 | 87 | 83 | 2026-12-27 |
+| Luxembourg | 559 | 91 | 93 | 95 | 91 | 2026-12-28 |
+| Malta | 588 | 90 | 86 | 81 | 77 | 2026-12-28 |
 | Netherlands | 880 | 91 | 94 | 94 | 88 | 2026-12-26 |
 | Norway | 247 | 91 | 93 | 93 | 89 | 2026-12-23 |
-| Poland | 12,863 | 89 | 86 | 88 | 90 | 2026-12-27 |
-| Portugal | 2,492 | 86 | 86 | 88 | 85 | 2026-12-27 |
+| Poland | 12,865 | 89 | 86 | 88 | 90 | 2026-12-28 |
+| Portugal | 2,495 | 86 | 86 | 88 | 85 | 2026-12-27 |
 | Cyprus | 29 | 81 | 87 | 83 | 86 | 2026-12-23 |
 | Romania | 241 | 89 | 78 | 90 | 84 | 2026-12-24 |
 | Slovakia | 422 | 91 | 88 | 90 | 88 | 2026-12-24 |
 | Slovenia | 208 | 88 | 80 | 90 | 85 | 2026-12-26 |
-| Spain | 5,371 | 85 | 80 | 82 | 84 | 2026-12-27 |
+| Spain | 5,373 | 85 | 80 | 82 | 84 | 2026-12-28 |
 | Sweden | 1,596 | 91 | 93 | 93 | 87 | 2026-12-26 |
-| Switzerland | 1,745 | 85 | 91 | 96 | 88 | 2026-12-24 |
-| United Kingdom | 17,437 | 92 | 94 | 92 | 87 | 2026-12-27 |
+| Switzerland | 1,745 | 85 | 91 | 96 | 88 | 2026-12-28 |
+| United Kingdom | 17,469 | 92 | 94 | 92 | 87 | 2026-12-28 |
 
 > Scores are averages across all successfully audited URLs, displayed as 0–100 (multiply source values × 100).
 
@@ -197,16 +197,16 @@ Checks whether each government page links to an accessibility statement as requi
 | Malta | 610 | 595 | 386 | 381 | 65% | Aug 2026 – Nov 2026 |
 | Netherlands | 945 | 916 | 422 | 414 | 46% | Aug 2026 – Dec 2026 |
 | Norway | 249 | 244 | 115 | 109 | 47% | Aug 2026 – Dec 2026 |
-| Poland | 14,951 | 13,976 | 6,035 | 3,921 | 43% | Aug 2026 – Dec 2026 |
+| Poland | 14,951 | 13,981 | 6,041 | 3,931 | 43% | Aug 2026 – Dec 2026 |
 | Portugal | 3,508 | 3,253 | 885 | 733 | 27% | Aug 2026 – Dec 2026 |
 | Cyprus | 29 | 29 | 2 | 1 | 7% | Aug 2026 – Dec 2026 |
 | Romania | 807 | 354 | 32 | 12 | 9% | Aug 2026 – Dec 2026 |
 | Slovakia | 442 | 416 | 202 | 183 | 49% | Aug 2026 – Dec 2026 |
 | Slovenia | 214 | 209 | 119 | 83 | 57% | Aug 2026 – Dec 2026 |
-| Spain | 6,091 | 5,688 | 2,606 | 2,306 | 46% | Aug 2026 – Dec 2026 |
+| Spain | 6,091 | 5,690 | 2,608 | 2,308 | 46% | Aug 2026 – Dec 2026 |
 | Sweden | 1,702 | 1,633 | 977 | 892 | 60% | Aug 2026 – Dec 2026 |
 | Switzerland | 2,123 | 2,087 | 1,038 | 1,037 | 50% | Aug 2026 – Dec 2026 |
-| United Kingdom | 19,511 | 18,766 | 11,881 | 11,242 | 63% | Aug 2026 – Dec 2026 |
+| United Kingdom | 19,511 | 18,785 | 11,902 | 11,257 | 63% | Aug 2026 – Dec 2026 |
 
 > **Statement %** is the percentage of *reachable* pages that contain at least one link to an accessibility statement.
 

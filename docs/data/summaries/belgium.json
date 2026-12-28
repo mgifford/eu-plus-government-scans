@@ -1,174 +1,182 @@
 {
   "country_code": "BELGIUM",
-  "total_relationships": 3930,
-  "total_source_domains": 51,
+  "total_relationships": 3953,
+  "total_source_domains": 54,
   "top_source_domains": [
     {
       "domain": "belgium.be",
-      "count": 20611
+      "count": 20869
     },
     {
       "domain": "wallonie.be",
       "count": 13841
     },
     {
+      "domain": "fgov.be",
+      "count": 5206
+    },
+    {
       "domain": "vlaanderen.be",
       "count": 4602
     },
     {
-      "domain": "fgov.be",
-      "count": 4282
+      "domain": "antwerpen.be",
+      "count": 4013
     },
     {
       "domain": "mechelen.be",
       "count": 3760
     },
     {
-      "domain": "antwerpen.be",
-      "count": 3437
-    },
-    {
       "domain": "hainaut.be",
-      "count": 2260
+      "count": 2584
     },
     {
       "domain": "namur.be",
-      "count": 1808
+      "count": 2071
     },
     {
       "domain": "irisnet.be",
-      "count": 1692
+      "count": 2003
     },
     {
       "domain": "gent.be",
-      "count": 970
-    },
-    {
-      "domain": "liege.be",
-      "count": 828
+      "count": 1130
     },
     {
       "domain": "brussel.be",
-      "count": 788
+      "count": 933
     },
     {
-      "domain": "bruxelles.be",
-      "count": 671
+      "domain": "liege.be",
+      "count": 913
     },
     {
       "domain": "leuven.be",
-      "count": 622
+      "count": 780
+    },
+    {
+      "domain": "bruxelles.be",
+      "count": 723
     },
     {
       "domain": "oost-vlaanderen.be",
-      "count": 577
+      "count": 668
     },
     {
       "domain": "kortrijk.be",
-      "count": 550
+      "count": 660
     },
     {
       "domain": "mil.be",
-      "count": 497
+      "count": 652
     },
     {
       "domain": "hasselt.be",
-      "count": 484
-    },
-    {
-      "domain": "visitmechelen.be",
-      "count": 445
-    },
-    {
-      "domain": "mons.be",
-      "count": 439
+      "count": 560
     },
     {
       "domain": "brugge.be",
-      "count": 435
+      "count": 512
+    },
+    {
+      "domain": "mons.be",
+      "count": 498
+    },
+    {
+      "domain": "visitmechelen.be",
+      "count": 476
     },
     {
       "domain": "brussels.be",
-      "count": 393
-    },
-    {
-      "domain": "limburg.be",
-      "count": 171
+      "count": 407
     },
     {
       "domain": "charleroi.be",
-      "count": 150
+      "count": 180
+    },
+    {
+      "domain": "limburg.be",
+      "count": 177
     },
     {
       "domain": "parlement-wallonie.be",
-      "count": 110
+      "count": 132
     },
     {
       "domain": "skeyes.be",
-      "count": 102
+      "count": 123
     },
     {
       "domain": "west-vlaanderen.be",
-      "count": 100
+      "count": 120
     },
     {
       "domain": "ngi.be",
-      "count": 90
+      "count": 108
     },
     {
       "domain": "autoriteprotectiondonnees.be",
-      "count": 80
+      "count": 96
     },
     {
       "domain": "gegevensbeschermingsautoriteit.be",
-      "count": 80
+      "count": 96
     },
     {
       "domain": "dekamer.be",
-      "count": 75
+      "count": 92
     },
     {
       "domain": "bipt.be",
-      "count": 73
+      "count": 90
     },
     {
       "domain": "lachambre.be",
-      "count": 67
+      "count": 84
     },
     {
       "domain": "dataprotectionauthority.be",
-      "count": 65
+      "count": 78
+    },
+    {
+      "domain": "niras.be",
+      "count": 66
+    },
+    {
+      "domain": "ondraf.be",
+      "count": 66
     },
     {
       "domain": "stadsarchiefmechelen.be",
       "count": 56
     },
     {
-      "domain": "niras.be",
-      "count": 55
-    },
-    {
-      "domain": "ondraf.be",
-      "count": 55
-    },
-    {
-      "domain": "securitecivile.be",
-      "count": 55
+      "domain": "cass.be",
+      "count": 52
     },
     {
       "domain": "socialsecurity.be",
       "count": 44
     },
     {
-      "domain": "cass.be",
-      "count": 43
-    },
-    {
       "domain": "cultuurcentrummechelen.be",
       "count": 42
     },
     {
+      "domain": "uitinmechelen.be",
+      "count": 42
+    },
+    {
+      "domain": "const-court.be",
+      "count": 39
+    },
+    {
       "domain": "hetpredikheren.be",
+      "count": 36
+    },
+    {
+      "domain": "ostbelgienlive.be",
       "count": 36
     },
     {
@@ -176,28 +184,20 @@
       "count": 35
     },
     {
-      "domain": "const-court.be",
+      "domain": "bas-cbas.be",
+      "count": 30
+    },
+    {
+      "domain": "inspfin.be",
+      "count": 30
+    },
+    {
+      "domain": "om-mp.be",
       "count": 30
     },
     {
       "domain": "conservatoriummechelen.be",
       "count": 29
-    },
-    {
-      "domain": "bas-cbas.be",
-      "count": 25
-    },
-    {
-      "domain": "inspfin.be",
-      "count": 25
-    },
-    {
-      "domain": "om-mp.be",
-      "count": 25
-    },
-    {
-      "domain": "ostbelgienlive.be",
-      "count": 18
     },
     {
       "domain": "ibz.be",
@@ -207,43 +207,43 @@
   "top_target_domains": [
     {
       "domain": "belgium.be",
-      "count": 11637
+      "count": 11878
     },
     {
       "domain": "wallonie.be",
-      "count": 9274
+      "count": 9289
     },
     {
       "domain": "vlaanderen.be",
-      "count": 3350
+      "count": 3374
     },
     {
       "domain": "fgov.be",
-      "count": 2635
+      "count": 3192
     },
     {
       "domain": "facebook.com",
-      "count": 2546
+      "count": 2705
     },
     {
       "domain": "googleapis.com",
-      "count": 2222
-    },
-    {
-      "domain": "linkedin.com",
-      "count": 2011
-    },
-    {
-      "domain": "instagram.com",
-      "count": 1875
+      "count": 2393
     },
     {
       "domain": "antwerpen.be",
-      "count": 1836
+      "count": 2146
+    },
+    {
+      "domain": "linkedin.com",
+      "count": 2146
+    },
+    {
+      "domain": "instagram.com",
+      "count": 1998
     },
     {
       "domain": "enable-javascript.com",
-      "count": 1636
+      "count": 1690
     },
     {
       "domain": "mechelen.be",
@@ -251,168 +251,168 @@
     },
     {
       "domain": "jsdelivr.net",
-      "count": 1330
+      "count": 1368
     },
     {
       "domain": "youtube.com",
-      "count": 1275
-    },
-    {
-      "domain": "unpkg.com",
-      "count": 1219
+      "count": 1358
     },
     {
       "domain": "hainaut.be",
-      "count": 1130
+      "count": 1288
     },
     {
-      "domain": "twitter.com",
-      "count": 899
+      "domain": "unpkg.com",
+      "count": 1227
     },
     {
       "domain": "irisnet.be",
-      "count": 899
+      "count": 1060
+    },
+    {
+      "domain": "twitter.com",
+      "count": 953
     },
     {
       "domain": "namur.be",
-      "count": 799
-    },
-    {
-      "domain": "cloudflare.com",
-      "count": 536
+      "count": 941
     },
     {
       "domain": "google.com",
-      "count": 518
+      "count": 573
     },
     {
       "domain": "gstatic.com",
-      "count": 488
+      "count": 555
+    },
+    {
+      "domain": "cloudflare.com",
+      "count": 552
     },
     {
       "domain": "liege.be",
-      "count": 438
-    },
-    {
-      "domain": "x.com",
-      "count": 430
-    },
-    {
-      "domain": "fontawesome.com",
-      "count": 424
+      "count": 486
     },
     {
       "domain": "gent.be",
-      "count": 389
+      "count": 460
+    },
+    {
+      "domain": "x.com",
+      "count": 450
+    },
+    {
+      "domain": "fontawesome.com",
+      "count": 449
     },
     {
       "domain": "leuven.be",
-      "count": 333
-    },
-    {
-      "domain": "bootstrapcdn.com",
-      "count": 325
-    },
-    {
-      "domain": "hasselt.be",
-      "count": 270
+      "count": 402
     },
     {
       "domain": "mil.be",
-      "count": 267
+      "count": 362
     },
     {
-      "domain": "bruxelles.be",
-      "count": 265
+      "domain": "bootstrapcdn.com",
+      "count": 337
     },
     {
-      "domain": "googletagmanager.com",
-      "count": 239
+      "domain": "hasselt.be",
+      "count": 315
     },
     {
       "domain": "prezly.com",
-      "count": 234
+      "count": 308
     },
     {
-      "domain": "visitmechelen.be",
-      "count": 232
+      "domain": "bruxelles.be",
+      "count": 288
     },
     {
       "domain": "kortrijk.be",
-      "count": 230
+      "count": 276
+    },
+    {
+      "domain": "googletagmanager.com",
+      "count": 275
     },
     {
       "domain": "brussel.be",
-      "count": 222
+      "count": 273
     },
     {
       "domain": "tarteaucitron.io",
-      "count": 220
+      "count": 254
+    },
+    {
+      "domain": "visitmechelen.be",
+      "count": 249
     },
     {
       "domain": "matomo.cloud",
+      "count": 226
+    },
+    {
+      "domain": "oost-vlaanderen.be",
       "count": 205
     },
     {
       "domain": "mons.be",
-      "count": 180
-    },
-    {
-      "domain": "oost-vlaanderen.be",
-      "count": 177
-    },
-    {
-      "domain": "europa.eu",
-      "count": 157
+      "count": 186
     },
     {
       "domain": "cloudfront.net",
-      "count": 149
-    },
-    {
-      "domain": "bsky.app",
-      "count": 149
+      "count": 180
     },
     {
       "domain": "brugge.be",
-      "count": 143
+      "count": 168
     },
     {
-      "domain": "amazonaws.com",
-      "count": 142
+      "domain": "bsky.app",
+      "count": 161
+    },
+    {
+      "domain": "europa.eu",
+      "count": 160
     },
     {
       "domain": "readspeaker.com",
-      "count": 135
+      "count": 148
+    },
+    {
+      "domain": "amazonaws.com",
+      "count": 144
     },
     {
       "domain": "socialsecurity.be",
-      "count": 127
+      "count": 142
     },
     {
-      "domain": "federation-wallonie-bruxelles.be",
-      "count": 125
-    },
-    {
-      "domain": "tiny.cloud",
-      "count": 125
-    },
-    {
-      "domain": "tobania.be",
-      "count": 125
+      "domain": "imio.be",
+      "count": 139
     },
     {
       "domain": "parlement-wallonie.be",
-      "count": 120
+      "count": 132
+    },
+    {
+      "domain": "federation-wallonie-bruxelles.be",
+      "count": 129
+    },
+    {
+      "domain": "tiny.cloud",
+      "count": 128
     }
   ],
   "relationship_types": {
-    "editorial_link": 1722,
-    "script_dependency": 707,
-    "image_or_media_dependency": 454,
-    "stylesheet_dependency": 621,
-    "font_or_preload_dependency": 109,
-    "form_destination": 317
+    "editorial_link": 1743,
+    "script_dependency": 706,
+    "image_or_media_dependency": 458,
+    "stylesheet_dependency": 620,
+    "font_or_preload_dependency": 108,
+    "form_destination": 318
   },
-  "generated_at": "2026-12-26T22:15:06.540733+00:00"
+  "generated_at": "2026-12-27T13:32:38.763961+00:00"
 }

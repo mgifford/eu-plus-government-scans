@@ -1,15 +1,15 @@
 {
   "country_code": "GERMANY",
-  "total_relationships": 22036,
+  "total_relationships": 22043,
   "total_source_domains": 232,
   "top_source_domains": [
     {
       "domain": "sachsen.de",
-      "count": 137770
+      "count": 142684
     },
     {
       "domain": "rlp.de",
-      "count": 59470
+      "count": 61320
     },
     {
       "domain": "bayern.de",
@@ -17,7 +17,7 @@
     },
     {
       "domain": "niedersachsen.de",
-      "count": 46696
+      "count": 46908
     },
     {
       "domain": "nrw.de",
@@ -41,7 +41,7 @@
     },
     {
       "domain": "bund.de",
-      "count": 10479
+      "count": 10528
     },
     {
       "domain": "thueringen.de",
@@ -207,19 +207,19 @@
   "top_target_domains": [
     {
       "domain": "sachsen.de",
-      "count": 121065
+      "count": 125433
     },
     {
       "domain": "rlp.de",
-      "count": 47030
+      "count": 48651
     },
     {
       "domain": "niedersachsen.de",
-      "count": 42080
+      "count": 42276
     },
     {
       "domain": "bayern.de",
-      "count": 33718
+      "count": 33719
     },
     {
       "domain": "nrw.de",
@@ -243,15 +243,15 @@
     },
     {
       "domain": "facebook.com",
-      "count": 8709
+      "count": 8770
     },
     {
       "domain": "instagram.com",
-      "count": 8337
+      "count": 8370
     },
     {
       "domain": "bund.de",
-      "count": 7166
+      "count": 7198
     },
     {
       "domain": "thueringen.de",
@@ -259,11 +259,11 @@
     },
     {
       "domain": "twitter.com",
-      "count": 5596
+      "count": 5651
     },
     {
       "domain": "youtube.com",
-      "count": 5321
+      "count": 5351
     },
     {
       "domain": "bremen.de",
@@ -271,7 +271,7 @@
     },
     {
       "domain": "linkedin.com",
-      "count": 4440
+      "count": 4469
     },
     {
       "domain": "baden-wuerttemberg.de",
@@ -283,31 +283,31 @@
     },
     {
       "domain": "justiz.nrw",
-      "count": 3313
+      "count": 3314
     },
     {
       "domain": "auswaertiges-amt.de",
-      "count": 3129
+      "count": 3130
     },
     {
       "domain": "etracker.com",
-      "count": 2547
+      "count": 2619
     },
     {
       "domain": "zvg-portal.de",
-      "count": 2154
-    },
-    {
-      "domain": "readspeaker.com",
-      "count": 2011
+      "count": 2224
     },
     {
       "domain": "enable-javascript.com",
-      "count": 1956
+      "count": 2026
+    },
+    {
+      "domain": "readspeaker.com",
+      "count": 2012
     },
     {
       "domain": "lehrer-werden-in-sachsen.de",
-      "count": 1913
+      "count": 1984
     },
     {
       "domain": "polyplanet.de",
@@ -323,7 +323,7 @@
     },
     {
       "domain": "google.com",
-      "count": 1346
+      "count": 1348
     },
     {
       "domain": "duesseldorf.de",
@@ -347,11 +347,11 @@
     },
     {
       "domain": "dguv.de",
-      "count": 1122
+      "count": 1123
     },
     {
       "domain": "usercentrics.eu",
-      "count": 1113
+      "count": 1119
     },
     {
       "domain": "wordpress.org",
@@ -367,15 +367,15 @@
     },
     {
       "domain": "justiz.de",
-      "count": 1004
+      "count": 1011
     },
     {
       "domain": "xing.com",
-      "count": 939
+      "count": 944
     },
     {
       "domain": "x.com",
-      "count": 930
+      "count": 933
     },
     {
       "domain": "eye-able.com",
@@ -387,19 +387,19 @@
     },
     {
       "domain": "europa.eu",
-      "count": 877
+      "count": 882
     },
     {
       "domain": "stuttgart.de",
       "count": 776
     },
     {
-      "domain": "arbeitsagentur.de",
-      "count": 729
+      "domain": "tiktok.com",
+      "count": 734
     },
     {
-      "domain": "tiktok.com",
-      "count": 720
+      "domain": "arbeitsagentur.de",
+      "count": 729
     },
     {
       "domain": "jena.de",
@@ -407,12 +407,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 11195,
+    "editorial_link": 11198,
     "font_or_preload_dependency": 382,
-    "image_or_media_dependency": 2750,
-    "script_dependency": 2867,
-    "stylesheet_dependency": 2706,
-    "form_destination": 2136
+    "image_or_media_dependency": 2751,
+    "script_dependency": 2868,
+    "stylesheet_dependency": 2707,
+    "form_destination": 2137
   },
-  "generated_at": "2026-12-25T05:35:27.759245+00:00"
+  "generated_at": "2026-12-27T13:32:38.875387+00:00"
 }

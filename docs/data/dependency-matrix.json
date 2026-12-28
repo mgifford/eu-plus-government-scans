@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:15:09.549203+00:00",
+  "generated_at": "2026-12-27T22:43:56.144254+00:00",
   "metric": "Share of a country's scanned government domains that load at least one asset from the service.",
   "dependency_types": [
     "font_or_preload_dependency",
@@ -86,7 +86,7 @@
     {
       "country_code": "BELGIUM",
       "country": "Belgium",
-      "scanned_domains": 44
+      "scanned_domains": 43
     },
     {
       "country_code": "FINLAND",
@@ -173,17 +173,17 @@
     {
       "service": "googleapis.com",
       "countries": 32,
-      "domains": 4525
+      "domains": 4526
     },
     {
       "service": "googletagmanager.com",
       "countries": 32,
-      "domains": 2763
+      "domains": 2762
     },
     {
       "service": "gstatic.com",
       "countries": 32,
-      "domains": 1774
+      "domains": 1775
     },
     {
       "service": "cloudflare.com",
@@ -213,7 +213,7 @@
     {
       "service": "unpkg.com",
       "countries": 29,
-      "domains": 674
+      "domains": 673
     },
     {
       "service": "bootstrapcdn.com",
@@ -223,7 +223,7 @@
     {
       "service": "typekit.net",
       "countries": 26,
-      "domains": 309
+      "domains": 310
     },
     {
       "service": "cookiebot.com",
@@ -243,7 +243,7 @@
     {
       "service": "amazonaws.com",
       "countries": 21,
-      "domains": 232
+      "domains": 231
     },
     {
       "service": "addtoany.com",
@@ -258,12 +258,12 @@
     {
       "service": "cdn-cookieyes.com",
       "countries": 18,
-      "domains": 191
+      "domains": 190
     },
     {
       "service": "fbcdn.net",
       "countries": 18,
-      "domains": 108
+      "domains": 107
     },
     {
       "service": "cloudfront.net",
@@ -924,9 +924,9 @@
       "country_code": "GREECE",
       "country": "Greece",
       "service": "googletagmanager.com",
-      "domains": 142,
+      "domains": 141,
       "scanned_domains": 373,
-      "percent": 38.1
+      "percent": 37.8
     },
     {
       "country_code": "GREECE",
@@ -940,9 +940,9 @@
       "country_code": "GREECE",
       "country": "Greece",
       "service": "cloudflare.com",
-      "domains": 59,
+      "domains": 60,
       "scanned_domains": 373,
-      "percent": 15.8
+      "percent": 16.1
     },
     {
       "country_code": "GREECE",
@@ -1052,17 +1052,17 @@
       "country_code": "GREECE",
       "country": "Greece",
       "service": "cdn-cookieyes.com",
-      "domains": 21,
+      "domains": 20,
       "scanned_domains": 373,
-      "percent": 5.6
+      "percent": 5.4
     },
     {
       "country_code": "GREECE",
       "country": "Greece",
       "service": "fbcdn.net",
-      "domains": 2,
+      "domains": 1,
       "scanned_domains": 373,
-      "percent": 0.5
+      "percent": 0.3
     },
     {
       "country_code": "GREECE",
@@ -1556,25 +1556,25 @@
       "country_code": "CANADA",
       "country": "Canada",
       "service": "googleapis.com",
-      "domains": 111,
+      "domains": 112,
       "scanned_domains": 198,
-      "percent": 56.1
+      "percent": 56.6
     },
     {
       "country_code": "CANADA",
       "country": "Canada",
       "service": "googletagmanager.com",
-      "domains": 85,
+      "domains": 84,
       "scanned_domains": 198,
-      "percent": 42.9
+      "percent": 42.4
     },
     {
       "country_code": "CANADA",
       "country": "Canada",
       "service": "gstatic.com",
-      "domains": 36,
+      "domains": 37,
       "scanned_domains": 198,
-      "percent": 18.2
+      "percent": 18.7
     },
     {
       "country_code": "CANADA",
@@ -1636,9 +1636,9 @@
       "country_code": "CANADA",
       "country": "Canada",
       "service": "typekit.net",
-      "domains": 14,
+      "domains": 15,
       "scanned_domains": 198,
-      "percent": 7.1
+      "percent": 7.6
     },
     {
       "country_code": "CANADA",
@@ -2677,87 +2677,87 @@
       "country": "Belgium",
       "service": "googleapis.com",
       "domains": 22,
-      "scanned_domains": 44,
-      "percent": 50.0
+      "scanned_domains": 43,
+      "percent": 51.2
     },
     {
       "country_code": "BELGIUM",
       "country": "Belgium",
       "service": "googletagmanager.com",
-      "domains": 13,
-      "scanned_domains": 44,
-      "percent": 29.5
+      "domains": 14,
+      "scanned_domains": 43,
+      "percent": 32.6
     },
     {
       "country_code": "BELGIUM",
       "country": "Belgium",
       "service": "gstatic.com",
       "domains": 15,
-      "scanned_domains": 44,
-      "percent": 34.1
+      "scanned_domains": 43,
+      "percent": 34.9
     },
     {
       "country_code": "BELGIUM",
       "country": "Belgium",
       "service": "cloudflare.com",
-      "domains": 16,
-      "scanned_domains": 44,
-      "percent": 36.4
+      "domains": 15,
+      "scanned_domains": 43,
+      "percent": 34.9
     },
     {
       "country_code": "BELGIUM",
       "country": "Belgium",
       "service": "jsdelivr.net",
       "domains": 11,
-      "scanned_domains": 44,
-      "percent": 25.0
+      "scanned_domains": 43,
+      "percent": 25.6
     },
     {
       "country_code": "BELGIUM",
       "country": "Belgium",
       "service": "fontawesome.com",
       "domains": 6,
-      "scanned_domains": 44,
-      "percent": 13.6
+      "scanned_domains": 43,
+      "percent": 14.0
     },
     {
       "country_code": "BELGIUM",
       "country": "Belgium",
       "service": "google.com",
       "domains": 6,
-      "scanned_domains": 44,
-      "percent": 13.6
+      "scanned_domains": 43,
+      "percent": 14.0
     },
     {
       "country_code": "BELGIUM",
       "country": "Belgium",
       "service": "jquery.com",
       "domains": 7,
-      "scanned_domains": 44,
-      "percent": 15.9
+      "scanned_domains": 43,
+      "percent": 16.3
     },
     {
       "country_code": "BELGIUM",
       "country": "Belgium",
       "service": "unpkg.com",
-      "domains": 10,
-      "scanned_domains": 44,
-      "percent": 22.7
+      "domains": 9,
+      "scanned_domains": 43,
+      "percent": 20.9
     },
     {
       "country_code": "BELGIUM",
       "country": "Belgium",
       "service": "bootstrapcdn.com",
       "domains": 9,
-      "scanned_domains": 44,
-      "percent": 20.5
+      "scanned_domains": 43,
+      "percent": 20.9
     },
     {
       "country_code": "BELGIUM",
       "country": "Belgium",
       "service": "typekit.net",
       "domains": 1,
-      "scanned_domains": 44,
+      "scanned_domains": 43,
       "percent": 2.3
     },
     {
@@ -2765,15 +2765,15 @@
       "country": "Belgium",
       "service": "cookiebot.com",
       "domains": 4,
-      "scanned_domains": 44,
-      "percent": 9.1
+      "scanned_domains": 43,
+      "percent": 9.3
     },
     {
       "country_code": "BELGIUM",
       "country": "Belgium",
       "service": "facebook.com",
       "domains": 1,
-      "scanned_domains": 44,
+      "scanned_domains": 43,
       "percent": 2.3
     },
     {
@@ -2781,31 +2781,31 @@
       "country": "Belgium",
       "service": "facebook.net",
       "domains": 0,
-      "scanned_domains": 44,
+      "scanned_domains": 43,
       "percent": 0.0
     },
     {
       "country_code": "BELGIUM",
       "country": "Belgium",
       "service": "amazonaws.com",
-      "domains": 6,
-      "scanned_domains": 44,
-      "percent": 13.6
+      "domains": 5,
+      "scanned_domains": 43,
+      "percent": 11.6
     },
     {
       "country_code": "BELGIUM",
       "country": "Belgium",
       "service": "addtoany.com",
       "domains": 4,
-      "scanned_domains": 44,
-      "percent": 9.1
+      "scanned_domains": 43,
+      "percent": 9.3
     },
     {
       "country_code": "BELGIUM",
       "country": "Belgium",
       "service": "arcgis.com",
       "domains": 1,
-      "scanned_domains": 44,
+      "scanned_domains": 43,
       "percent": 2.3
     },
     {
@@ -2813,7 +2813,7 @@
       "country": "Belgium",
       "service": "cdn-cookieyes.com",
       "domains": 1,
-      "scanned_domains": 44,
+      "scanned_domains": 43,
       "percent": 2.3
     },
     {
@@ -2821,7 +2821,7 @@
       "country": "Belgium",
       "service": "fbcdn.net",
       "domains": 1,
-      "scanned_domains": 44,
+      "scanned_domains": 43,
       "percent": 2.3
     },
     {
@@ -2829,8 +2829,8 @@
       "country": "Belgium",
       "service": "cloudfront.net",
       "domains": 3,
-      "scanned_domains": 44,
-      "percent": 6.8
+      "scanned_domains": 43,
+      "percent": 7.0
     },
     {
       "country_code": "FINLAND",

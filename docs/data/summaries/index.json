@@ -9,19 +9,39 @@
     "total_source_domains": 245,
     "file": "sweden.json"
   },
-  "FRANCE": {
-    "total_relationships": 30555,
-    "total_source_domains": 681,
-    "file": "france.json"
+  "SWITZERLAND": {
+    "total_relationships": 6864,
+    "total_source_domains": 9,
+    "file": "switzerland.json"
   },
   "REPUBLIC_OF_CYPRUS": {
-    "total_relationships": 327120,
-    "total_source_domains": 9574,
+    "total_relationships": 327109,
+    "total_source_domains": 9578,
     "file": "republic_of_cyprus.json"
   },
-  "BELGIUM": {
-    "total_relationships": 3930,
-    "total_source_domains": 51,
-    "file": "belgium.json"
+  "IRELAND": {
+    "total_relationships": 2239,
+    "total_source_domains": 109,
+    "file": "ireland.json"
+  },
+  "SPAIN": {
+    "total_relationships": 17043,
+    "total_source_domains": 244,
+    "file": "spain.json"
+  },
+  "SLOVAKIA": {
+    "total_relationships": 1652,
+    "total_source_domains": 23,
+    "file": "slovakia.json"
+  },
+  "DENMARK": {
+    "total_relationships": 4272,
+    "total_source_domains": 87,
+    "file": "denmark.json"
+  },
+  "ITALY": {
+    "total_relationships": 16490,
+    "total_source_domains": 152,
+    "file": "italy.json"
   }
 }
