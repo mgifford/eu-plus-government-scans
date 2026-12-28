@@ -103,7 +103,7 @@ Prior reports merged all scan rows per URL with logical OR, set union, and per-f
 | [Sharing Sweden Brand Identity](https://sharingsweden.se/the-sweden-brand/brand-visual-identity) | Sweden | brand_identity | not curated | 0 | 0 |
 | [GOV.UK Design System](https://design-system.service.gov.uk/) | United Kingdom | design_system | yes | 8 | 8 |
 | [EU Web Guide Design System](https://op.europa.eu/en/web/webguide/design-system) | n/a | design_system | not curated | 0 | 0 |
-| [EUAA Design System](https://www.euaa.europa.eu/design_system/index.html) | n/a | design_system | not curated | 0 | 0 |
+| [EUAA Design System](https://www.euaa.europa.eu/design-system) | n/a | design_system | not curated | 0 | 0 |
 | [European Commission Component Library](https://ec.europa.eu/component-library/) | n/a | design_system | not curated | 0 | 0 |
 | [zeroheight design systems documentation](https://zeroheight.com/1be481dc2/p/218cab-design-systems) (needs review) | n/a | design_system | not curated | 0 | 0 |
 

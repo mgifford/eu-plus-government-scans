@@ -518,6 +518,7 @@ See [AGENTS.md](AGENTS.md) for contributor requirements.
 
 The existing detailed history of AI-assisted contributions should be preserved in separate documentation.
 
+- **2026-12-27 (dependency security):** Claude was used for build-time assistance to remove the unused FastAPI dependency and run the tests. No AI runs at runtime.
 - **2026-12-26 (P0 user-preferences audit and report semantics, issue #168):** Gemini was used for build-time assistance to audit `src/services/preference_scanner.py`, update `src/cli/generate_preference_report.py` and its unit tests, run local synthetic benchmarks, and draft `docs/user-preferences-integration.md`. No AI runs at runtime.
 
 ## Documentation
