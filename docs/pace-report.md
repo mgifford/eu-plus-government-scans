@@ -3,7 +3,7 @@ title: Scanner Cycle Pace Report
 layout: page
 ---
 
-_Generated: 2026-12-28 04:00 UTC_
+_Generated: 2026-12-28 06:54 UTC_
 
 Whether each scanner is on pace to complete its target cycle (30 days for most
 covered in the last 7 days projected forward against the full eligible corpus.
@@ -14,14 +14,14 @@ Section 11 for the methodology.
 
 | Scanner | Target cycle | Eligible URLs | Corpus covered | Covered (window) | Daily throughput | Projected cycle | Status |
 |---|---|---|---|---|---|---|---|
-| accessibility | 30d | 87,696 | 100.0% (87,690) | 18,775 (last 7d) | 2,682.1/day | 32.7d | 🟡 Marginal |
-| social_media | 30d | 87,696 | 100.0% (87,690) | 19,694 (last 7d) | 2,813.4/day | 31.2d | 🟡 Marginal |
-| technology | 30d | 87,696 | 100.0% (87,690) | 21,079 (last 7d) | 3,011.3/day | 29.1d | 🟢 On pace |
-| third_party_js | 30d | 87,696 | 100.0% (87,690) | 16,131 (last 7d) | 2,304.4/day | 38.1d | 🟡 Marginal |
+| accessibility | 30d | 87,696 | 100.0% (87,690) | 18,197 (last 7d) | 2,599.6/day | 33.7d | 🟡 Marginal |
+| social_media | 30d | 87,696 | 100.0% (87,690) | 20,160 (last 7d) | 2,880.0/day | 30.4d | 🟡 Marginal |
+| technology | 30d | 87,696 | 100.0% (87,690) | 19,898 (last 7d) | 2,842.6/day | 30.9d | 🟡 Marginal |
+| third_party_js | 30d | 87,696 | 100.0% (87,690) | 15,599 (last 7d) | 2,228.4/day | 39.4d | 🟢 Caught up |
 | overlays | 30d | 87,696 | 1.7% (1,523) | 0 (last 7d) | 0.0/day | —d | ⚪ No data |
 | preferences | 90d | 87,696 | 18.2% (15,986) | 1,433 (last 7d) | 204.7/day | 428.4d | 🔴 Behind |
-| relationships | 60d | 87,696 | 95.0% (83,302) | 18,324 (last 7d) | 2,617.7/day | 33.5d | 🟢 Ahead |
-| lighthouse | 60d | 87,696 | 100.0% (87,690) | 24,559 (last 7d) | 3,508.4/day | 25.0d | 🟢 Ahead |
+| relationships | 60d | 87,696 | 95.0% (83,302) | 17,970 (last 7d) | 2,567.1/day | 34.2d | 🟢 Ahead |
+| lighthouse | 60d | 87,696 | 100.0% (87,690) | 24,165 (last 7d) | 3,452.1/day | 25.4d | 🟢 Ahead |
 
 _Projection method: `effective daily throughput = distinct URLs covered in the last 7 days ÷ 7`;
 `projected cycle days = eligible URLs ÷ effective daily throughput`. The 7-day measurement
