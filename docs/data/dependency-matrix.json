@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:43:56.144254+00:00",
+  "generated_at": "2026-12-29T02:17:23.592576+00:00",
   "metric": "Share of a country's scanned government domains that load at least one asset from the service.",
   "dependency_types": [
     "font_or_preload_dependency",
@@ -173,12 +173,12 @@
     {
       "service": "googleapis.com",
       "countries": 32,
-      "domains": 4526
+      "domains": 4525
     },
     {
       "service": "googletagmanager.com",
       "countries": 32,
-      "domains": 2762
+      "domains": 2761
     },
     {
       "service": "gstatic.com",
@@ -188,12 +188,12 @@
     {
       "service": "cloudflare.com",
       "countries": 31,
-      "domains": 1816
+      "domains": 1818
     },
     {
       "service": "jsdelivr.net",
       "countries": 31,
-      "domains": 1223
+      "domains": 1224
     },
     {
       "service": "fontawesome.com",
@@ -203,7 +203,7 @@
     {
       "service": "google.com",
       "countries": 30,
-      "domains": 2185
+      "domains": 2186
     },
     {
       "service": "jquery.com",
@@ -218,7 +218,7 @@
     {
       "service": "bootstrapcdn.com",
       "countries": 29,
-      "domains": 589
+      "domains": 588
     },
     {
       "service": "typekit.net",
@@ -284,7 +284,7 @@
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "googletagmanager.com",
-      "domains": 1205,
+      "domains": 1204,
       "scanned_domains": 3403,
       "percent": 35.4
     },
@@ -300,15 +300,15 @@
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "cloudflare.com",
-      "domains": 971,
+      "domains": 973,
       "scanned_domains": 3403,
-      "percent": 28.5
+      "percent": 28.6
     },
     {
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "jsdelivr.net",
-      "domains": 492,
+      "domains": 493,
       "scanned_domains": 3403,
       "percent": 14.5
     },
@@ -324,7 +324,7 @@
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "google.com",
-      "domains": 1228,
+      "domains": 1230,
       "scanned_domains": 3403,
       "percent": 36.1
     },
@@ -348,7 +348,7 @@
       "country_code": "UNITED_KINGDOM_UK",
       "country": "United Kingdom",
       "service": "bootstrapcdn.com",
-      "domains": 154,
+      "domains": 153,
       "scanned_domains": 3403,
       "percent": 4.5
     },
@@ -1236,9 +1236,9 @@
       "country_code": "SWEDEN",
       "country": "Sweden",
       "service": "googleapis.com",
-      "domains": 60,
+      "domains": 59,
       "scanned_domains": 240,
-      "percent": 25.0
+      "percent": 24.6
     },
     {
       "country_code": "SWEDEN",
@@ -1284,9 +1284,9 @@
       "country_code": "SWEDEN",
       "country": "Sweden",
       "service": "google.com",
-      "domains": 25,
+      "domains": 24,
       "scanned_domains": 240,
-      "percent": 10.4
+      "percent": 10.0
     },
     {
       "country_code": "SWEDEN",

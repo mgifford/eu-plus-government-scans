@@ -1,14 +1,14 @@
 ﻿country_code,country,service,domains_depending,scanned_domains,percent
 UNITED_KINGDOM_UK,United Kingdom,googleapis.com,1605,3403,47.2
-UNITED_KINGDOM_UK,United Kingdom,googletagmanager.com,1205,3403,35.4
+UNITED_KINGDOM_UK,United Kingdom,googletagmanager.com,1204,3403,35.4
 UNITED_KINGDOM_UK,United Kingdom,gstatic.com,610,3403,17.9
-UNITED_KINGDOM_UK,United Kingdom,cloudflare.com,971,3403,28.5
-UNITED_KINGDOM_UK,United Kingdom,jsdelivr.net,492,3403,14.5
+UNITED_KINGDOM_UK,United Kingdom,cloudflare.com,973,3403,28.6
+UNITED_KINGDOM_UK,United Kingdom,jsdelivr.net,493,3403,14.5
 UNITED_KINGDOM_UK,United Kingdom,fontawesome.com,408,3403,12.0
-UNITED_KINGDOM_UK,United Kingdom,google.com,1228,3403,36.1
+UNITED_KINGDOM_UK,United Kingdom,google.com,1230,3403,36.1
 UNITED_KINGDOM_UK,United Kingdom,jquery.com,179,3403,5.3
 UNITED_KINGDOM_UK,United Kingdom,unpkg.com,339,3403,10.0
-UNITED_KINGDOM_UK,United Kingdom,bootstrapcdn.com,154,3403,4.5
+UNITED_KINGDOM_UK,United Kingdom,bootstrapcdn.com,153,3403,4.5
 UNITED_KINGDOM_UK,United Kingdom,typekit.net,170,3403,5.0
 UNITED_KINGDOM_UK,United Kingdom,cookiebot.com,64,3403,1.9
 UNITED_KINGDOM_UK,United Kingdom,facebook.com,28,3403,0.8
@@ -119,13 +119,13 @@ SPAIN,Spain,arcgis.com,3,253,1.2
 SPAIN,Spain,cdn-cookieyes.com,1,253,0.4
 SPAIN,Spain,fbcdn.net,2,253,0.8
 SPAIN,Spain,cloudfront.net,4,253,1.6
-SWEDEN,Sweden,googleapis.com,60,240,25.0
+SWEDEN,Sweden,googleapis.com,59,240,24.6
 SWEDEN,Sweden,googletagmanager.com,15,240,6.2
 SWEDEN,Sweden,gstatic.com,18,240,7.5
 SWEDEN,Sweden,cloudflare.com,26,240,10.8
 SWEDEN,Sweden,jsdelivr.net,16,240,6.7
 SWEDEN,Sweden,fontawesome.com,7,240,2.9
-SWEDEN,Sweden,google.com,25,240,10.4
+SWEDEN,Sweden,google.com,24,240,10.0
 SWEDEN,Sweden,jquery.com,12,240,5.0
 SWEDEN,Sweden,unpkg.com,2,240,0.8
 SWEDEN,Sweden,bootstrapcdn.com,11,240,4.6

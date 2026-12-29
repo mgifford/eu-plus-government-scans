@@ -1,11 +1,11 @@
 {
   "country_code": "PORTUGAL",
-  "total_relationships": 13952,
+  "total_relationships": 13957,
   "total_source_domains": 405,
   "top_source_domains": [
     {
       "domain": "madeira.gov.pt",
-      "count": 5340
+      "count": 5420
     },
     {
       "domain": "justica.gov.pt",
@@ -17,11 +17,11 @@
     },
     {
       "domain": "azores.gov.pt",
-      "count": 2846
+      "count": 2870
     },
     {
       "domain": "ipdj.gov.pt",
-      "count": 2187
+      "count": 2213
     },
     {
       "domain": "cm-tvedras.pt",
@@ -37,43 +37,43 @@
     },
     {
       "domain": "dglab.gov.pt",
-      "count": 1887
+      "count": 1920
     },
     {
       "domain": "cm-alcobaca.pt",
-      "count": 1816
+      "count": 1887
     },
     {
       "domain": "edu.gov.pt",
-      "count": 1745
+      "count": 1752
     },
     {
       "domain": "cm-olhao.pt",
-      "count": 1558
+      "count": 1614
     },
     {
       "domain": "cm-estarreja.pt",
-      "count": 1511
+      "count": 1598
     },
     {
       "domain": "bnportugal.gov.pt",
-      "count": 1476
+      "count": 1517
     },
     {
       "domain": "cm-loule.pt",
-      "count": 1439
+      "count": 1467
     },
     {
       "domain": "cm-pontedelima.pt",
       "count": 1374
     },
     {
-      "domain": "cm-vfxira.pt",
-      "count": 1325
+      "domain": "parlamento.pt",
+      "count": 1371
     },
     {
-      "domain": "parlamento.pt",
-      "count": 1314
+      "domain": "cm-vfxira.pt",
+      "count": 1325
     },
     {
       "domain": "cm-almada.pt",
@@ -88,6 +88,10 @@
       "count": 1228
     },
     {
+      "domain": "cm-sintra.pt",
+      "count": 1202
+    },
+    {
       "domain": "cm-obidos.pt",
       "count": 1180
     },
@@ -100,28 +104,24 @@
       "count": 1127
     },
     {
-      "domain": "cm-sintra.pt",
-      "count": 1113
-    },
-    {
       "domain": "espap.gov.pt",
       "count": 1106
     },
     {
       "domain": "cm-gondomar.pt",
-      "count": 1097
+      "count": 1103
+    },
+    {
+      "domain": "cm-faro.pt",
+      "count": 1085
+    },
+    {
+      "domain": "cm-feira.pt",
+      "count": 1083
     },
     {
       "domain": "cm-odivelas.pt",
       "count": 1075
-    },
-    {
-      "domain": "cm-feira.pt",
-      "count": 1073
-    },
-    {
-      "domain": "cm-faro.pt",
-      "count": 1051
     },
     {
       "domain": "cm-moncao.pt",
@@ -140,16 +140,24 @@
       "count": 1010
     },
     {
+      "domain": "cm-sjm.pt",
+      "count": 989
+    },
+    {
       "domain": "dgeg.gov.pt",
       "count": 960
     },
     {
-      "domain": "cm-sjm.pt",
-      "count": 946
-    },
-    {
       "domain": "presidencia.pt",
       "count": 942
+    },
+    {
+      "domain": "cm-aveiro.pt",
+      "count": 916
+    },
+    {
+      "domain": "cm-amadora.pt",
+      "count": 908
     },
     {
       "domain": "cm-pacosdeferreira.pt",
@@ -164,16 +172,8 @@
       "count": 889
     },
     {
-      "domain": "cm-aveiro.pt",
-      "count": 879
-    },
-    {
       "domain": "cm-tavira.pt",
       "count": 875
-    },
-    {
-      "domain": "cm-amadora.pt",
-      "count": 873
     },
     {
       "domain": "mne.gov.pt",
@@ -184,12 +184,12 @@
       "count": 850
     },
     {
-      "domain": "ana.pt",
-      "count": 843
+      "domain": "cm-leiria.pt",
+      "count": 844
     },
     {
-      "domain": "cm-leiria.pt",
-      "count": 826
+      "domain": "ana.pt",
+      "count": 843
     },
     {
       "domain": "cm-ilhavo.pt",
@@ -207,107 +207,107 @@
   "top_target_domains": [
     {
       "domain": "googleapis.com",
-      "count": 5448
+      "count": 5502
     },
     {
       "domain": "facebook.com",
-      "count": 5187
+      "count": 5220
     },
     {
       "domain": "youtube.com",
-      "count": 4210
+      "count": 4235
     },
     {
       "domain": "instagram.com",
-      "count": 4056
+      "count": 4078
     },
     {
       "domain": "googletagmanager.com",
-      "count": 3629
+      "count": 3657
     },
     {
       "domain": "google.com",
-      "count": 3445
+      "count": 3470
     },
     {
       "domain": "madeira.gov.pt",
-      "count": 2986
+      "count": 3041
     },
     {
       "domain": "justica.gov.pt",
-      "count": 2619
+      "count": 2621
     },
     {
       "domain": "livroreclamacoes.pt",
-      "count": 2214
+      "count": 2225
     },
     {
       "domain": "portugal.gov.pt",
-      "count": 1982
+      "count": 1993
     },
     {
       "domain": "cloudflare.com",
-      "count": 1921
+      "count": 1933
     },
     {
       "domain": "wiremaze.com",
-      "count": 1881
+      "count": 1888
     },
     {
       "domain": "parlamento.pt",
-      "count": 1841
-    },
-    {
-      "domain": "presidencia.pt",
-      "count": 1747
+      "count": 1886
     },
     {
       "domain": "twitter.com",
-      "count": 1744
+      "count": 1754
+    },
+    {
+      "domain": "presidencia.pt",
+      "count": 1752
     },
     {
       "domain": "jsdelivr.net",
-      "count": 1731
+      "count": 1749
     },
     {
       "domain": "azores.gov.pt",
-      "count": 1557
+      "count": 1575
+    },
+    {
+      "domain": "gstatic.com",
+      "count": 1438
     },
     {
       "domain": "cm-porto.pt",
       "count": 1434
     },
     {
-      "domain": "gstatic.com",
-      "count": 1421
-    },
-    {
       "domain": "linkedin.com",
-      "count": 1404
-    },
-    {
-      "domain": "europa.eu",
-      "count": 1185
+      "count": 1407
     },
     {
       "domain": "dglab.gov.pt",
-      "count": 1180
+      "count": 1210
+    },
+    {
+      "domain": "europa.eu",
+      "count": 1189
     },
     {
       "domain": "anmp.pt",
-      "count": 1122
+      "count": 1127
+    },
+    {
+      "domain": "w3.org",
+      "count": 902
     },
     {
       "domain": "mne.gov.pt",
       "count": 894
     },
     {
-      "domain": "w3.org",
-      "count": 892
-    },
-    {
       "domain": "cm-alcobaca.pt",
-      "count": 832
+      "count": 869
     },
     {
       "domain": "cm-braga.pt",
@@ -315,35 +315,35 @@
     },
     {
       "domain": "unpkg.com",
-      "count": 808
+      "count": 810
     },
     {
       "domain": "cm-loule.pt",
-      "count": 776
-    },
-    {
-      "domain": "dgterritorio.gov.pt",
-      "count": 769
+      "count": 795
     },
     {
       "domain": "ipdj.gov.pt",
-      "count": 761
-    },
-    {
-      "domain": "edu.gov.pt",
-      "count": 738
-    },
-    {
-      "domain": "bnportugal.gov.pt",
-      "count": 731
-    },
-    {
-      "domain": "cm-olhao.pt",
-      "count": 723
+      "count": 778
     },
     {
       "domain": "cm-sintra.pt",
-      "count": 719
+      "count": 777
+    },
+    {
+      "domain": "dgterritorio.gov.pt",
+      "count": 771
+    },
+    {
+      "domain": "bnportugal.gov.pt",
+      "count": 756
+    },
+    {
+      "domain": "cm-olhao.pt",
+      "count": 752
+    },
+    {
+      "domain": "edu.gov.pt",
+      "count": 744
     },
     {
       "domain": "jquery.com",
@@ -355,11 +355,15 @@
     },
     {
       "domain": "recuperarportugal.gov.pt",
-      "count": 660
+      "count": 670
     },
     {
       "domain": "portaldasfinancas.gov.pt",
-      "count": 654
+      "count": 663
+    },
+    {
+      "domain": "cm-estarreja.pt",
+      "count": 660
     },
     {
       "domain": "cm-portimao.pt",
@@ -368,10 +372,6 @@
     {
       "domain": "usabilidade.gov.pt",
       "count": 644
-    },
-    {
-      "domain": "cm-estarreja.pt",
-      "count": 642
     },
     {
       "domain": "cm-vfxira.pt",
@@ -390,29 +390,29 @@
       "count": 590
     },
     {
+      "domain": "cm-gondomar.pt",
+      "count": 564
+    },
+    {
       "domain": "portugal2020.pt",
       "count": 559
     },
     {
-      "domain": "cm-gondomar.pt",
-      "count": 558
-    },
-    {
-      "domain": "cm-pontedelima.pt",
-      "count": 541
-    },
-    {
       "domain": "autarquia360.com",
-      "count": 539
+      "count": 549
+    },
+    {
+      "domain": "cm-feira.pt",
+      "count": 547
     }
   ],
   "relationship_types": {
     "font_or_preload_dependency": 460,
-    "script_dependency": 2175,
-    "editorial_link": 7804,
-    "stylesheet_dependency": 1593,
+    "script_dependency": 2176,
+    "editorial_link": 7806,
+    "stylesheet_dependency": 1594,
     "form_destination": 760,
-    "image_or_media_dependency": 1160
+    "image_or_media_dependency": 1161
   },
-  "generated_at": "2026-12-26T13:19:40.873130+00:00"
+  "generated_at": "2026-12-28T16:29:37.702992+00:00"
 }

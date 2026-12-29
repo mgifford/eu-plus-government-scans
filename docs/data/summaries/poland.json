@@ -1,19 +1,19 @@
 {
   "country_code": "POLAND",
-  "total_relationships": 62832,
+  "total_relationships": 62852,
   "total_source_domains": 2531,
   "top_source_domains": [
     {
       "domain": "krakow.pl",
-      "count": 117048
+      "count": 122143
+    },
+    {
+      "domain": "poznan.pl",
+      "count": 82026
     },
     {
       "domain": "lodz.pl",
       "count": 79997
-    },
-    {
-      "domain": "poznan.pl",
-      "count": 79331
     },
     {
       "domain": "gdansk.pl",
@@ -21,11 +21,11 @@
     },
     {
       "domain": "torun.pl",
-      "count": 19843
+      "count": 19904
     },
     {
       "domain": "tarnow.pl",
-      "count": 17786
+      "count": 17933
     },
     {
       "domain": "uni.opole.pl",
@@ -207,7 +207,7 @@
   "top_target_domains": [
     {
       "domain": "krakow.pl",
-      "count": 57171
+      "count": 59850
     },
     {
       "domain": "lodz.pl",
@@ -215,15 +215,15 @@
     },
     {
       "domain": "poznan.pl",
-      "count": 39929
+      "count": 41394
     },
     {
       "domain": "googleapis.com",
-      "count": 36670
+      "count": 37066
     },
     {
       "domain": "facebook.com",
-      "count": 33388
+      "count": 33722
     },
     {
       "domain": "gdansk.pl",
@@ -231,27 +231,27 @@
     },
     {
       "domain": "instagram.com",
-      "count": 13257
+      "count": 13394
     },
     {
       "domain": "googletagmanager.com",
-      "count": 13183
+      "count": 13342
     },
     {
       "domain": "youtube.com",
-      "count": 12894
+      "count": 12987
+    },
+    {
+      "domain": "google.com",
+      "count": 12509
     },
     {
       "domain": "uni.opole.pl",
       "count": 12332
     },
     {
-      "domain": "google.com",
-      "count": 12330
-    },
-    {
       "domain": "gstatic.com",
-      "count": 9120
+      "count": 9198
     },
     {
       "domain": "ug.edu.pl",
@@ -259,19 +259,19 @@
     },
     {
       "domain": "torun.pl",
-      "count": 8790
+      "count": 8816
     },
     {
       "domain": "tarnow.pl",
-      "count": 7268
+      "count": 7335
     },
     {
       "domain": "jsdelivr.net",
-      "count": 6524
+      "count": 6588
     },
     {
       "domain": "cloudflare.com",
-      "count": 6100
+      "count": 6245
     },
     {
       "domain": "gdynia.pl",
@@ -279,23 +279,23 @@
     },
     {
       "domain": "www.gov.pl",
-      "count": 4966
-    },
-    {
-      "domain": "twitter.com",
-      "count": 4455
+      "count": 4979
     },
     {
       "domain": "bootstrapcdn.com",
-      "count": 4385
+      "count": 4567
+    },
+    {
+      "domain": "twitter.com",
+      "count": 4497
     },
     {
       "domain": "linkedin.com",
-      "count": 4299
+      "count": 4362
     },
     {
       "domain": "fontawesome.com",
-      "count": 3912
+      "count": 3937
     },
     {
       "domain": "mixbet.radom.pl",
@@ -315,43 +315,43 @@
     },
     {
       "domain": "bip.gov.pl",
-      "count": 3055
+      "count": 3056
     },
     {
       "domain": "unpkg.com",
-      "count": 2880
+      "count": 2895
     },
     {
       "domain": "vulcan.net.pl",
-      "count": 2664
+      "count": 2672
     },
     {
       "domain": "goo.gl",
-      "count": 2645
+      "count": 2658
+    },
+    {
+      "domain": "wordpress.org",
+      "count": 2572
     },
     {
       "domain": "gorzow.pl",
       "count": 2548
     },
     {
-      "domain": "wordpress.org",
-      "count": 2536
+      "domain": "repertuary.pl",
+      "count": 2397
     },
     {
       "domain": "jquery.com",
-      "count": 2300
+      "count": 2324
     },
     {
       "domain": "tiktok.com",
-      "count": 2281
+      "count": 2298
     },
     {
       "domain": "epuap.gov.pl",
-      "count": 2198
-    },
-    {
-      "domain": "repertuary.pl",
-      "count": 2155
+      "count": 2204
     },
     {
       "domain": "ursynow.warszawa.pl",
@@ -363,11 +363,11 @@
     },
     {
       "domain": "librus.pl",
-      "count": 1898
+      "count": 1903
     },
     {
       "domain": "x.com",
-      "count": 1493
+      "count": 1496
     },
     {
       "domain": "witkac.pl",
@@ -390,12 +390,12 @@
       "count": 1283
     },
     {
-      "domain": "wp.com",
-      "count": 1235
+      "domain": "cookiedatabase.org",
+      "count": 1267
     },
     {
-      "domain": "cookiedatabase.org",
-      "count": 1227
+      "domain": "wp.com",
+      "count": 1253
     },
     {
       "domain": "www.bydgoszcz.pl",
@@ -403,16 +403,16 @@
     },
     {
       "domain": "wroc.pl",
-      "count": 1130
+      "count": 1131
     }
   ],
   "relationship_types": {
-    "editorial_link": 34032,
+    "editorial_link": 34040,
     "form_destination": 3354,
-    "image_or_media_dependency": 6900,
-    "script_dependency": 8867,
-    "stylesheet_dependency": 7746,
-    "font_or_preload_dependency": 1933
+    "image_or_media_dependency": 6904,
+    "script_dependency": 8869,
+    "stylesheet_dependency": 7748,
+    "font_or_preload_dependency": 1937
   },
-  "generated_at": "2026-12-26T05:32:52.840536+00:00"
+  "generated_at": "2026-12-28T05:44:13.772020+00:00"
 }

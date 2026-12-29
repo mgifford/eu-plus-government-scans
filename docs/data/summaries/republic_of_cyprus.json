@@ -1,7 +1,7 @@
 {
   "country_code": "REPUBLIC_OF_CYPRUS",
-  "total_relationships": 327109,
-  "total_source_domains": 9578,
+  "total_relationships": 327208,
+  "total_source_domains": 9579,
   "top_source_domains": [
     {
       "domain": "sachsen.de",
@@ -13,7 +13,7 @@
     },
     {
       "domain": "krakow.pl",
-      "count": 117048
+      "count": 122143
     },
     {
       "domain": "gouv.qc.ca",
@@ -24,12 +24,12 @@
       "count": 110911
     },
     {
-      "domain": "lodz.pl",
-      "count": 79997
+      "domain": "poznan.pl",
+      "count": 82026
     },
     {
-      "domain": "poznan.pl",
-      "count": 79331
+      "domain": "lodz.pl",
+      "count": 79997
     },
     {
       "domain": "esteri.it",
@@ -117,7 +117,7 @@
     },
     {
       "domain": "torun.pl",
-      "count": 19843
+      "count": 19904
     },
     {
       "domain": "ooe.gv.at",
@@ -125,7 +125,7 @@
     },
     {
       "domain": "tarnow.pl",
-      "count": 17786
+      "count": 17933
     },
     {
       "domain": "paris.fr",
@@ -145,7 +145,7 @@
     },
     {
       "domain": "blog.gov.uk",
-      "count": 16378
+      "count": 16590
     },
     {
       "domain": "canada.ca",
@@ -207,7 +207,7 @@
   "top_target_domains": [
     {
       "domain": "facebook.com",
-      "count": 151142
+      "count": 151668
     },
     {
       "domain": "sachsen.de",
@@ -215,7 +215,7 @@
     },
     {
       "domain": "googleapis.com",
-      "count": 121976
+      "count": 122583
     },
     {
       "domain": "ethz.ch",
@@ -223,11 +223,11 @@
     },
     {
       "domain": "instagram.com",
-      "count": 88829
+      "count": 89056
     },
     {
       "domain": "youtube.com",
-      "count": 83918
+      "count": 84107
     },
     {
       "domain": "auvergnerhonealpes.fr",
@@ -235,15 +235,15 @@
     },
     {
       "domain": "twitter.com",
-      "count": 69163
+      "count": 69302
     },
     {
       "domain": "google.com",
-      "count": 68800
+      "count": 69180
     },
     {
       "domain": "linkedin.com",
-      "count": 63913
+      "count": 64047
     },
     {
       "domain": "gouv.qc.ca",
@@ -251,11 +251,11 @@
     },
     {
       "domain": "krakow.pl",
-      "count": 57175
+      "count": 59854
     },
     {
       "domain": "googletagmanager.com",
-      "count": 56168
+      "count": 56475
     },
     {
       "domain": "rlp.de",
@@ -275,15 +275,15 @@
     },
     {
       "domain": "poznan.pl",
-      "count": 39931
+      "count": 41396
     },
     {
       "domain": "cloudflare.com",
-      "count": 37025
+      "count": 37255
     },
     {
       "domain": "jsdelivr.net",
-      "count": 35470
+      "count": 35614
     },
     {
       "domain": "bayern.de",
@@ -291,7 +291,7 @@
     },
     {
       "domain": "gstatic.com",
-      "count": 31542
+      "count": 31690
     },
     {
       "domain": "esteri.it",
@@ -323,11 +323,11 @@
     },
     {
       "domain": "x.com",
-      "count": 17948
+      "count": 17976
     },
     {
       "domain": "fontawesome.com",
-      "count": 17525
+      "count": 17578
     },
     {
       "domain": "gdansk.pl",
@@ -343,7 +343,7 @@
     },
     {
       "domain": "europa.eu",
-      "count": 15820
+      "count": 15830
     },
     {
       "domain": "hamburg.de",
@@ -351,7 +351,7 @@
     },
     {
       "domain": "unpkg.com",
-      "count": 14708
+      "count": 14749
     },
     {
       "domain": "gva.es",
@@ -359,7 +359,7 @@
     },
     {
       "domain": "bootstrapcdn.com",
-      "count": 13214
+      "count": 13401
     },
     {
       "domain": "steiermark.at",
@@ -371,7 +371,7 @@
     },
     {
       "domain": "jquery.com",
-      "count": 12501
+      "count": 12536
     },
     {
       "domain": "uni.opole.pl",
@@ -399,7 +399,7 @@
     },
     {
       "domain": "cqc.org.uk",
-      "count": 11034
+      "count": 11098
     },
     {
       "domain": "public.lu",
@@ -407,12 +407,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 168740,
-    "form_destination": 22025,
-    "image_or_media_dependency": 34216,
-    "script_dependency": 51640,
-    "stylesheet_dependency": 41681,
-    "font_or_preload_dependency": 8807
+    "editorial_link": 168783,
+    "form_destination": 22031,
+    "image_or_media_dependency": 34227,
+    "script_dependency": 51659,
+    "stylesheet_dependency": 41692,
+    "font_or_preload_dependency": 8816
   },
-  "generated_at": "2026-12-27T22:43:53.776277+00:00"
+  "generated_at": "2026-12-28T16:29:38.005505+00:00"
 }
