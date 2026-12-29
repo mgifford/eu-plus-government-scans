@@ -5,12 +5,12 @@ layout: page
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-29 12:32 UTC — last scan: 2026-12-29_
+_Stats as of 2026-12-29 15:46 UTC — last scan: 2026-12-29_
 
-**587** scan batches run
+**588** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
-**82,659** pages with technology detections (**94.3%** of scanned)
+**82,661** pages with technology detections (**94.3%** of scanned)
 **478** unique technologies identified
 
 ---
@@ -34,7 +34,7 @@ _Stats as of 2026-12-29 12:32 UTC — last scan: 2026-12-29_
 | Hungary | 392 | 384 | 392 | 2026-12-12 |
 | Iceland | 145 | 143 | 145 | 2026-12-12 |
 | Ireland | 536 | 511 | 536 | 2026-12-12 |
-| Italy | 5,351 | 4,866 | 5,351 | 2026-12-26 |
+| Italy | 5,351 | 4,868 | 5,351 | 2026-12-29 |
 | Latvia | 803 | 765 | 803 | 2026-12-19 |
 | Lithuania | 122 | 114 | 122 | 2026-12-12 |
 | Luxembourg | 573 | 546 | 573 | 2026-12-19 |
@@ -60,24 +60,24 @@ _Stats as of 2026-12-29 12:32 UTC — last scan: 2026-12-29_
 
 | # | Technology | Pages | Categories |
 |--:|-----------|------:|-----------|
-| 1 | jQuery | **43,890** | JavaScript libraries |
-| 2 | PHP | **26,919** | Programming languages |
-| 3 | Apache | **21,784** | Web servers |
-| 4 | Font Awesome | **20,039** | Font scripts |
-| 5 | Bootstrap | **19,583** | UI frameworks |
-| 6 | Google Font API | **17,379** | Font scripts |
-| 7 | Google Tag Manager | **17,275** | Tag managers |
-| 8 | MySQL | **15,694** | Databases |
-| 9 | WordPress | **15,579** | Blogs, CMS |
-| 10 | Nginx | **13,944** | Reverse proxies, Web servers |
-| 11 | jQuery Migrate | **13,234** | JavaScript libraries |
+| 1 | jQuery | **43,897** | JavaScript libraries |
+| 2 | PHP | **26,922** | Programming languages |
+| 3 | Apache | **21,793** | Web servers |
+| 4 | Font Awesome | **20,033** | Font scripts |
+| 5 | Bootstrap | **19,581** | UI frameworks |
+| 6 | Google Font API | **17,373** | Font scripts |
+| 7 | Google Tag Manager | **17,281** | Tag managers |
+| 8 | MySQL | **15,693** | Databases |
+| 9 | WordPress | **15,578** | Blogs, CMS |
+| 10 | Nginx | **13,941** | Reverse proxies, Web servers |
+| 11 | jQuery Migrate | **13,232** | JavaScript libraries |
 | 12 | Cloudflare | **8,082** | CDN |
-| 13 | Windows Server | **6,890** | Operating systems |
-| 14 | IIS | **6,787** | Web servers |
-| 15 | jQuery UI | **6,300** | JavaScript libraries |
-| 16 | Microsoft ASP.NET | **6,002** | Web frameworks |
-| 17 | Drupal | **5,746** | CMS |
-| 18 | reCAPTCHA | **5,015** | Security |
+| 13 | Windows Server | **6,884** | Operating systems |
+| 14 | IIS | **6,781** | Web servers |
+| 15 | jQuery UI | **6,296** | JavaScript libraries |
+| 16 | Microsoft ASP.NET | **5,998** | Web frameworks |
+| 17 | Drupal | **5,752** | CMS |
+| 18 | reCAPTCHA | **5,017** | Security |
 | 19 | Yoast SEO | **4,984** | SEO |
 | 20 | jsDelivr | **4,620** | CDN |
 
@@ -85,21 +85,21 @@ _Stats as of 2026-12-29 12:32 UTC — last scan: 2026-12-29_
 
 | # | Category | Pages |
 |--:|---------|------:|
-| 1 | JavaScript libraries | **85,767** |
-| 2 | Web servers | **48,068** |
-| 3 | Font scripts | **38,694** |
-| 4 | Programming languages | **33,654** |
-| 5 | CMS | **28,428** |
-| 6 | UI frameworks | **25,577** |
-| 7 | Tag managers | **17,306** |
+| 1 | JavaScript libraries | **85,764** |
+| 2 | Web servers | **48,061** |
+| 3 | Font scripts | **38,682** |
+| 4 | Programming languages | **33,647** |
+| 5 | CMS | **28,433** |
+| 6 | UI frameworks | **25,574** |
+| 7 | Tag managers | **17,312** |
 | 8 | CDN | **17,129** |
-| 9 | Databases | **16,467** |
-| 10 | Blogs | **15,730** |
-| 11 | Reverse proxies | **14,512** |
-| 12 | Operating systems | **11,059** |
-| 13 | Web frameworks | **9,237** |
-| 14 | JavaScript frameworks | **7,976** |
-| 15 | Miscellaneous | **5,883** |
+| 9 | Databases | **16,466** |
+| 10 | Blogs | **15,729** |
+| 11 | Reverse proxies | **14,515** |
+| 12 | Operating systems | **11,052** |
+| 13 | Web frameworks | **9,231** |
+| 14 | JavaScript frameworks | **7,974** |
+| 15 | Miscellaneous | **5,881** |
 
 📥 Machine-readable results: [Download machine-readable technology data (JSON)](technology-data.json)
 
