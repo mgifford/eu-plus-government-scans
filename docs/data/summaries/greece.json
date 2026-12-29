@@ -1,27 +1,27 @@
 {
   "country_code": "GREECE",
-  "total_relationships": 8883,
-  "total_source_domains": 377,
+  "total_relationships": 8523,
+  "total_source_domains": 367,
   "top_source_domains": [
     {
       "domain": "minedu.gov.gr",
-      "count": 3226
+      "count": 3401
     },
     {
       "domain": "pdm.gov.gr",
-      "count": 2521
+      "count": 2633
     },
     {
       "domain": "thessaloniki.gr",
-      "count": 1989
+      "count": 2160
     },
     {
       "domain": "mindev.gov.gr",
-      "count": 1910
+      "count": 1982
     },
     {
       "domain": "crete.gov.gr",
-      "count": 1459
+      "count": 1605
     },
     {
       "domain": "mfa.gr",
@@ -32,95 +32,99 @@
       "count": 1352
     },
     {
-      "domain": "minagric.gr",
-      "count": 1180
+      "domain": "pde.gov.gr",
+      "count": 1230
     },
     {
       "domain": "yme.gov.gr",
-      "count": 1148
+      "count": 1225
     },
     {
-      "domain": "pde.gov.gr",
-      "count": 1123
+      "domain": "minagric.gr",
+      "count": 1218
     },
     {
       "domain": "services.gov.gr",
-      "count": 1108
+      "count": 1190
     },
     {
       "domain": "php.gov.gr",
       "count": 1080
     },
     {
+      "domain": "dypa.gov.gr",
+      "count": 1001
+    },
+    {
       "domain": "heraklion.gr",
-      "count": 955
+      "count": 964
+    },
+    {
+      "domain": "vvv.gov.gr",
+      "count": 956
+    },
+    {
+      "domain": "statistics.gr",
+      "count": 925
+    },
+    {
+      "domain": "paiania.gov.gr",
+      "count": 906
     },
     {
       "domain": "cityofathens.gr",
       "count": 895
     },
     {
+      "domain": "sami.gov.gr",
+      "count": 882
+    },
+    {
       "domain": "attica.gov.gr",
       "count": 879
     },
     {
-      "domain": "dypa.gov.gr",
-      "count": 873
-    },
-    {
-      "domain": "paiania.gov.gr",
-      "count": 859
-    },
-    {
-      "domain": "statistics.gr",
-      "count": 835
-    },
-    {
-      "domain": "vvv.gov.gr",
-      "count": 812
-    },
-    {
       "domain": "lamia.gr",
-      "count": 776
+      "count": 832
     },
     {
-      "domain": "minfin.gov.gr",
-      "count": 775
+      "domain": "pnai.gov.gr",
+      "count": 807
     },
     {
       "domain": "necca.gov.gr",
-      "count": 773
+      "count": 803
+    },
+    {
+      "domain": "eopyy.gov.gr",
+      "count": 798
+    },
+    {
+      "domain": "ypen.gov.gr",
+      "count": 782
     },
     {
       "domain": "apdattikis.gov.gr",
       "count": 754
     },
     {
-      "domain": "eopyy.gov.gr",
-      "count": 754
-    },
-    {
-      "domain": "sami.gov.gr",
-      "count": 735
-    },
-    {
-      "domain": "pnai.gov.gr",
-      "count": 733
-    },
-    {
       "domain": "malevizi.gov.gr",
-      "count": 700
+      "count": 726
     },
     {
       "domain": "minsports.gov.gr",
-      "count": 688
+      "count": 721
+    },
+    {
+      "domain": "pste.gov.gr",
+      "count": 704
+    },
+    {
+      "domain": "enterprisegreece.gov.gr",
+      "count": 696
     },
     {
       "domain": "aade.gr",
-      "count": 687
-    },
-    {
-      "domain": "ypen.gov.gr",
       "count": 687
     },
     {
@@ -128,8 +132,16 @@
       "count": 684
     },
     {
-      "domain": "enterprisegreece.gov.gr",
-      "count": 655
+      "domain": "serres.gr",
+      "count": 656
+    },
+    {
+      "domain": "gsis.gr",
+      "count": 652
+    },
+    {
+      "domain": "ypes.gr",
+      "count": 650
     },
     {
       "domain": "mitos.gov.gr",
@@ -137,39 +149,27 @@
     },
     {
       "domain": "loutraki.gov.gr",
-      "count": 613
-    },
-    {
-      "domain": "gsis.gr",
-      "count": 611
-    },
-    {
-      "domain": "oropos.gov.gr",
-      "count": 594
+      "count": 620
     },
     {
       "domain": "kalymnos.gr",
       "count": 583
     },
     {
-      "domain": "serres.gr",
-      "count": 577
-    },
-    {
-      "domain": "pste.gov.gr",
+      "domain": "diavgeia.gov.gr",
       "count": 570
     },
     {
-      "domain": "ypes.gr",
-      "count": 563
+      "domain": "apdkritis.gov.gr",
+      "count": 542
     },
     {
-      "domain": "diavgeia.gov.gr",
-      "count": 546
+      "domain": "hellenicparliament.gr",
+      "count": 534
     },
     {
-      "domain": "sparti.gov.gr",
-      "count": 545
+      "domain": "oropos.gov.gr",
+      "count": 534
     },
     {
       "domain": "anaptyxi.gov.gr",
@@ -184,19 +184,19 @@
       "count": 509
     },
     {
-      "domain": "ppel.gov.gr",
-      "count": 492
+      "domain": "7ype.gov.gr",
+      "count": 495
     },
     {
       "domain": "thira.gov.gr",
       "count": 490
     },
     {
-      "domain": "apdkritis.gov.gr",
-      "count": 482
+      "domain": "elevategreece.gov.gr",
+      "count": 476
     },
     {
-      "domain": "hellenicparliament.gr",
+      "domain": "santoriniports.gov.gr",
       "count": 468
     },
     {
@@ -207,95 +207,103 @@
   "top_target_domains": [
     {
       "domain": "googleapis.com",
-      "count": 5490
+      "count": 5590
     },
     {
       "domain": "facebook.com",
-      "count": 3087
+      "count": 3056
     },
     {
       "domain": "diavgeia.gov.gr",
-      "count": 2443
+      "count": 2463
     },
     {
       "domain": "googletagmanager.com",
-      "count": 2215
-    },
-    {
-      "domain": "youtube.com",
-      "count": 2057
+      "count": 2127
     },
     {
       "domain": "minedu.gov.gr",
-      "count": 1944
+      "count": 2040
+    },
+    {
+      "domain": "youtube.com",
+      "count": 2017
     },
     {
       "domain": "google.com",
-      "count": 1836
-    },
-    {
-      "domain": "gstatic.com",
-      "count": 1608
+      "count": 1825
     },
     {
       "domain": "europa.eu",
       "count": 1604
     },
     {
-      "domain": "www.gov.gr",
-      "count": 1348
+      "domain": "gstatic.com",
+      "count": 1586
     },
     {
-      "domain": "twitter.com",
-      "count": 1313
+      "domain": "www.gov.gr",
+      "count": 1394
     },
     {
       "domain": "instagram.com",
-      "count": 1273
+      "count": 1308
     },
     {
       "domain": "userway.org",
-      "count": 1224
-    },
-    {
-      "domain": "pdm.gov.gr",
-      "count": 1169
+      "count": 1296
     },
     {
       "domain": "jsdelivr.net",
-      "count": 1167
+      "count": 1247
+    },
+    {
+      "domain": "twitter.com",
+      "count": 1243
+    },
+    {
+      "domain": "pdm.gov.gr",
+      "count": 1231
     },
     {
       "domain": "cloudflare.com",
-      "count": 1132
+      "count": 1200
     },
     {
       "domain": "thessaloniki.gr",
-      "count": 889
+      "count": 946
     },
     {
       "domain": "services.gov.gr",
-      "count": 833
+      "count": 880
     },
     {
       "domain": "mindev.gov.gr",
-      "count": 823
+      "count": 856
     },
     {
       "domain": "linkedin.com",
-      "count": 784
+      "count": 789
     },
     {
       "domain": "crete.gov.gr",
-      "count": 644
+      "count": 703
     },
     {
       "domain": "mfa.gr",
-      "count": 644
+      "count": 649
     },
     {
       "domain": "gsis.gr",
-      "count": 637
+      "count": 601
+    },
+    {
+      "domain": "statistics.gr",
+      "count": 589
+    },
+    {
+      "domain": "eopyy.gov.gr",
+      "count": 580
     },
     {
       "domain": "culture.gov.gr",
@@ -303,116 +311,108 @@
     },
     {
       "domain": "ypen.gov.gr",
-      "count": 552
-    },
-    {
-      "domain": "eopyy.gov.gr",
-      "count": 545
+      "count": 562
     },
     {
       "domain": "minagric.gr",
-      "count": 545
+      "count": 559
     },
     {
       "domain": "cityofathens.gr",
       "count": 544
     },
     {
-      "domain": "statistics.gr",
-      "count": 541
-    },
-    {
       "domain": "heraklion.gr",
-      "count": 524
+      "count": 531
     },
     {
       "domain": "ypes.gr",
-      "count": 511
+      "count": 523
     },
     {
       "domain": "aade.gr",
-      "count": 499
+      "count": 508
     },
     {
       "domain": "greece20.gov.gr",
-      "count": 458
+      "count": 474
     },
     {
       "domain": "unpkg.com",
-      "count": 449
+      "count": 472
     },
     {
       "domain": "fontawesome.com",
-      "count": 433
+      "count": 468
     },
     {
       "domain": "mindigital.gr",
-      "count": 426
+      "count": 445
     },
     {
       "domain": "necca.gov.gr",
-      "count": 411
+      "count": 425
     },
     {
       "domain": "dypa.gov.gr",
-      "count": 405
-    },
-    {
-      "domain": "espa.gr",
-      "count": 398
+      "count": 424
     },
     {
       "domain": "grnet.gr",
-      "count": 397
+      "count": 409
     },
     {
       "domain": "bootstrapcdn.com",
-      "count": 391
+      "count": 408
     },
     {
-      "domain": "moh.gov.gr",
-      "count": 349
+      "domain": "espa.gr",
+      "count": 404
     },
     {
       "domain": "x.com",
-      "count": 349
-    },
-    {
-      "domain": "ppel.gov.gr",
-      "count": 342
+      "count": 371
     },
     {
       "domain": "vvv.gov.gr",
-      "count": 332
+      "count": 370
+    },
+    {
+      "domain": "moh.gov.gr",
+      "count": 362
     },
     {
       "domain": "attica.gov.gr",
       "count": 331
     },
     {
-      "domain": "pde.gov.gr",
-      "count": 320
+      "domain": "yme.gov.gr",
+      "count": 330
     },
     {
       "domain": "et.gr",
+      "count": 328
+    },
+    {
+      "domain": "pde.gov.gr",
       "count": 311
     },
     {
-      "domain": "yme.gov.gr",
-      "count": 309
+      "domain": "pste.gov.gr",
+      "count": 311
     },
     {
-      "domain": "bankofgreece.gr",
-      "count": 292
+      "domain": "lamia.gr",
+      "count": 308
     }
   ],
   "relationship_types": {
-    "editorial_link": 5128,
-    "form_destination": 383,
-    "image_or_media_dependency": 675,
-    "script_dependency": 1303,
-    "stylesheet_dependency": 1073,
-    "font_or_preload_dependency": 321
+    "editorial_link": 4877,
+    "form_destination": 367,
+    "image_or_media_dependency": 655,
+    "script_dependency": 1268,
+    "stylesheet_dependency": 1051,
+    "font_or_preload_dependency": 305
   },
-  "generated_at": "2026-12-27T13:32:38.261189+00:00"
+  "generated_at": "2026-12-29T23:56:40.370647+00:00"
 }
