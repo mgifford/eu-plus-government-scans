@@ -5,9 +5,9 @@ layout: page
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2026-12-30 20:05 UTC — last scan: 2026-12-30_
+_Stats as of 2026-12-30 20:39 UTC — last scan: 2026-12-30_
 
-**2,633** scan batches run
+**2,647** scan batches run
 
 **87,690** of **87,696** available pages audited (**100.0%** coverage)
 **76,699** successful audits (**87.5%** of audited)
@@ -51,7 +51,7 @@ _Stats as of 2026-12-30 20:05 UTC — last scan: 2026-12-30_
 | Cyprus | 29 | 29 | 81 | 87 | 83 | 86 | 2026-12-23 |
 | Romania | 807 | 807 | 89 | 78 | 90 | 84 | 2026-12-30 |
 | Slovakia | 442 | 442 | 91 | 88 | 90 | 88 | 2026-12-30 |
-| Slovenia | 214 | 214 | 88 | 80 | 90 | 85 | 2026-12-28 |
+| Slovenia | 214 | 214 | 88 | 80 | 90 | 85 | 2026-12-30 |
 | Spain | 6,091 | 6,091 | 85 | 81 | 82 | 84 | 2026-12-30 |
 | Sweden | 1,702 | 1,702 | 91 | 93 | 93 | 87 | 2026-12-29 |
 | Switzerland | 2,123 | 2,123 | 85 | 91 | 96 | 87 | 2026-12-30 |
