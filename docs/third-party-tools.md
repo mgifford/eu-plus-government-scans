@@ -5,14 +5,14 @@ layout: page
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-30 20:38 UTC — last scan: 2026-12-30_
+_Stats as of 2026-12-30 22:52 UTC — last scan: 2026-12-30_
 
-**682** scan batches run
+**685** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
-**82,611** of **87,690** scanned pages were reachable (**94.2%**)
-**40,522** reachable pages loaded at least one third-party script (**49.1%** of reachable)
-**45,490** known third-party service loads identified
+**82,612** of **87,690** scanned pages were reachable (**94.2%**)
+**40,523** reachable pages loaded at least one third-party script (**49.1%** of reachable)
+**45,492** known third-party service loads identified
 **26** unique known services across **17** categories
 
 ---
@@ -21,8 +21,8 @@ _Stats as of 2026-12-30 20:38 UTC — last scan: 2026-12-30_
 
 | Country | Scanned | Available | Reachable | URLs with 3rd-Party JS | Known Service Loads | JS URLs /100 Reachable | Known Loads /100 Reachable | Last Scan |
 |---------|---------|-----------|-----------|------------------------|--------------------|------------------------|---------------------------|----------|
-| Austria | 822 | 822 | 789 | 285 | 53 | 36.1 | 6.7 | 2026-12-22 |
-| Belgium | 1,329 | 1,329 | 1,242 | 686 | 702 | 55.2 | 56.5 | 2026-12-23 |
+| Austria | 822 | 822 | 789 | 285 | 51 | 36.1 | 6.5 | 2026-12-30 |
+| Belgium | 1,329 | 1,329 | 1,242 | 686 | 702 | 55.2 | 56.5 | 2026-12-30 |
 | Bulgaria | 353 | 353 | 305 | 141 | 150 | 46.2 | 49.2 | 2026-12-27 |
 | Canada | 4,469 | 4,469 | 4,287 | 2,753 | 4,123 | 64.2 | 96.2 | 2026-12-22 |
 | Croatia | 257 | 257 | 254 | 141 | 189 | 55.5 | 74.4 | 2026-12-27 |
@@ -37,7 +37,7 @@ _Stats as of 2026-12-30 20:38 UTC — last scan: 2026-12-30_
 | Iceland | 145 | 145 | 143 | 81 | 46 | 56.6 | 32.2 | 2026-12-29 |
 | Ireland | 536 | 536 | 511 | 285 | 668 | 55.8 | 130.7 | 2026-12-29 |
 | Italy | 5,351 | 5,351 | 4,931 | 1,735 | 1,640 | 35.2 | 33.3 | 2026-12-29 |
-| Latvia | 803 | 803 | 766 | 264 | 281 | 34.5 | 36.7 | 2026-12-19 |
+| Latvia | 803 | 803 | 767 | 265 | 285 | 34.6 | 37.2 | 2026-12-30 |
 | Lithuania | 122 | 122 | 114 | 57 | 33 | 50.0 | 28.9 | 2026-12-29 |
 | Luxembourg | 573 | 573 | 543 | 408 | 357 | 75.1 | 65.7 | 2026-12-25 |
 | Malta | 610 | 610 | 595 | 467 | 117 | 78.5 | 19.7 | 2026-12-29 |
@@ -64,7 +64,7 @@ _Stats as of 2026-12-30 20:38 UTC — last scan: 2026-12-30_
 |--:|---------|------:|
 | 1 | Google Analytics (GA4) | **8,411** |
 | 2 | cdnjs (Cloudflare CDN) | **7,649** |
-| 3 | jsDelivr CDN | **5,925** |
+| 3 | jsDelivr CDN | **5,927** |
 | 4 | Google reCAPTCHA | **4,851** |
 | 5 | Google Tag Manager | **4,218** |
 | 6 | Google Hosted Libraries | **3,175** |
@@ -90,7 +90,7 @@ _Stats as of 2026-12-30 20:38 UTC — last scan: 2026-12-30_
 | 1 | Google Analytics (GA4) | **8,206** | **43.8%** |
 | 2 | Google reCAPTCHA | **4,579** | **24.4%** |
 | 3 | Google Tag Manager | **4,041** | **21.5%** |
-| 4 | jsDelivr CDN | **4,015** | **21.4%** |
+| 4 | jsDelivr CDN | **4,016** | **21.4%** |
 | 5 | cdnjs (Cloudflare CDN) | **3,850** | **20.5%** |
 | 6 | Google Hosted Libraries | **2,892** | **15.4%** |
 | 7 | unpkg CDN | **2,186** | **11.7%** |
@@ -112,7 +112,7 @@ _Stats as of 2026-12-30 20:38 UTC — last scan: 2026-12-30_
 
 | # | Category | Loads |
 |--:|----------|------:|
-| 1 | CDN | **19,609** |
+| 1 | CDN | **19,611** |
 | 2 | Analytics | **9,516** |
 | 3 | JavaScript Library | **5,452** |
 | 4 | Security | **5,109** |
@@ -134,7 +134,7 @@ Infrastructure-heavy categories (CDNs, core libraries, and UI assets):
 
 | # | Infrastructure Category | Loads |
 |--:|--------------------------|------:|
-| 1 | CDN | **19,609** |
+| 1 | CDN | **19,611** |
 | 2 | JavaScript Library | **5,452** |
 | 3 | Icon Library | **2,004** |
 | 4 | UI Framework | **896** |
