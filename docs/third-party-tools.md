@@ -5,14 +5,14 @@ layout: page
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2026-12-29 21:13 UTC — last scan: 2026-12-29_
+_Stats as of 2026-12-29 23:36 UTC — last scan: 2026-12-29_
 
-**675** scan batches run
+**680** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
 **82,611** of **87,690** scanned pages were reachable (**94.2%**)
-**40,518** reachable pages loaded at least one third-party script (**49.0%** of reachable)
-**45,570** known third-party service loads identified
+**40,519** reachable pages loaded at least one third-party script (**49.0%** of reachable)
+**45,537** known third-party service loads identified
 **26** unique known services across **17** categories
 
 ---
@@ -40,14 +40,14 @@ _Stats as of 2026-12-29 21:13 UTC — last scan: 2026-12-29_
 | Latvia | 803 | 803 | 766 | 264 | 281 | 34.5 | 36.7 | 2026-12-19 |
 | Lithuania | 122 | 122 | 114 | 57 | 33 | 50.0 | 28.9 | 2026-12-29 |
 | Luxembourg | 573 | 573 | 543 | 408 | 357 | 75.1 | 65.7 | 2026-12-25 |
-| Malta | 610 | 610 | 595 | 467 | 124 | 78.5 | 20.8 | 2026-11-28 |
+| Malta | 610 | 610 | 595 | 467 | 117 | 78.5 | 19.7 | 2026-12-29 |
 | Netherlands | 945 | 945 | 916 | 378 | 269 | 41.3 | 29.4 | 2026-12-07 |
-| Norway | 249 | 249 | 244 | 137 | 106 | 56.1 | 43.4 | 2026-11-28 |
+| Norway | 249 | 249 | 244 | 137 | 102 | 56.1 | 41.8 | 2026-12-29 |
 | Poland | 14,951 | 14,951 | 13,779 | 7,344 | 9,713 | 53.3 | 70.5 | 2026-12-27 |
 | Portugal | 3,508 | 3,508 | 3,253 | 1,376 | 2,132 | 42.3 | 65.5 | 2026-12-26 |
-| Cyprus | 29 | 29 | 29 | 19 | 21 | 65.5 | 72.4 | 2026-11-28 |
-| Romania | 807 | 807 | 352 | 256 | 255 | 72.7 | 72.4 | 2026-12-14 |
-| Slovakia | 442 | 442 | 418 | 227 | 244 | 54.3 | 58.4 | 2026-11-28 |
+| Cyprus | 29 | 29 | 29 | 20 | 16 | 69.0 | 55.2 | 2026-12-29 |
+| Romania | 807 | 807 | 352 | 256 | 255 | 72.7 | 72.4 | 2026-12-29 |
+| Slovakia | 442 | 442 | 418 | 227 | 227 | 54.3 | 54.3 | 2026-12-29 |
 | Slovenia | 214 | 214 | 209 | 58 | 73 | 27.8 | 34.9 | 2026-12-26 |
 | Spain | 6,091 | 6,091 | 5,667 | 2,932 | 2,698 | 51.7 | 47.6 | 2026-12-27 |
 | Sweden | 1,702 | 1,702 | 1,633 | 555 | 307 | 34.0 | 18.8 | 2026-12-15 |
@@ -62,15 +62,15 @@ _Stats as of 2026-12-29 21:13 UTC — last scan: 2026-12-29_
 
 | # | Service | Loads |
 |--:|---------|------:|
-| 1 | Google Analytics (GA4) | **8,433** |
+| 1 | Google Analytics (GA4) | **8,420** |
 | 2 | cdnjs (Cloudflare CDN) | **7,652** |
-| 3 | jsDelivr CDN | **5,946** |
+| 3 | jsDelivr CDN | **5,938** |
 | 4 | Google reCAPTCHA | **4,859** |
-| 5 | Google Tag Manager | **4,218** |
-| 6 | Google Hosted Libraries | **3,185** |
+| 5 | Google Tag Manager | **4,221** |
+| 6 | Google Hosted Libraries | **3,175** |
 | 7 | unpkg CDN | **2,862** |
 | 8 | jQuery | **2,277** |
-| 9 | Font Awesome | **2,011** |
+| 9 | Font Awesome | **2,006** |
 | 10 | Bootstrap | **896** |
 | 11 | Cookiebot | **792** |
 | 12 | Adobe Dynamic Tag Management / Launch | **509** |
@@ -87,15 +87,15 @@ _Stats as of 2026-12-29 21:13 UTC — last scan: 2026-12-29_
 
 | # | Service | Reachable Pages | Prevalence of Reachable Pages |
 |--:|---------|----------------:|------------------------------:|
-| 1 | Google Analytics (GA4) | **8,228** | **43.9%** |
+| 1 | Google Analytics (GA4) | **8,215** | **43.8%** |
 | 2 | Google reCAPTCHA | **4,587** | **24.5%** |
-| 3 | Google Tag Manager | **4,041** | **21.5%** |
-| 4 | jsDelivr CDN | **4,024** | **21.5%** |
+| 3 | Google Tag Manager | **4,044** | **21.6%** |
+| 4 | jsDelivr CDN | **4,020** | **21.4%** |
 | 5 | cdnjs (Cloudflare CDN) | **3,852** | **20.5%** |
-| 6 | Google Hosted Libraries | **2,901** | **15.5%** |
+| 6 | Google Hosted Libraries | **2,892** | **15.4%** |
 | 7 | unpkg CDN | **2,188** | **11.7%** |
 | 8 | jQuery | **1,913** | **10.2%** |
-| 9 | Font Awesome | **1,641** | **8.8%** |
+| 9 | Font Awesome | **1,636** | **8.7%** |
 | 10 | Bootstrap | **889** | **4.7%** |
 | 11 | Cookiebot | **777** | **4.1%** |
 | 12 | Adobe Dynamic Tag Management / Launch | **509** | **2.7%** |
@@ -112,13 +112,13 @@ _Stats as of 2026-12-29 21:13 UTC — last scan: 2026-12-29_
 
 | # | Category | Loads |
 |--:|----------|------:|
-| 1 | CDN | **19,645** |
-| 2 | Analytics | **9,541** |
-| 3 | JavaScript Library | **5,462** |
+| 1 | CDN | **19,627** |
+| 2 | Analytics | **9,528** |
+| 3 | JavaScript Library | **5,452** |
 | 4 | Security | **5,117** |
 | 5 | CAPTCHA | **4,859** |
-| 6 | Tag Manager | **4,727** |
-| 7 | Icon Library | **2,011** |
+| 6 | Tag Manager | **4,730** |
+| 7 | Icon Library | **2,006** |
 | 8 | Cookie Consent | **1,557** |
 | 9 | UI Framework | **896** |
 | 10 | Advertising | **436** |
@@ -134,19 +134,19 @@ Infrastructure-heavy categories (CDNs, core libraries, and UI assets):
 
 | # | Infrastructure Category | Loads |
 |--:|--------------------------|------:|
-| 1 | CDN | **19,645** |
-| 2 | JavaScript Library | **5,462** |
-| 3 | Icon Library | **2,011** |
+| 1 | CDN | **19,627** |
+| 2 | JavaScript Library | **5,452** |
+| 3 | Icon Library | **2,006** |
 | 4 | UI Framework | **896** |
 
 Policy-relevant categories (tracking, consent, support, and security tooling):
 
 | # | Policy-Relevant Category | Loads |
 |--:|--------------------------|------:|
-| 1 | Analytics | **9,541** |
+| 1 | Analytics | **9,528** |
 | 2 | Security | **5,117** |
 | 3 | CAPTCHA | **4,859** |
-| 4 | Tag Manager | **4,727** |
+| 4 | Tag Manager | **4,730** |
 | 5 | Cookie Consent | **1,557** |
 | 6 | Advertising | **436** |
 | 7 | Error Tracking | **225** |
@@ -169,9 +169,9 @@ Policy-relevant categories (tracking, consent, support, and security tooling):
 | 6 | `content.powerapps.com` | **1,546** | **128** |
 | 7 | `static.parastorage.com` | **1,365** | **140** |
 | 8 | `www.styleguide.sachsen.de` | **1,275** | **319** |
-| 9 | `cc.cdn.civiccomputing.com` | **1,011** | **1,008** |
+| 9 | `cc.cdn.civiccomputing.com` | **1,009** | **1,006** |
 | 10 | `ajax.aspnetcdn.com` | **879** | **436** |
-| 11 | `cdn-cookieyes.com` | **842** | **835** |
+| 11 | `cdn-cookieyes.com` | **839** | **832** |
 | 12 | `d2m1owqtx0c1qg.cloudfront.net` | **804** | **417** |
 | 13 | `dksxg5o1pn16c.cloudfront.net` | **777** | **57** |
 | 14 | `cdn.xl.pt` | **777** | **16** |
