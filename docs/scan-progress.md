@@ -3,7 +3,7 @@ title: Scan Progress Report
 layout: page
 ---
 
-_Generated: 2026-12-29 23:35 UTC_
+_Generated: 2026-12-30 00:17 UTC_
 
 This report tracks how far along each scan type is across all countries. It is regenerated automatically after every scan run.
 
@@ -107,7 +107,7 @@ Coverage is measured as pages scanned out of **87,696** pages available in the s
 | Estonia | 401 | 2026-12-12 |
 | Finland | 199 | 2026-12-12 |
 | France | 10,009 | 2026-12-28 |
-| Germany | 6,599 | 2026-12-27 |
+| Germany | 6,599 | 2026-12-30 |
 | Greece | 1,752 | 2026-12-22 |
 | Hungary | 392 | 2026-12-12 |
 | Iceland | 145 | 2026-12-12 |

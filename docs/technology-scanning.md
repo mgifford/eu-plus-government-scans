@@ -5,9 +5,9 @@ layout: page
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-29 23:36 UTC — last scan: 2026-12-29_
+_Stats as of 2026-12-30 00:18 UTC — last scan: 2026-12-30_
 
-**588** scan batches run
+**589** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
 **82,661** pages with technology detections (**94.3%** of scanned)
@@ -29,7 +29,7 @@ _Stats as of 2026-12-29 23:36 UTC — last scan: 2026-12-29_
 | Estonia | 401 | 384 | 401 | 2026-12-12 |
 | Finland | 199 | 191 | 199 | 2026-12-12 |
 | France | 10,009 | 9,400 | 10,009 | 2026-12-28 |
-| Germany | 6,599 | 6,499 | 6,599 | 2026-12-27 |
+| Germany | 6,599 | 6,499 | 6,599 | 2026-12-30 |
 | Greece | 1,752 | 1,665 | 1,752 | 2026-12-22 |
 | Hungary | 392 | 384 | 392 | 2026-12-12 |
 | Iceland | 145 | 143 | 145 | 2026-12-12 |
