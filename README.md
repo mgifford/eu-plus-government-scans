@@ -508,7 +508,7 @@ See the [Accessibility Commitment](ACCESSIBILITY.md).
 
 AI coding assistants have contributed to the development, testing, documentation, and maintenance of this project.
 
-The regular scanning and reporting tools use deterministic processing rather than runtime large language model inference.
+The regular scanning and reporting tools use deterministic processing rather than runtime large language model inference. An optional local service-discovery CLI uses a user-operated llama.cpp model to suggest candidate links for human review; it is not part of scheduled scans.
 
 AI-generated code, documentation, and conclusions require human review.
 
@@ -518,6 +518,7 @@ See [AGENTS.md](AGENTS.md) for contributor requirements.
 
 The existing detailed history of AI-assisted contributions should be preserved in separate documentation.
 
+- **2026-12-31 (local service discovery, issue #160):** ChatGPT assisted with the opt-in discovery CLI, test fixtures and documentation. The Iceland pilot follow-up adds bounded destination checks, redirect/inventory matching, life-event source selection and evidence-based operator/access/priority suggestions, with review coverage counts. ChatGPT also corrected the CodeQL-flagged hostname assertion and added exact-host and redirect regression tests. At runtime, the optional tool uses the maintainer's local model to suggest classifications; human review is required before updating seeds. No hosted inference or scheduled AI is introduced.
 - **2026-12-27 (dependency security):** Claude was used for build-time assistance to remove the unused FastAPI dependency and run the tests. No AI runs at runtime.
 - **2026-12-26 (P0 user-preferences audit and report semantics, issue #168):** Gemini was used for build-time assistance to audit `src/services/preference_scanner.py`, update `src/cli/generate_preference_report.py` and its unit tests, run local synthetic benchmarks, and draft `docs/user-preferences-integration.md`. No AI runs at runtime.
 
@@ -527,6 +528,7 @@ The existing detailed history of AI-assisted contributions should be preserved i
 - [Scan Progress](docs/scan-progress.md).
 - [Government Domains](docs/domains.md).
 - [Classification System](docs/classification-system.md).
+- [Local Public Service Discovery](docs/local-service-discovery.md).
 - [Technology Scanning](docs/technology-scanning.md).
 - [Third-Party Services](docs/third-party-tools.md).
 - [Lighthouse Scanning](docs/lighthouse-scanning.md).
