@@ -4,29 +4,14 @@
     "total_source_domains": 41,
     "file": "finland.json"
   },
-  "ROMANIA": {
-    "total_relationships": 1628,
-    "total_source_domains": 23,
-    "file": "romania.json"
+  "MALTA": {
+    "total_relationships": 1730,
+    "total_source_domains": 3,
+    "file": "malta.json"
   },
-  "CANADA": {
-    "total_relationships": 326984,
-    "total_source_domains": 9570,
-    "file": "canada.json"
-  },
-  "REPUBLIC_OF_CYPRUS": {
-    "total_relationships": 326984,
-    "total_source_domains": 9570,
-    "file": "republic_of_cyprus.json"
-  },
-  "NETHERLANDS": {
-    "total_relationships": 3006,
-    "total_source_domains": 75,
-    "file": "netherlands.json"
-  },
-  "GREECE": {
-    "total_relationships": 8523,
-    "total_source_domains": 367,
-    "file": "greece.json"
+  "ITALY": {
+    "total_relationships": 16491,
+    "total_source_domains": 152,
+    "file": "italy.json"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:56:42.476237+00:00",
+  "generated_at": "2026-12-31T00:07:35.712074+00:00",
   "metric": "Share of a country's scanned government domains that load at least one asset from the service.",
   "dependency_types": [
     "font_or_preload_dependency",
@@ -96,7 +96,7 @@
     {
       "country_code": "LUXEMBOURG",
       "country": "Luxembourg",
-      "scanned_domains": 37
+      "scanned_domains": 36
     },
     {
       "country_code": "AUSTRIA",
@@ -178,12 +178,12 @@
     {
       "service": "googletagmanager.com",
       "countries": 32,
-      "domains": 2749
+      "domains": 2747
     },
     {
       "service": "gstatic.com",
       "countries": 32,
-      "domains": 1770
+      "domains": 1769
     },
     {
       "service": "cloudflare.com",
@@ -203,7 +203,7 @@
     {
       "service": "google.com",
       "countries": 30,
-      "domains": 2182
+      "domains": 2181
     },
     {
       "service": "jquery.com",
@@ -2997,103 +2997,103 @@
       "country": "Luxembourg",
       "service": "googleapis.com",
       "domains": 16,
-      "scanned_domains": 37,
-      "percent": 43.2
+      "scanned_domains": 36,
+      "percent": 44.4
     },
     {
       "country_code": "LUXEMBOURG",
       "country": "Luxembourg",
       "service": "googletagmanager.com",
-      "domains": 4,
-      "scanned_domains": 37,
-      "percent": 10.8
+      "domains": 2,
+      "scanned_domains": 36,
+      "percent": 5.6
     },
     {
       "country_code": "LUXEMBOURG",
       "country": "Luxembourg",
       "service": "gstatic.com",
-      "domains": 9,
-      "scanned_domains": 37,
-      "percent": 24.3
+      "domains": 8,
+      "scanned_domains": 36,
+      "percent": 22.2
     },
     {
       "country_code": "LUXEMBOURG",
       "country": "Luxembourg",
       "service": "cloudflare.com",
       "domains": 4,
-      "scanned_domains": 37,
-      "percent": 10.8
+      "scanned_domains": 36,
+      "percent": 11.1
     },
     {
       "country_code": "LUXEMBOURG",
       "country": "Luxembourg",
       "service": "jsdelivr.net",
       "domains": 11,
-      "scanned_domains": 37,
-      "percent": 29.7
+      "scanned_domains": 36,
+      "percent": 30.6
     },
     {
       "country_code": "LUXEMBOURG",
       "country": "Luxembourg",
       "service": "fontawesome.com",
       "domains": 6,
-      "scanned_domains": 37,
-      "percent": 16.2
+      "scanned_domains": 36,
+      "percent": 16.7
     },
     {
       "country_code": "LUXEMBOURG",
       "country": "Luxembourg",
       "service": "google.com",
-      "domains": 5,
-      "scanned_domains": 37,
-      "percent": 13.5
+      "domains": 4,
+      "scanned_domains": 36,
+      "percent": 11.1
     },
     {
       "country_code": "LUXEMBOURG",
       "country": "Luxembourg",
       "service": "jquery.com",
       "domains": 2,
-      "scanned_domains": 37,
-      "percent": 5.4
+      "scanned_domains": 36,
+      "percent": 5.6
     },
     {
       "country_code": "LUXEMBOURG",
       "country": "Luxembourg",
       "service": "unpkg.com",
       "domains": 5,
-      "scanned_domains": 37,
-      "percent": 13.5
+      "scanned_domains": 36,
+      "percent": 13.9
     },
     {
       "country_code": "LUXEMBOURG",
       "country": "Luxembourg",
       "service": "bootstrapcdn.com",
       "domains": 2,
-      "scanned_domains": 37,
-      "percent": 5.4
+      "scanned_domains": 36,
+      "percent": 5.6
     },
     {
       "country_code": "LUXEMBOURG",
       "country": "Luxembourg",
       "service": "typekit.net",
       "domains": 6,
-      "scanned_domains": 37,
-      "percent": 16.2
+      "scanned_domains": 36,
+      "percent": 16.7
     },
     {
       "country_code": "LUXEMBOURG",
       "country": "Luxembourg",
       "service": "cookiebot.com",
       "domains": 2,
-      "scanned_domains": 37,
-      "percent": 5.4
+      "scanned_domains": 36,
+      "percent": 5.6
     },
     {
       "country_code": "LUXEMBOURG",
       "country": "Luxembourg",
       "service": "facebook.com",
       "domains": 0,
-      "scanned_domains": 37,
+      "scanned_domains": 36,
       "percent": 0.0
     },
     {
@@ -3101,7 +3101,7 @@
       "country": "Luxembourg",
       "service": "facebook.net",
       "domains": 0,
-      "scanned_domains": 37,
+      "scanned_domains": 36,
       "percent": 0.0
     },
     {
@@ -3109,23 +3109,23 @@
       "country": "Luxembourg",
       "service": "amazonaws.com",
       "domains": 1,
-      "scanned_domains": 37,
-      "percent": 2.7
+      "scanned_domains": 36,
+      "percent": 2.8
     },
     {
       "country_code": "LUXEMBOURG",
       "country": "Luxembourg",
       "service": "addtoany.com",
       "domains": 1,
-      "scanned_domains": 37,
-      "percent": 2.7
+      "scanned_domains": 36,
+      "percent": 2.8
     },
     {
       "country_code": "LUXEMBOURG",
       "country": "Luxembourg",
       "service": "arcgis.com",
       "domains": 0,
-      "scanned_domains": 37,
+      "scanned_domains": 36,
       "percent": 0.0
     },
     {
@@ -3133,7 +3133,7 @@
       "country": "Luxembourg",
       "service": "cdn-cookieyes.com",
       "domains": 0,
-      "scanned_domains": 37,
+      "scanned_domains": 36,
       "percent": 0.0
     },
     {
@@ -3141,16 +3141,16 @@
       "country": "Luxembourg",
       "service": "fbcdn.net",
       "domains": 1,
-      "scanned_domains": 37,
-      "percent": 2.7
+      "scanned_domains": 36,
+      "percent": 2.8
     },
     {
       "country_code": "LUXEMBOURG",
       "country": "Luxembourg",
       "service": "cloudfront.net",
       "domains": 1,
-      "scanned_domains": 37,
-      "percent": 2.7
+      "scanned_domains": 36,
+      "percent": 2.8
     },
     {
       "country_code": "AUSTRIA",

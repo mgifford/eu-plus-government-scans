@@ -1,15 +1,15 @@
 {
   "country_code": "ITALY",
-  "total_relationships": 16490,
+  "total_relationships": 16491,
   "total_source_domains": 152,
   "top_source_domains": [
     {
       "domain": "esteri.it",
-      "count": 71324
+      "count": 79548
     },
     {
       "domain": "giustizia.it",
-      "count": 38178
+      "count": 41208
     },
     {
       "domain": "cultura.gov.it",
@@ -207,75 +207,75 @@
   "top_target_domains": [
     {
       "domain": "esteri.it",
-      "count": 31179
+      "count": 34686
     },
     {
       "domain": "giustizia.it",
-      "count": 19958
+      "count": 21515
     },
     {
       "domain": "facebook.com",
-      "count": 13105
+      "count": 13743
     },
     {
       "domain": "cultura.gov.it",
       "count": 12142
     },
     {
-      "domain": "youtube.com",
-      "count": 10345
+      "domain": "twitter.com",
+      "count": 10922
     },
     {
-      "domain": "twitter.com",
-      "count": 10309
+      "domain": "youtube.com",
+      "count": 10862
     },
     {
       "domain": "agid.gov.it",
-      "count": 8687
+      "count": 9119
     },
     {
       "domain": "instagram.com",
-      "count": 8272
+      "count": 8653
+    },
+    {
+      "domain": "governo.it",
+      "count": 6043
     },
     {
       "domain": "regione.lombardia.it",
       "count": 5627
     },
     {
-      "domain": "governo.it",
-      "count": 5612
+      "domain": "europa.eu",
+      "count": 5344
     },
     {
       "domain": "regione.emilia-romagna.it",
       "count": 4986
     },
     {
-      "domain": "europa.eu",
-      "count": 4904
-    },
-    {
-      "domain": "googleapis.com",
-      "count": 4024
-    },
-    {
       "domain": "viaggiaresicuri.it",
-      "count": 3728
+      "count": 4155
     },
     {
       "domain": "dovesiamonelmondo.it",
-      "count": 3723
+      "count": 4149
+    },
+    {
+      "domain": "googleapis.com",
+      "count": 4046
+    },
+    {
+      "domain": "whatsapp.com",
+      "count": 3653
     },
     {
       "domain": "regione.veneto.it",
       "count": 3448
     },
     {
-      "domain": "whatsapp.com",
-      "count": 3427
-    },
-    {
       "domain": "linkedin.com",
-      "count": 3139
+      "count": 3197
     },
     {
       "domain": "comune.parma.it",
@@ -307,23 +307,23 @@
     },
     {
       "domain": "beniculturali.it",
-      "count": 2124
-    },
-    {
-      "domain": "google.com",
-      "count": 1943
-    },
-    {
-      "domain": "comune.bologna.it",
-      "count": 1913
+      "count": 2125
     },
     {
       "domain": "googletagmanager.com",
-      "count": 1901
+      "count": 1961
+    },
+    {
+      "domain": "google.com",
+      "count": 1953
     },
     {
       "domain": "csm.it",
-      "count": 1797
+      "count": 1953
+    },
+    {
+      "domain": "comune.bologna.it",
+      "count": 1915
     },
     {
       "domain": "regione.toscana.it",
@@ -335,11 +335,11 @@
     },
     {
       "domain": "jsdelivr.net",
-      "count": 1610
+      "count": 1620
     },
     {
       "domain": "interno.gov.it",
-      "count": 1546
+      "count": 1551
     },
     {
       "domain": "comune.genova.it",
@@ -351,7 +351,7 @@
     },
     {
       "domain": "cloudflare.com",
-      "count": 1275
+      "count": 1285
     },
     {
       "domain": "municipiumapp.it",
@@ -367,52 +367,52 @@
     },
     {
       "domain": "t.me",
-      "count": 1118
+      "count": 1123
     },
     {
       "domain": "comune.torino.it",
       "count": 1110
     },
     {
+      "domain": "italea.com",
+      "count": 1083
+    },
+    {
       "domain": "difesa.it",
-      "count": 1064
+      "count": 1066
+    },
+    {
+      "domain": "scuolamagistratura.it",
+      "count": 1024
+    },
+    {
+      "domain": "opportunitaly.gov.it",
+      "count": 987
     },
     {
       "domain": "comune.modena.it",
       "count": 986
     },
     {
-      "domain": "scuolamagistratura.it",
-      "count": 973
-    },
-    {
-      "domain": "italea.com",
-      "count": 971
-    },
-    {
-      "domain": "opportunitaly.gov.it",
-      "count": 877
-    },
-    {
-      "domain": "italia.it",
-      "count": 865
-    },
-    {
       "domain": "quirinale.it",
-      "count": 854
+      "count": 964
     },
     {
       "domain": "spreaker.com",
-      "count": 854
+      "count": 959
+    },
+    {
+      "domain": "cortedicassazione.it",
+      "count": 927
     }
   ],
   "relationship_types": {
     "script_dependency": 2654,
-    "editorial_link": 7680,
-    "image_or_media_dependency": 2071,
+    "editorial_link": 7683,
+    "image_or_media_dependency": 2070,
     "stylesheet_dependency": 2355,
-    "form_destination": 1460,
+    "form_destination": 1459,
     "font_or_preload_dependency": 270
   },
-  "generated_at": "2026-12-27T22:43:54.195558+00:00"
+  "generated_at": "2026-12-31T00:07:32.944277+00:00"
 }

@@ -1,374 +1,374 @@
 {
   "country_code": "LUXEMBOURG",
-  "total_relationships": 2121,
+  "total_relationships": 2124,
   "total_source_domains": 39,
   "top_source_domains": [
     {
       "domain": "gouvernement.lu",
-      "count": 12470
+      "count": 13129
     },
     {
       "domain": "public.lu",
-      "count": 11236
+      "count": 11595
     },
     {
       "domain": "uni.lu",
-      "count": 1641
+      "count": 1911
     },
     {
       "domain": "etat.lu",
-      "count": 596
+      "count": 703
     },
     {
       "domain": "inll.lu",
-      "count": 549
+      "count": 654
     },
     {
       "domain": "vdl.lu",
-      "count": 486
+      "count": 586
     },
     {
       "domain": "petange.lu",
-      "count": 455
+      "count": 528
+    },
+    {
+      "domain": "remich.lu",
+      "count": 522
+    },
+    {
+      "domain": "post.lu",
+      "count": 518
     },
     {
       "domain": "philharmonie.lu",
-      "count": 443
+      "count": 484
+    },
+    {
+      "domain": "esch.lu",
+      "count": 455
     },
     {
       "domain": "education.lu",
       "count": 440
     },
     {
-      "domain": "remich.lu",
-      "count": 435
-    },
-    {
-      "domain": "post.lu",
+      "domain": "mersch.lu",
       "count": 432
     },
     {
-      "domain": "esch.lu",
-      "count": 383
-    },
-    {
-      "domain": "mersch.lu",
-      "count": 360
-    },
-    {
       "domain": "wiltz.lu",
-      "count": 305
-    },
-    {
-      "domain": "strassen.lu",
-      "count": 296
+      "count": 366
     },
     {
       "domain": "sandweiler.lu",
-      "count": 294
+      "count": 354
+    },
+    {
+      "domain": "strassen.lu",
+      "count": 339
     },
     {
       "domain": "dudelange.lu",
-      "count": 253
+      "count": 304
     },
     {
       "domain": "schifflange.lu",
       "count": 253
     },
     {
+      "domain": "bettembourg.lu",
+      "count": 249
+    },
+    {
       "domain": "cfl.lu",
-      "count": 220
+      "count": 248
     },
     {
       "domain": "chem.lu",
-      "count": 211
-    },
-    {
-      "domain": "bettembourg.lu",
-      "count": 206
+      "count": 246
     },
     {
       "domain": "cita.lu",
-      "count": 205
+      "count": 246
     },
     {
       "domain": "nationalmusee.lu",
-      "count": 165
+      "count": 198
     },
     {
       "domain": "ettelbruck.lu",
-      "count": 152
-    },
-    {
-      "domain": "rgtr.lu",
-      "count": 150
-    },
-    {
-      "domain": "secu.lu",
-      "count": 150
+      "count": 184
     },
     {
       "domain": "snci.lu",
-      "count": 142
+      "count": 174
     },
     {
       "domain": "ilr.lu",
-      "count": 138
+      "count": 166
     },
     {
       "domain": "petitiounen.lu",
-      "count": 129
+      "count": 155
+    },
+    {
+      "domain": "secu.lu",
+      "count": 152
     },
     {
       "domain": "differdange.lu",
-      "count": 90
+      "count": 93
     },
     {
       "domain": "chl.lu",
-      "count": 65
+      "count": 68
     },
     {
       "domain": "chd.lu",
-      "count": 50
+      "count": 60
     },
     {
       "domain": "monarchie.lu",
-      "count": 50
-    },
-    {
-      "domain": "lod.lu",
-      "count": 30
+      "count": 60
     },
     {
       "domain": "cgie.lu",
-      "count": 27
+      "count": 54
+    },
+    {
+      "domain": "lod.lu",
+      "count": 36
+    },
+    {
+      "domain": "mobiliteit.lu",
+      "count": 30
     },
     {
       "domain": "services-publics.lu",
       "count": 18
     },
     {
-      "domain": "geoportail.lu",
-      "count": 15
+      "domain": "statec.lu",
+      "count": 18
     },
     {
-      "domain": "statec.lu",
-      "count": 15
+      "domain": "geoportail.lu",
+      "count": 13
     },
     {
       "domain": "itm.lu",
-      "count": 5
+      "count": 6
     }
   ],
   "top_target_domains": [
     {
       "domain": "public.lu",
-      "count": 10778
+      "count": 11224
     },
     {
       "domain": "gouvernement.lu",
-      "count": 5513
+      "count": 5760
     },
     {
       "domain": "facebook.com",
-      "count": 1352
+      "count": 1444
     },
     {
       "domain": "linkedin.com",
-      "count": 1249
+      "count": 1323
     },
     {
       "domain": "uni.lu",
-      "count": 1014
+      "count": 1163
     },
     {
       "domain": "twitter.com",
-      "count": 917
+      "count": 974
     },
     {
       "domain": "adobedtm.com",
-      "count": 828
+      "count": 867
     },
     {
       "domain": "bsky.app",
-      "count": 755
+      "count": 792
     },
     {
       "domain": "instagram.com",
-      "count": 721
+      "count": 779
     },
     {
       "domain": "etat.lu",
-      "count": 498
+      "count": 562
     },
     {
       "domain": "youtube.com",
-      "count": 487
+      "count": 527
     },
     {
       "domain": "europa.eu",
-      "count": 406
-    },
-    {
-      "domain": "googleapis.com",
-      "count": 298
+      "count": 422
     },
     {
       "domain": "esch.lu",
-      "count": 287
+      "count": 344
+    },
+    {
+      "domain": "googleapis.com",
+      "count": 332
     },
     {
       "domain": "inll.lu",
-      "count": 277
+      "count": 332
     },
     {
       "domain": "jsdelivr.net",
-      "count": 232
+      "count": 273
     },
     {
       "domain": "vdl.lu",
-      "count": 212
+      "count": 254
     },
     {
       "domain": "remich.lu",
-      "count": 205
+      "count": 246
     },
     {
       "domain": "post.lu",
-      "count": 200
+      "count": 240
     },
     {
       "domain": "philharmonie.lu",
-      "count": 178
+      "count": 198
     },
     {
       "domain": "cita.lu",
-      "count": 154
-    },
-    {
-      "domain": "readspeaker.com",
-      "count": 134
-    },
-    {
-      "domain": "gstatic.com",
-      "count": 128
-    },
-    {
-      "domain": "google.com",
-      "count": 126
+      "count": 183
     },
     {
       "domain": "chem.lu",
-      "count": 122
+      "count": 144
+    },
+    {
+      "domain": "gstatic.com",
+      "count": 141
+    },
+    {
+      "domain": "readspeaker.com",
+      "count": 140
+    },
+    {
+      "domain": "google.com",
+      "count": 134
     },
     {
       "domain": "quilium.io",
-      "count": 106
-    },
-    {
-      "domain": "typekit.net",
-      "count": 99
+      "count": 126
     },
     {
       "domain": "dudelange.lu",
-      "count": 95
+      "count": 114
+    },
+    {
+      "domain": "typekit.net",
+      "count": 114
+    },
+    {
+      "domain": "bettembourg.lu",
+      "count": 108
+    },
+    {
+      "domain": "sandweiler.lu",
+      "count": 108
+    },
+    {
+      "domain": "cfl.lu",
+      "count": 105
+    },
+    {
+      "domain": "cloudflare.com",
+      "count": 105
+    },
+    {
+      "domain": "fontawesome.com",
+      "count": 101
+    },
+    {
+      "domain": "unpkg.com",
+      "count": 96
+    },
+    {
+      "domain": "guichet.lu",
+      "count": 94
     },
     {
       "domain": "schifflange.lu",
       "count": 94
     },
     {
-      "domain": "cfl.lu",
-      "count": 91
-    },
-    {
-      "domain": "bettembourg.lu",
-      "count": 90
-    },
-    {
-      "domain": "sandweiler.lu",
-      "count": 90
-    },
-    {
-      "domain": "cloudflare.com",
-      "count": 89
-    },
-    {
-      "domain": "geoportail.lu",
-      "count": 88
-    },
-    {
-      "domain": "fontawesome.com",
-      "count": 86
-    },
-    {
-      "domain": "unpkg.com",
-      "count": 85
-    },
-    {
-      "domain": "guichet.lu",
-      "count": 82
-    },
-    {
       "domain": "mersch.lu",
-      "count": 75
+      "count": 90
     },
     {
       "domain": "wiltz.lu",
-      "count": 75
+      "count": 90
     },
     {
-      "domain": "tiktok.com",
-      "count": 73
-    },
-    {
-      "domain": "education.lu",
-      "count": 72
+      "domain": "geoportail.lu",
+      "count": 86
     },
     {
       "domain": "petitiounen.lu",
-      "count": 70
-    },
-    {
-      "domain": "services-publics.lu",
-      "count": 70
+      "count": 84
     },
     {
       "domain": "e-connect.lu",
-      "count": 70
+      "count": 84
+    },
+    {
+      "domain": "tiktok.com",
+      "count": 82
     },
     {
       "domain": "strassen.lu",
-      "count": 69
+      "count": 81
     },
     {
       "domain": "petange.lu",
-      "count": 65
+      "count": 78
     },
     {
-      "domain": "chl.lu",
-      "count": 61
+      "domain": "education.lu",
+      "count": 73
     },
     {
-      "domain": "ilr.lu",
-      "count": 60
-    },
-    {
-      "domain": "secu.lu",
-      "count": 60
+      "domain": "services-publics.lu",
+      "count": 72
     },
     {
       "domain": "kaltura.com",
-      "count": 60
+      "count": 72
+    },
+    {
+      "domain": "ilr.lu",
+      "count": 70
+    },
+    {
+      "domain": "monarchie.lu",
+      "count": 68
+    },
+    {
+      "domain": "chl.lu",
+      "count": 63
     }
   ],
   "relationship_types": {
-    "editorial_link": 1181,
-    "form_destination": 169,
-    "image_or_media_dependency": 207,
-    "script_dependency": 286,
-    "stylesheet_dependency": 248,
-    "font_or_preload_dependency": 30
+    "editorial_link": 1195,
+    "form_destination": 167,
+    "image_or_media_dependency": 205,
+    "script_dependency": 282,
+    "stylesheet_dependency": 247,
+    "font_or_preload_dependency": 28
   },
-  "generated_at": "2026-12-25T05:35:27.649618+00:00"
+  "generated_at": "2026-12-30T14:32:34.460166+00:00"
 }

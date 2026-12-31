@@ -9,11 +9,11 @@
     },
     {
       "domain": "admin.ch",
-      "count": 29124
+      "count": 29140
     },
     {
       "domain": "epfl.ch",
-      "count": 12886
+      "count": 13094
     },
     {
       "domain": "unige.ch",
@@ -43,15 +43,15 @@
   "top_target_domains": [
     {
       "domain": "ethz.ch",
-      "count": 120386
+      "count": 120387
     },
     {
       "domain": "admin.ch",
-      "count": 20683
+      "count": 20697
     },
     {
       "domain": "epfl.ch",
-      "count": 7047
+      "count": 7148
     },
     {
       "domain": "unige.ch",
@@ -59,39 +59,39 @@
     },
     {
       "domain": "linkedin.com",
-      "count": 3824
+      "count": 3833
     },
     {
       "domain": "youtube.com",
-      "count": 2633
+      "count": 2639
     },
     {
       "domain": "instagram.com",
-      "count": 2217
+      "count": 2223
     },
     {
       "domain": "github.io",
-      "count": 1522
+      "count": 1523
     },
     {
       "domain": "facebook.com",
-      "count": 1438
+      "count": 1445
     },
     {
       "domain": "x.com",
-      "count": 1337
+      "count": 1344
     },
     {
       "domain": "twitter.com",
-      "count": 1314
+      "count": 1318
+    },
+    {
+      "domain": "googleapis.com",
+      "count": 1057
     },
     {
       "domain": "imgix.net",
       "count": 1050
-    },
-    {
-      "domain": "googleapis.com",
-      "count": 1046
     },
     {
       "domain": "bfh.ch",
@@ -107,7 +107,7 @@
     },
     {
       "domain": "googletagmanager.com",
-      "count": 516
+      "count": 523
     },
     {
       "domain": "jsdelivr.net",
@@ -115,7 +115,7 @@
     },
     {
       "domain": "github.com",
-      "count": 400
+      "count": 402
     },
     {
       "domain": "doi.org",
@@ -143,7 +143,7 @@
     },
     {
       "domain": "gstatic.com",
-      "count": 222
+      "count": 224
     },
     {
       "domain": "bootstrapcdn.com",
@@ -158,12 +158,12 @@
       "count": 208
     },
     {
-      "domain": "siggraph.org",
+      "domain": "coursera.org",
       "count": 183
     },
     {
-      "domain": "coursera.org",
-      "count": 182
+      "domain": "siggraph.org",
+      "count": 183
     },
     {
       "domain": "mpg.de",
@@ -226,6 +226,10 @@
       "count": 96
     },
     {
+      "domain": "goo.gl",
+      "count": 96
+    },
+    {
       "domain": "atlassian.com",
       "count": 96
     },
@@ -235,10 +239,6 @@
     },
     {
       "domain": "sciencedirect.com",
-      "count": 94
-    },
-    {
-      "domain": "typekit.net",
       "count": 94
     }
   ],
@@ -250,5 +250,5 @@
     "image_or_media_dependency": 813,
     "form_destination": 472
   },
-  "generated_at": "2026-12-27T22:43:53.366982+00:00"
+  "generated_at": "2026-12-30T14:32:34.099583+00:00"
 }

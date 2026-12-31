@@ -1,11 +1,11 @@
 {
   "country_code": "MALTA",
-  "total_relationships": 1749,
+  "total_relationships": 1730,
   "total_source_domains": 3,
   "top_source_domains": [
     {
       "domain": "gov.mt",
-      "count": 34592
+      "count": 34870
     },
     {
       "domain": "idpc.org.mt",
@@ -19,27 +19,27 @@
   "top_target_domains": [
     {
       "domain": "gov.mt",
-      "count": 18083
+      "count": 18204
     },
     {
       "domain": "googleapis.com",
-      "count": 1952
+      "count": 1967
     },
     {
       "domain": "jsdelivr.net",
-      "count": 1891
+      "count": 1897
     },
     {
       "domain": "jquery.com",
-      "count": 1426
+      "count": 1430
     },
     {
       "domain": "googletagmanager.com",
-      "count": 1184
+      "count": 1193
     },
     {
       "domain": "youtube.com",
-      "count": 1180
+      "count": 1187
     },
     {
       "domain": "wordpress.org",
@@ -51,31 +51,31 @@
     },
     {
       "domain": "facebook.com",
-      "count": 707
+      "count": 720
     },
     {
       "domain": "europa.eu",
-      "count": 560
+      "count": 580
     },
     {
       "domain": "gstatic.com",
-      "count": 470
+      "count": 477
     },
     {
       "domain": "instagram.com",
-      "count": 437
+      "count": 438
     },
     {
       "domain": "google.com",
-      "count": 416
+      "count": 419
     },
     {
       "domain": "cloudflare.com",
-      "count": 352
+      "count": 359
     },
     {
       "domain": "linkedin.com",
-      "count": 342
+      "count": 345
     },
     {
       "domain": "wponetap.com",
@@ -83,15 +83,15 @@
     },
     {
       "domain": "twitter.com",
-      "count": 189
+      "count": 191
     },
     {
       "domain": "fontawesome.com",
-      "count": 151
+      "count": 162
     },
     {
       "domain": "bootstrapcdn.com",
-      "count": 110
+      "count": 113
     },
     {
       "domain": "unpkg.com",
@@ -102,20 +102,24 @@
       "count": 91
     },
     {
+      "domain": "goo.gl",
+      "count": 80
+    },
+    {
       "domain": "office.com",
       "count": 77
     },
     {
-      "domain": "goo.gl",
-      "count": 75
-    },
-    {
       "domain": "legislation.mt",
-      "count": 72
+      "count": 73
     },
     {
       "domain": "microsoft.com",
       "count": 72
+    },
+    {
+      "domain": "cookiedatabase.org",
+      "count": 64
     },
     {
       "domain": "fbcdn.net",
@@ -123,30 +127,30 @@
     },
     {
       "domain": "9hdigital.com",
-      "count": 60
-    },
-    {
-      "domain": "cookiedatabase.org",
-      "count": 58
+      "count": 63
     },
     {
       "domain": "x.com",
       "count": 58
     },
     {
-      "domain": "um.edu.mt",
-      "count": 52
+      "domain": "msm.io",
+      "count": 54
     },
     {
       "domain": "cdnserver.net",
       "count": 50
     },
     {
-      "domain": "msm.io",
-      "count": 45
+      "domain": "um.edu.mt",
+      "count": 50
     },
     {
       "domain": "2isoftware.com",
+      "count": 40
+    },
+    {
+      "domain": "arcgis.com",
       "count": 40
     },
     {
@@ -154,7 +158,7 @@
       "count": 38
     },
     {
-      "domain": "arcgis.com",
+      "domain": "2iltd.com",
       "count": 34
     },
     {
@@ -162,16 +166,12 @@
       "count": 33
     },
     {
-      "domain": "2iltd.com",
-      "count": 32
+      "domain": "simplybook.me",
+      "count": 33
     },
     {
       "domain": "parlament.mt",
       "count": 32
-    },
-    {
-      "domain": "simplybook.me",
-      "count": 31
     },
     {
       "domain": "eventsingozo.com",
@@ -219,12 +219,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 714,
-    "script_dependency": 279,
-    "image_or_media_dependency": 279,
-    "stylesheet_dependency": 269,
-    "font_or_preload_dependency": 16,
-    "form_destination": 192
+    "editorial_link": 700,
+    "script_dependency": 278,
+    "image_or_media_dependency": 278,
+    "stylesheet_dependency": 268,
+    "font_or_preload_dependency": 15,
+    "form_destination": 191
   },
-  "generated_at": "2026-12-25T13:56:09.404789+00:00"
+  "generated_at": "2026-12-31T00:07:32.840118+00:00"
 }
