@@ -8,59 +8,106 @@ layout: page
 This optional, manually run tool supports [issue #160](https://github.com/mgifford/eu-plus-government-scans/issues/160).
 It proposes public service entry points from authoritative government portals, organized by life events. It does not replace existing imports, validate institutional ownership automatically, or run in scheduled scans.
 
-The goal is useful public service coverage, not an exhaustive DNS inventory. Record staff-only and infrastructure candidates in local review files, not active public-service seeds. Keep public authentication dependencies for future journey research; do not promote login-only pages automatically.
+The goal is useful public service coverage, not an exhaustive DNS inventory. Record staff-only and infrastructure candidates in local review files, not active public-service seeds. Keep public authentication dependencies for future journey research; do not promote login-only pages.
 
 ## Scope and evidence
 
-Start with Iceland, the Netherlands, France, Canada, Ontario, Catalonia and Scotland; Toronto, Barcelona, Edinburgh and Reykjavík are municipal pilot sources. The [source registry](https://github.com/mgifford/eu-plus-government-scans/blob/main/data/discovery/service_sources.json) explicitly identifies the country and jurisdiction of each source. A source's affiliation is not necessarily the target's affiliation: reviewers must confirm it. Municipal suffix identifiers in this pilot are project-local, not ISO municipality identifiers. Expand the registry with official sources in reviewed PRs; prioritize national and regional capitals, large municipalities and meaningful service responsibilities.
+The source registry at `data/discovery/service_sources.json` identifies curated national, regional and municipal sources, starting with Iceland, the Netherlands, France, Canada, Ontario, Catalonia and Scotland. Toronto, Barcelona, Edinburgh and Reykjavík are municipal pilot sources. A source's affiliation is not necessarily the target's affiliation: reviewers must confirm it. Municipal suffix identifiers in this pilot are project-local, not ISO municipality identifiers. Expand the registry with official sources in reviewed PRs; prioritize large municipalities and meaningful service responsibilities.
 
-The initial labels are a limited crosswalk inspired by the [OECD life-event framework](https://reforms-investments.ec.europa.eu/document/download/db0fd73b-d198-4784-9647-af7c7b182e85_cs?filename=Day%201%20-%20Insights%20from%20TSI%20project%20on%20user%20satisfaction%20-%20OECD.pdf), the [EU eGovernment Benchmark](https://digital-strategy.ec.europa.eu/en/library/digital-decade-2026-egovernment-benchmark-2026), [Government.nl](https://www.government.nl/themes/life-events) and [GovStack](https://govstack.global/news/the-case-for-international-collaboration-around-the-whole-of-government-approach-to-digital/). Full taxonomy mapping and CPSV-AP export are future work. Frequency, criticality and service usage are not inferred by this tool.
+The initial labels are a limited crosswalk inspired by the [OECD life-event framework](https://reforms-investments.ec.europa.eu/document/download/db0fd73b-d198-4784-9647-af7c7b182e85_cs?filename=Day%201%20-%20Insights%20from%20TSI%20project%20on%20user%20satisfaction%20-%20OECD.pdf), the [EU eGovernment Benchmark](https://digital-strategy.ec.europa.eu/en/library/digital-decade-2026-egovernment-benchmark-2026), [Government.nl](https://www.government.nl/themes/life-events) and [GovStack](https://govstack.global/news/the-case-for-international-collaboration-around-the-whole-of-government-approach-to-digital/). Full taxonomy mapping and CPSV-AP export are future work. Priority is a proposed citizen-impact category, not measured usage or criticality.
 
 ## Local setup
 
 Use the repository's existing Python 3.12 environment and dependencies. Start your local llama.cpp router at `http://127.0.0.1:8080/v1`. Its aliases should include `small` and/or `large`. If authentication is enabled, the CLI reads the key from `~/.config/llama/api-key` or the file selected by `LLAMA_API_KEY_FILE`. It never sends that key to government websites. No cloud fallback exists.
 
-Check the source terms and permitted AI-assisted use before running. The CLI requires explicit confirmation, observes robots.txt, fails closed if robots cannot be read, uses one request per second per approved source hostname or slower, and reads only capped HTML. It does not follow redirects, execute scripts, or fetch external target links automatically. A source returning a redirect or requiring JavaScript may need a different curated URL. DNS is checked for non-public addresses but not pinned; use only trusted source origins, not arbitrary websites.
+Check the source terms and permitted AI-assisted use before running. The CLI requires explicit confirmation, observes robots.txt, fails closed if robots cannot be read, uses one request per second per approved hostname or slower, and reads only capped HTML. It follows at most three safe same-host source redirects. It does not execute scripts, submit forms or log in. DNS is checked for non-public addresses but not pinned; use only trusted source origins, not arbitrary websites.
+
+An optional destination check fetches only exact hostnames explicitly supplied using `--target-host` (repeat per host) and requires `--confirm-target-terms`. Review the terms of each destination, including any redirect hosts, first. Redirects are capped, require HTTPS and must stay within the approved target hosts. Unapproved redirects are recorded but not followed. Unchecked, blocked and unavailable destinations remain review candidates, not evidence that a service is absent or invalid. A robots or JavaScript limitation can require manual verification. Only bounded, redacted public labels, titles and headings are retained. The model never controls the request URL.
 
 ## One batch at a time
 
-From a clean branch based on current main:
+From a clean checkout of the discovery branch (or main after merge):
 
 ```bash
 python -m src.cli.discover_services stage \
-  --country ICELAND \
-  --model small \
+  --country ICELAND --model small \
   --model-revision gpt-oss-20b-Q4_K_M \
-  --max-pages 20 \
-  --limit 25 \
+  --max-pages 20 --limit 25 \
   --output .local-discovery/iceland-001.json \
   --confirm-source-terms
 ```
 
-The above stages at most 25 distinct hostname candidates. The tool uses a bounded source crawl (depth two, within explicitly curated hostnames), extracts visible link labels and titles, and sends short evidence to the local model. It prioritizes new full hostnames; it does not collapse unrelated subdomains. It considers one URL per hostname per batch. Only HTTPS URLs without query strings are supported in this pilot. This means some valid services will be missed. Source pages are fetched again on a subsequent run; validated non-unknown model suggestions are cached locally using the explicit model revision, prompt version and evidence. No raw HTML is retained. A source observation status distinguishes inaccessible or disallowed sources from successfully collected pages.
+This stages at most 25 candidate URLs. The collector uses a bounded source crawl (depth two, within explicitly curated hostnames), extracts visible link labels and titles, and sends short evidence to the local model. It excludes common social media platforms, prioritizes descriptive topical links, skips known exact URL entries and reserves about 20% of slots for meaningful new service paths on existing hosts (up to three per known hostname). It prioritizes new full hostnames without collapsing unrelated subdomains; www variants are flagged as possible aliases, not proven duplicates. Only HTTPS URLs without query strings are supported in this pilot. Source pages are fetched again on a subsequent run. Validated non-unknown suggestions are cached locally using the explicit model revision, prompt version and evidence. Source observations distinguish HTTP status, unavailable robots, timeout and unsupported content.
 
-Review the local JSON manually. For each candidate:
+### Iceland pilot, second pass
 
-1. Open the public target and ensure the actual entry point works; verify institutional affiliation or official commissioning, the correct country and administrative level, and the relationship to the life event.
-2. Correct jurisdiction, source evidence, site type and life-event labels using public evidence. Do not copy a model's conclusion without verification. Leave ambiguous candidates pending or reject them. Never use private login credentials.
-3. For an accepted public service, set `review_status` to `approved`, `verified_public_url` to `true`, and write a specific `review_note` with the verification outcome. Retain the supporting source URL, title, anchor text and an exact evidence excerpt. Do not include personal data or credentials. The review requires one or more valid life-event labels.
-4. Approval is manual, not a computed accuracy score. Authentication-only, internal, unrelated and unknown classifications cannot be promoted. For later batches pass the previous reviewed JSON with `--exclude-review` (repeat for more than one file) to skip previously accepted/rejected hostnames.
-
-For regional and municipal sources, use `--jurisdiction CA-ON`, `--jurisdiction ES-CT`, `--jurisdiction GB-SCT`, or a specific municipal source identifier such as `CA-ON:toronto`. All results still belong in the established country TOON file, not a new country file.
-
-Preview the exact promotion counts without modifying anything:
+Retain the first review at `.local-discovery/iceland-001.json`. Reclassify the same cohort against v2 without reusing its classifications. The example allowlist concentrates on high-priority candidates plus a tax alias and its known destination. Remove any hosts whose terms you have not checked; omitted hosts remain pending and can be verified manually. Terms confirmation is the operator's responsibility, not a claim that the repository has pre-cleared them.
 
 ```bash
-python -m src.cli.discover_services promote \
-  --review .local-discovery/iceland-001.json
+python -m src.cli.discover_services stage \
+  --country ICELAND --model small \
+  --model-revision gpt-oss-20b-Q4_K_M \
+  --from-review .local-discovery/iceland-001.json \
+  --limit 25 --output .local-discovery/iceland-002.json \
+  --target-host www.tr.is \
+  --target-host info.reykjavik.is \
+  --target-host www.rsk.is \
+  --target-host www.skatturinn.is \
+  --target-host innskraning.rsk.is \
+  --target-host www.vinnumalastofnun.is \
+  --target-host www.skra.is \
+  --target-host vefur.island.is \
+  --target-host island.is \
+  --target-host hms.is \
+  --target-host www.112.is \
+  --target-host www.hve.is \
+  --target-host hvest.is \
+  --target-host www.heilsuvera.is \
+  --target-host www.heilsugaeslan.is \
+  --confirm-source-terms --confirm-target-terms
 ```
 
-Then explicitly apply reviewed additions:
+The review preserves the original linked URL, observed target status and redirect chain, and distinguishes `new_domain`, `new_service_path`, `known_url` and `possible_www_alias`. If an allowed redirect reaches HTML at a known host, the final URL becomes the proposed entry, not a new domain. An unapproved redirect's destination can still be matched against the inventory, without claiming it was reached. Every proposal remains pending, even after a successful GET.
+
+Review the JSON manually:
+
+1. Verify the current canonical public entry point, institutional affiliation or official commissioning, administrative level and relevance. If the automated target check failed, use the browser and record what you actually verified. A source's affiliation is not necessarily the target's affiliation.
+2. Correct `jurisdiction`, `subnational`, `site_type`, `life_events`, `operator`, `public_access` and `priority` based on public evidence. Operator distinguishes government, municipality, commissioned provider, nonprofit, commercial and unknown. Public access distinguishes public, partly authenticated, login-only, unavailable and unknown. Priority is essential (rights, safety, basic needs or mandatory service), important (substantial practical benefit), supplementary (optional), or unknown. A government link, suffix or model opinion does not prove government ownership. A public entry point preceding authentication is valuable; a bare login is not a public scan target. Keep discovery directories and independent support organizations separate.
+3. Set `review_status` to `approved` or `rejected` when decided. For accepted entries set `verified_public_url` to `true` and write a specific `review_note`. Ensure the URL and domain match the verified canonical destination. Preserve the original linked URL and source evidence; cite an exact excerpt of the anchor or observed destination title/headings. A manually verified source can be recorded in the review note. Do not copy model conclusions uncritically or include personal data or credentials. Unknown, non-government/non-commissioned and login-only classifications cannot be promoted in v2. A priority and at least one valid life-event label are required. The v1 review format remains supported for compatibility; prefer v2 for new data PRs.
+4. Review the counts and compare the two runs; summary values at stage time are suggestions, not independent validation. Run `report` again after editing to calculate the current decisions. Review acceptance is approved / decided, with pending reported separately; even high acceptance does not prove completeness. Compare source availability, canonical duplicate count, approved essential-service count and approved life-event coverage. Track new service paths separately from new domains.
+
+```bash
+python -m src.cli.discover_services report --review .local-discovery/iceland-002.json
+```
+
+A fresh batch can target a coverage gap using curated sources:
+
+```bash
+python -m src.cli.discover_services stage \
+  --country ICELAND --life-event retirement --model small \
+  --model-revision gpt-oss-20b-Q4_K_M --max-pages 8 --limit 15 \
+  --output .local-discovery/iceland-retirement-001.json \
+  --confirm-source-terms
+```
+
+The selector filters the curated registry, not the model's inferred labels. An unsupported event needs an explicitly reviewed source first. Iceland's expanded registry includes life-event pages from the first pilot, the municipalities directory at Samband, and municipal portals already in the seed inventory. It is not a comprehensive national or municipal registry. Repeat `--exclude-review` with prior reviewed JSON files to skip previously accepted/rejected hosts; omit it if looking for additional service paths within them.
+
+For regional and municipal sources, use `--jurisdiction IS:akureyri`, `--jurisdiction CA-ON`, `--jurisdiction ES-CT`, `--jurisdiction GB-SCT`, or a specific municipal source identifier such as `CA-ON:toronto`. All results still belong in the established country TOON file, not a new country file.
+
+## Reviewed promotion
+
+Preview exact counts without modifying anything:
 
 ```bash
 python -m src.cli.discover_services promote \
-  --review .local-discovery/iceland-001.json --apply
+  --review .local-discovery/iceland-002.json
+```
 
+After human review, explicitly apply additions on a separate country data branch based on main with the discovery code available:
+
+```bash
+python -m src.cli.discover_services promote \
+  --review .local-discovery/iceland-002.json --apply
 git diff --stat
 git diff --check
 git diff -- data/toon-seeds/
@@ -71,10 +118,16 @@ Promotion writes only the selected country's existing seed file and its index en
 
 ## Country PR review policy
 
-- At most 100 distinct approved hostnames, from one existing country, per data PR; stop earlier when the source list or worthwhile candidates are exhausted.
+- At most 100 distinct approved entries (and thus at most 100 new domains), from one existing country, per data PR; stop earlier when worthwhile candidates are exhausted.
 - Include only the reviewed seed changes, country index count changes, and reviewed evidence record. The review file and cache under `.local-discovery/` are ignored, not published.
-- Explain the life-event coverage improved, sources and dates, exact added domain and URL counts, exclusions, uncertainty, and model/version. A small valuable batch is better than filling the quota.
+- Explain the life-event coverage improved, sources and dates, exact added domain and URL counts, exclusions, uncertainty, and model/version.
 - Start each batch on the latest main, not on another pending country data PR. Merge after human review and CI, then start the next batch; avoid stacked data PRs and index conflicts.
 - Run the existing tests (`python -m pytest tests/ -v`) and lint (`ruff check src/ tests/ scripts/`). Do not change scheduled scan behavior, remove existing domains or create automated PRs. A temporary outage does not prove a site is retired.
 
-Measure the pilot's precision, model failures, discarded candidates, time and manual review effort before expanding. Presence of an entry point does not prove usage, accessibility, satisfaction or completion of an end-to-end journey.
+## Building confidence over time
+
+Use small country batches as an evidence-backed improvement to the current imperfect seeds, not as a prerequisite for cleaning the whole inventory. Keep an auditable record of source and observed target, dates, model revision, human decision, operator, priority, jurisdiction and life-event labels. Retest a sample of accepted and rejected candidates from each batch. Do not equate the acceptance rate among reviewed candidates with recall, website usage or accuracy of the entire country corpus.
+
+For accessibility monitoring, prioritize the reviewed essential and important public entry points across life events and levels of government, including multilingual guidance and pages leading into transactions. In an eventual audit of the existing inventory, classify login-only/infrastructure, aliases and unclear ownership separately, verify redirects, and review potential removals in a different PR. Do not automatically delete existing seeds or change the scan schedule here. Service labels and priorities live in the evidence records; the TOON schema is unchanged. Future reporting can group accessibility results by life event, priority and jurisdiction, with coverage denominators and separate reporting for inaccessible/untested steps. No scanner scheduling or accessibility score changes are made in this PR.
+
+Presence of an entry point does not prove usage, accessibility, satisfaction or completion of an end-to-end journey.

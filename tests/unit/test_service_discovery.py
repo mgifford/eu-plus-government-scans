@@ -10,12 +10,15 @@ from unittest.mock import patch
 
 import httpx
 
+from src.cli.discover_services import replay_candidates, load_sources
 from src.services.service_discovery import (
     LinkParser,
     PublicFetcher,
     Source,
     candidates_from_sources,
     classify,
+    inspect_candidate,
+    review_summary,
     promote,
     review_suggestion,
     safe_url,
@@ -109,6 +112,20 @@ class PromotionTests(unittest.TestCase):
         self.assertEqual(self.seed.read_bytes(), before)
 
 
+    def test_v2_requires_operator_access_and_allows_distinct_pages(self) -> None:
+        """Publish several useful service paths, but never a bare login or unknown operator."""
+        row = candidate()
+        row.update(operator="government", public_access="partly_authenticated", priority="essential")
+        other = dict(row, url="https://services.example.gov/pension")
+        review = {"schema_version": 2, "country": "ICELAND", "candidates": [row, other]}
+        self.assertEqual(promote(review, "ICELAND", self.root), {"new_domains": 0, "new_pages": 2})
+        for field, value in (("operator", "unknown"), ("operator", "commercial"), ("public_access", "login_only")):
+            bad = dict(row, **{field: value})
+            with self.assertRaises(ValueError):
+                promote(dict(review, candidates=[bad]), "ICELAND", self.root)
+
+
+
 class DiscoveryTests(unittest.TestCase):
     """Check public URL filtering, source bounds and local inference."""
 
@@ -181,6 +198,85 @@ class DiscoveryTests(unittest.TestCase):
         parser.feed('<title>Public services</title><script>fake</script><a href="/birth">Birth service</a>')
         self.assertEqual(parser.links, [("/birth", "Birth service")])
         self.assertEqual(parser.title, "Public services")
+
+
+    def test_target_redirect_to_existing_domain(self) -> None:
+        """Resolve an approved alias to an existing authority, not a new domain."""
+        def handler(request: httpx.Request) -> httpx.Response:
+            if request.url.path == "/robots.txt":
+                return httpx.Response(200, text="User-agent: *\nAllow: /\n")
+            if request.url.host == "old.example.gov":
+                return httpx.Response(301, headers={"Location": "https://new.example.gov/pension"})
+            return httpx.Response(200, headers={"content-type": "text/html"},
+                                  text="<title>Pensions</title><h1>Apply for retirement pension</h1>")
+
+        row = candidate("old.example.gov")
+        known = {"new.example.gov": {"https://new.example.gov/"}}
+        with httpx.Client(transport=httpx.MockTransport(handler)) as client:
+            with patch("src.services.service_discovery.public_dns", return_value=True), patch("src.services.service_discovery.time.sleep"):
+                fetcher = PublicFetcher(client, {"old.example.gov", "new.example.gov"})
+                inspect_candidate(row, fetcher, known)
+        self.assertEqual(row["linked_url"], "https://old.example.gov/birth")
+        self.assertEqual(row["domain"], "new.example.gov")
+        self.assertEqual(row["inventory_match"], "new_service_path")
+        self.assertEqual(row["target"]["headings"], "Apply for retirement pension")
+        self.assertEqual(row["target"]["redirect_chain"], [row["linked_url"], row["url"]])
+
+    def test_target_redirect_unapproved_host_never_fetched(self) -> None:
+        """Record safe redirect evidence, but do not follow a non-allowlisted host."""
+        def handler(request: httpx.Request) -> httpx.Response:
+            self.assertEqual(request.url.host, "old.example.gov")
+            if request.url.path == "/robots.txt":
+                return httpx.Response(404)
+            return httpx.Response(302, headers={"Location": "https://new.example.gov/"})
+
+        row = candidate("old.example.gov")
+        with httpx.Client(transport=httpx.MockTransport(handler)) as client:
+            with patch("src.services.service_discovery.public_dns", return_value=True), patch("src.services.service_discovery.time.sleep"):
+                fetcher = PublicFetcher(client, {"old.example.gov"})
+                inspect_candidate(row, fetcher, {"new.example.gov": {"https://new.example.gov/"}})
+                other = candidate("unlisted.example.gov")
+                inspect_candidate(other, fetcher, {})
+        self.assertEqual(row["target"]["status"], "redirect_host_not_allowed")
+        self.assertEqual(row["redirect_inventory_match"], "known_url")
+        self.assertEqual(row["domain"], "old.example.gov")
+        self.assertEqual(other["target"]["status"], "not_allowlisted")
+
+    def test_v2_evidence_and_summary(self) -> None:
+        """Do not accept generic source titles or conflate suggestions and approvals."""
+        row = candidate()
+        row["target"] = {"status": "fetched", "title": "Benefits", "headings": "Apply for retirement pension"}
+        proposal = {"site_type": "public_transaction", "life_events": ["retirement"],
+                    "operator": "government", "public_access": "partly_authenticated", "priority": "essential"}
+        self.assertEqual(review_suggestion(json.dumps(dict(proposal, evidence="Citizen services")), row)["site_type"], "unknown")
+        row.update(review_suggestion(json.dumps(dict(proposal, evidence="Apply for retirement pension")), row))
+        row["review_status"] = "pending"
+        result = review_summary([row])
+        self.assertEqual(result["life_events"]["retirement"], 1)
+        self.assertEqual(result["life_events"]["immigration"], 0)
+        self.assertEqual(result["manual_acceptance"], {"approved": 0, "decided": 0, "total": 1})
+        self.assertEqual(result["approved_life_events"], {})
+
+    def test_replay_discards_old_classification(self) -> None:
+        """Re-evaluate the exact original link without inheriting approval."""
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "review.json"
+            row = candidate()
+            row["linked_url"] = "https://old.example.gov/birth"
+            write_json(path, {"country": "ICELAND", "candidates": [row]})
+            rows = replay_candidates(path, "ICELAND", 25)
+            self.assertEqual(rows[0]["url"], row["linked_url"])
+            self.assertNotIn("review_status", rows[0])
+            self.assertNotIn("site_type", rows[0])
+            with self.assertRaises(ValueError):
+                replay_candidates(path, "CANADA", 25)
+
+    def test_life_event_source_filter(self) -> None:
+        """Select targeted curated sources, not an unrestricted web search."""
+        registry = Path("data/discovery/service_sources.json")
+        sources = load_sources(registry, "ICELAND", None, "retirement")
+        self.assertTrue(sources)
+        self.assertTrue(all("pensions" in source.url for source in sources))
 
 
 if __name__ == "__main__":
