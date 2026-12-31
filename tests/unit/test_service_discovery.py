@@ -138,10 +138,10 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_source_discovery_stays_on_curated_host(self) -> None:
         """Stage a non-government-suffix link but never fetch it automatically."""
-        requests = []
+        request_hosts: list[str] = []
 
         def handler(request: httpx.Request) -> httpx.Response:
-            requests.append(str(request.url))
+            request_hosts.append(request.url.host)
             if request.url.path == "/robots.txt":
                 return httpx.Response(200, text="User-agent: *\nAllow: /\n")
             return httpx.Response(
@@ -157,8 +157,62 @@ class DiscoveryTests(unittest.TestCase):
                     PublicFetcher(client, {"official.example.gov"}), 2, 1, set(),
                 )
         self.assertEqual(results[0]["domain"], "registry.example.com")
-        self.assertTrue(all("official.example.gov" in url for url in requests))
-        self.assertEqual(len(requests), 3)
+        self.assertEqual(request_hosts, ["official.example.gov"] * 3)
+
+    def test_deceptive_urls_do_not_reach_dns_or_transport(self) -> None:
+        """Reject URLs that mention an allowed host without matching it."""
+        allowed = "official.example.gov"
+        deceptive_urls = (
+            f"https://{allowed}.example.com/",
+            f"https://not-{allowed}/",
+            f"https://sub.{allowed}/",
+            f"https://other.example.com/{allowed}",
+            f"https://{allowed}@other.example.com/",
+            f"https://other.example.com@{allowed}/",
+        )
+
+        def handler(request: httpx.Request) -> httpx.Response:
+            self.fail(f"Unexpected request to {request.url.host}")
+
+        with httpx.Client(transport=httpx.MockTransport(handler)) as client:
+            with patch("src.services.service_discovery.public_dns") as dns:
+                fetcher = PublicFetcher(client, {allowed})
+                for url in deceptive_urls:
+                    with self.subTest(url=url):
+                        self.assertIsNone(fetcher.get(url))
+                        self.assertEqual(fetcher.observations[url], "host_not_allowed")
+                dns.assert_not_called()
+
+    def test_deceptive_redirect_hostname_is_not_followed(self) -> None:
+        """Do not resolve or contact an unapproved redirect lookalike."""
+        allowed = "official.example.gov"
+        original = f"https://{allowed}/pension"
+        redirect_targets = (
+            f"https://{allowed}.example.com/pension",
+            f"https://other.example.com/{allowed}",
+        )
+        for target in redirect_targets:
+            with self.subTest(target=target):
+                request_hosts: list[str] = []
+
+                def handler(request: httpx.Request) -> httpx.Response:
+                    request_hosts.append(request.url.host)
+                    self.assertEqual(request.url.host, allowed)
+                    if request.url.path == "/robots.txt":
+                        return httpx.Response(404)
+                    return httpx.Response(302, headers={"Location": target})
+
+                with httpx.Client(transport=httpx.MockTransport(handler)) as client:
+                    with patch(
+                        "src.services.service_discovery.public_dns", return_value=True
+                    ) as dns, patch("src.services.service_discovery.time.sleep"):
+                        result = PublicFetcher(client, {allowed}).inspect(original)
+                self.assertEqual(result["status"], "redirect_host_not_allowed")
+                self.assertEqual(result["redirect_target"], target)
+                self.assertEqual(result["redirect_chain"], [original])
+                self.assertEqual(request_hosts, [allowed, allowed])
+                self.assertEqual([call.args for call in dns.call_args_list],
+                                 [(allowed,), (allowed,)])
 
     def test_robots_denial(self) -> None:
         """Do not fetch a source disallowed by robots.txt."""
