@@ -5,12 +5,12 @@ layout: page
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2026-12-31 10:28 UTC — last scan: 2026-12-31_
+_Stats as of 2026-12-31 15:10 UTC — last scan: 2026-12-31_
 
-**593** scan batches run
+**595** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
-**82,672** pages with technology detections (**94.3%** of scanned)
+**82,675** pages with technology detections (**94.3%** of scanned)
 **478** unique technologies identified
 
 ---
@@ -29,12 +29,12 @@ _Stats as of 2026-12-31 10:28 UTC — last scan: 2026-12-31_
 | Estonia | 401 | 384 | 401 | 2026-12-12 |
 | Finland | 199 | 191 | 199 | 2026-12-12 |
 | France | 10,009 | 9,405 | 10,009 | 2026-12-30 |
-| Germany | 6,599 | 6,499 | 6,599 | 2026-12-30 |
+| Germany | 6,599 | 6,499 | 6,599 | 2026-12-31 |
 | Greece | 1,752 | 1,665 | 1,752 | 2026-12-22 |
 | Hungary | 392 | 384 | 392 | 2026-12-12 |
 | Iceland | 145 | 143 | 145 | 2026-12-12 |
 | Ireland | 536 | 511 | 536 | 2026-12-12 |
-| Italy | 5,351 | 4,868 | 5,351 | 2026-12-29 |
+| Italy | 5,351 | 4,871 | 5,351 | 2026-12-31 |
 | Latvia | 803 | 765 | 803 | 2026-12-19 |
 | Lithuania | 122 | 114 | 122 | 2026-12-12 |
 | Luxembourg | 573 | 546 | 573 | 2026-12-19 |
@@ -60,23 +60,23 @@ _Stats as of 2026-12-31 10:28 UTC — last scan: 2026-12-31_
 
 | # | Technology | Pages | Categories |
 |--:|-----------|------:|-----------|
-| 1 | jQuery | **43,908** | JavaScript libraries |
-| 2 | PHP | **26,948** | Programming languages |
-| 3 | Apache | **21,789** | Web servers |
-| 4 | Font Awesome | **20,048** | Font scripts |
-| 5 | Bootstrap | **19,572** | UI frameworks |
-| 6 | Google Font API | **17,355** | Font scripts |
-| 7 | Google Tag Manager | **17,291** | Tag managers |
-| 8 | MySQL | **15,710** | Databases |
-| 9 | WordPress | **15,595** | Blogs, CMS |
-| 10 | Nginx | **13,928** | Reverse proxies, Web servers |
-| 11 | jQuery Migrate | **13,241** | JavaScript libraries |
+| 1 | jQuery | **43,913** | JavaScript libraries |
+| 2 | PHP | **26,953** | Programming languages |
+| 3 | Apache | **21,792** | Web servers |
+| 4 | Font Awesome | **20,046** | Font scripts |
+| 5 | Bootstrap | **19,575** | UI frameworks |
+| 6 | Google Font API | **17,354** | Font scripts |
+| 7 | Google Tag Manager | **17,290** | Tag managers |
+| 8 | MySQL | **15,709** | Databases |
+| 9 | WordPress | **15,594** | Blogs, CMS |
+| 10 | Nginx | **13,927** | Reverse proxies, Web servers |
+| 11 | jQuery Migrate | **13,240** | JavaScript libraries |
 | 12 | Cloudflare | **8,116** | CDN |
 | 13 | Windows Server | **6,890** | Operating systems |
 | 14 | IIS | **6,787** | Web servers |
-| 15 | jQuery UI | **6,296** | JavaScript libraries |
+| 15 | jQuery UI | **6,291** | JavaScript libraries |
 | 16 | Microsoft ASP.NET | **5,995** | Web frameworks |
-| 17 | Drupal | **5,753** | CMS |
+| 17 | Drupal | **5,759** | CMS |
 | 18 | reCAPTCHA | **5,018** | Security |
 | 19 | Yoast SEO | **4,987** | SEO |
 | 20 | jsDelivr | **4,624** | CDN |
@@ -85,21 +85,21 @@ _Stats as of 2026-12-31 10:28 UTC — last scan: 2026-12-31_
 
 | # | Category | Pages |
 |--:|---------|------:|
-| 1 | JavaScript libraries | **85,788** |
-| 2 | Web servers | **48,045** |
-| 3 | Font scripts | **38,675** |
-| 4 | Programming languages | **33,654** |
-| 5 | CMS | **28,459** |
-| 6 | UI frameworks | **25,562** |
-| 7 | Tag managers | **17,322** |
+| 1 | JavaScript libraries | **85,789** |
+| 2 | Web servers | **48,047** |
+| 3 | Font scripts | **38,672** |
+| 4 | Programming languages | **33,659** |
+| 5 | CMS | **28,464** |
+| 6 | UI frameworks | **25,565** |
+| 7 | Tag managers | **17,321** |
 | 8 | CDN | **17,172** |
-| 9 | Databases | **16,480** |
-| 10 | Blogs | **15,746** |
-| 11 | Reverse proxies | **14,499** |
+| 9 | Databases | **16,479** |
+| 10 | Blogs | **15,745** |
+| 11 | Reverse proxies | **14,501** |
 | 12 | Operating systems | **11,055** |
 | 13 | Web frameworks | **9,224** |
-| 14 | JavaScript frameworks | **7,969** |
-| 15 | Miscellaneous | **5,870** |
+| 14 | JavaScript frameworks | **7,970** |
+| 15 | Miscellaneous | **5,868** |
 
 📥 Machine-readable results: [Download machine-readable technology data (JSON)](technology-data.json)
 

@@ -23,17 +23,17 @@ the government sites in this corpus:
 
 <!-- USER_PREFERENCES_STATS_START -->
 
-_Stats as of 2026-12-31 10:29 UTC | last scan: 2026-12-24 | schema: 2.0-p0-history-semantics_
+_Stats as of 2026-12-31 15:10 UTC | last scan: 2026-12-31 | schema: 2.0-p0-history-semantics_
 
 **Browser user preferences and design-system adoption (latest attempt)**
 
-**15,987** of **87,696** available pages attempted (**18.2%** corpus coverage)
-**14,812** of **15,987** attempted pages were reachable on their latest attempt (**92.7%**)
-**14,812** of **15,987** attempted pages have a usable latest observation (**92.7%**); **0** are stale/unconfirmed (failed or errored latest attempt after prior usable evidence); **1,175** are unreachable with no prior usable evidence
-**12,738** of **14,812** usable latest observations had at least one stylesheet checked (**86.0%**; full-page completeness is `unknown_legacy`)
-**7,478** of **14,812** usable latest observations show at least one positive user-preference signal (**50.5%**; **7,478** ever seen across all scans)
-Pages containing an explicit override candidate (`forced-color-adjust: none`) in their latest usable observation: **2,019** (**0** stale/unconfirmed with prior candidate; **2,019** ever seen). Override evidence is a *risk signal* for manual review under EN 301 549 clause 9.7, not a confirmed failure and not counted as positive support.
-Pages matching curated design-system HTML signatures in their latest usable observation: **517** (**517** ever seen)
+**16,711** of **87,696** available pages attempted (**19.1%** corpus coverage)
+**15,399** of **16,711** attempted pages were reachable on their latest attempt (**92.1%**)
+**15,399** of **16,711** attempted pages have a usable latest observation (**92.1%**); **0** are stale/unconfirmed (failed or errored latest attempt after prior usable evidence); **1,312** are unreachable with no prior usable evidence
+**13,234** of **15,399** usable latest observations had at least one stylesheet checked (**85.9%**; full-page completeness is `unknown_legacy`)
+**7,776** of **15,399** usable latest observations show at least one positive user-preference signal (**50.5%**; **7,776** ever seen across all scans)
+Pages containing an explicit override candidate (`forced-color-adjust: none`) in their latest usable observation: **2,175** (**0** stale/unconfirmed with prior candidate; **2,175** ever seen). Override evidence is a *risk signal* for manual review under EN 301 549 clause 9.7, not a confirmed failure and not counted as positive support.
+Pages matching curated design-system HTML signatures in their latest usable observation: **540** (**540** ever seen)
 
 > Registry coverage: **4** of **22** curated design-system entries have confirmed adoption signatures (**6** entries still need review). Systems without signatures cannot yet be measured for adoption.
 
@@ -43,12 +43,12 @@ Pages matching curated design-system HTML signatures in their latest usable obse
 
 | Signal | Latest usable pages | % of usable latest | Ever-seen pages |
 |--------|--------------------:|-------------------:|----------------:|
-| Dark/light colour scheme (`prefers-color-scheme`) | 2,233 | 15.1% | 2,233 |
-| Declared colour scheme (`color-scheme`) | 904 | 6.1% | 904 |
-| Reduced motion (`prefers-reduced-motion`) | 6,840 | 46.2% | 6,840 |
-| Increased contrast (`prefers-contrast`) | 1,841 | 12.4% | 1,841 |
+| Dark/light colour scheme (`prefers-color-scheme`) | 2,392 | 15.5% | 2,392 |
+| Declared colour scheme (`color-scheme`) | 925 | 6.0% | 925 |
+| Reduced motion (`prefers-reduced-motion`) | 7,126 | 46.3% | 7,126 |
+| Increased contrast (`prefers-contrast`) | 1,977 | 12.8% | 1,977 |
 | Reduced transparency (`prefers-reduced-transparency`) | 6 | 0.0% | 6 |
-| Forced colours / high contrast (`forced-colors`) | 2,192 | 14.8% | 2,192 |
+| Forced colours / high contrast (`forced-colors`) | 2,346 | 15.2% | 2,346 |
 
 Latest counts include only URLs whose newest scan attempt was reachable without page-level errors (`latest_attempt_usable`). Override property `forced-color-adjust` is excluded from positive signals. Ever-seen counts show historical presence across all stored scan rows and must not be read as current state. Attribution (HTML vs first-party CSS vs third-party CSS) is stored per observation in JSON `feature_sources`.
 
@@ -58,11 +58,11 @@ Latest counts include only URLs whose newest scan attempt was reachable without 
 
 | Status | Pages |
 |--------|------:|
-| All listed stylesheets checked (legacy completeness unknown) | 7,751 |
-| Partial or capped stylesheets checked | 4,987 |
-| Stylesheets listed, none checked | 128 |
-| No linked stylesheets listed | 1,946 |
-| CSS tier not run (latest attempt unreachable or errored) | 1,175 |
+| All listed stylesheets checked (legacy completeness unknown) | 8,071 |
+| Partial or capped stylesheets checked | 5,163 |
+| Stylesheets listed, none checked | 129 |
+| No linked stylesheets listed | 2,036 |
+| CSS tier not run (latest attempt unreachable or errored) | 1,312 |
 
 ---
 
@@ -72,11 +72,11 @@ Prior reports merged all scan rows per URL with logical OR, set union, and per-f
 
 | Metric | Latest usable attempt | Ever-seen | Legacy union (pre-P0) |
 |--------|----------------------:|----------:|----------------------:|
-| Reachable | 14,812 | 14,812 | 14,812 |
-| CSS tier checked | 12,738 | n/a | 12,738 |
-| Positive signal pages | 7,478 | 7,478 | 7,631 |
-| Override candidate pages | 2,019 | 2,019 | 2,019 |
-| Design-system pages | 517 | 517 | 517 |
+| Reachable | 15,399 | 15,399 | 15,399 |
+| CSS tier checked | 13,234 | n/a | 13,234 |
+| Positive signal pages | 7,776 | 7,776 | 7,942 |
+| Override candidate pages | 2,175 | 2,175 | 2,175 |
+| Design-system pages | 540 | 540 | 540 |
 
 ---
 
@@ -92,7 +92,7 @@ Prior reports merged all scan rows per URL with logical OR, set union, and per-f
 | [Designsystem.dk](https://designsystem.dk/) | Denmark | design_system | not curated | 0 | 0 |
 | [Helsinki Design System](https://hds.hel.fi/) (needs review) | Finland | design_system | yes | 0 | 0 |
 | [Suomi.fi Design System](https://designsystem.suomi.fi/) | Finland | design_system | not curated | 0 | 0 |
-| [Système de Design de l'État](https://www.systeme-de-design.gouv.fr/version-courante/fr) | France | design_system | yes | 507 | 507 |
+| [Système de Design de l'État](https://www.systeme-de-design.gouv.fr/version-courante/fr) | France | design_system | yes | 530 | 530 |
 | [Angie Design System](https://digitalservicebund.github.io/angie/) | Germany | design_system | not curated | 0 | 0 |
 | [Government Digital Services Design Guide](https://guide.services.gov.gr/) (needs review) | Greece | design_system | not curated | 0 | 0 |
 | [Government Design System (Hungary)](https://services.gov.hu/design-system) | Hungary | design_system | not curated | 0 | 0 |
@@ -124,8 +124,8 @@ Prior reports merged all scan rows per URL with logical OR, set union, and per-f
 | Denmark | 1,536 | 1,536 | 1,492 | 0 | 1,313 | 907 | 60.8% | 7 | 22 |
 | Estonia | 401 | 401 | 380 | 0 | 336 | 247 | 65.0% | 4 | 3 |
 | Finland | 199 | 199 | 187 | 0 | 122 | 75 | 40.1% | 5 | 0 |
-| France | 5,755 | 10,009 | 5,275 | 0 | 4,565 | 3,088 | 58.5% | 1,914 | 468 |
-| **Total** | **15,987** | **87,696** | **14,812** | **0** | **12,738** | **7,478** | **50.5%** | **2,019** | **517** |
+| France | 6,479 | 10,009 | 5,862 | 0 | 5,061 | 3,386 | 57.8% | 2,070 | 491 |
+| **Total** | **16,711** | **87,696** | **15,399** | **0** | **13,234** | **7,776** | **50.5%** | **2,175** | **540** |
 
 ---
 
