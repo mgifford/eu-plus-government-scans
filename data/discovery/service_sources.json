@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {"country": "ICELAND", "jurisdiction": "IS", "url": "https://island.is/en"},
+    {"country": "ICELAND", "jurisdiction": "IS:reykjavik", "url": "https://reykjavik.is/en"},
+    {"country": "NETHERLANDS", "jurisdiction": "NL", "url": "https://www.government.nl/themes/life-events"},
+    {"country": "FRANCE", "jurisdiction": "FR", "url": "https://www.service-public.gouv.fr/"},
+    {"country": "CANADA", "jurisdiction": "CA", "url": "https://www.canada.ca/en.html"},
+    {"country": "CANADA", "jurisdiction": "CA-ON", "url": "https://www.ontario.ca/page/serviceontario", "subnational": [{"code": "CA-ON", "name": "Ontario"}]},
+    {"country": "CANADA", "jurisdiction": "CA-ON:toronto", "url": "https://www.toronto.ca/", "subnational": [{"code": "CA-ON", "name": "Ontario"}]},
+    {"country": "SPAIN", "jurisdiction": "ES-CT", "url": "https://tramits.gencat.cat/en/tramits/", "subnational": [{"code": "ES-CT", "name": "Catalonia"}]},
+    {"country": "SPAIN", "jurisdiction": "ES-CT:barcelona", "url": "https://www.barcelona.cat/en/", "subnational": [{"code": "ES-CT", "name": "Catalonia"}]},
+    {"country": "UNITED_KINGDOM_UK", "jurisdiction": "GB-SCT", "url": "https://www.mygov.scot/", "subnational": [{"code": "GB-SCT", "name": "Scotland"}]},
+    {"country": "UNITED_KINGDOM_UK", "jurisdiction": "GB-SCT:edinburgh", "url": "https://www.edinburgh.gov.uk/", "subnational": [{"code": "GB-SCT", "name": "Scotland"}]}
+  ]
+}

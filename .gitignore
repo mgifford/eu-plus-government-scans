@@ -55,3 +55,6 @@ social-scan-output.txt
 overlay-scan-output.txt
 
 /data/work/relationships/
+
+# Local life-event discovery review files and model cache
+/.local-discovery/
