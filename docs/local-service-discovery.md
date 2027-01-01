@@ -210,6 +210,73 @@ Do not commit the original local output or model cache. Review the draft, prepar
 the evidence-backed data changes, and remove the temporary proposal queue from
 the PR before merging. The export never invokes Git or GitHub automatically.
 
+## Audit existing inventory (read-only)
+
+Discovery finds additions; this separate opt-in command inspects current seed
+URLs for redirect and non-public-service signals. It does not call the local
+model, change scheduled validation, apply a replacement, remove any page, send
+credentials, or submit forms. Start with a small selection of exact hostnames
+whose terms permit the check:
+
+```bash
+python -m src.cli.discover_services audit \
+  --country ICELAND --limit 25 \
+  --target-host starfsmenn.akureyri.is \
+  --target-host stimplun.gardabaer.is \
+  --target-host innri.reykjavik.is \
+  --target-host minarsidur.hafnarfjordur.is \
+  --target-host minarsidur.mos.is \
+  --target-host minarsidur.reykjavik.is \
+  --target-host gamli.akureyri.is \
+  --target-host thjonustugatt2.akureyri.is \
+  --confirm-target-terms \
+  --output .local-discovery/iceland-audit-001.json
+
+python -m src.cli.discover_services report \
+  --review .local-discovery/iceland-audit-001.json
+
+python -m src.cli.discover_services export \
+  --review .local-discovery/iceland-audit-001.json \
+  --output data/discovery/proposals/iceland-audit-001.json
+```
+
+The audit selects exact existing URL hostnames, sorts the distinct original URLs,
+and inspects up to 100 per run. It reports the inventory, matched, selected,
+inspected and skipped URL counts, and the next offset (if more URLs match).
+Use the same host scope and seed revision between offset batches to avoid gaps.
+Existing noncanonical, query-bearing, insecure or otherwise unsafe URLs are
+counted as skipped and never fetched or normalized into an assumed equivalent
+URL. Review those manually from the seed. The same robots, timing, HTML-size,
+public DNS and exact-host controls used by discovery apply. Redirect codes and
+safe chains are retained. For a redirect whose Location contains a query, only
+a safe HTTPS hostname hint and a narrow sign-in path indicator are retained;
+the query and raw Location are never published or followed. Unapproved redirect
+hosts are not contacted.
+
+Audit signals can overlap; counts are not site-type classifications:
+
+- Redirect observed; cross-host redirect; destination already seeded.
+- Known authentication-provider redirect (exact hosts only) or explicit login
+  path hint; password field or narrow sign-in title observed.
+- Possible parked page or staff/intranet title hint.
+- HTML fetched, or unavailable/blocked.
+
+HTML fetched does not prove a public government service. A password field or
+authentication redirect does not establish that the wider site is login-only.
+An indexed page, robots denial, network error or one outage is not conclusive.
+Staff-only pages can be publicly reachable without being resident-facing.
+A third-party destination can provide a legitimate commissioned public service;
+never assume a commercial domain is unrelated.
+
+Publish the sanitized queue as a draft PR using the same Git steps as discovery.
+The exported audit kind is deliberately not promotable by the additions command.
+A reviewer should inspect the evidence, establish the canonical public entry
+point and ownership, and propose a separate reviewed correction or removal PR
+with a dated reason and original URL. Preserve useful public guidance before
+authentication, retain historical evidence, and do not rewrite a seed to a
+commercial/authentication destination just because it responds. Existing
+automatic validation and its two-failure policy are unchanged here.
+
 ## Reviewed promotion
 
 Preview exact counts without modifying anything:

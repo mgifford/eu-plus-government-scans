@@ -24,6 +24,7 @@ from src.services.service_discovery import (
     PublicFetcher,
     Source,
     approved_rows,
+    audit_inventory,
     cache_key,
     candidates_from_sources,
     classify,
@@ -227,6 +228,10 @@ def batch_summary(rows: list[dict[str, Any]], observations: dict[str, str]) -> d
 def report_review(path: Path) -> None:
     """Summarize pending decisions and cumulative reviewed inventory evidence."""
     review = read_json(path)
+    if review.get("kind") in ("inventory_audit", "pending_inventory_audit"):
+        print(json.dumps({"scope": review.get("audit_scope", {}),
+                          "signals": review.get("audit_summary", {})}, indent=2))
+        return
     country = review["country"]
     summary = batch_summary(review["candidates"], review.get("source_observations", {}))
     known = existing_inventory(country)
@@ -248,6 +253,22 @@ def html_kib(value: str) -> int:
     if not 1 <= number <= MAX_HTML_KIB:
         raise argparse.ArgumentTypeError(f"must be between 1 and {MAX_HTML_KIB}")
     return number
+
+
+def run_inventory_audit(args: argparse.Namespace) -> None:
+    """Inspect existing URLs offline from the model; write a local audit only."""
+    if args.output.exists() or args.output.suffix != ".json":
+        raise ValueError("Choose a new JSON audit path")
+    hosts = approved_target_hosts(args)
+    if not hosts or len(hosts) > MAX_BATCH:
+        raise ValueError("Explicitly select up to 100 audit hostnames")
+    with httpx.Client(timeout=15, trust_env=False, follow_redirects=False) as client:
+        fetcher = PublicFetcher(client, hosts, max_html_kib=args.max_html_kib)
+        audit = audit_inventory(args.country, existing_inventory(args.country), fetcher, args.limit, args.offset)
+    audit["created_at"] = datetime.now(timezone.utc).isoformat()
+    write_json(args.output, audit)
+    print(f"Inventory audit written to {args.output}. No seed changes.")
+    print(json.dumps({"scope": audit["audit_scope"], "signals": audit["audit_summary"]}, indent=2))
 
 
 def apply_review(args: argparse.Namespace) -> None:
@@ -293,6 +314,15 @@ def parse_args() -> argparse.Namespace:
     discover.add_argument("--confirm-target-terms", action="store_true", help="Confirm permitted automated/AI use of target hosts")
     discover.add_argument("--output", type=Path, required=True)
     discover.add_argument("--confirm-source-terms", action="store_true")
+    audit = commands.add_parser("audit", help="Inspect existing inventory URLs for redirect and access signals")
+    audit.add_argument("--country", required=True)
+    audit.add_argument("--target-host", action="append", required=True,
+                       help="Explicit exact hostname to audit or follow; repeat for more")
+    audit.add_argument("--confirm-target-terms", action="store_true")
+    audit.add_argument("--limit", type=bounded, default=25)
+    audit.add_argument("--offset", type=int, default=0, help="Offset in sorted matched inventory URLs")
+    audit.add_argument("--max-html-kib", type=html_kib, default=DEFAULT_HTML_KIB)
+    audit.add_argument("--output", type=Path, required=True)
     review = commands.add_parser("promote", help="Preview or apply one reviewed batch")
     review.add_argument("--review", type=Path, required=True)
     review.add_argument("--apply", action="store_true", help="Write local TOON changes; never push")
@@ -310,6 +340,8 @@ def main() -> int:
     try:
         if args.command == "stage":
             stage(args)
+        elif args.command == "audit":
+            run_inventory_audit(args)
         elif args.command == "promote":
             apply_review(args)
         elif args.command == "export":

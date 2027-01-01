@@ -13,11 +13,12 @@ from unittest.mock import patch
 import httpx
 
 from src.cli.discover_services import (
-    exclude_reviewed, load_sources, parse_args, replay_candidates, report_review, stage,
+    exclude_reviewed, load_sources, parse_args, replay_candidates, report_review, stage, run_inventory_audit,
 )
 from src.services.service_discovery import (
     LinkParser,
     approved_rows,
+    audit_inventory,
     pending_export,
     PublicFetcher,
     Source,
@@ -386,6 +387,93 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(parser.links, [("/birth", "Birth service")])
         self.assertEqual(parser.title, "Public services")
 
+
+    def test_inventory_audit_redirect_and_login_signals(self) -> None:
+        """Observe approved redirects, auth hints, and errors without inferring removals."""
+        host = "legacy.example.gov"
+        root = f"https://{host}"
+        target_host = "services.example.gov"
+        final = f"https://{target_host}/public"
+        requests = []
+        def handler(request: httpx.Request) -> httpx.Response:
+            requests.append(str(request.url))
+            self.assertIn(request.url.host, {host, target_host})
+            if request.url.path == "/robots.txt":
+                return httpx.Response(404)
+            if request.url.path == "/alias":
+                return httpx.Response(301, headers={"Location": final})
+            if request.url.path == "/external-login":
+                return httpx.Response(302, headers={"Location": "https://login.microsoftonline.com/authorize?state=opaque"})
+            if request.url.path == "/local-login":
+                return httpx.Response(302, headers={"Location": "/login.aspx?ReturnUrl=/private"})
+            if request.url.path == "/blocked":
+                return httpx.Response(403)
+            if request.url.path == "/parked":
+                return httpx.Response(200, headers={"content-type": "text/html"}, text="<title>Domain for sale</title>")
+            if request.url.path == "/staff":
+                return httpx.Response(200, headers={"content-type": "text/html"}, text="<title>Starfsmannavefur</title>")
+            if request.url.path == "/password":
+                return httpx.Response(200, headers={"content-type": "text/html"},
+                                      text='<title>Sign in</title><input type="password">')
+            return httpx.Response(200, headers={"content-type": "text/html"},
+                                  text='<title>Public services</title><a href="/login">Sign in</a>')
+        known = {host: {root + p for p in ("/alias", "/external-login", "/local-login", "/blocked",
+                                          "/parked", "/password", "/staff", "/query?id=opaque")},
+                 target_host: {final}, "not-selected.example.gov": {"https://not-selected.example.gov/"}}
+        with httpx.Client(transport=httpx.MockTransport(handler)) as client, patch(
+            "src.services.service_discovery.public_dns", return_value=True
+        ), patch("src.services.service_discovery.time.sleep"):
+            audit = audit_inventory("ICELAND", known, PublicFetcher(client, {host, target_host}), 100)
+        rows = {r["url"]: r for r in audit["candidates"]}
+        self.assertEqual(audit["audit_scope"]["inventory_urls"], 10)
+        self.assertEqual(audit["audit_scope"]["matched_urls"], 9)
+        self.assertEqual(audit["audit_scope"]["skipped_unsafe_urls"], 1)
+        self.assertEqual(audit["audit_scope"]["inspected_urls"], 8)
+        self.assertEqual(rows[root+"/alias"]["target"]["redirect_codes"], [301])
+        self.assertIn("redirect_to_known_url", rows[root+"/alias"]["audit_signals"])
+        self.assertIn("authentication_provider_redirect", rows[root+"/external-login"]["audit_signals"])
+        self.assertEqual(rows[root+"/external-login"]["target"]["redirect_host_hint"], "login.microsoftonline.com")
+        self.assertIn("authentication_path_redirect", rows[root+"/local-login"]["audit_signals"])
+        self.assertIn("password_field_observed", rows[root+"/password"]["audit_signals"])
+        self.assertIn("possible_parked_page", rows[root+"/parked"]["audit_signals"])
+        self.assertIn("internal_audience_hint", rows[root+"/staff"]["audit_signals"])
+        self.assertEqual(rows[final]["audit_signals"], ["public_html_observed"])
+        self.assertEqual(rows[root+"/blocked"]["audit_signals"], ["unavailable_or_blocked"])
+        self.assertFalse(any("opaque" in url or "microsoftonline" in url for url in requests))
+        exported = pending_export(audit)
+        self.assertEqual(exported["kind"], "pending_inventory_audit")
+        self.assertNotIn("opaque", json.dumps(exported))
+        self.assertNotIn("ReturnUrl", json.dumps(exported))
+        self.assertNotIn("Domain for sale", json.dumps(exported))
+        self.assertEqual(exported["audit_scope"], audit["audit_scope"])
+        self.assertEqual(exported["audit_summary"], audit["audit_summary"])
+        with self.assertRaises(ValueError):
+            approved_rows(exported, "ICELAND")
+
+    def test_inventory_audit_requires_scope_and_respects_slice(self) -> None:
+        """Select only exact existing hosts and cap work without scanning all inventory."""
+        known = {"example.gov": {"https://example.gov/a", "https://example.gov/b"},
+                 "other.example.gov": {"https://other.example.gov/a"}}
+        with httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(404))) as client:
+            fetcher = PublicFetcher(client, {"example.gov"})
+            with patch.object(fetcher, "inspect", return_value={"status": "fetched"}) as inspect:
+                audit = audit_inventory("ICELAND", known, fetcher, 1, 0)
+                inspect.assert_called_once_with("https://example.gov/a")
+            self.assertEqual(audit["audit_scope"]["next_offset"], 1)
+            with self.assertRaises(ValueError):
+                audit_inventory("ICELAND", known, fetcher, 101)
+            with self.assertRaises(ValueError):
+                audit_inventory("ICELAND", known, fetcher, 1, -1)
+
+    def test_audit_cli_needs_explicit_confirmation(self) -> None:
+        """Do not perform an audit until exact target terms are confirmed."""
+        with tempfile.TemporaryDirectory() as directory:
+            with patch("sys.argv", ["discover_services", "audit", "--country", "ICELAND",
+                                    "--target-host", "example.gov", "--output", str(Path(directory)/"audit.json")]):
+                args = parse_args()
+            with patch("src.cli.discover_services.httpx.Client") as client, self.assertRaises(ValueError):
+                run_inventory_audit(args)
+            client.assert_not_called()
 
     def test_target_redirect_to_existing_domain(self) -> None:
         """Resolve an approved alias to an existing authority, not a new domain."""

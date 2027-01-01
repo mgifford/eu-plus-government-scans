@@ -100,6 +100,26 @@ def safe_url(value: str, base: str = "") -> str | None:
         return None
 
 
+def sign_in_path(path: str) -> bool:
+    """Recognize common explicit sign-in path segments, not arbitrary URL substrings."""
+    return any(re.fullmatch(r"(?:login|log-in|signin|sign-in|innskraning|innskráning|authorize)(?:\.(?:aspx|php|html?))?",
+                            segment.casefold()) for segment in path.split("/"))
+
+
+def redirect_hostname(location: str, base: str) -> str | None:
+    """Extract a safe HTTPS hostname hint only; never retain query values or fetch it."""
+    try:
+        parts = urlsplit(urljoin(base, location))
+        host = parts.hostname
+        if (parts.scheme != "https" or not host or parts.username or parts.password
+                or parts.port not in (None, 443)):
+            return None
+        root = f"https://{host}/"
+        return host if safe_url(root) == root else None
+    except (ValueError, TypeError, UnicodeError):
+        return None
+
+
 def hostname(url: str) -> str:
     """Return the normalized hostname of an already validated URL."""
     return urlsplit(url).hostname or ""
@@ -289,11 +309,19 @@ class PublicFetcher:
         self.last_request: dict[str, float] = {}
         self.observations: dict[str, str] = {}
         self.redirects: dict[str, str] = {}
+        self.redirect_hosts: dict[str, str] = {}
+        self.redirect_codes: dict[str, int] = {}
+        self.redirect_auth_paths: set[str] = set()
         self.failures: dict[str, str] = {}
 
     def _read(self, url: str, *, html: bool = False) -> tuple[int, str] | None:
         """Return capped text without following redirects or contacting other hosts."""
         host = hostname(url)
+        self.redirects.pop(url, None)
+        self.redirect_hosts.pop(url, None)
+        self.redirect_codes.pop(url, None)
+        self.redirect_auth_paths.discard(url)
+        self.failures.pop(url, None)
         if safe_url(url) != url or host not in self.allowed_hosts or not public_dns(host):
             self.failures[url] = "host_not_allowed_or_nonpublic_dns"
             return None
@@ -305,9 +333,17 @@ class PublicFetcher:
             with self.client.stream("GET", url, headers={"User-Agent": USER_AGENT}, follow_redirects=False) as response:
                 if response.status_code != 200:
                     if response.status_code in (301, 302, 303, 307, 308):
-                        target = safe_url(response.headers.get("location", ""), url)
+                        location = response.headers.get("location", "")
+                        self.redirect_codes[url] = response.status_code
+                        target = safe_url(location, url) if location else None
                         if target and target != url:
                             self.redirects[url] = target
+                        elif location and (host_hint := redirect_hostname(location, url)):
+                            self.redirect_hosts[url] = host_hint
+                        if location and redirect_hostname(location, url) and sign_in_path(
+                            urlsplit(urljoin(url, location)).path
+                        ):
+                            self.redirect_auth_paths.add(url)
                     self.failures[url] = f"http_{response.status_code}"
                     return response.status_code, ""
                 if html and "text/html" not in response.headers.get("content-type", "").lower():
@@ -365,6 +401,18 @@ class PublicFetcher:
         return parser
 
 
+    def _redirect_observations(self, chain: list[str]) -> dict[str, Any]:
+        """Keep status codes and a hostname-only hint for an unfollowable redirect."""
+        result: dict[str, Any] = {}
+        codes = [self.redirect_codes[url] for url in chain if url in self.redirect_codes]
+        if codes:
+            result["redirect_codes"] = codes
+        if hint := self.redirect_hosts.get(chain[-1]):
+            result["redirect_host_hint"] = hint
+        if any(url in self.redirect_auth_paths for url in chain):
+            result["redirect_auth_path_hint"] = True
+        return result
+
     def inspect(self, url: str) -> dict[str, Any]:
         """Inspect an approved target, following at most three safe approved redirects."""
         chain = [url]
@@ -379,18 +427,20 @@ class PublicFetcher:
                     "password_field": page.password_field,
                     "language": page.language, "language_alternates": page.alternates(current),
                     "machine_translation_signals": sorted(page.translation_signals),
+                    **self._redirect_observations(chain),
                 }
             target = self.redirects.get(current)
             if not target or target in chain:
                 break
             if hostname(target) not in self.allowed_hosts:
                 return {"status": "redirect_host_not_allowed", "redirect_chain": chain,
-                        "redirect_target": target}
+                        "redirect_target": target, **self._redirect_observations(chain)}
             if len(chain) == 4:
                 return {"status": "redirect_limit", "redirect_chain": chain,
-                        "redirect_target": target}
+                        "redirect_target": target, **self._redirect_observations(chain)}
             chain.append(target)
-        return {"status": self.observations.get(current, "unavailable"), "redirect_chain": chain}
+        return {"status": self.observations.get(current, "unavailable"), "redirect_chain": chain,
+                **self._redirect_observations(chain)}
 
 
 def host_key(host: str) -> str:
@@ -749,20 +799,111 @@ def write_json(path: Path, data: Any, *, compact_colon: bool = False) -> None:
     temp.replace(path)
 
 
+AUDIT_SIGNALS = (
+    "redirect_observed", "redirect_cross_host", "redirect_to_known_url",
+    "authentication_provider_redirect", "authentication_path_redirect", "password_field_observed", "sign_in_title_hint",
+    "possible_parked_page", "internal_audience_hint", "unavailable_or_blocked", "public_html_observed",
+)
+AUTHENTICATION_HOSTS = frozenset({
+    "login.microsoftonline.com", "login.live.com", "accounts.google.com",
+    "login.windows.net", "sts.windows.net",
+})
+REDIRECT_CODES = (301, 302, 303, 307, 308)
+
+
+def inventory_audit_signals(url: str, target: dict[str, Any],
+                            known_urls: set[str]) -> list[str]:
+    """Observed triage signals only: none proves government ownership or login-only access."""
+    signals: set[str] = set()
+    destination = target.get("redirect_target") or target.get("final_url") or url
+    host = target.get("redirect_host_hint") or hostname(destination)
+    redirected = bool(target.get("redirect_codes") or
+                      target.get("redirect_target") or target.get("redirect_host_hint") or destination != url)
+    if redirected:
+        signals.add("redirect_observed")
+        if host != hostname(url):
+            signals.add("redirect_cross_host")
+        if destination != url and destination in known_urls:
+            signals.add("redirect_to_known_url")
+        if host in AUTHENTICATION_HOSTS:
+            signals.add("authentication_provider_redirect")
+        if target.get("redirect_auth_path_hint"):
+            signals.add("authentication_path_redirect")
+    if target.get("status") == "fetched":
+        signals.add("public_html_observed")
+        if target.get("password_field"):
+            signals.add("password_field_observed")
+        title = target.get("title", "").strip().casefold()
+        if re.fullmatch(r"(sign in|log in|login|innskráning|innskraning|microsoft account|sign in to your account)(?:\s*[-–|].{1,100})?", title):
+            signals.add("sign_in_title_hint")
+        if re.search(r"\b(starfsmannavefur|staff portal|employee portal|intranet)\b", title):
+            signals.add("internal_audience_hint")
+        if re.search(r"\b(domain (?:is )?for sale|buy this domain|this domain is parked)\b", title):
+            signals.add("possible_parked_page")
+    else:
+        signals.add("unavailable_or_blocked")
+    return sorted(signals)
+
+
+def audit_inventory(country: str, known: dict[str, set[str]], fetcher: PublicFetcher,
+                    limit: int, offset: int = 0) -> dict[str, Any]:
+    """Inspect an explicitly allowed slice of existing URLs, never modify the seed."""
+    if not fetcher.allowed_hosts or not 1 <= limit <= MAX_BATCH or offset < 0:
+        raise ValueError("An inventory audit needs explicit hosts and a bounded slice")
+    all_urls = {url for urls in known.values() for url in urls}
+    def matching(url: str) -> bool:
+        try:
+            return hostname(url) in fetcher.allowed_hosts
+        except ValueError:
+            return False
+    matched = sorted(url for url in all_urls if matching(url))
+    selected = matched[offset:offset + limit]
+    if not selected:
+        raise ValueError("No matching existing URLs in this audit slice")
+    rows = []
+    skipped = 0
+    for url in selected:
+        if safe_url(url) != url:
+            # Queries may be functional or sensitive. Never normalize them into an
+            # assumed equivalent page, and omit them from shareable output.
+            skipped += 1
+            continue
+        target = fetcher.inspect(url)
+        rows.append({
+            "country": country, "domain": hostname(url), "url": url,
+            "source_url": url, "linked_url": url, "target": target,
+            "audit_signals": inventory_audit_signals(url, target, all_urls),
+            "review_status": "pending", "verified_public_url": False,
+        })
+    return {
+        "schema_version": 1, "kind": "inventory_audit", "country": country,
+        "candidates": rows,
+        "audit_scope": {
+            "selected_hosts": sorted(fetcher.allowed_hosts),
+            "inventory_urls": len(all_urls), "matched_urls": len(matched),
+            "offset": offset, "limit": limit, "selected_urls": len(selected),
+            "inspected_urls": len(rows), "skipped_unsafe_urls": skipped,
+            "next_offset": offset + len(selected) if offset + len(selected) < len(matched) else None,
+        },
+        "audit_summary": dict(Counter(signal for row in rows for signal in row["audit_signals"])),
+    }
+
+
 def pending_export(review: dict[str, Any]) -> dict[str, Any]:
     """Export a bounded review queue, not raw page text or model responses."""
     country = review.get("country")
     if not isinstance(country, str) or not re.fullmatch(r"[A-Z][A-Z_]{1,63}", country):
         raise ValueError("Invalid proposal country")
     candidates = review.get("candidates")
-    if not isinstance(candidates, list) or not 1 <= len(candidates) <= MAX_BATCH:
+    is_audit = review.get("kind") == "inventory_audit"
+    if not isinstance(candidates, list) or len(candidates) > MAX_BATCH or (not candidates and not is_audit):
         raise ValueError("Export requires between 1 and 100 candidates")
     rows = []
     statuses = {
         "fetched", "not_allowlisted", "redirect_host_not_allowed", "redirect_limit",
         "robots_unavailable_or_disallowed", "host_not_allowed", "size_limit", "timeout",
         "request_error", "non_html", "unavailable_or_unsupported", "not_checked",
-        "host_not_allowed_or_nonpublic_dns",
+        "host_not_allowed_or_nonpublic_dns", "unavailable",
     }
     for row in candidates:
         if not isinstance(row, dict) or row.get("country") != country:
@@ -790,6 +931,14 @@ def pending_export(review: dict[str, Any]) -> dict[str, Any]:
             clean_target["redirect_chain"] = [
                 value for value in chain[:4] if isinstance(value, str) and safe_url(value) == value
             ]
+        hint = target.get("redirect_host_hint")
+        if isinstance(hint, str) and safe_url(f"https://{hint}/") == f"https://{hint}/" and hostname(f"https://{hint}/") == hint:
+            clean_target["redirect_host_hint"] = hint
+        codes = target.get("redirect_codes")
+        if isinstance(codes, list):
+            clean_target["redirect_codes"] = [code for code in codes[:4] if type(code) is int and code in REDIRECT_CODES]
+        if target.get("redirect_auth_path_hint") is True:
+            clean_target["redirect_auth_path_hint"] = True
         if isinstance(target.get("password_field"), bool):
             clean_target["password_field"] = target["password_field"]
         clean = {
@@ -810,13 +959,29 @@ def pending_export(review: dict[str, Any]) -> dict[str, Any]:
         jurisdiction = row.get("jurisdiction")
         if isinstance(jurisdiction, str) and re.fullmatch(r"[A-Za-z0-9:_-]{1,64}", jurisdiction):
             clean["jurisdiction"] = jurisdiction
+        if is_audit:
+            signals = row.get("audit_signals", [])
+            clean["audit_signals"] = sorted({signal for signal in signals if isinstance(signal, str) and signal in AUDIT_SIGNALS}) if isinstance(signals, list) else []
         rows.append(clean)
     # Keep duplicate final URLs if their linked URLs differ: reviewers need redirect evidence.
     unique = {(row["url"], row["linked_url"], row["source_url"]) for row in rows}
     if len(unique) != len(rows):
         raise ValueError("Duplicate proposal rows")
-    result = {"schema_version": 1, "kind": "pending_service_discovery", "country": country,
-              "candidate_count": len(rows), "candidates": rows}
+    result = {"schema_version": 1, "kind": "pending_inventory_audit" if is_audit else "pending_service_discovery",
+              "country": country, "candidate_count": len(rows), "candidates": rows}
+    if is_audit:
+        scope = review.get("audit_scope", {})
+        result["audit_scope"] = {
+            key: scope[key] for key in ("inventory_urls", "matched_urls", "offset", "limit",
+                                       "selected_urls", "inspected_urls", "skipped_unsafe_urls", "next_offset")
+            if key in scope and (scope[key] is None or (type(scope[key]) is int and scope[key] >= 0))
+        }
+        hosts = scope.get("selected_hosts", [])
+        result["audit_scope"]["selected_hosts"] = [
+            host for host in hosts[:MAX_BATCH] if isinstance(host, str)
+            and safe_url(f"https://{host}/") == f"https://{host}/" and hostname(f"https://{host}/") == host
+        ] if isinstance(hosts, list) else []
+        result["audit_summary"] = dict(Counter(signal for row in rows for signal in row["audit_signals"]))
     observations = review.get("source_observations", {})
     if isinstance(observations, dict) and len(observations) <= MAX_BATCH:
         result["source_observations"] = {
@@ -901,6 +1066,8 @@ def reviewed_language_metadata(row: dict[str, Any]) -> dict[str, Any]:
 
 def approved_rows(review: dict[str, Any], country: str) -> list[dict[str, Any]]:
     """Require explicit manual approval, verified entry URL and a review note."""
+    if review.get("kind") in ("inventory_audit", "pending_inventory_audit"):
+        raise ValueError("Audit observations cannot be promoted as discovery additions")
     if review.get("country") != country or not isinstance(review.get("candidates"), list):
         raise ValueError("Review country or candidates invalid")
     rows = []
