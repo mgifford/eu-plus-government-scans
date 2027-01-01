@@ -1,8 +1,8 @@
 {
   "version":"0.1-seed",
   "country":"Iceland",
-  "domain_count":79,
-  "page_count":177,
+  "domain_count":81,
+  "page_count":180,
   "domains":[
     {
       "canonical_domain":"abendingar.hafnarfjordur.is",
@@ -1742,6 +1742,10 @@
         {
           "url":"https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi",
           "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd",
+          "is_root_page":false
         }
       ]
     },
@@ -2241,6 +2245,30 @@
         {
           "url":"https://borgarbokasafn.is/en",
           "is_root_page":false
+        }
+      ]
+    },
+    {
+      "canonical_domain":"www.straeto.is",
+      "subnational":[],
+      "source":"reviewed_service_discovery",
+      "source_url":"https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
+      "pages":[
+        {
+          "url":"https://www.straeto.is/skipuleggja-ferd/timatoflur/landsbyggdin",
+          "is_root_page":false
+        }
+      ]
+    },
+    {
+      "canonical_domain":"loftgaedi.is",
+      "subnational":[],
+      "source":"reviewed_service_discovery",
+      "source_url":"https://www.akureyri.is/",
+      "pages":[
+        {
+          "url":"https://loftgaedi.is/",
+          "is_root_page":true
         }
       ]
     }
