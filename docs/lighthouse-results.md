@@ -5,12 +5,12 @@ layout: page
 
 <!-- LIGHTHOUSE_STATS_START -->
 
-_Stats as of 2027-01-01 21:11 UTC — last scan: 2027-01-01_
+_Stats as of 2027-01-01 23:24 UTC — last scan: 2027-01-01_
 
-**2,746** scan batches run
+**2,764** scan batches run
 
-**87,707** of **87,725** available pages audited (**100.0%** coverage)
-**76,761** successful audits (**87.5%** of audited)
+**87,759** of **87,764** available pages audited (**100.0%** coverage)
+**76,811** successful audits (**87.5%** of audited)
 
 **Overall average Lighthouse scores** (0–100 scale):
 
@@ -37,13 +37,13 @@ _Stats as of 2027-01-01 21:11 UTC — last scan: 2027-01-01_
 | Germany | 6,599 | 6,599 | 88 | 90 | 95 | 88 | 2027-01-01 |
 | Greece | 1,752 | 1,752 | 87 | 86 | 90 | 88 | 2026-12-31 |
 | Hungary | 392 | 392 | 89 | 78 | 84 | 86 | 2027-01-01 |
-| Iceland | 162 | 174 | 91 | 92 | 92 | 91 | 2027-01-01 |
+| Iceland | 214 | 213 | 91 | 92 | 93 | 92 | 2027-01-01 |
 | Ireland | 536 | 536 | 92 | 92 | 90 | 87 | 2026-12-31 |
 | Italy | 5,351 | 5,351 | 89 | 88 | 93 | 88 | 2027-01-01 |
 | Latvia | 803 | 803 | 88 | 86 | 92 | 85 | 2027-01-01 |
 | Lithuania | 122 | 122 | 86 | 82 | 87 | 84 | 2027-01-01 |
 | Luxembourg | 573 | 573 | 92 | 94 | 95 | 91 | 2026-12-31 |
-| Malta | 610 | 610 | 89 | 86 | 81 | 77 | 2026-12-30 |
+| Malta | 610 | 610 | 89 | 86 | 81 | 77 | 2027-01-01 |
 | Netherlands | 945 | 945 | 91 | 94 | 94 | 88 | 2027-01-01 |
 | Norway | 249 | 249 | 91 | 93 | 93 | 89 | 2026-12-24 |
 | Poland | 14,951 | 14,951 | 89 | 86 | 88 | 90 | 2027-01-01 |

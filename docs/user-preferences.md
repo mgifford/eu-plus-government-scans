@@ -23,11 +23,11 @@ the government sites in this corpus:
 
 <!-- USER_PREFERENCES_STATS_START -->
 
-_Stats as of 2027-01-01 21:11 UTC | last scan: 2026-12-31 | schema: 2.0-p0-history-semantics_
+_Stats as of 2027-01-01 23:24 UTC | last scan: 2026-12-31 | schema: 2.0-p0-history-semantics_
 
 **Browser user preferences and design-system adoption (latest attempt)**
 
-**16,711** of **87,725** available pages attempted (**19.0%** corpus coverage)
+**16,711** of **87,764** available pages attempted (**19.0%** corpus coverage)
 **15,399** of **16,711** attempted pages were reachable on their latest attempt (**92.1%**)
 **15,399** of **16,711** attempted pages have a usable latest observation (**92.1%**); **0** are stale/unconfirmed (failed or errored latest attempt after prior usable evidence); **1,312** are unreachable with no prior usable evidence
 **13,234** of **15,399** usable latest observations had at least one stylesheet checked (**85.9%**; full-page completeness is `unknown_legacy`)
@@ -125,7 +125,7 @@ Prior reports merged all scan rows per URL with logical OR, set union, and per-f
 | Estonia | 401 | 401 | 380 | 0 | 336 | 247 | 65.0% | 4 | 3 |
 | Finland | 199 | 199 | 187 | 0 | 122 | 75 | 40.1% | 5 | 0 |
 | France | 6,479 | 10,009 | 5,862 | 0 | 5,061 | 3,386 | 57.8% | 2,070 | 491 |
-| **Total** | **16,711** | **87,725** | **15,399** | **0** | **13,234** | **7,776** | **50.5%** | **2,175** | **540** |
+| **Total** | **16,711** | **87,764** | **15,399** | **0** | **13,234** | **7,776** | **50.5%** | **2,175** | **540** |
 
 ---
 
