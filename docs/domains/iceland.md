@@ -6,7 +6,7 @@ permalink: /domains/iceland.html
 
 [← Back to all countries](../domains.html)
 
-**81 domains** · **180 pages**
+**77 domains** · **174 pages**
 
 | Domain | Pages |
 |--------|-------|
@@ -38,7 +38,6 @@ permalink: /domains/iceland.html
 | `heradsdomstolar.is` | [Visit heradsdomstolar.is homepage](https://heradsdomstolar.is/) |
 | `hms.is` | [Visit hms.is/gogn-og-maelabord/maelabordleiguskra](https://hms.is/gogn-og-maelabord/maelabordleiguskra) |
 | `info.reykjavik.is` | [Visit info.reykjavik.is/pl](https://info.reykjavik.is/pl) |
-| `innri.reykjavik.is` | [Visit innri.reykjavik.is homepage](https://innri.reykjavik.is/), [Visit innri.reykjavik.is/is](https://innri.reykjavik.is/is) |
 | `island.is` | [Visit island.is homepage](https://island.is/), [Visit island.is/innskraning-umbod-og-adgangsstyring-a-island-is](https://island.is/innskraning-umbod-og-adgangsstyring-a-island-is), [Visit island.is/en/apply-for-retirement-pension](https://island.is/en/apply-for-retirement-pension) _(+12 more)_ |
 | `knattspyrna.keflavik.is` | [Visit knattspyrna.keflavik.is homepage](https://knattspyrna.keflavik.is/) |
 | `langholtsskoli.reykjavik.is` | [Visit langholtsskoli.reykjavik.is homepage](https://langholtsskoli.reykjavik.is/), [Visit langholtsskoli.reykjavik.is/en/langholtsskoli](https://langholtsskoli.reykjavik.is/en/langholtsskoli), [Visit langholtsskoli.reykjavik.is/frettir/2025/regnbogavottun-0](https://langholtsskoli.reykjavik.is/frettir/2025/regnbogavottun-0) |
@@ -63,13 +62,10 @@ permalink: /domains/iceland.html
 | `salurinn.kopavogur.is` | [Visit salurinn.kopavogur.is homepage](https://salurinn.kopavogur.is/), [Visit salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/](https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/) |
 | `skjalasafn.reykjavik.is` | [Visit skjalasafn.reykjavik.is homepage](https://skjalasafn.reykjavik.is/), [Visit skjalasafn.reykjavik.is/fotoweb/archives/5000-A%C3%B0aluppdr%C3%A6ttir/](https://skjalasafn.reykjavik.is/fotoweb/archives/5000-A%C3%B0aluppdr%C3%A6ttir/) |
 | `starf.gardabaer.is` | [Visit starf.gardabaer.is homepage](https://starf.gardabaer.is/), [Visit starf.gardabaer.is/rcf3/Login.aspx](https://starf.gardabaer.is/rcf3/Login.aspx?action=login) |
-| `starfsmenn.akureyri.is` | [Visit starfsmenn.akureyri.is homepage](https://starfsmenn.akureyri.is/), [Visit starfsmenn.akureyri.is/starfsmannahandbok/moya/news/brekkuskoli-og-siduskoli-bestir-a-landinu-i-hjolad-i-vinnuna](https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/brekkuskoli-og-siduskoli-bestir-a-landinu-i-hjolad-i-vinnuna), [Visit starfsmenn.akureyri.is/starfsmannahandbok/moya/news/urslit-norak-2025](https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/urslit-norak-2025) |
 | `statice.is` | [Visit statice.is homepage](https://statice.is/) |
-| `stimplun.gardabaer.is` | [Visit stimplun.gardabaer.is homepage](https://stimplun.gardabaer.is/) |
 | `stund.gardabaer.is` | [Visit stund.gardabaer.is homepage](https://stund.gardabaer.is/), [Visit stund.gardabaer.is/Vinnustund/](https://stund.gardabaer.is/Vinnustund/) |
 | `thjonustugatt.kopavogur.is` | [Visit thjonustugatt.kopavogur.is homepage](https://thjonustugatt.kopavogur.is/) |
 | `thjonustugatt.landlaeknir.is` | [Visit thjonustugatt.landlaeknir.is homepage](https://thjonustugatt.landlaeknir.is/) |
-| `thjonustugatt2.akureyri.is` | [Visit thjonustugatt2.akureyri.is homepage](https://thjonustugatt2.akureyri.is/) |
 | `thjonustugattin.gardabaer.is` | [Visit thjonustugattin.gardabaer.is homepage](https://thjonustugattin.gardabaer.is/) |
 | `thjonustugattin.kopavogur.is` | [Visit thjonustugattin.kopavogur.is homepage](https://thjonustugattin.kopavogur.is/) |
 | `utbod.reykjavik.is` | [Visit utbod.reykjavik.is homepage](https://utbod.reykjavik.is/), [Visit utbod.reykjavik.is/aspx/Registration](https://utbod.reykjavik.is/aspx/Registration) |
@@ -77,7 +73,7 @@ permalink: /domains/iceland.html
 | `vefkerfi.landlaeknir.is` | [Visit vefkerfi.landlaeknir.is homepage](https://vefkerfi.landlaeknir.is/), [Visit vefkerfi.landlaeknir.is/apex/f](https://vefkerfi.landlaeknir.is/apex/f?p=4550:1:4415932463740), [Visit vefkerfi.landlaeknir.is/apex/f](https://vefkerfi.landlaeknir.is/apex/f?p=4550:1:8744524346867) |
 | `vegasja.vegagerdin.is` | [Visit vegasja.vegagerdin.is homepage](https://vegasja.vegagerdin.is/), [Visit vegasja.vegagerdin.is/eng/](https://vegasja.vegagerdin.is/eng/) |
 | `www.112.is` | [Visit www.112.is/en](https://www.112.is/en) |
-| `www.akureyri.is` | [Visit www.akureyri.is homepage](https://www.akureyri.is/), [Visit www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur](https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur), [Visit www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad](https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad) _(+13 more)_ |
+| `www.akureyri.is` | [Visit www.akureyri.is homepage](https://www.akureyri.is/), [Visit www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur](https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur), [Visit www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad](https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad) _(+14 more)_ |
 | `www.althingi.is` | [Visit www.althingi.is homepage](https://www.althingi.is/), [Visit www.althingi.is/alyktanir-althingis/](https://www.althingi.is/alyktanir-althingis/), [Visit www.althingi.is/utsendingar/](https://www.althingi.is/utsendingar/) |
 | `www.domstolar.is` | [Visit www.domstolar.is homepage](https://www.domstolar.is/), [Visit www.domstolar.is/domstolasyslan/um-domstolasysluna/](https://www.domstolar.is/domstolasyslan/um-domstolasysluna/), [Visit www.domstolar.is/domstolasyslan/um-domstolasysluna/frettir/frett/2025/06/04/Arsskyrsla-2024-er-komin-ut/](https://www.domstolar.is/domstolasyslan/um-domstolasysluna/frettir/frett/2025/06/04/Arsskyrsla-2024-er-komin-ut/) |
 | `www.forseti.is` | [Visit www.forseti.is homepage](https://www.forseti.is/), [Visit www.forseti.is/fr%C3%A9ttir/2025-07-05-heims%C3%B3kn-%C3%AD-s%C3%B3lheima/](https://www.forseti.is/fr%C3%A9ttir/2025-07-05-heims%C3%B3kn-%C3%AD-s%C3%B3lheima/) |

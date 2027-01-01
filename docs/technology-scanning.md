@@ -5,11 +5,11 @@ layout: page
 
 <!-- TECH_STATS_START -->
 
-_Stats as of 2027-01-01 17:26 UTC — last scan: 2027-01-01_
+_Stats as of 2027-01-01 18:00 UTC — last scan: 2027-01-01_
 
 **598** scan batches run
 
-**87,690** of **87,731** available pages scanned (**100.0%** coverage)
+**87,690** of **87,725** available pages scanned (**100.0%** coverage)
 **82,680** pages with technology detections (**94.3%** of scanned)
 **478** unique technologies identified
 
@@ -32,7 +32,7 @@ _Stats as of 2027-01-01 17:26 UTC — last scan: 2027-01-01_
 | Germany | 6,599 | 6,499 | 6,599 | 2026-12-31 |
 | Greece | 1,752 | 1,665 | 1,752 | 2026-12-22 |
 | Hungary | 392 | 384 | 392 | 2026-12-12 |
-| Iceland | 145 | 143 | 180 | 2026-12-12 |
+| Iceland | 145 | 143 | 174 | 2026-12-12 |
 | Ireland | 536 | 511 | 536 | 2026-12-12 |
 | Italy | 5,351 | 4,871 | 5,351 | 2026-12-31 |
 | Latvia | 803 | 765 | 803 | 2026-12-19 |
