@@ -2,7 +2,7 @@
   "version":"0.1-seed",
   "country":"Iceland",
   "domain_count":79,
-  "page_count":165,
+  "page_count":177,
   "domains":[
     {
       "canonical_domain":"abendingar.hafnarfjordur.is",
@@ -1694,6 +1694,54 @@
           "accessibility_score":"0.89",
           "best_practices_score":"1",
           "seo_score":"0.92"
+        },
+        {
+          "url":"https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/tilkynning-til-barnaverndar",
+          "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/barnavernd-upplysingar-fyrir-born",
+          "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni",
+          "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
+          "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi/straeto",
+          "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar",
+          "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi",
+          "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/skola-og-fristundastarf/leikskolar/skolaval-leikskola",
+          "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/skola-og-fristundastarf/grunnskolar/ad-byrja-i-grunnskola",
+          "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/velferd-og-samfelag/fatlad-folk",
+          "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/fjarhagsadstod",
+          "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi",
+          "is_root_page":false
         }
       ]
     },

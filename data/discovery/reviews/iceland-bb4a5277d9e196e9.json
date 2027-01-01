@@ -1,0 +1,390 @@
+{
+  "schema_version": 2,
+  "country": "ICELAND",
+  "model": "small",
+  "model_revision": "gpt-oss-20b-Q4_K_M",
+  "prompt_version": "life-events-v3",
+  "created_at": null,
+  "candidates": [
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/tilkynning-til-barnaverndar",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "life_events": [
+        "justice",
+        "birth_parenthood"
+      ],
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "Barnaverndarþjónusta Norðurlands eystra - Akureyrarbær",
+      "anchor_text": "Senda tilkynningu til barnaverndar",
+      "evidence": "Senda tilkynningu til barnaverndar",
+      "review_note": "2027-01-01 review: complete candidate from the maintainer's pasted pilot; target fetched with no password field. Public child-protection reporting entry for residents and organizations; no report submitted or authenticated step tested.",
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "essential",
+      "service_kind": "guidance",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/tilkynning-til-barnaverndar",
+      "target_status": "fetched",
+      "target_title": "Tilkynning til barnaverndar - Akureyrarbær",
+      "target_headings": "Tilkynning til barnaverndar Almenningur Stofnanir og félagasamtök"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/barnavernd-upplysingar-fyrir-born",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "life_events": [
+        "justice",
+        "birth_parenthood"
+      ],
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "Barnaverndarþjónusta Norðurlands eystra - Akureyrarbær",
+      "anchor_text": "Ég er barn og hef áhyggjur",
+      "evidence": "Ég er barn og hef áhyggjur",
+      "review_note": "2027-01-01 review: complete candidate from the maintainer's pasted pilot; target fetched with no password field. Distinct child-facing guidance for seeking support and contacting child protection; no message sent.",
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "essential",
+      "service_kind": "guidance",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/barnavernd-upplysingar-fyrir-born",
+      "target_status": "fetched",
+      "target_title": "Barnavernd - upplýsingar fyrir börn - Akureyrarbær",
+      "target_headings": "Barnavernd - upplýsingar fyrir börn Senda skilaboð til barnaverndar"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni",
+      "source_url": "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "life_events": [
+        "birth_parenthood",
+        "financial_hardship"
+      ],
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "Ertu að flytja til Akureyrar? - Akureyrarbær",
+      "anchor_text": "Hér",
+      "evidence": "Frístundastyrkur",
+      "review_note": "2027-01-01 review: complete candidate from the maintainer's pasted pilot; target fetched with no password field. Public family-support entry covering leisure fee subsidy, child and family services and individual support. Official indexed page corroborates the subsidy; not a claim of general income support.",
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "important",
+      "service_kind": "guidance",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni",
+      "target_status": "fetched",
+      "target_title": "Börn og ungmenni - Akureyrarbær",
+      "target_headings": "Börn og ungmenni Frístundastyrkur Sumarfrístundir Útivistarreglur Forvarnir Ungmennaráð Æskulýðs- og tómstundastarf Barna- og fjölskylduþjónusta Barnaverndarþjónusta Norðurlands eystra Heilsugæslan á Akureyri Einstaklingsstuðningur"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
+      "source_url": "https://www.akureyri.is/",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "life_events": [
+        "moving_home",
+        "immigration"
+      ],
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "Akureyrarbær - Akureyri",
+      "anchor_text": "Ertu að flytja til Akureyrar?",
+      "evidence": "Íbúaskrá/flutningstilkynning",
+      "review_note": "2027-01-01 review: complete candidate from the maintainer's pasted pilot; target fetched with no password field. Municipal relocation guide covering housing, schooling, utilities and registration, including international arrivals as corroborated by the official indexed page. Not a residence-permit transaction.",
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "important",
+      "service_kind": "guidance",
+      "linked_url": "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
+      "target_status": "fetched",
+      "target_title": "Ertu að flytja til Akureyrar? - Akureyrarbær",
+      "target_headings": "Ertu að flytja til Akureyrar? Húsnæði og heimili Menntun Samgöngur Heilbrigðisþjónusta Menning Endalaus afþreying Gott að hafa í huga Þjónustugátt Akureyrarbæjar Hiti og rafmagn Umhverfismál og sorphirða Börn og unglingar Íþrótta- og tómstundastarf Eldri borgarar Fatlað fólk Íbúaskrá/flutningstilkynning Menntun"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi/straeto",
+      "source_url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi/straeto",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "life_events": [
+        "driving_transport",
+        "disability_care"
+      ],
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "Strætó - Akureyrarbær",
+      "anchor_text": "",
+      "evidence": "Strætó",
+      "review_note": "2027-01-01 review: pilot source observation says fetched; official indexed public page corroborates purpose. Original candidate record not required. Municipal bus information, routes and accessible transport arrangements for residents unable to use conventional buses. No authenticated step tested.",
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "essential",
+      "service_kind": "guidance",
+      "linked_url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi/straeto",
+      "target_status": "source_fetched",
+      "target_title": "Strætó - Akureyrarbær",
+      "target_headings": ""
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "life_events": [
+        "retirement",
+        "disability_care"
+      ],
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "Eldri borgarar - Akureyrarbær",
+      "anchor_text": "",
+      "evidence": "Eldri borgarar",
+      "review_note": "2027-01-01 review: pilot source observation says fetched; official indexed public page corroborates purpose. Original candidate record not required. Public guidance on help at home, transport and meal delivery for older residents; not a pension transaction. No authenticated step tested.",
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "essential",
+      "service_kind": "guidance",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar",
+      "target_status": "source_fetched",
+      "target_title": "Eldri borgarar - Akureyrarbær",
+      "target_headings": ""
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi",
+      "source_url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "life_events": [
+        "employment"
+      ],
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "Störf í boði - Akureyrarbær",
+      "anchor_text": "",
+      "evidence": "Störf í boði",
+      "review_note": "2027-01-01 review: pilot source observation says fetched; official indexed public page corroborates purpose. Original candidate record not required. Stable public municipal job listing and application entry; replaces transient individual vacancies, not general unemployment benefit guidance. No authenticated step tested.",
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "important",
+      "service_kind": "guidance",
+      "linked_url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi",
+      "target_status": "source_fetched",
+      "target_title": "Störf í boði - Akureyrarbær",
+      "target_headings": ""
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/skola-og-fristundastarf/leikskolar/skolaval-leikskola",
+      "source_url": "https://www.akureyri.is/skola-og-fristundastarf",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "life_events": [
+        "birth_parenthood",
+        "education"
+      ],
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "Skóla- og frístundastarf - Akureyrarbær",
+      "anchor_text": "",
+      "evidence": "Skólaval leikskóla",
+      "review_note": "2027-01-01 review: reviewer-selected follow-up, not a local-model candidate. Official indexed page reviewed; direct live fetch not confirmed. Preschool choice and age eligibility guidance, selected from the school topic rather than including its broad directory alone. No authenticated step tested.",
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "essential",
+      "service_kind": "guidance",
+      "linked_url": "https://www.akureyri.is/skola-og-fristundastarf/leikskolar/skolaval-leikskola",
+      "target_status": "independently_reviewed",
+      "target_title": "Skólaval leikskóla - Akureyrarbær",
+      "target_headings": ""
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/skola-og-fristundastarf/grunnskolar/ad-byrja-i-grunnskola",
+      "source_url": "https://www.akureyri.is/skola-og-fristundastarf",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "life_events": [
+        "education"
+      ],
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "Skóla- og frístundastarf - Akureyrarbær",
+      "anchor_text": "",
+      "evidence": "Að byrja í grunnskóla",
+      "review_note": "2027-01-01 review: reviewer-selected follow-up, not a local-model candidate. Official indexed page reviewed; direct live fetch not confirmed. Starting compulsory school guidance explains that a parent or guardian must apply and provides an application route. No authenticated step tested.",
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "essential",
+      "service_kind": "guidance",
+      "linked_url": "https://www.akureyri.is/skola-og-fristundastarf/grunnskolar/ad-byrja-i-grunnskola",
+      "target_status": "independently_reviewed",
+      "target_title": "Að byrja í grunnskóla - Akureyrarbær",
+      "target_headings": ""
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk",
+      "source_url": "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "life_events": [
+        "disability_care"
+      ],
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "Ertu að flytja til Akureyrar? - Akureyrarbær",
+      "anchor_text": "",
+      "evidence": "Fatlað fólk",
+      "review_note": "2027-01-01 review: reviewer-selected follow-up, not a local-model candidate. Official indexed page reviewed; direct live fetch not confirmed. Public municipal service entry on individual support, advice, accessible transport, delivered meals and respite or school care. No authenticated step tested.",
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "essential",
+      "service_kind": "guidance",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk",
+      "target_status": "independently_reviewed",
+      "target_title": "Fatlað fólk - Akureyrarbær",
+      "target_headings": ""
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/fjarhagsadstod",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "life_events": [
+        "financial_hardship"
+      ],
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "Velferðarþjónusta - Akureyrarbær",
+      "anchor_text": "",
+      "evidence": "Fjárhagsaðstoð",
+      "review_note": "2027-01-01 review: reviewer-selected follow-up, not a local-model candidate. Official indexed page reviewed; direct live fetch not confirmed. Public financial assistance eligibility and application guidance for residents in hardship; selected from the municipal welfare topic. No authenticated step tested.",
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "essential",
+      "service_kind": "guidance",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/fjarhagsadstod",
+      "target_status": "independently_reviewed",
+      "target_title": "Fjárhagsaðstoð - Akureyrarbær",
+      "target_headings": ""
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi",
+      "source_url": "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "life_events": [
+        "moving_home",
+        "financial_hardship"
+      ],
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "Ertu að flytja til Akureyrar? - Akureyrarbær",
+      "anchor_text": "",
+      "evidence": "Félagslegt leiguhúsnæði",
+      "review_note": "2027-01-01 review: reviewer-selected follow-up, not a local-model candidate. Official indexed page reviewed; direct live fetch not confirmed. Public social rental housing guidance and links to application, maintenance and termination routes; selected as a housing-topic follow-up. No authenticated step tested.",
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "essential",
+      "service_kind": "guidance",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi",
+      "target_status": "independently_reviewed",
+      "target_title": "Félagslegt leiguhúsnæði - Akureyrarbær",
+      "target_headings": ""
+    }
+  ]
+}
