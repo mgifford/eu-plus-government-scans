@@ -518,6 +518,8 @@ See [AGENTS.md](AGENTS.md) for contributor requirements.
 
 The existing detailed history of AI-assisted contributions should be preserved in separate documentation.
 
+- **2027-01-01 (resumable inventory sweep):** ChatGPT assisted with deterministic automatic seed selection, a local SQLite checkpoint, bounded opt-in life-event link suggestions, human-readable progress, sanitized review packets, documentation and offline tests. Only the optional user-operated llama.cpp model runs inference; no hosted inference, automatic additions/removals, or scheduled scan changes.
+
 - **2027-01-01 (Iceland inventory audit):** ChatGPT assisted with review of all 14 local audit observations, corroboration against indexed public and institutional sources, reviewer translations, and four narrowly scoped domain exclusions with one public-service guidance replacement. The audit is deterministic; no additional runtime AI or scheduled scanning changes. Original observations and decisions are preserved in a reviewed evidence record. No direct live authenticated transaction or accessibility testing was performed.
 
 - **2027-01-01 (Akureyri complete proposal review):** ChatGPT assisted with review of all 25 exported proposals, deduplication against main, indexed official public-page and institutional-source corroboration, English translations of the original evidence, and promotion of three additional entries. No direct live checks of external destinations, authenticated transactions, or accessibility testing were performed. No inference is added to scheduled scans.
