@@ -299,10 +299,12 @@ class PublicFetcher:
     """Fetch only explicitly approved HTTPS source hosts, respecting robots rules."""
 
     def __init__(self, client: httpx.Client, allowed_hosts: set[str],
-                 *, max_html_kib: int = DEFAULT_HTML_KIB) -> None:
+                 *, max_html_kib: int = DEFAULT_HTML_KIB,
+                 max_crawl_delay: int | None = None) -> None:
         if not 1 <= max_html_kib <= MAX_HTML_KIB:
             raise ValueError("Invalid HTML byte budget")
         self.max_html_bytes = max_html_kib * 1024
+        self.max_crawl_delay = max_crawl_delay
         self.client = client
         self.allowed_hosts = allowed_hosts
         self.robots: dict[str, RobotFileParser | None] = {}
@@ -389,6 +391,9 @@ class PublicFetcher:
             self.observations[url] = 'robots_unavailable_or_disallowed'
             return None
         delay = robots.crawl_delay(USER_AGENT)
+        if delay and self.max_crawl_delay is not None and delay > self.max_crawl_delay:
+            self.observations[url] = "crawl_delay_exceeds_budget"
+            return None
         if delay and delay > 1:
             time.sleep(delay - 1)
         result = self._read(url, html=True)
@@ -413,6 +418,30 @@ class PublicFetcher:
             result["redirect_auth_path_hint"] = True
         return result
 
+    def _describe_page(self, page: LinkParser, url: str, chain: list[str]) -> dict[str, Any]:
+        """Return bounded observed page metadata without retaining raw HTML."""
+        return {
+            "status": "fetched", "final_url": url, "redirect_chain": chain,
+            "title": clean_text(page.title),
+            "headings": clean_text(" ".join(page.heading_parts), 900),
+            "password_field": page.password_field,
+            "language": page.language, "language_alternates": page.alternates(url),
+            "machine_translation_signals": sorted(page.translation_signals),
+            **self._redirect_observations(chain),
+        }
+
+    def observe_once(self, url: str) -> tuple[dict[str, Any], LinkParser | None]:
+        """Inspect exactly one seed URL, retaining links without following redirects."""
+        page = self.get(url)
+        chain = [url]
+        if page is not None:
+            return self._describe_page(page, url, chain), page
+        target = {"status": self.observations.get(url, "unavailable"),
+                  "redirect_chain": chain, **self._redirect_observations(chain)}
+        if redirect := self.redirects.get(url):
+            target["redirect_target"] = redirect
+        return target, None
+
     def inspect(self, url: str) -> dict[str, Any]:
         """Inspect an approved target, following at most three safe approved redirects."""
         chain = [url]
@@ -420,15 +449,7 @@ class PublicFetcher:
             current = chain[-1]
             page = self.get(current)
             if page is not None:
-                return {
-                    "status": "fetched", "final_url": current, "redirect_chain": chain,
-                    "title": clean_text(page.title),
-                    "headings": clean_text(" ".join(page.heading_parts), 900),
-                    "password_field": page.password_field,
-                    "language": page.language, "language_alternates": page.alternates(current),
-                    "machine_translation_signals": sorted(page.translation_signals),
-                    **self._redirect_observations(chain),
-                }
+                return self._describe_page(page, current, chain)
             target = self.redirects.get(current)
             if not target or target in chain:
                 break
@@ -608,6 +629,11 @@ def _source_entries(source: Source, url: str, page: LinkParser,
             "source_machine_translation_signals": sorted(page.translation_signals),
         })
     return rows
+
+
+def links_from_observed_page(source: Source, page: LinkParser) -> list[dict[str, Any]]:
+    """Reuse a fetched seed page as discovery evidence without another request."""
+    return _source_entries(source, source.url, page, 0)
 
 
 def _source_page(fetcher: PublicFetcher, url: str) -> tuple[str, LinkParser | None]:
@@ -803,6 +829,7 @@ AUDIT_SIGNALS = (
     "redirect_observed", "redirect_cross_host", "redirect_to_known_url",
     "authentication_provider_redirect", "authentication_path_redirect", "password_field_observed", "sign_in_title_hint",
     "possible_parked_page", "internal_audience_hint", "unavailable_or_blocked", "public_html_observed",
+    "explicit_authentication_endpoint",
 )
 AUTHENTICATION_HOSTS = frozenset({
     "login.microsoftonline.com", "login.live.com", "accounts.google.com",
@@ -903,7 +930,7 @@ def pending_export(review: dict[str, Any]) -> dict[str, Any]:
         "fetched", "not_allowlisted", "redirect_host_not_allowed", "redirect_limit",
         "robots_unavailable_or_disallowed", "host_not_allowed", "size_limit", "timeout",
         "request_error", "non_html", "unavailable_or_unsupported", "not_checked",
-        "host_not_allowed_or_nonpublic_dns", "unavailable",
+        "host_not_allowed_or_nonpublic_dns", "unavailable", "crawl_delay_exceeds_budget",
     }
     for row in candidates:
         if not isinstance(row, dict) or row.get("country") != country:

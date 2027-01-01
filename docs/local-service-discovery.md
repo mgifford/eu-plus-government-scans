@@ -210,6 +210,121 @@ Do not commit the original local output or model cache. Review the draft, prepar
 the evidence-backed data changes, and remove the temporary proposal queue from
 the PR before merging. The export never invokes Git or GitHub automatically.
 
+## Resumable inventory sweep (local, opt-in)
+
+The `sweep_inventory` CLI removes the need to type lists of hostnames. It
+selects existing country TOON URLs automatically, audits one exact URL at a
+time, and can reuse the same fetched HTML as source evidence for new
+life-event links. It writes **pending** review packets, never edits seeds,
+applies exclusions, changes scheduled scans, pushes Git commits or calls a
+hosted model. The first run should use a single country, such as Iceland.
+
+From the repository root in the existing Python 3.12 environment:
+
+```bash
+python -m src.cli.sweep_inventory run \
+  --country ICELAND --minutes 90 \
+  --model small --model-revision gpt-oss-20b-Q4_K_M \
+  --confirm-inventory-terms
+```
+
+Only confirm terms for the scope whose automated and AI-assisted access is
+permitted. Inclusion in a seed file is not independent proof of permission;
+respect site terms and robots requirements. No newly found hostname or
+redirect destination is contacted automatically. Checks inherit the existing
+public DNS, HTTPS, exact-host, robots, rate-limit and decoded-size controls.
+Explicit authentication endpoints and reviewed exclusions are not requested;
+a fetched page with a password, staff, login or parking hint is not mined for
+links. This does not establish that the wider site is private. A robots
+crawl delay above 30 seconds is recorded as deferred rather than disregarded.
+The existing DNS verification is not a DNS-pinning guarantee.
+
+The terminal streams one line per seed URL, its status, page language/title
+when available, safe redirect observations, candidate classification and
+English evidence suggestions, plus a session summary. Unclassified suggestions
+are not approvals. Sources may be in any language; current ranking hints are
+incomplete. The local model only sees bounded source-link evidence, not new
+pages or raw HTML. Cross-host candidate jurisdiction and ownership remain
+unverified. New link destinations are **not fetched**. The reviewer must
+independently corroborate government affiliation, public access, life-event
+relevance, language evidence and canonical paths before a TOON data PR.
+Do not publish raw terminal logs or local evidence without inspection.
+
+Each session chooses one country, roots first, then other existing paths. It
+stops at the first of a soft 90-minute budget (configurable `--minutes 1..120`),
+500 attempted URLs (`--max-urls 1..1000`), 100 pending link suggestions
+(`--max-candidates 1..100`), completion of that country, or Ctrl-C. The small
+link sample per fetched page defaults to two (`--links-per-page 1..5`), ranked
+without fetching destinations. The time limit is checked between URLs and
+model calls; an in-flight request, DNS lookup or model completion may finish
+after the deadline. This is a bounded sample, not exhaustive link discovery.
+
+Completed attempts, including unavailable or deliberately skipped seed URLs,
+and their suggestions are checkpointed together in
+`.local-discovery/sweep.sqlite3`. The checkpoint uses exact URL identity rather
+than offsets, so new seed URLs added during data PRs become eligible without
+starting over. Committed review records suppress previously reviewed removals
+and exact retained audit URLs; unresolved retests remain eligible. Previous
+review decisions are trusted only as recorded, not automatically overridden.
+The checkpoint means **attempted**, not verified useful or accessible. To
+reaudit a later time period or revisit blocked URLs, use a new `--state` path
+before the `run` subcommand; do not delete the previous checkpoint. A separate
+state is required for audit-only mode so it cannot consume discovery work:
+
+```bash
+python -m src.cli.sweep_inventory --state .local-discovery/audit-only.sqlite3 run \
+  --country ICELAND --minutes 90 --audit-only --confirm-inventory-terms
+```
+
+Repeat the combined run from the same worktree to continue. Omit `--country`
+when ready to choose the next incomplete country automatically (alphabetical
+seed filename order); one country per run preserves review boundaries. The
+checkpoint is locked against concurrent runs in the same file on macOS/Linux.
+View human-readable overall progress and recent session IDs:
+
+```bash
+python -m src.cli.sweep_inventory status
+```
+
+At session completion, sanitized review packets are written to
+`.local-discovery/sweep-runs/<session-id>/proposals/`. Each contains at most 100
+rows of a single country, with separate packets for audits and new links;
+these are compatible with the existing review/export conventions. If the
+process is interrupted or killed, previously committed rows can be exported
+again from SQLite, even if the session never finished. For a full local review
+preserving source text and model translation suggestions, export separately:
+
+```bash
+python -m src.cli.sweep_inventory export --run latest --local-full \
+  --output-dir .local-discovery/sweep-full
+```
+
+After the tool is merged and the previous country data PR is reviewed, use a
+clean branch based on main to export sanitized packets for the latest session:
+
+```bash
+git fetch origin
+git switch --detach origin/main
+git switch -c data/inventory-sweep-$(date -u +%Y%m%d-%H%M%S)
+python -m src.cli.sweep_inventory export --run latest \
+  --output-dir data/discovery/proposals
+git status --short
+git add data/discovery/proposals/
+git diff --cached --stat
+git commit -m "Stage inventory sweep review packets"
+git push -u origin HEAD
+gh pr create --draft --base main --title "Review local inventory sweep" \
+  --body "Pending single-country audit and life-event link proposals; review before merging."
+```
+
+Inspect the sanitized URLs/paths before staging; keep the checkpoint, full
+local evidence, raw logs and any personal identifiers out of Git. Do not
+merge proposal queues. Convert them into reviewed data corrections/additions
+in batches of at most 100 approved entries per country data PR. A long
+session can yield several audit packets; review them incrementally rather
+than accepting an entire queue without corroboration. Existing `stage`,
+`audit`, `export` and `promote` remain available for focused pilots.
+
 ## Audit existing inventory (read-only)
 
 Discovery finds additions; this separate opt-in command inspects current seed
