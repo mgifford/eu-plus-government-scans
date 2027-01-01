@@ -2,15 +2,19 @@
 
 from __future__ import annotations
 
+import io
 import json
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 
 import httpx
 
-from src.cli.discover_services import replay_candidates, load_sources
+from src.cli.discover_services import (
+    exclude_reviewed, load_sources, parse_args, replay_candidates, report_review, stage,
+)
 from src.services.service_discovery import (
     LinkParser,
     PublicFetcher,
@@ -18,6 +22,7 @@ from src.services.service_discovery import (
     candidates_from_sources,
     classify,
     inspect_candidate,
+    inventory_review_coverage,
     review_summary,
     promote,
     review_suggestion,
@@ -123,6 +128,17 @@ class PromotionTests(unittest.TestCase):
             bad = dict(row, **{field: value})
             with self.assertRaises(ValueError):
                 promote(dict(review, candidates=[bad]), "ICELAND", self.root)
+
+
+    def test_service_kind_promotion(self) -> None:
+        """Keep legacy reviews compatible, but reject explicit directory and sign-in kinds."""
+        row = dict(candidate(), operator="government", public_access="public",
+                   priority="essential", service_kind="eligibility_checker")
+        review = {"schema_version": 2, "country": "ICELAND", "candidates": [row]}
+        self.assertEqual(promote(review, "ICELAND", self.root)["new_pages"], 1)
+        for kind in ("authentication", "directory", "invented"):
+            with self.subTest(kind=kind), self.assertRaises(ValueError):
+                promote(dict(review, candidates=[dict(row, service_kind=kind)]), "ICELAND", self.root)
 
 
 
@@ -331,6 +347,224 @@ class DiscoveryTests(unittest.TestCase):
         sources = load_sources(registry, "ICELAND", None, "retirement")
         self.assertTrue(sources)
         self.assertTrue(all("pensions" in source.url for source in sources))
+
+
+    def test_central_portal_path_quota(self) -> None:
+        """A centralized existing host yields more than three useful paths, within bounds."""
+        host = "portal.example.gov"
+        root = f"https://{host}/"
+        entries = "".join(f'<a href="/service-{i}">Apply for housing service {i}</a>'
+                          for i in range(24))
+
+        def handler(request: httpx.Request) -> httpx.Response:
+            if request.url.path == "/robots.txt":
+                return httpx.Response(404)
+            return httpx.Response(200, text=entries, headers={"content-type": "text/html"})
+
+        with httpx.Client(transport=httpx.MockTransport(handler)) as client, patch(
+            "src.services.service_discovery.public_dns", return_value=True
+        ), patch("src.services.service_discovery.time.sleep"):
+            fetcher = PublicFetcher(client, {host})
+            rows = candidates_from_sources(
+                [Source(root, "ICELAND", "IS")], fetcher, 1, 25, {host},
+                existing_urls={root, root + "service-0"}, paths_per_host=18,
+            )
+            self.assertEqual(len(rows), 18)
+            self.assertNotIn(root + "service-0", {row["url"] for row in rows})
+            self.assertEqual(len(candidates_from_sources(
+                [Source(root, "ICELAND", "IS")], fetcher, 1, 5, {host},
+                paths_per_host=18,
+            )), 5)
+            self.assertEqual(len(candidates_from_sources(
+                [Source(root, "ICELAND", "IS")], fetcher, 1, 25, set(),
+                paths_per_host=4,
+            )), 4)
+            with self.assertRaises(ValueError):
+                candidates_from_sources([Source(root, "ICELAND", "IS")],
+                                        fetcher, 1, 25, {host}, paths_per_host=101)
+
+    def test_topic_and_navigation_prioritization(self) -> None:
+        """Immigration-specific links outrank unrelated global navigation and direct crawl."""
+        host = "portal.example.gov"
+        root = f"https://{host}/immigration"
+        requests = []
+        main = (
+            '<nav><a href="/health">Long description of health services</a>'
+            '<a href="/visa">Visa</a></nav>'
+            '<main><a href="/residence-permit">Residence permit</a>'
+            '<a href="/dvalarleyfi">Dvalarleyfi</a>'
+            '<a href="/other">Umsókn</a>'
+            '<a href="/login">Sign in</a></main>'
+        )
+
+        def handler(request: httpx.Request) -> httpx.Response:
+            requests.append(request.url.path)
+            if request.url.path == "/robots.txt":
+                return httpx.Response(404)
+            return httpx.Response(200, text=main if request.url.path == "/immigration" else "",
+                                  headers={"content-type": "text/html"})
+
+        with httpx.Client(transport=httpx.MockTransport(handler)) as client, patch(
+            "src.services.service_discovery.public_dns", return_value=True
+        ), patch("src.services.service_discovery.time.sleep"):
+            rows = candidates_from_sources(
+                [Source(root, "ICELAND", "IS")], PublicFetcher(client, {host}),
+                2, 5, {host}, life_event="immigration",
+            )
+        self.assertEqual(requests, ["/robots.txt", "/immigration", "/residence-permit"])
+        self.assertEqual([row["url"].rsplit("/", 1)[-1] for row in rows[:3]],
+                         ["residence-permit", "dvalarleyfi", "visa"])
+        self.assertNotIn(f"https://{host}/login", {row["url"] for row in rows})
+        self.assertEqual(rows[0]["source_root_url"], root)
+        self.assertEqual(rows[0]["source_depth"], 0)
+        self.assertTrue(rows[2]["link_in_navigation"])
+        self.assertIn(f"https://{host}/other", {row["url"] for row in rows})
+
+    def test_large_html_budget_is_bounded(self) -> None:
+        """Read a directory larger than the old limit, but never accept partial HTML."""
+        body = "<script>" + ("x" * 600_000) + '</script><a href="/school">School</a>'
+
+        def handler(request: httpx.Request) -> httpx.Response:
+            if request.url.path == "/robots.txt":
+                return httpx.Response(404)
+            return httpx.Response(200, text=body, headers={"content-type": "text/html"})
+
+        with httpx.Client(transport=httpx.MockTransport(handler)) as client, patch(
+            "src.services.service_discovery.public_dns", return_value=True
+        ), patch("src.services.service_discovery.time.sleep"):
+            host = "portal.example.gov"
+            url = f"https://{host}/"
+            small = PublicFetcher(client, {host}, max_html_kib=512)
+            self.assertIsNone(small.get(url))
+            self.assertEqual(small.observations[url], "size_limit")
+            large = PublicFetcher(client, {host}, max_html_kib=2048)
+            self.assertEqual(large.get(url).links, [("/school", "School")])
+            self.assertEqual(large.observations[url], "fetched")
+            with self.assertRaises(ValueError):
+                PublicFetcher(client, {host}, max_html_kib=4097)
+
+    def test_review_exclusions_do_not_exclude_sibling_paths(self) -> None:
+        """Decided URLs and original redirect links are excluded, pending rows are not."""
+        row = candidate()
+        row["linked_url"] = "https://alias.example.gov/old"
+        sibling = dict(row, url="https://services.example.gov/pension", review_status="pending")
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "review.json"
+            write_json(path, {"country": "ICELAND", "candidates": [row, sibling]})
+            self.assertEqual(exclude_reviewed([path], "ICELAND"), {row["url"], row["linked_url"]})
+            with self.assertRaises(ValueError):
+                exclude_reviewed([path], "CANADA")
+
+    def test_inventory_coverage_counts_unique_reviewed_seed_urls(self) -> None:
+        """Separate current seeded evidence, legacy unmapped URLs and municipal scope."""
+        row = dict(candidate(), operator="municipality", public_access="public",
+                   priority="essential", jurisdiction="IS:akureyri")
+        national = dict(row, url="https://services.example.gov/health", jurisdiction="IS",
+                        life_events=["health"])
+        removed = dict(row, url="https://services.example.gov/removed", life_events=["justice"])
+        login = dict(row, url="https://services.example.gov/login", public_access="login_only",
+                     life_events=["identity"])
+        legacy = "https://services.example.gov/legacy"
+        urls = {row["url"], national["url"], login["url"], legacy}
+        reviewed = [row, row, national, removed, login]
+        report = inventory_review_coverage(reviewed, urls)
+        self.assertEqual(report["country_seed_urls"], 4)
+        self.assertEqual(report["reviewed_seed_urls_in_scope"], 2)
+        self.assertEqual(report["unmapped_country_seed_urls"], 2)
+        self.assertEqual(report["reviewed_urls_by_life_event"]["birth_parenthood"], 1)
+        self.assertEqual(report["reviewed_essential_urls_by_life_event"]["health"], 1)
+        self.assertIn("justice", report["life_events_without_reviewed_seed_evidence"])
+        self.assertIn("identity", report["life_events_without_reviewed_seed_evidence"])
+        municipal = inventory_review_coverage(reviewed, urls, jurisdiction="IS:akureyri")
+        self.assertEqual(municipal["reviewed_seed_urls_in_scope"], 1)
+        self.assertIsNone(municipal["unmapped_country_seed_urls"])
+        self.assertEqual(municipal["reviewed_urls_by_life_event"]["health"], 0)
+
+    def test_service_kind_suggestions_and_gap_counts(self) -> None:
+        """Only recognized service-kind labels are kept; coverage counts URLs, not hosts."""
+        row = candidate()
+        proposal = {"site_type": "public_transaction", "life_events": ["birth_parenthood"],
+                    "evidence": "Register a birth", "service_kind": "transaction"}
+        row.update(review_suggestion(json.dumps(proposal), row))
+        self.assertEqual(row["service_kind"], "transaction")
+        self.assertEqual(review_suggestion(json.dumps(dict(proposal, service_kind="made_up")),
+                                           row)["service_kind"], "unknown")
+        summary = review_summary([row, row])
+        self.assertEqual(summary["unique_candidate_urls"], 1)
+        self.assertEqual(summary["life_events"]["birth_parenthood"], 1)
+        self.assertIn("immigration", summary["life_events_without_suggestions"])
+
+    def test_akureyri_source_provenance(self) -> None:
+        """Select exactly the curated municipal source with subnational provenance."""
+        sources = load_sources(Path("data/discovery/service_sources.json"), "ICELAND", "IS:akureyri")
+        self.assertEqual(len(sources), 1)
+        self.assertEqual(sources[0].url, "https://www.akureyri.is/")
+        self.assertEqual(sources[0].subnational, ({"code": "IS:akureyri", "name": "Akureyri"},))
+
+
+    def test_akureyri_stage_and_report_offline(self) -> None:
+        """Exercise the Mac command's source, caps, local model and report without live requests."""
+        host = "www.akureyri.is"
+        root = f"https://{host}/"
+        model_requests = []
+        web_requests = []
+
+        def web_handler(request: httpx.Request) -> httpx.Response:
+            self.assertEqual(request.url.host, host)
+            web_requests.append(request.url.path)
+            if request.url.path == "/robots.txt":
+                return httpx.Response(404)
+            html = ('<main>' + "".join(
+                f'<a href="/school-{i}">School application {i}</a>' for i in range(10)
+            ) + '</main>' if request.url.path == "/" else "<h1>School application</h1>")
+            return httpx.Response(200, text=html, headers={"content-type": "text/html"})
+
+        def model_handler(request: httpx.Request) -> httpx.Response:
+            self.assertEqual(request.url.host, "127.0.0.1")
+            if request.url.path == "/v1/models":
+                return httpx.Response(200, json={"data": [{"id": "small"}]})
+            model_requests.append(request.url.path)
+            return httpx.Response(200, json={"choices": [{"message": {"content": json.dumps({
+                "site_type": "public_transaction", "service_kind": "transaction",
+                "operator": "municipality", "priority": "important", "public_access": "public",
+                "life_events": ["education"], "evidence": "School application",
+            })}}]})
+
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "akureyri.json"
+            command = ["discover_services", "stage", "--country", "ICELAND",
+                       "--jurisdiction", "IS:akureyri", "--model", "small",
+                       "--model-revision", "test-local", "--max-pages", "1",
+                       "--limit", "8", "--paths-per-host", "6", "--max-html-kib", "2048",
+                       "--target-host", host, "--confirm-source-terms", "--confirm-target-terms",
+                       "--output", str(output)]
+            with patch("sys.argv", command):
+                args = parse_args()
+            inventory = {host: {root, root + "school-0"}}
+            model = httpx.Client(transport=httpx.MockTransport(model_handler))
+            web = httpx.Client(transport=httpx.MockTransport(web_handler))
+            with patch("src.cli.discover_services.httpx.Client", side_effect=[model, web]), \
+                    patch("src.cli.discover_services.existing_inventory", return_value=inventory), \
+                    patch("src.cli.discover_services.LOCAL_DIR", Path(directory)), \
+                    patch("src.cli.discover_services.api_headers", return_value={}), \
+                    patch("src.services.service_discovery.public_dns", return_value=True), \
+                    patch("src.services.service_discovery.time.sleep"), redirect_stdout(io.StringIO()):
+                stage(args)
+            review = json.loads(output.read_text())
+            self.assertEqual(review["discovery_limits"]["paths_per_host"], 6)
+            self.assertEqual(review["summary"]["life_events"]["education"], 6)
+            self.assertEqual(len(model_requests), 6)
+            self.assertNotIn("/school-0", web_requests)
+            self.assertTrue(all(row["review_status"] == "pending" for row in review["candidates"]))
+            self.assertTrue(all(row["target"]["status"] == "fetched" for row in review["candidates"]))
+            self.assertTrue(all(row["jurisdiction"] == "IS:akureyri" for row in review["candidates"]))
+            with patch("src.cli.discover_services.existing_inventory", return_value=inventory), \
+                    redirect_stdout(io.StringIO()) as stdout:
+                report_review(output)
+            report = json.loads(stdout.getvalue())
+            self.assertEqual(report["source_status"], {"fetched": 1})
+            self.assertEqual(report["inventory_review_coverage"]["jurisdiction"], "IS:akureyri")
+            self.assertEqual(report["inventory_review_coverage"]["country_seed_urls"], 2)
 
 
 if __name__ == "__main__":

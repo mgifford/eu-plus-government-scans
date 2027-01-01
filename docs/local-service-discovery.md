@@ -37,11 +37,15 @@ python -m src.cli.discover_services stage \
   --confirm-source-terms
 ```
 
-This stages at most 25 candidate URLs. The collector uses a bounded source crawl (depth two, within explicitly curated hostnames), extracts visible link labels and titles, and sends short evidence to the local model. It excludes common social media platforms, prioritizes descriptive topical links, skips known exact URL entries and reserves about 20% of slots for meaningful new service paths on existing hosts (up to three per known hostname). It prioritizes new full hostnames without collapsing unrelated subdomains; www variants are flagged as possible aliases, not proven duplicates. Only HTTPS URLs without query strings are supported in this pilot. Source pages are fetched again on a subsequent run. Validated non-unknown suggestions are cached locally using the explicit model revision, prompt version and evidence. Source observations distinguish HTTP status, unavailable robots, timeout and unsupported content.
+This stages at most 25 candidate URLs. The collector uses a bounded source crawl (depth two, within explicitly curated hostnames), extracts visible link labels and titles, and sends short evidence to the local model. It excludes common social media platforms and skips known exact URL entries. It ranks life-event and service-action links above generic navigation and obvious sign-in links, favoring substantive link context. In v3, the same per-host quota applies to new and existing hosts; a centralized portal is no longer restricted to three paths. Use `--paths-per-host 20` to allow twenty candidates on one host, or a smaller value when surveying many institutions. The default is 12, bounded to 1–100, and `--limit` always caps the whole batch. www variants share the quota but are only possible aliases, not proven duplicates; unrelated subdomains are distinct. Only HTTPS URLs without query strings are supported.
+
+With `--life-event`, ranking and crawl order use link labels and destination paths matching the requested event, not just the source page topic. English and Icelandic keyword hints are intentionally incomplete; unmatched links remain eligible, and hints never establish the final classification. Sources and candidate evidence retain jurisdiction and source context. For large directories, `--max-html-kib` defaults to 2048 KiB and has a hard limit of 4096 KiB of decoded HTML per request. A larger response is omitted with `size_limit`, not silently truncated; the robots.txt cap, request delay, exact-host checks and depth bounds are unchanged. Stage output records the active limits and source status counts.
+
+Source pages are fetched again on a subsequent run. Validated non-unknown suggestions are cached locally using the explicit model revision, new `life-events-v3` prompt version and evidence. Source observations distinguish HTTP status, unavailable robots, timeout, size limits and unsupported content.
 
 ### Iceland pilot, second pass
 
-Retain the first review at `.local-discovery/iceland-001.json`. Reclassify the same cohort against v2 without reusing its classifications. The example allowlist concentrates on high-priority candidates plus a tax alias and its known destination. Remove any hosts whose terms you have not checked; omitted hosts remain pending and can be verified manually. Terms confirmation is the operator's responsibility, not a claim that the repository has pre-cleared them.
+Retain the first review at `.local-discovery/iceland-001.json`. Reclassify the same cohort against the current prompt without reusing its classifications. The example allowlist concentrates on high-priority candidates plus a tax alias and its known destination. Remove any hosts whose terms you have not checked; omitted hosts remain pending and can be verified manually. Terms confirmation is the operator's responsibility, not a claim that the repository has pre-cleared them.
 
 ```bash
 python -m src.cli.discover_services stage \
@@ -72,7 +76,7 @@ The review preserves the original linked URL, observed target status and redirec
 Review the JSON manually:
 
 1. Verify the current canonical public entry point, institutional affiliation or official commissioning, administrative level and relevance. If the automated target check failed, use the browser and record what you actually verified. A source's affiliation is not necessarily the target's affiliation.
-2. Correct `jurisdiction`, `subnational`, `site_type`, `life_events`, `operator`, `public_access` and `priority` based on public evidence. Operator distinguishes government, municipality, commissioned provider, nonprofit, commercial and unknown. Public access distinguishes public, partly authenticated, login-only, unavailable and unknown. Priority is essential (rights, safety, basic needs or mandatory service), important (substantial practical benefit), supplementary (optional), or unknown. A government link, suffix or model opinion does not prove government ownership. A public entry point preceding authentication is valuable; a bare login is not a public scan target. Keep discovery directories and independent support organizations separate.
+2. Correct `jurisdiction`, `subnational`, `site_type`, `service_kind`, `life_events`, `operator`, `public_access` and `priority` based on public evidence. Operator distinguishes government, municipality, commissioned provider, nonprofit, commercial and unknown. The optional v3 `service_kind` distinguishes `guidance` (information about a service), `eligibility_checker` (helps determine eligibility), `transaction` (starts or carries out a specific application, registration or booking), `directory`, `authentication` and `unknown`. This is separate from site type and public access. A checker or guidance page may be public even when the subsequent transaction requires login. Do not assign a function just from a label. Explicit directory and authentication kinds are not promoted; older v1/v2 reviews remain compatible. Public access distinguishes public, partly authenticated, login-only, unavailable and unknown. Priority is essential (rights, safety, basic needs or mandatory service), important (substantial practical benefit), supplementary (optional), or unknown. A government link, suffix or model opinion does not prove government ownership. A public entry point preceding authentication is valuable; a bare login is not a public scan target. Keep discovery directories and independent support organizations separate.
 3. Set `review_status` to `approved` or `rejected` when decided. For accepted entries set `verified_public_url` to `true` and write a specific `review_note`. Ensure the URL and domain match the verified canonical destination. Preserve the original linked URL and source evidence; cite an exact excerpt of the anchor or observed destination title/headings. A manually verified source can be recorded in the review note. Do not copy model conclusions uncritically or include personal data or credentials. Unknown, non-government/non-commissioned and login-only classifications cannot be promoted in v2. A priority and at least one valid life-event label are required. The v1 review format remains supported for compatibility; prefer v2 for new data PRs.
 4. Review the counts and compare the two runs; summary values at stage time are suggestions, not independent validation. Run `report` again after editing to calculate the current decisions. Review acceptance is approved / decided, with pending reported separately; even high acceptance does not prove completeness. Compare source availability, canonical duplicate count, approved essential-service count and approved life-event coverage. Track new service paths separately from new domains.
 
@@ -90,9 +94,31 @@ python -m src.cli.discover_services stage \
   --confirm-source-terms
 ```
 
-The selector filters the curated registry, not the model's inferred labels. An unsupported event needs an explicitly reviewed source first. Iceland's expanded registry includes life-event pages from the first pilot, the municipalities directory at Samband, and municipal portals already in the seed inventory. It is not a comprehensive national or municipal registry. Repeat `--exclude-review` with prior reviewed JSON files to skip previously accepted/rejected hosts; omit it if looking for additional service paths within them.
+The selector filters the curated registry and prioritizes link-specific topic hints, not the model's inferred labels. An unsupported event needs an explicitly reviewed source first. Iceland's expanded registry includes life-event pages from the first pilot, the municipalities directory at Samband, and municipal portals already in the seed inventory. It is not a comprehensive national or municipal registry. Repeat `--exclude-review` with prior reviewed JSON files to skip decided URLs and their original linked URLs, not every path on the same host. Pending proposals remain eligible.
 
 For regional and municipal sources, use `--jurisdiction IS:akureyri`, `--jurisdiction CA-ON`, `--jurisdiction ES-CT`, `--jurisdiction GB-SCT`, or a specific municipal source identifier such as `CA-ON:toronto`. All results still belong in the established country TOON file, not a new country file.
+
+### Akureyri municipal pilot
+
+After reviewing the terms for the source and exact target hostname, use a small broad municipal batch rather than selecting a national life-event category:
+
+```bash
+python -m src.cli.discover_services stage \
+  --country ICELAND --jurisdiction IS:akureyri --model small \
+  --model-revision gpt-oss-20b-Q4_K_M \
+  --max-pages 12 --limit 25 --paths-per-host 20 --max-html-kib 2048 \
+  --target-host www.akureyri.is \
+  --output .local-discovery/iceland-akureyri-001.json \
+  --confirm-source-terms --confirm-target-terms
+
+python -m src.cli.discover_services report \
+  --review .local-discovery/iceland-akureyri-001.json
+```
+
+Omit the target flags if you have not checked destination terms; source-only evidence can still be reviewed. External links remain uninspected unless separately allowlisted. Do not add a redirect hostname to the allowlist without checking its terms and legitimacy. The municipal source registry carries explicit subnational provenance, but affiliation still requires review.
+
+`report` counts unique destination URLs per life event. It also reads committed review records under `data/discovery/reviews/` and matches approved, verified public entries to exact URLs still in the current country seed. The `inventory_review_coverage` object shows distinct reviewed URLs and reviewed essential URLs by event, gaps with no reviewed seed evidence, total country seed URLs, and unmapped country seed URLs. If a jurisdiction was requested, the reviewed evidence is filtered to that exact jurisdiction and the legacy unmapped denominator is not asserted. Not all life events are municipal responsibilities. No reviewed evidence is not proof of no service; legacy seed URLs may be relevant but unclassified. Local pending suggestions and approved-but-not-yet-seeded URLs remain separate from committed evidence. Source failures are reported alongside the batch, not treated as missing services.
+
 
 ## Reviewed promotion
 

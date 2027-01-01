@@ -6,6 +6,7 @@ import argparse
 import hashlib
 import json
 import os
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -14,6 +15,9 @@ import httpx
 
 from src.lib.country_utils import country_code_to_filename
 from src.services.service_discovery import (
+    DEFAULT_HTML_KIB,
+    DEFAULT_PATHS_PER_HOST,
+    MAX_HTML_KIB,
     LIFE_EVENTS,
     MAX_BATCH,
     PROMPT_VERSION,
@@ -26,6 +30,7 @@ from src.services.service_discovery import (
     hostname,
     inspect_candidate,
     review_summary,
+    inventory_review_coverage,
     promote,
     read_json,
     safe_url,
@@ -90,14 +95,17 @@ def verify_model(client: httpx.Client, model: str) -> None:
 
 
 def exclude_reviewed(paths: list[Path], country: str) -> set[str]:
-    """Identify previously accepted or rejected hosts to avoid repeated review."""
+    """Exclude decided URLs and their original linked URLs, never entire hosts."""
     excluded = set()
     for path in paths:
         review = read_json(path)
         if review["country"] != country:
             raise ValueError("Exclusion review belongs to a different country")
-        excluded.update(row["domain"] for row in review["candidates"]
-                        if row.get("review_status") in ("approved", "rejected"))
+        for row in review["candidates"]:
+            if row.get("review_status") in ("approved", "rejected"):
+                excluded.add(row["url"])
+                if row.get("linked_url"):
+                    excluded.add(row["linked_url"])
     return excluded
 
 
@@ -116,6 +124,9 @@ def replay_candidates(path: Path, country: str, limit: int) -> list[dict[str, An
         row = {key: old[key] for key in ("country", "jurisdiction", "subnational",
                                         "source_url", "source_title", "anchor_text")}
         row.update(url=url, domain=hostname(url))
+        for key in ("source_root_url", "source_depth", "link_in_navigation"):
+            if key in old:
+                row[key] = old[key]
         rows.append(row)
     return rows
 
@@ -166,16 +177,21 @@ def stage(args: argparse.Namespace) -> None:
     with httpx.Client(timeout=60, headers=api_headers(), trust_env=False, follow_redirects=False) as model_client:
         verify_model(model_client, args.model)
         with httpx.Client(timeout=15, trust_env=False, follow_redirects=False) as web_client:
-            fetcher = PublicFetcher(web_client, hosts)
+            fetcher = PublicFetcher(web_client, hosts, max_html_kib=args.max_html_kib)
             if args.from_review:
                 rows = replay_candidates(args.from_review, args.country, args.limit)
             else:
                 sources = load_sources(args.registry, args.country, args.jurisdiction, args.life_event)
                 excluded = exclude_reviewed(args.exclude_review, args.country)
-                source_fetcher = PublicFetcher(web_client, {hostname(source.url) for source in sources})
+                source_fetcher = PublicFetcher(
+                    web_client, {hostname(source.url) for source in sources},
+                    max_html_kib=args.max_html_kib,
+                )
                 rows = candidates_from_sources(
-                    sources, source_fetcher, args.max_pages, args.limit, set(known), excluded,
-                    {url for urls in known.values() for url in urls},
+                    sources, source_fetcher, args.max_pages, args.limit, set(known),
+                    existing_urls={url for urls in known.values() for url in urls},
+                    paths_per_host=args.paths_per_host, life_event=args.life_event,
+                    excluded_urls=excluded,
                 )
                 source_observations = source_fetcher.observations
                 fetcher.last_request = source_fetcher.last_request
@@ -188,13 +204,48 @@ def stage(args: argparse.Namespace) -> None:
         "model_revision": args.model_revision, "prompt_version": PROMPT_VERSION,
         "candidates": rows, "source_observations": source_observations,
         "replay": bool(args.from_review), "source_life_event": args.life_event,
-        "summary": review_summary(rows),
+        "discovery_limits": {"max_pages": args.max_pages, "limit": args.limit,
+                             "paths_per_host": args.paths_per_host, "max_html_kib": args.max_html_kib},
+        "summary": batch_summary(rows, source_observations),
     }
     write_json(args.output, review)
     print(f"Staged {len(rows)} candidates in {args.output}; no TOON files changed.")
     print(json.dumps(review["summary"], indent=2))
     if not args.from_review and not any(status == "fetched" for status in source_observations.values()):
         print("No sources fetched successfully; inspect source_observations.")
+
+
+def batch_summary(rows: list[dict[str, Any]], observations: dict[str, str]) -> dict[str, Any]:
+    """Report source failures separately from candidate evidence and review gaps."""
+    summary = review_summary(rows)
+    summary["source_status"] = dict(Counter(observations.values()))
+    return summary
+
+
+def report_review(path: Path) -> None:
+    """Summarize pending decisions and cumulative reviewed inventory evidence."""
+    review = read_json(path)
+    country = review["country"]
+    summary = batch_summary(review["candidates"], review.get("source_observations", {}))
+    known = existing_inventory(country)
+    evidence = []
+    for record in sorted(Path("data/discovery/reviews").glob("*.json")):
+        published = read_json(record)
+        if published.get("country") == country:
+            evidence.extend(published["candidates"])
+    summary["inventory_review_coverage"] = inventory_review_coverage(
+        evidence, {url for urls in known.values() for url in urls},
+        jurisdiction=review.get("jurisdiction"),
+    )
+    print(json.dumps(summary, indent=2))
+
+
+def html_kib(value: str) -> int:
+    """Parse an explicit bounded decoded-HTML budget in KiB."""
+    number = int(value)
+    if not 1 <= number <= MAX_HTML_KIB:
+        raise argparse.ArgumentTypeError(f"must be between 1 and {MAX_HTML_KIB}")
+    return number
 
 
 def apply_review(args: argparse.Namespace) -> None:
@@ -229,6 +280,10 @@ def parse_args() -> argparse.Namespace:
     discover.add_argument("--model-revision", required=True, help="Model filename or revision for cache invalidation")
     discover.add_argument("--limit", type=bounded, default=100)
     discover.add_argument("--max-pages", type=bounded, default=20)
+    discover.add_argument("--paths-per-host", type=bounded, default=DEFAULT_PATHS_PER_HOST,
+                          help="Maximum candidate URLs per hostname (default: %(default)s)")
+    discover.add_argument("--max-html-kib", type=html_kib, default=DEFAULT_HTML_KIB,
+                          help="Decoded HTML byte cap in KiB (default: %(default)s; max: 4096)")
     discover.add_argument("--exclude-review", type=Path, action="append", default=[])
     discover.add_argument("--from-review", type=Path, help="Reclassify the same cohort from an earlier review")
     discover.add_argument("--life-event", choices=LIFE_EVENTS, help="Select curated sources for one life event")
@@ -253,8 +308,7 @@ def main() -> int:
         elif args.command == "promote":
             apply_review(args)
         else:
-            review = read_json(args.review)
-            print(json.dumps(review_summary(review["candidates"]), indent=2))
+            report_review(args.review)
     except (OSError, ValueError, KeyError, TypeError, AttributeError, httpx.HTTPError):
         # Do not log request headers, raw web content or model responses.
         print("Discovery failed. Check source configuration, local model, review format and file paths.")
