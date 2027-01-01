@@ -36,7 +36,15 @@
       "linked_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/tilkynning-til-barnaverndar",
       "target_status": "fetched",
       "target_title": "Tilkynning til barnaverndar - Akureyrarbær",
-      "target_headings": "Tilkynning til barnaverndar Almenningur Stofnanir og félagasamtök"
+      "target_headings": "Tilkynning til barnaverndar Almenningur Stofnanir og félagasamtök",
+      "source_language": null,
+      "source_language_alternates": [],
+      "target_language": null,
+      "target_language_alternates": [],
+      "evidence_language": "is",
+      "evidence_en": "Send a report to child protection services",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation"
     },
     {
       "country": "ICELAND",
@@ -68,7 +76,15 @@
       "linked_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/barnavernd-upplysingar-fyrir-born",
       "target_status": "fetched",
       "target_title": "Barnavernd - upplýsingar fyrir börn - Akureyrarbær",
-      "target_headings": "Barnavernd - upplýsingar fyrir börn Senda skilaboð til barnaverndar"
+      "target_headings": "Barnavernd - upplýsingar fyrir börn Senda skilaboð til barnaverndar",
+      "source_language": null,
+      "source_language_alternates": [],
+      "target_language": null,
+      "target_language_alternates": [],
+      "evidence_language": "is",
+      "evidence_en": "I am a child and I am worried",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation"
     },
     {
       "country": "ICELAND",
@@ -100,7 +116,15 @@
       "linked_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni",
       "target_status": "fetched",
       "target_title": "Börn og ungmenni - Akureyrarbær",
-      "target_headings": "Börn og ungmenni Frístundastyrkur Sumarfrístundir Útivistarreglur Forvarnir Ungmennaráð Æskulýðs- og tómstundastarf Barna- og fjölskylduþjónusta Barnaverndarþjónusta Norðurlands eystra Heilsugæslan á Akureyri Einstaklingsstuðningur"
+      "target_headings": "Börn og ungmenni Frístundastyrkur Sumarfrístundir Útivistarreglur Forvarnir Ungmennaráð Æskulýðs- og tómstundastarf Barna- og fjölskylduþjónusta Barnaverndarþjónusta Norðurlands eystra Heilsugæslan á Akureyri Einstaklingsstuðningur",
+      "source_language": null,
+      "source_language_alternates": [],
+      "target_language": null,
+      "target_language_alternates": [],
+      "evidence_language": "is",
+      "evidence_en": "Leisure activity grant",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation"
     },
     {
       "country": "ICELAND",
@@ -132,7 +156,31 @@
       "linked_url": "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
       "target_status": "fetched",
       "target_title": "Ertu að flytja til Akureyrar? - Akureyrarbær",
-      "target_headings": "Ertu að flytja til Akureyrar? Húsnæði og heimili Menntun Samgöngur Heilbrigðisþjónusta Menning Endalaus afþreying Gott að hafa í huga Þjónustugátt Akureyrarbæjar Hiti og rafmagn Umhverfismál og sorphirða Börn og unglingar Íþrótta- og tómstundastarf Eldri borgarar Fatlað fólk Íbúaskrá/flutningstilkynning Menntun"
+      "target_headings": "Ertu að flytja til Akureyrar? Húsnæði og heimili Menntun Samgöngur Heilbrigðisþjónusta Menning Endalaus afþreying Gott að hafa í huga Þjónustugátt Akureyrarbæjar Hiti og rafmagn Umhverfismál og sorphirða Börn og unglingar Íþrótta- og tómstundastarf Eldri borgarar Fatlað fólk Íbúaskrá/flutningstilkynning Menntun",
+      "source_language": null,
+      "source_language_alternates": [],
+      "target_language": null,
+      "target_language_alternates": [],
+      "evidence_language": "is",
+      "evidence_en": "Population register / notification of change of address",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation",
+      "language_versions": [
+        {
+          "language": "is",
+          "url": "https://www.akureyri.is/",
+          "scope": "site",
+          "status": "verified",
+          "review_note": "2027-01-01: indexed official homepage shows Icelandic navigation and content."
+        },
+        {
+          "language": "en",
+          "url": "https://www.akureyri.is/um-akureyri/en",
+          "scope": "site",
+          "status": "advertised",
+          "review_note": "2027-01-01: current indexed Icelandic homepage links to this URL with the label En. Destination could not be opened independently; neither service equivalence nor full English coverage is confirmed."
+        }
+      ]
     },
     {
       "country": "ICELAND",
@@ -164,7 +212,15 @@
       "linked_url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi/straeto",
       "target_status": "source_fetched",
       "target_title": "Strætó - Akureyrarbær",
-      "target_headings": ""
+      "target_headings": "",
+      "source_language": null,
+      "source_language_alternates": [],
+      "target_language": null,
+      "target_language_alternates": [],
+      "evidence_language": "is",
+      "evidence_en": "Bus",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation"
     },
     {
       "country": "ICELAND",
@@ -196,7 +252,15 @@
       "linked_url": "https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar",
       "target_status": "source_fetched",
       "target_title": "Eldri borgarar - Akureyrarbær",
-      "target_headings": ""
+      "target_headings": "",
+      "source_language": null,
+      "source_language_alternates": [],
+      "target_language": null,
+      "target_language_alternates": [],
+      "evidence_language": "is",
+      "evidence_en": "Older residents",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation"
     },
     {
       "country": "ICELAND",
@@ -227,7 +291,15 @@
       "linked_url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi",
       "target_status": "source_fetched",
       "target_title": "Störf í boði - Akureyrarbær",
-      "target_headings": ""
+      "target_headings": "",
+      "source_language": null,
+      "source_language_alternates": [],
+      "target_language": null,
+      "target_language_alternates": [],
+      "evidence_language": "is",
+      "evidence_en": "Job vacancies",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation"
     },
     {
       "country": "ICELAND",
@@ -259,7 +331,15 @@
       "linked_url": "https://www.akureyri.is/skola-og-fristundastarf/leikskolar/skolaval-leikskola",
       "target_status": "independently_reviewed",
       "target_title": "Skólaval leikskóla - Akureyrarbær",
-      "target_headings": ""
+      "target_headings": "",
+      "source_language": null,
+      "source_language_alternates": [],
+      "target_language": null,
+      "target_language_alternates": [],
+      "evidence_language": "is",
+      "evidence_en": "Preschool choice",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation"
     },
     {
       "country": "ICELAND",
@@ -290,7 +370,15 @@
       "linked_url": "https://www.akureyri.is/skola-og-fristundastarf/grunnskolar/ad-byrja-i-grunnskola",
       "target_status": "independently_reviewed",
       "target_title": "Að byrja í grunnskóla - Akureyrarbær",
-      "target_headings": ""
+      "target_headings": "",
+      "source_language": null,
+      "source_language_alternates": [],
+      "target_language": null,
+      "target_language_alternates": [],
+      "evidence_language": "is",
+      "evidence_en": "Starting primary school",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation"
     },
     {
       "country": "ICELAND",
@@ -321,7 +409,15 @@
       "linked_url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk",
       "target_status": "independently_reviewed",
       "target_title": "Fatlað fólk - Akureyrarbær",
-      "target_headings": ""
+      "target_headings": "",
+      "source_language": null,
+      "source_language_alternates": [],
+      "target_language": null,
+      "target_language_alternates": [],
+      "evidence_language": "is",
+      "evidence_en": "People with disabilities",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation"
     },
     {
       "country": "ICELAND",
@@ -352,7 +448,15 @@
       "linked_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/fjarhagsadstod",
       "target_status": "independently_reviewed",
       "target_title": "Fjárhagsaðstoð - Akureyrarbær",
-      "target_headings": ""
+      "target_headings": "",
+      "source_language": null,
+      "source_language_alternates": [],
+      "target_language": null,
+      "target_language_alternates": [],
+      "evidence_language": "is",
+      "evidence_en": "Financial assistance",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation"
     },
     {
       "country": "ICELAND",
@@ -384,7 +488,15 @@
       "linked_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi",
       "target_status": "independently_reviewed",
       "target_title": "Félagslegt leiguhúsnæði - Akureyrarbær",
-      "target_headings": ""
+      "target_headings": "",
+      "source_language": null,
+      "source_language_alternates": [],
+      "target_language": null,
+      "target_language_alternates": [],
+      "evidence_language": "is",
+      "evidence_en": "Social rental housing",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation"
     }
   ]
 }

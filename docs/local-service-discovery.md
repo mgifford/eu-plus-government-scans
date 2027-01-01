@@ -120,6 +120,80 @@ Omit the target flags if you have not checked destination terms; source-only evi
 `report` counts unique destination URLs per life event. It also reads committed review records under `data/discovery/reviews/` and matches approved, verified public entries to exact URLs still in the current country seed. The `inventory_review_coverage` object shows distinct reviewed URLs and reviewed essential URLs by event, gaps with no reviewed seed evidence, total country seed URLs, and unmapped country seed URLs. If a jurisdiction was requested, the reviewed evidence is filtered to that exact jurisdiction and the legacy unmapped denominator is not asserted. Not all life events are municipal responsibilities. No reviewed evidence is not proof of no service; legacy seed URLs may be relevant but unclassified. Local pending suggestions and approved-but-not-yet-seeded URLs remain separate from committed evidence. Source failures are reported alongside the batch, not treated as missing services.
 
 
+## Language metadata and original evidence
+
+The v4 prompt preserves the exact original-language `evidence` excerpt. The
+model can suggest `evidence_language` (a language tag) and `evidence_en`
+(an English translation), with `translation_status: pending`. This is a
+translation for review, not a quote from the government. Do not replace the
+original excerpt. Confirm the translation and set `translation_status: reviewed`
+before promotion; the reviewed record retains English only after this explicit
+step. Set `translation_origin` to `source_english` when the original is already
+English (the strings must match), `model_translation` for a checked local model
+translation, or `reviewer_translation` for a reviewer-supplied translation.
+Missing language or translation metadata is allowed for older reviews.
+
+For each fetched referring page and target, the crawler captures the declared
+HTML language (if present) and explicit `rel=alternate` / `hreflang` links.
+The source and target metadata remain separate. Tags are normalized to lower
+case and checked for basic syntax, not registry membership or linguistic accuracy.
+Alternates are observed declarations, not fetched or verified translations.
+No language tag or alternate links does not prove a site is monolingual. The
+crawler never follows language alternate URLs just because they are declared.
+
+A reviewer may additionally supply `language_versions` entries with
+`language`, `url`, `scope` (`site` or `service`), `status` (`advertised` or
+`verified`) and `review_note`. Record whether a language switcher only exposes a
+home page, whether the actual service was independently verified, or whether the
+offering is simply automated translation. Do not claim that every service on a
+multilingual domain is available in every language. For wording actually
+published in English by the responsible organization, a reviewer may supply
+`official_english` with its exact `url`, original English `evidence`, and
+`review_note` describing verification and equivalence. Keep it separate from
+the review translation. No translations or alternate URLs are automatically
+added to the scan inventory.
+
+The historical Akureyri evidence file is backfilled with Icelandic evidence
+language and proposed English translations for maintainer PR review. The previous
+crawl did not capture language declarations, so those fields remain null or empty.
+The current indexed homepage advertises an English link; the destination has not
+been independently confirmed. Do not interpret that as an English version of
+every Akureyri service.
+
+## Publish pending proposals for review
+
+Avoid copying a long terminal transcript between devices. The new opt-in
+`export` command creates a compact proposal queue from a complete local JSON
+file, capped at 100 entries of one country. It retains safe HTTPS URLs, observed
+redirect and language metadata, and bounded classification suggestions. It omits
+page titles, headings, link labels, original/translated quotations, free-form
+notes and other raw text; review the original locally or independently verify
+public sources. The exported queue is not an approved promotion record and
+does not change country seeds or bypass review.
+
+From a clean checkout based on main (copy the original local JSON file into
+your checkout if it is in a separate worktree):
+
+```bash
+git switch -c data/iceland-akureyri-proposals-001
+python -m src.cli.discover_services export \
+  --review .local-discovery/iceland-akureyri-001.json \
+  --output data/discovery/proposals/iceland-akureyri-001.json
+git diff --check
+git add data/discovery/proposals/iceland-akureyri-001.json
+git diff --cached
+git commit -m "Stage Akureyri discovery proposals for review"
+git push -u origin HEAD
+gh pr create --draft --base main --title "Review Akureyri service proposals" \
+  --body "Pending discovery proposals; do not merge until reviewed."
+```
+
+Inspect the URL paths for personal identifiers before committing; structural URL
+checks and redaction cannot guarantee removal of all personal information.
+Do not commit the original local output or model cache. Review the draft, prepare
+the evidence-backed data changes, and remove the temporary proposal queue from
+the PR before merging. The export never invokes Git or GitHub automatically.
+
 ## Reviewed promotion
 
 Preview exact counts without modifying anything:
@@ -145,10 +219,10 @@ Promotion writes only the selected country's existing seed file and its index en
 ## Country PR review policy
 
 - At most 100 distinct approved entries (and thus at most 100 new domains), from one existing country, per data PR; stop earlier when worthwhile candidates are exhausted.
-- Include only the reviewed seed changes, country index count changes, and reviewed evidence record. The review file and cache under `.local-discovery/` are ignored, not published.
+- Include only reviewed seed changes, country index counts, reviewed evidence and the AI disclosure in a mergeable data PR. A draft can carry a sanitized pending proposal queue; remove it before merging. The original review file and cache under `.local-discovery/` are ignored, not published.
 - Explain the life-event coverage improved, sources and dates, exact added domain and URL counts, exclusions, uncertainty, and model/version.
 - Start each batch on the latest main, not on another pending country data PR. Merge after human review and CI, then start the next batch; avoid stacked data PRs and index conflicts.
-- Run the existing tests (`python -m pytest tests/ -v`) and lint (`ruff check src/ tests/ scripts/`). Do not change scheduled scan behavior, remove existing domains or create automated PRs. A temporary outage does not prove a site is retired.
+- Run the existing tests (`python -m pytest tests/ -v`) and lint (`ruff check src/ tests/ scripts/`). Do not change scheduled scan behavior, remove existing domains or create automated PRs in this discovery workflow. The maintainer can explicitly push a draft proposal PR. A temporary outage does not prove a site is retired.
 
 ## Building confidence over time
 

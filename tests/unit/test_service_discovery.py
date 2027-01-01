@@ -17,6 +17,8 @@ from src.cli.discover_services import (
 )
 from src.services.service_discovery import (
     LinkParser,
+    approved_rows,
+    pending_export,
     PublicFetcher,
     Source,
     candidates_from_sources,
@@ -261,6 +263,93 @@ class DiscoveryTests(unittest.TestCase):
         with httpx.Client(transport=httpx.MockTransport(handler)) as client:
             result = classify(client, "http://127.0.0.1:8080/v1", "small", candidate())
         self.assertEqual(result["life_events"], ["birth_parenthood"])
+
+    def test_declared_language_and_alternates_are_observations(self) -> None:
+        """Observe declared alternatives without fetching or claiming site-wide availability."""
+        host = "official.example.gov"
+        root = f"https://{host}/"
+        def handler(request: httpx.Request) -> httpx.Response:
+            self.assertEqual(request.url.host, host)
+            if request.url.path == "/robots.txt":
+                return httpx.Response(404)
+            return httpx.Response(200, headers={"content-type": "text/html"}, text=(
+                '<html lang="IS"><head><title>Þjónusta</title>'
+                '<link rel="alternate" hreflang="en-GB" href="/en/service">'
+                '<link rel="alternate" hreflang="pl" href="https://other.example.gov/pl">'
+                '<link rel="alternate" hreflang="x-default" href="/default">'
+                '<link rel="alternate" hreflang="fr" href="/fr?token=private">'
+                '<link rel="alternate" hreflang="bad language" href="/bad"></head>'
+                '<body><a href="/birth">Skrá fæðingu</a></body></html>'
+            ))
+        with httpx.Client(transport=httpx.MockTransport(handler)) as client, patch(
+            "src.services.service_discovery.public_dns", return_value=True
+        ), patch("src.services.service_discovery.time.sleep"):
+            fetcher = PublicFetcher(client, {host})
+            rows = candidates_from_sources([Source(root, "ICELAND", "IS")], fetcher, 1, 1, set())
+            inspect_candidate(rows[0], fetcher, {})
+        row = rows[0]
+        self.assertEqual(row["source_language"], "is")
+        expected = [{"language": "en-gb", "url": root + "en/service"},
+                    {"language": "pl", "url": "https://other.example.gov/pl"}]
+        self.assertEqual(row["source_language_alternates"], expected)
+        self.assertEqual(row["target"]["language"], "is")
+        self.assertEqual(row["target"]["language_alternates"], expected)
+
+    def test_translation_keeps_literal_evidence_and_requires_review(self) -> None:
+        """A model suggestion is not official English or a reviewed translation."""
+        row = dict(candidate(), anchor_text="Skrá fæðingu", source_language="is",
+                   operator="government", public_access="public", priority="essential")
+        suggestion = review_suggestion(json.dumps({
+            "site_type": "public_transaction", "life_events": ["birth_parenthood"],
+            "operator": "government", "public_access": "public", "priority": "essential",
+            "evidence": "Skrá fæðingu", "evidence_language": "is", "evidence_en": "Register a birth",
+        }), row)
+        row.update(suggestion)
+        self.assertEqual(row["translation_status"], "pending")
+        review = {"schema_version": 2, "country": "ICELAND", "candidates": [row]}
+        self.assertEqual(approved_rows(review, "ICELAND")[0]["evidence_en"], "")
+        row["translation_status"] = "reviewed"
+        row["language_versions"] = [{
+            "language": "en", "url": "https://services.example.gov/en/",
+            "scope": "site", "status": "advertised", "review_note": "English site link only.",
+        }]
+        row["official_english"] = {
+            "url": "https://services.example.gov/en/birth",
+            "evidence": "Register your newborn", "review_note": "Verified parallel official page.",
+        }
+        published = approved_rows(review, "ICELAND")[0]
+        self.assertEqual(published["evidence"], "Skrá fæðingu")
+        self.assertEqual(published["evidence_en"], "Register a birth")
+        self.assertEqual(published["official_english"]["evidence"], "Register your newborn")
+        self.assertEqual(published["translation_origin"], "model_translation")
+        self.assertEqual(published["language_versions"][0]["scope"], "site")
+        row["translation_origin"] = "source_english"
+        with self.assertRaises(ValueError):
+            approved_rows(review, "ICELAND")
+
+    def test_pending_export_omits_raw_text_and_resets_approval(self) -> None:
+        """Pending exports preserve provenance and options, never page text or approval."""
+        row = dict(candidate(), source_title="Private name", anchor_text="Private name",
+                   review_note="Private note", evidence="Private name", evidence_en="Private name",
+                   source_language="is", evidence_language="is",
+                   target={"status": "redirect_host_not_allowed", "title": "Private name",
+                           "headings": "Private name", "redirect_target": "https://other.example.gov/",
+                           "redirect_chain": ["https://services.example.gov/birth"]})
+        review = {"country": "ICELAND", "candidates": [row],
+                  "source_observations": {"https://official.example.gov/": "fetched"}}
+        exported = pending_export(review)
+        self.assertNotIn("Private", json.dumps(exported))
+        self.assertEqual(exported["source_observations"], review["source_observations"])
+        result = exported["candidates"][0]
+        self.assertEqual(result["review_status"], "pending")
+        self.assertEqual(result["evidence_language_suggestion"], "is")
+        self.assertEqual(result["target"]["redirect_target"], "https://other.example.gov/")
+        self.assertNotIn("verified_public_url", result)
+        self.assertEqual(approved_rows(exported, "ICELAND"), [])
+        with self.assertRaises(ValueError):
+            pending_export(dict(review, candidates=[dict(row, url="https://example.gov/?token=private")]))
+        with self.assertRaises(ValueError):
+            pending_export(dict(review, candidates=[row] * 101))
 
     def test_parser_ignores_scripts(self) -> None:
         """Do not treat script content as links."""
