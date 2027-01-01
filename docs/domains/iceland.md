@@ -6,7 +6,7 @@ permalink: /domains/iceland.html
 
 [← Back to all countries](../domains.html)
 
-**79 domains** · **162 pages**
+**79 domains** · **177 pages**
 
 | Domain | Pages |
 |--------|-------|
@@ -39,7 +39,7 @@ permalink: /domains/iceland.html
 | `hms.is` | [Visit hms.is/gogn-og-maelabord/maelabordleiguskra](https://hms.is/gogn-og-maelabord/maelabordleiguskra) |
 | `info.reykjavik.is` | [Visit info.reykjavik.is/pl](https://info.reykjavik.is/pl) |
 | `innri.reykjavik.is` | [Visit innri.reykjavik.is homepage](https://innri.reykjavik.is/), [Visit innri.reykjavik.is/is](https://innri.reykjavik.is/is) |
-| `island.is` | [Visit island.is homepage](https://island.is/), [Visit island.is/innskraning-umbod-og-adgangsstyring-a-island-is](https://island.is/innskraning-umbod-og-adgangsstyring-a-island-is), [Visit island.is/en/apply-for-retirement-pension](https://island.is/en/apply-for-retirement-pension) _(+9 more)_ |
+| `island.is` | [Visit island.is homepage](https://island.is/), [Visit island.is/innskraning-umbod-og-adgangsstyring-a-island-is](https://island.is/innskraning-umbod-og-adgangsstyring-a-island-is), [Visit island.is/en/apply-for-retirement-pension](https://island.is/en/apply-for-retirement-pension) _(+12 more)_ |
 | `knattspyrna.keflavik.is` | [Visit knattspyrna.keflavik.is homepage](https://knattspyrna.keflavik.is/) |
 | `langholtsskoli.reykjavik.is` | [Visit langholtsskoli.reykjavik.is homepage](https://langholtsskoli.reykjavik.is/), [Visit langholtsskoli.reykjavik.is/en/langholtsskoli](https://langholtsskoli.reykjavik.is/en/langholtsskoli), [Visit langholtsskoli.reykjavik.is/frettir/2025/regnbogavottun-0](https://langholtsskoli.reykjavik.is/frettir/2025/regnbogavottun-0) |
 | `lukrgatt.reykjavik.is` | [Visit lukrgatt.reykjavik.is homepage](https://lukrgatt.reykjavik.is/) |
@@ -76,7 +76,7 @@ permalink: /domains/iceland.html
 | `vefkerfi.landlaeknir.is` | [Visit vefkerfi.landlaeknir.is homepage](https://vefkerfi.landlaeknir.is/), [Visit vefkerfi.landlaeknir.is/apex/f](https://vefkerfi.landlaeknir.is/apex/f?p=4550:1:4415932463740), [Visit vefkerfi.landlaeknir.is/apex/f](https://vefkerfi.landlaeknir.is/apex/f?p=4550:1:8744524346867) |
 | `vegasja.vegagerdin.is` | [Visit vegasja.vegagerdin.is homepage](https://vegasja.vegagerdin.is/), [Visit vegasja.vegagerdin.is/eng/](https://vegasja.vegagerdin.is/eng/) |
 | `www.112.is` | [Visit www.112.is/en](https://www.112.is/en) |
-| `www.akureyri.is` | [Visit www.akureyri.is homepage](https://www.akureyri.is/), [Visit www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur](https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur), [Visit www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad](https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad) |
+| `www.akureyri.is` | [Visit www.akureyri.is homepage](https://www.akureyri.is/), [Visit www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur](https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur), [Visit www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad](https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad) _(+12 more)_ |
 | `www.althingi.is` | [Visit www.althingi.is homepage](https://www.althingi.is/), [Visit www.althingi.is/alyktanir-althingis/](https://www.althingi.is/alyktanir-althingis/), [Visit www.althingi.is/utsendingar/](https://www.althingi.is/utsendingar/) |
 | `www.domstolar.is` | [Visit www.domstolar.is homepage](https://www.domstolar.is/), [Visit www.domstolar.is/domstolasyslan/um-domstolasysluna/](https://www.domstolar.is/domstolasyslan/um-domstolasysluna/), [Visit www.domstolar.is/domstolasyslan/um-domstolasysluna/frettir/frett/2025/06/04/Arsskyrsla-2024-er-komin-ut/](https://www.domstolar.is/domstolasyslan/um-domstolasysluna/frettir/frett/2025/06/04/Arsskyrsla-2024-er-komin-ut/) |
 | `www.forseti.is` | [Visit www.forseti.is homepage](https://www.forseti.is/), [Visit www.forseti.is/fr%C3%A9ttir/2025-07-05-heims%C3%B3kn-%C3%AD-s%C3%B3lheima/](https://www.forseti.is/fr%C3%A9ttir/2025-07-05-heims%C3%B3kn-%C3%AD-s%C3%B3lheima/) |
