@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "kind": "pending_inventory_audit",
+  "country": "ICELAND",
+  "candidate_count": 14,
+  "candidates": [
+    {
+      "country": "ICELAND",
+      "url": "https://gamli.akureyri.is/",
+      "domain": "gamli.akureyri.is",
+      "source_url": "https://gamli.akureyri.is/",
+      "linked_url": "https://gamli.akureyri.is/",
+      "target": {
+        "status": "http_401",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://gamli.akureyri.is/"
+        ]
+      },
+      "review_status": "pending",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://gamli.akureyri.is/is",
+      "domain": "gamli.akureyri.is",
+      "source_url": "https://gamli.akureyri.is/is",
+      "linked_url": "https://gamli.akureyri.is/is",
+      "target": {
+        "status": "http_401",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://gamli.akureyri.is/is"
+        ]
+      },
+      "review_status": "pending",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://gamli.akureyri.is/is/frettir",
+      "domain": "gamli.akureyri.is",
+      "source_url": "https://gamli.akureyri.is/is/frettir",
+      "linked_url": "https://gamli.akureyri.is/is/frettir",
+      "target": {
+        "status": "http_401",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://gamli.akureyri.is/is/frettir"
+        ]
+      },
+      "review_status": "pending",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://innri.reykjavik.is/",
+      "domain": "innri.reykjavik.is",
+      "source_url": "https://innri.reykjavik.is/",
+      "linked_url": "https://innri.reykjavik.is/",
+      "target": {
+        "status": "robots_unavailable_or_disallowed",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://innri.reykjavik.is/"
+        ]
+      },
+      "review_status": "pending",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://innri.reykjavik.is/is",
+      "domain": "innri.reykjavik.is",
+      "source_url": "https://innri.reykjavik.is/is",
+      "linked_url": "https://innri.reykjavik.is/is",
+      "target": {
+        "status": "robots_unavailable_or_disallowed",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://innri.reykjavik.is/is"
+        ]
+      },
+      "review_status": "pending",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://minarsidur.hafnarfjordur.is/",
+      "domain": "minarsidur.hafnarfjordur.is",
+      "source_url": "https://minarsidur.hafnarfjordur.is/",
+      "linked_url": "https://minarsidur.hafnarfjordur.is/",
+      "target": {
+        "status": "robots_unavailable_or_disallowed",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://minarsidur.hafnarfjordur.is/"
+        ]
+      },
+      "review_status": "pending",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://minarsidur.mos.is/",
+      "domain": "minarsidur.mos.is",
+      "source_url": "https://minarsidur.mos.is/",
+      "linked_url": "https://minarsidur.mos.is/",
+      "target": {
+        "status": "robots_unavailable_or_disallowed",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://minarsidur.mos.is/"
+        ]
+      },
+      "review_status": "pending",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://minarsidur.reykjavik.is/",
+      "domain": "minarsidur.reykjavik.is",
+      "source_url": "https://minarsidur.reykjavik.is/",
+      "linked_url": "https://minarsidur.reykjavik.is/",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://minarsidur.reykjavik.is/",
+        "redirect_chain": [
+          "https://minarsidur.reykjavik.is/"
+        ],
+        "password_field": false
+      },
+      "review_status": "pending",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://minarsidur.reykjavik.is/bug-report",
+      "domain": "minarsidur.reykjavik.is",
+      "source_url": "https://minarsidur.reykjavik.is/bug-report",
+      "linked_url": "https://minarsidur.reykjavik.is/bug-report",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://minarsidur.reykjavik.is/bug-report",
+        "redirect_chain": [
+          "https://minarsidur.reykjavik.is/bug-report"
+        ],
+        "password_field": false
+      },
+      "review_status": "pending",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://starfsmenn.akureyri.is/",
+      "domain": "starfsmenn.akureyri.is",
+      "source_url": "https://starfsmenn.akureyri.is/",
+      "linked_url": "https://starfsmenn.akureyri.is/",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [
+          "google_translate_widget"
+        ],
+        "final_url": "https://starfsmenn.akureyri.is/",
+        "redirect_chain": [
+          "https://starfsmenn.akureyri.is/"
+        ],
+        "password_field": false
+      },
+      "review_status": "pending",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "internal_audience_hint",
+        "public_html_observed"
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/brekkuskoli-og-siduskoli-bestir-a-landinu-i-hjolad-i-vinnuna",
+      "domain": "starfsmenn.akureyri.is",
+      "source_url": "https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/brekkuskoli-og-siduskoli-bestir-a-landinu-i-hjolad-i-vinnuna",
+      "linked_url": "https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/brekkuskoli-og-siduskoli-bestir-a-landinu-i-hjolad-i-vinnuna",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [
+          "google_translate_widget"
+        ],
+        "final_url": "https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/brekkuskoli-og-siduskoli-bestir-a-landinu-i-hjolad-i-vinnuna",
+        "redirect_chain": [
+          "https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/brekkuskoli-og-siduskoli-bestir-a-landinu-i-hjolad-i-vinnuna"
+        ],
+        "password_field": false
+      },
+      "review_status": "pending",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "internal_audience_hint",
+        "public_html_observed"
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/urslit-norak-2025",
+      "domain": "starfsmenn.akureyri.is",
+      "source_url": "https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/urslit-norak-2025",
+      "linked_url": "https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/urslit-norak-2025",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [
+          "google_translate_widget"
+        ],
+        "final_url": "https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/urslit-norak-2025",
+        "redirect_chain": [
+          "https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/urslit-norak-2025"
+        ],
+        "password_field": false
+      },
+      "review_status": "pending",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "internal_audience_hint",
+        "public_html_observed"
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://stimplun.gardabaer.is/",
+      "domain": "stimplun.gardabaer.is",
+      "source_url": "https://stimplun.gardabaer.is/",
+      "linked_url": "https://stimplun.gardabaer.is/",
+      "target": {
+        "status": "robots_unavailable_or_disallowed",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://stimplun.gardabaer.is/"
+        ]
+      },
+      "review_status": "pending",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://thjonustugatt2.akureyri.is/",
+      "domain": "thjonustugatt2.akureyri.is",
+      "source_url": "https://thjonustugatt2.akureyri.is/",
+      "linked_url": "https://thjonustugatt2.akureyri.is/",
+      "target": {
+        "status": "http_302",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://thjonustugatt2.akureyri.is/"
+        ],
+        "redirect_host_hint": "thjonustugatt2.akureyri.is",
+        "redirect_codes": [
+          302
+        ],
+        "redirect_auth_path_hint": true
+      },
+      "review_status": "pending",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "authentication_path_redirect",
+        "redirect_observed",
+        "unavailable_or_blocked"
+      ]
+    }
+  ],
+  "audit_scope": {
+    "inventory_urls": 180,
+    "matched_urls": 14,
+    "offset": 0,
+    "limit": 25,
+    "selected_urls": 14,
+    "inspected_urls": 14,
+    "skipped_unsafe_urls": 0,
+    "next_offset": null,
+    "selected_hosts": [
+      "gamli.akureyri.is",
+      "innri.reykjavik.is",
+      "minarsidur.hafnarfjordur.is",
+      "minarsidur.mos.is",
+      "minarsidur.reykjavik.is",
+      "starfsmenn.akureyri.is",
+      "stimplun.gardabaer.is",
+      "thjonustugatt2.akureyri.is"
+    ]
+  },
+  "audit_summary": {
+    "unavailable_or_blocked": 9,
+    "public_html_observed": 5,
+    "internal_audience_hint": 3,
+    "authentication_path_redirect": 1,
+    "redirect_observed": 1
+  },
+  "source_observations": {},
+  "created_at": "2027-01-01T17:29:54.089799+00:00"
+}
