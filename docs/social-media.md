@@ -41,9 +41,9 @@ layout: page
 <p style="text-align:center;font-size:0.75em;margin:0.3rem 0 0;color:#555;font-style:italic;">Social media tier distribution</p>
 </div>
 
-_Stats as of 2027-01-01 06:22 UTC — last scan: 2026-12-31_
+_Stats as of 2027-01-01 06:55 UTC — last scan: 2027-01-01_
 
-**558** scan batches run
+**559** scan batches run
 
 **87,690** of **87,696** available pages scanned (**100.0%** coverage)
 **82,791** of **87,690** scanned pages were reachable (**94.4%**)
@@ -131,7 +131,7 @@ Countries ranked by **Digital Sovereignty Score**: the percentage of reachable p
 | Estonia | 401 | 401 | 384 | 50.3% | 193 | 191 | 52 | 5 | 183 | 71 | 3 | 113 | 0 | 0 | 0 | 0 | 0 | 0 | Aug 2026 – Dec 2026 |
 | Finland | 199 | 199 | 189 | 74.6% | 141 | 47 | 13 | 7 | 34 | 36 | 0 | 29 | 0 | 1 | 1 | 0 | 0 | 0 | Aug 2026 – Dec 2026 |
 | France | 10,009 | 10,009 | 9,354 | 66.5% | 6,208 | 2,983 | 1,412 | 653 | 2,718 | 1,748 | 224 | 1,214 | 13 | 150 | 146 | 0 | 0 | 35 | Aug 2026 – Dec 2026 |
-| Germany | 6,599 | 6,599 | 6,509 | 65.2% | 4,206 | 2,007 | 1,094 | 209 | 1,643 | 651 | 151 | 1,058 | 39 | 257 | 141 | 0 | 0 | 230 | Aug 2026 – Dec 2026 |
+| Germany | 6,599 | 6,599 | 6,509 | 65.2% | 4,206 | 2,007 | 1,094 | 209 | 1,643 | 651 | 151 | 1,058 | 39 | 257 | 141 | 0 | 0 | 230 | Aug 2026 – Jan 2027 |
 | Greece | 1,752 | 1,752 | 1,663 | 66.7% | 1,108 | 552 | 205 | 70 | 502 | 134 | 15 | 344 | 1 | 2 | 0 | 0 | 0 | 3 | Aug 2026 – Dec 2026 |
 | Hungary | 392 | 392 | 386 | 56.5% | 216 | 168 | 29 | 0 | 159 | 15 | 21 | 96 | 2 | 0 | 0 | 0 | 0 | 2 | Aug 2026 – Dec 2026 |
 | Iceland | 145 | 145 | 143 | 71.3% | 102 | 41 | 8 | 6 | 41 | 7 | 6 | 14 | 0 | 0 | 0 | 0 | 0 | 0 | Aug 2026 – Dec 2026 |
