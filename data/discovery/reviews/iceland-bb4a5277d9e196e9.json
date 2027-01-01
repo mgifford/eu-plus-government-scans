@@ -44,7 +44,9 @@
       "evidence_language": "is",
       "evidence_en": "Send a report to child protection services",
       "translation_status": "pending",
-      "translation_origin": "reviewer_translation"
+      "translation_origin": "reviewer_translation",
+      "source_machine_translation_signals": [],
+      "target_machine_translation_signals": []
     },
     {
       "country": "ICELAND",
@@ -84,7 +86,9 @@
       "evidence_language": "is",
       "evidence_en": "I am a child and I am worried",
       "translation_status": "pending",
-      "translation_origin": "reviewer_translation"
+      "translation_origin": "reviewer_translation",
+      "source_machine_translation_signals": [],
+      "target_machine_translation_signals": []
     },
     {
       "country": "ICELAND",
@@ -124,7 +128,9 @@
       "evidence_language": "is",
       "evidence_en": "Leisure activity grant",
       "translation_status": "pending",
-      "translation_origin": "reviewer_translation"
+      "translation_origin": "reviewer_translation",
+      "source_machine_translation_signals": [],
+      "target_machine_translation_signals": []
     },
     {
       "country": "ICELAND",
@@ -171,16 +177,20 @@
           "url": "https://www.akureyri.is/",
           "scope": "site",
           "status": "verified",
-          "review_note": "2027-01-01: indexed official homepage shows Icelandic navigation and content."
+          "review_note": "2027-01-01: indexed official homepage shows Icelandic navigation and content.",
+          "publication_type": "publisher_provided"
         },
         {
           "language": "en",
           "url": "https://www.akureyri.is/um-akureyri/en",
           "scope": "site",
           "status": "advertised",
-          "review_note": "2027-01-01: current indexed Icelandic homepage links to this URL with the label En. Destination could not be opened independently; neither service equivalence nor full English coverage is confirmed."
+          "review_note": "2027-01-01: current indexed Icelandic homepage links to this URL with the label En. Destination could not be opened independently; neither service equivalence nor full English coverage is confirmed.",
+          "publication_type": "unknown"
         }
-      ]
+      ],
+      "source_machine_translation_signals": [],
+      "target_machine_translation_signals": []
     },
     {
       "country": "ICELAND",
@@ -220,7 +230,9 @@
       "evidence_language": "is",
       "evidence_en": "Bus",
       "translation_status": "pending",
-      "translation_origin": "reviewer_translation"
+      "translation_origin": "reviewer_translation",
+      "source_machine_translation_signals": [],
+      "target_machine_translation_signals": []
     },
     {
       "country": "ICELAND",
@@ -260,7 +272,9 @@
       "evidence_language": "is",
       "evidence_en": "Older residents",
       "translation_status": "pending",
-      "translation_origin": "reviewer_translation"
+      "translation_origin": "reviewer_translation",
+      "source_machine_translation_signals": [],
+      "target_machine_translation_signals": []
     },
     {
       "country": "ICELAND",
@@ -299,7 +313,9 @@
       "evidence_language": "is",
       "evidence_en": "Job vacancies",
       "translation_status": "pending",
-      "translation_origin": "reviewer_translation"
+      "translation_origin": "reviewer_translation",
+      "source_machine_translation_signals": [],
+      "target_machine_translation_signals": []
     },
     {
       "country": "ICELAND",
@@ -339,7 +355,9 @@
       "evidence_language": "is",
       "evidence_en": "Preschool choice",
       "translation_status": "pending",
-      "translation_origin": "reviewer_translation"
+      "translation_origin": "reviewer_translation",
+      "source_machine_translation_signals": [],
+      "target_machine_translation_signals": []
     },
     {
       "country": "ICELAND",
@@ -378,7 +396,9 @@
       "evidence_language": "is",
       "evidence_en": "Starting primary school",
       "translation_status": "pending",
-      "translation_origin": "reviewer_translation"
+      "translation_origin": "reviewer_translation",
+      "source_machine_translation_signals": [],
+      "target_machine_translation_signals": []
     },
     {
       "country": "ICELAND",
@@ -417,7 +437,9 @@
       "evidence_language": "is",
       "evidence_en": "People with disabilities",
       "translation_status": "pending",
-      "translation_origin": "reviewer_translation"
+      "translation_origin": "reviewer_translation",
+      "source_machine_translation_signals": [],
+      "target_machine_translation_signals": []
     },
     {
       "country": "ICELAND",
@@ -456,7 +478,9 @@
       "evidence_language": "is",
       "evidence_en": "Financial assistance",
       "translation_status": "pending",
-      "translation_origin": "reviewer_translation"
+      "translation_origin": "reviewer_translation",
+      "source_machine_translation_signals": [],
+      "target_machine_translation_signals": []
     },
     {
       "country": "ICELAND",
@@ -496,7 +520,9 @@
       "evidence_language": "is",
       "evidence_en": "Social rental housing",
       "translation_status": "pending",
-      "translation_origin": "reviewer_translation"
+      "translation_origin": "reviewer_translation",
+      "source_machine_translation_signals": [],
+      "target_machine_translation_signals": []
     }
   ]
 }

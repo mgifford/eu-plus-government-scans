@@ -278,22 +278,46 @@ class DiscoveryTests(unittest.TestCase):
                 '<link rel="alternate" hreflang="pl" href="https://other.example.gov/pl">'
                 '<link rel="alternate" hreflang="x-default" href="/default">'
                 '<link rel="alternate" hreflang="fr" href="/fr?token=private">'
-                '<link rel="alternate" hreflang="bad language" href="/bad"></head>'
-                '<body><a href="/birth">Skrá fæðingu</a></body></html>'
+                '<link rel="alternate" hreflang="bad language" href="/bad">'
+                '<link rel="alternate" hreflang="fr" href="https://translate.google.com/"></head>'
+                '<body><a href="/birth">Skrá fæðingu</a>'
+                '<a href="https://translate.google.com/">Translate</a></body></html>'
             ))
         with httpx.Client(transport=httpx.MockTransport(handler)) as client, patch(
             "src.services.service_discovery.public_dns", return_value=True
         ), patch("src.services.service_discovery.time.sleep"):
             fetcher = PublicFetcher(client, {host})
-            rows = candidates_from_sources([Source(root, "ICELAND", "IS")], fetcher, 1, 1, set())
+            rows = candidates_from_sources([Source(root, "ICELAND", "IS")], fetcher, 1, 5, set())
             inspect_candidate(rows[0], fetcher, {})
+        self.assertEqual(len(rows), 1)
         row = rows[0]
         self.assertEqual(row["source_language"], "is")
+        self.assertEqual(row["source_machine_translation_signals"], ["google_translate_link"])
         expected = [{"language": "en-gb", "url": root + "en/service"},
                     {"language": "pl", "url": "https://other.example.gov/pl"}]
         self.assertEqual(row["source_language_alternates"], expected)
         self.assertEqual(row["target"]["language"], "is")
         self.assertEqual(row["target"]["language_alternates"], expected)
+
+    def test_machine_translation_controls_do_not_imply_language_versions(self) -> None:
+        """Observe known widget/link signals, never treat them as alternate publications."""
+        parser = LinkParser()
+        parser.feed(
+            '<html lang="is"><script src="//translate.google.com/translate_a/element.js"></script>'
+            '<script src="https://cdn.weglot.com/weglot.min.js"></script>'
+            '<a href="https://translate.google.com/?sl=is&amp;tl=en">Translate</a>'
+            '<script>fake <a href="https://translate.google.com">ignore</a></script>'
+            '<a href="https://translate.google.com.example.org/">Lookalike</a>'
+            '<div id="google_translate_element"></div></html>'
+        )
+        self.assertEqual(parser.translation_signals, {
+            "google_translate_link", "google_translate_widget", "third_party_translation_widget",
+        })
+        self.assertEqual(parser.language, "is")
+        self.assertEqual(parser.alternates("https://official.example.gov/"), [])
+        other = LinkParser()
+        other.feed('<a href="https://translate.google.com.example.org/">Lookalike</a>')
+        self.assertEqual(other.translation_signals, set())
 
     def test_translation_keeps_literal_evidence_and_requires_review(self) -> None:
         """A model suggestion is not official English or a reviewed translation."""
@@ -311,7 +335,8 @@ class DiscoveryTests(unittest.TestCase):
         row["translation_status"] = "reviewed"
         row["language_versions"] = [{
             "language": "en", "url": "https://services.example.gov/en/",
-            "scope": "site", "status": "advertised", "review_note": "English site link only.",
+            "scope": "site", "status": "advertised", "publication_type": "unknown",
+            "review_note": "English site link only.",
         }]
         row["official_english"] = {
             "url": "https://services.example.gov/en/birth",
@@ -323,6 +348,7 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(published["official_english"]["evidence"], "Register your newborn")
         self.assertEqual(published["translation_origin"], "model_translation")
         self.assertEqual(published["language_versions"][0]["scope"], "site")
+        self.assertEqual(published["language_versions"][0]["publication_type"], "unknown")
         row["translation_origin"] = "source_english"
         with self.assertRaises(ValueError):
             approved_rows(review, "ICELAND")
@@ -332,6 +358,7 @@ class DiscoveryTests(unittest.TestCase):
         row = dict(candidate(), source_title="Private name", anchor_text="Private name",
                    review_note="Private note", evidence="Private name", evidence_en="Private name",
                    source_language="is", evidence_language="is",
+                   source_machine_translation_signals=["google_translate_link", "Private name"],
                    target={"status": "redirect_host_not_allowed", "title": "Private name",
                            "headings": "Private name", "redirect_target": "https://other.example.gov/",
                            "redirect_chain": ["https://services.example.gov/birth"]})
@@ -343,6 +370,7 @@ class DiscoveryTests(unittest.TestCase):
         result = exported["candidates"][0]
         self.assertEqual(result["review_status"], "pending")
         self.assertEqual(result["evidence_language_suggestion"], "is")
+        self.assertEqual(result["source_machine_translation_signals"], ["google_translate_link"])
         self.assertEqual(result["target"]["redirect_target"], "https://other.example.gov/")
         self.assertNotIn("verified_public_url", result)
         self.assertEqual(approved_rows(exported, "ICELAND"), [])

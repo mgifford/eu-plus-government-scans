@@ -142,11 +142,47 @@ def language_alternates(values: Any) -> list[dict[str, str]]:
         if not isinstance(item, dict):
             continue
         tag, url = language_tag(item.get("language")), item.get("url")
-        if tag and isinstance(url, str) and safe_url(url) == url:
+        if (tag and isinstance(url, str) and safe_url(url) == url
+                and translation_signal("a", {"href": url}) is None):
             alternate = {"language": tag, "url": url}
             if alternate not in result:
                 result.append(alternate)
     return result
+
+
+MACHINE_TRANSLATION_SIGNALS = (
+    "google_translate_link", "google_translate_widget", "third_party_translation_widget",
+)
+
+
+def translation_signals(values: Any) -> list[str]:
+    """Accept only known observed translation-service hints, not language coverage."""
+    if not isinstance(values, list):
+        return []
+    return sorted({value for value in values if isinstance(value, str) and value in MACHINE_TRANSLATION_SIGNALS})
+
+
+def translation_signal(tag: str, attributes: dict[str, str | None]) -> str | None:
+    """Identify a few explicit translation controls without loading scripts or links."""
+    if attributes.get("id") in ("google_translate_element", "google-translate-element"):
+        return "google_translate_widget"
+    if tag not in ("a", "script", "iframe"):
+        return None
+    address = attributes.get("href" if tag == "a" else "src")
+    if not address:
+        return None
+    try:
+        parts = urlsplit(address)
+    except ValueError:
+        return None
+    if parts.hostname in ("translate.google.com", "translate.googleapis.com"):
+        if tag == "a":
+            return "google_translate_link"
+        if tag == "iframe" or parts.path.startswith("/translate_a/"):
+            return "google_translate_widget"
+    if tag == "script" and parts.hostname in ("cdn.weglot.com", "cdn.gtranslate.net"):
+        return "third_party_translation_widget"
+    return None
 
 
 class LinkParser(HTMLParser):
@@ -167,9 +203,12 @@ class LinkParser(HTMLParser):
         self._navigation = 0
         self.language: str | None = None
         self.raw_alternates: list[tuple[str, str]] = []
+        self.translation_signals: set[str] = set()
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         """Track anchors, titles and non-visible content."""
+        if not self._ignored and (signal := translation_signal(tag, dict(attrs))):
+            self.translation_signals.add(signal)
         if tag in ("script", "style", "template"):
             self._ignored += 1
         if self._ignored:
@@ -339,6 +378,7 @@ class PublicFetcher:
                     "headings": clean_text(" ".join(page.heading_parts), 900),
                     "password_field": page.password_field,
                     "language": page.language, "language_alternates": page.alternates(current),
+                    "machine_translation_signals": sorted(page.translation_signals),
                 }
             target = self.redirects.get(current)
             if not target or target in chain:
@@ -501,6 +541,8 @@ def _source_entries(source: Source, url: str, page: LinkParser,
     """Extract valid candidate links with context for ranking and review."""
     rows = []
     for href, label in page.links:
+        if translation_signal("a", {"href": href}):
+            continue
         target = safe_url(href, url)
         if not target or target == url or host_key(hostname(target)) in SOCIAL_HOSTS:
             continue
@@ -513,6 +555,7 @@ def _source_entries(source: Source, url: str, page: LinkParser,
             "anchor_text": label, "source_root_url": source.url,
             "source_depth": depth, "link_in_navigation": (href, label) not in page.content_links,
             "source_language": page.language, "source_language_alternates": page.alternates(url),
+            "source_machine_translation_signals": sorted(page.translation_signals),
         })
     return rows
 
@@ -736,6 +779,7 @@ def pending_export(review: dict[str, Any]) -> dict[str, Any]:
         clean_target = {
             "status": status, "language": language_tag(target.get("language")),
             "language_alternates": language_alternates(target.get("language_alternates")),
+            "machine_translation_signals": translation_signals(target.get("machine_translation_signals")),
         }
         for key in ("final_url", "redirect_target"):
             value = target.get(key)
@@ -753,6 +797,7 @@ def pending_export(review: dict[str, Any]) -> dict[str, Any]:
             "linked_url": linked, "target": clean_target, "review_status": "pending",
             "source_language": language_tag(row.get("source_language")),
             "source_language_alternates": language_alternates(row.get("source_language_alternates")),
+            "source_machine_translation_signals": translation_signals(row.get("source_machine_translation_signals")),
             "evidence_language_suggestion": language_tag(row.get("evidence_language")),
         }
         for key, allowed in (("site_type", SITE_TYPES), ("service_kind", SERVICE_KINDS),
@@ -794,6 +839,8 @@ def reviewed_language_metadata(row: dict[str, Any]) -> dict[str, Any]:
         "source_language_alternates": language_alternates(row.get("source_language_alternates")),
         "target_language": language_tag(target.get("language")),
         "target_language_alternates": language_alternates(target.get("language_alternates")),
+        "source_machine_translation_signals": translation_signals(row.get("source_machine_translation_signals")),
+        "target_machine_translation_signals": translation_signals(target.get("machine_translation_signals")),
         "evidence_language": language_tag(row.get("evidence_language")),
         "translation_status": "unknown",
         "translation_origin": None,
@@ -825,12 +872,15 @@ def reviewed_language_metadata(row: dict[str, Any]) -> dict[str, Any]:
             tag = language_tag(version.get("language"))
             url, note = version.get("url"), version.get("review_note")
             scope, status = version.get("scope"), version.get("status")
+            publication_type = version.get("publication_type", "unknown")
             if (not tag or not isinstance(url, str) or safe_url(url) != url
                     or scope not in ("site", "service") or status not in ("advertised", "verified")
+                    or publication_type not in ("publisher_provided", "machine_translation", "unknown")
                     or not isinstance(note, str) or not note.strip() or len(note) > 500):
                 raise ValueError("Language version requires scope, evidence and safe URL")
             result["language_versions"].append({
                 "language": tag, "url": url, "scope": scope, "status": status,
+                "publication_type": publication_type,
                 "review_note": clean_text(note, 500),
             })
     # A parallel official publication is independent evidence, not an AI translation.

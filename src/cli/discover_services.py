@@ -126,7 +126,7 @@ def replay_candidates(path: Path, country: str, limit: int) -> list[dict[str, An
                                         "source_url", "source_title", "anchor_text")}
         row.update(url=url, domain=hostname(url))
         for key in ("source_root_url", "source_depth", "link_in_navigation",
-                    "source_language", "source_language_alternates"):
+                    "source_language", "source_language_alternates", "source_machine_translation_signals"):
             if key in old:
                 row[key] = old[key]
         rows.append(row)

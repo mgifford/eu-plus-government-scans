@@ -141,11 +141,27 @@ Alternates are observed declarations, not fetched or verified translations.
 No language tag or alternate links does not prove a site is monolingual. The
 crawler never follows language alternate URLs just because they are declared.
 
+The crawler also records separate `source_machine_translation_signals` and
+`target_machine_translation_signals` for a few explicit Google Translate links
+and widgets and known third-party translation widget scripts. The detection is
+a bounded HTML observation; it neither runs nor tests the widget, follows its
+links, or enumerates languages. Empty signals do not prove absence. A widget's
+language menu is not evidence that the publisher maintains corresponding
+language versions; third-party tools may also support publisher-reviewed
+translations, so do not infer translation quality from a script alone.
+Known Google Translate links are not selected as service candidates or language
+alternates. Only verified, publisher-provided versions should count towards useful service
+language coverage. Do not cite browser- or widget-translated wording as official
+English; instead use reviewed translations with the original excerpt retained.
+
 A reviewer may additionally supply `language_versions` entries with
 `language`, `url`, `scope` (`site` or `service`), `status` (`advertised` or
-`verified`) and `review_note`. Record whether a language switcher only exposes a
-home page, whether the actual service was independently verified, or whether the
-offering is simply automated translation. Do not claim that every service on a
+`verified`), `publication_type` (`publisher_provided`, `machine_translation`,
+or `unknown`) and `review_note`. Publisher-provided means the organization
+publishes the text; it does not establish that a human translated it.
+Record whether a language switcher only exposes a home page or the actual service
+was independently verified. Do not count automated translation controls as
+published language coverage. Do not claim that every service on a
 multilingual domain is available in every language. For wording actually
 published in English by the responsible organization, a reviewer may supply
 `official_english` with its exact `url`, original English `evidence`, and
