@@ -1,6 +1,6 @@
 {
   "country_code": "IRELAND",
-  "total_relationships": 2239,
+  "total_relationships": 2240,
   "total_source_domains": 109,
   "top_source_domains": [
     {
@@ -211,7 +211,7 @@
     },
     {
       "domain": "googleapis.com",
-      "count": 1198
+      "count": 1200
     },
     {
       "domain": "instagram.com",
@@ -227,7 +227,7 @@
     },
     {
       "domain": "linkedin.com",
-      "count": 891
+      "count": 892
     },
     {
       "domain": "hse.ie",
@@ -291,7 +291,7 @@
     },
     {
       "domain": "gstatic.com",
-      "count": 323
+      "count": 324
     },
     {
       "domain": "cookiebot.com",
@@ -346,16 +346,16 @@
       "count": 224
     },
     {
+      "domain": "www.gov.ie",
+      "count": 218
+    },
+    {
       "domain": "galwaycity.ie",
       "count": 218
     },
     {
       "domain": "jquery.com",
       "count": 217
-    },
-    {
-      "domain": "www.gov.ie",
-      "count": 214
     },
     {
       "domain": "civiq.eu",
@@ -407,12 +407,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 1081,
+    "editorial_link": 1082,
     "form_destination": 143,
     "script_dependency": 431,
     "stylesheet_dependency": 311,
     "image_or_media_dependency": 203,
     "font_or_preload_dependency": 70
   },
-  "generated_at": "2026-12-27T22:43:53.859521+00:00"
+  "generated_at": "2027-01-01T00:01:17.465321+00:00"
 }

@@ -1,15 +1,15 @@
 {
   "country_code": "AUSTRIA",
-  "total_relationships": 2968,
+  "total_relationships": 2967,
   "total_source_domains": 38,
   "top_source_domains": [
     {
       "domain": "steiermark.at",
-      "count": 23493
+      "count": 23572
     },
     {
       "domain": "ooe.gv.at",
-      "count": 19834
+      "count": 19845
     },
     {
       "domain": "wien.gv.at",
@@ -88,12 +88,12 @@
       "count": 300
     },
     {
-      "domain": "fma.gv.at",
-      "count": 260
+      "domain": "bka.gv.at",
+      "count": 268
     },
     {
-      "domain": "bka.gv.at",
-      "count": 239
+      "domain": "fma.gv.at",
+      "count": 260
     },
     {
       "domain": "gesundheit.gv.at",
@@ -132,15 +132,15 @@
       "count": 90
     },
     {
+      "domain": "tiere-die-ins-leben-passen.at",
+      "count": 72
+    },
+    {
       "domain": "garsten.at",
       "count": 68
     },
     {
       "domain": "bmk.gv.at",
-      "count": 60
-    },
-    {
-      "domain": "tiere-die-ins-leben-passen.at",
       "count": 60
     },
     {
@@ -159,11 +159,11 @@
   "top_target_domains": [
     {
       "domain": "steiermark.at",
-      "count": 12747
+      "count": 12806
     },
     {
       "domain": "ooe.gv.at",
-      "count": 7290
+      "count": 7295
     },
     {
       "domain": "wien.gv.at",
@@ -191,7 +191,7 @@
     },
     {
       "domain": "gem2go.at",
-      "count": 1068
+      "count": 1069
     },
     {
       "domain": "datareporter.eu",
@@ -211,14 +211,14 @@
     },
     {
       "domain": "oesterreich.gv.at",
-      "count": 514
-    },
-    {
-      "domain": "ams.at",
-      "count": 480
+      "count": 518
     },
     {
       "domain": "bka.gv.at",
+      "count": 503
+    },
+    {
+      "domain": "ams.at",
       "count": 480
     },
     {
@@ -231,7 +231,7 @@
     },
     {
       "domain": "uwz.at",
-      "count": 368
+      "count": 374
     },
     {
       "domain": "kaernten.at",
@@ -259,7 +259,7 @@
     },
     {
       "domain": "land-oberoesterreich.gv.at",
-      "count": 300
+      "count": 301
     },
     {
       "domain": "bmi.gv.at",
@@ -283,19 +283,19 @@
     },
     {
       "domain": "wko.at",
-      "count": 236
+      "count": 237
     },
     {
       "domain": "bfvfb.at",
-      "count": 228
+      "count": 231
     },
     {
       "domain": "bfvff.at",
-      "count": 228
+      "count": 231
     },
     {
       "domain": "flickr.com",
-      "count": 217
+      "count": 220
     },
     {
       "domain": "dioezese-linz.at",
@@ -326,11 +326,11 @@
       "count": 160
     },
     {
-      "domain": "polizei.gv.at",
-      "count": 156
+      "domain": "fdisk.at",
+      "count": 159
     },
     {
-      "domain": "fdisk.at",
+      "domain": "polizei.gv.at",
       "count": 156
     },
     {
@@ -362,9 +362,9 @@
     "editorial_link": 1556,
     "form_destination": 292,
     "image_or_media_dependency": 342,
-    "script_dependency": 382,
+    "script_dependency": 381,
     "stylesheet_dependency": 355,
     "font_or_preload_dependency": 41
   },
-  "generated_at": "2026-12-26T13:19:41.223105+00:00"
+  "generated_at": "2026-12-31T14:46:15.623476+00:00"
 }

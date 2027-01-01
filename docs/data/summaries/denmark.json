@@ -165,7 +165,7 @@
     },
     {
       "domain": "aalborg.dk",
-      "count": 322
+      "count": 331
     },
     {
       "domain": "mssb.dk",
@@ -231,7 +231,7 @@
     },
     {
       "domain": "cookieinformation.com",
-      "count": 2623
+      "count": 2624
     },
     {
       "domain": "linkedin.com",
@@ -287,7 +287,7 @@
     },
     {
       "domain": "googleapis.com",
-      "count": 1081
+      "count": 1082
     },
     {
       "domain": "google.com",
@@ -414,5 +414,5 @@
     "stylesheet_dependency": 578,
     "font_or_preload_dependency": 123
   },
-  "generated_at": "2026-12-27T22:43:54.111105+00:00"
+  "generated_at": "2027-01-01T00:01:17.771340+00:00"
 }
