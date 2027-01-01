@@ -1,8 +1,8 @@
 {
   "version":"0.1-seed",
   "country":"Iceland",
-  "domain_count":74,
-  "page_count":145,
+  "domain_count":79,
+  "page_count":162,
   "domains":[
     {
       "canonical_domain":"abendingar.hafnarfjordur.is",
@@ -708,6 +708,46 @@
           "accessibility_score":"1",
           "best_practices_score":"0.96",
           "seo_score":"1"
+        },
+        {
+          "url":"https://island.is/en/apply-for-retirement-pension",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/new-disability-pensions",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/unemployment-benefits-application",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/name-giving",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/search-in-icelandic-names",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/gerd-og-skraning-husaleigusamninga",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/o/hve",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/o/hvest",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/o/hh/cancer-screening-coordination-center/breast-screening",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/registration-and-change-of-healthcare-centre",
+          "is_root_page":false
         }
       ]
     },
@@ -1198,6 +1238,10 @@
           "accessibility_score":"0.97",
           "best_practices_score":"0.96",
           "seo_score":"1"
+        },
+        {
+          "url":"https://reykjavik.is/en/after-school-centers",
+          "is_root_page":false
         }
       ]
     },
@@ -1931,6 +1975,10 @@
           "accessibility_score":"1",
           "best_practices_score":"0.96",
           "seo_score":"0.92"
+        },
+        {
+          "url":"https://www.skatturinn.is/english/individuals/",
+          "is_root_page":false
         }
       ]
     },
@@ -2063,6 +2111,76 @@
         {
           "url":"https://heradsdomstolar.is/",
           "is_root_page":true
+        }
+      ]
+    },
+    {
+      "canonical_domain":"www.112.is",
+      "subnational":[],
+      "source":"reviewed_service_discovery",
+      "source_url":"https://island.is/en/life-events/getting-sick",
+      "pages":[
+        {
+          "url":"https://www.112.is/en",
+          "is_root_page":false
+        }
+      ]
+    },
+    {
+      "canonical_domain":"www.heilsuvera.is",
+      "subnational":[],
+      "source":"reviewed_service_discovery",
+      "source_url":"https://island.is/en/life-events/getting-sick",
+      "pages":[
+        {
+          "url":"https://www.heilsuvera.is/",
+          "is_root_page":true
+        }
+      ]
+    },
+    {
+      "canonical_domain":"info.reykjavik.is",
+      "subnational":[
+        {
+          "code":"IS:reykjavik",
+          "name":"Reykjavík"
+        }
+      ],
+      "source":"reviewed_service_discovery",
+      "source_url":"https://reykjavik.is/en",
+      "pages":[
+        {
+          "url":"https://info.reykjavik.is/pl",
+          "is_root_page":false
+        }
+      ]
+    },
+    {
+      "canonical_domain":"hms.is",
+      "subnational":[],
+      "source":"reviewed_service_discovery",
+      "source_url":"https://island.is/en/life-events/renting",
+      "pages":[
+        {
+          "url":"https://hms.is/gogn-og-maelabord/maelabordleiguskra",
+          "is_root_page":false
+        }
+      ]
+    },
+    {
+      "canonical_domain":"borgarbokasafn.is",
+      "subnational":[
+        {
+          "code":"IS:reykjavik",
+          "name":"Reykjavík"
+        }
+      ],
+      "source":"reviewed_service_discovery",
+      "source_url":"https://reykjavik.is/en",
+      "pages":[
+        {
+          "url":"https://borgarbokasafn.is/en",
+          "is_root_page":false
         }
       ]
     }
