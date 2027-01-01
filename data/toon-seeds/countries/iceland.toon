@@ -1,8 +1,8 @@
 {
   "version":"0.1-seed",
   "country":"Iceland",
-  "domain_count":81,
-  "page_count":180,
+  "domain_count":77,
+  "page_count":174,
   "domains":[
     {
       "canonical_domain":"abendingar.hafnarfjordur.is",
@@ -647,35 +647,6 @@
           "url":"https://hagstofa.is/utgafur/frettasafn/laun-og-tekjur/tekjur-skattframtol-2024/",
           "is_root_page":false,
           "performance_score":"0.55",
-          "accessibility_score":"0.89",
-          "best_practices_score":"1",
-          "seo_score":"0.92"
-        }
-      ]
-    },
-    {
-      "canonical_domain":"innri.reykjavik.is",
-      "subnational":[],
-      "source_tabs":[
-        {
-          "sheet_id":"17q1p1BN0zg_9JIIVm7RJg9ldPymliQ-KaOk_SG8vb-Q",
-          "gid":"1056538025",
-          "url":"https://docs.google.com/spreadsheets/d/17q1p1BN0zg_9JIIVm7RJg9ldPymliQ-KaOk_SG8vb-Q/edit?gid=1056538025#gid=1056538025"
-        }
-      ],
-      "pages":[
-        {
-          "url":"https://innri.reykjavik.is/",
-          "is_root_page":true,
-          "performance_score":"0.79",
-          "accessibility_score":"0.89",
-          "best_practices_score":"1",
-          "seo_score":"0.92"
-        },
-        {
-          "url":"https://innri.reykjavik.is/is",
-          "is_root_page":false,
-          "performance_score":"0.86",
           "accessibility_score":"0.89",
           "best_practices_score":"1",
           "seo_score":"0.92"
@@ -1345,64 +1316,6 @@
       ]
     },
     {
-      "canonical_domain":"starfsmenn.akureyri.is",
-      "subnational":[],
-      "source_tabs":[
-        {
-          "sheet_id":"17q1p1BN0zg_9JIIVm7RJg9ldPymliQ-KaOk_SG8vb-Q",
-          "gid":"1056538025",
-          "url":"https://docs.google.com/spreadsheets/d/17q1p1BN0zg_9JIIVm7RJg9ldPymliQ-KaOk_SG8vb-Q/edit?gid=1056538025#gid=1056538025"
-        }
-      ],
-      "pages":[
-        {
-          "url":"https://starfsmenn.akureyri.is/",
-          "is_root_page":true,
-          "performance_score":"0.87",
-          "accessibility_score":"0.96",
-          "best_practices_score":"0.93",
-          "seo_score":"0.92"
-        },
-        {
-          "url":"https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/brekkuskoli-og-siduskoli-bestir-a-landinu-i-hjolad-i-vinnuna",
-          "is_root_page":false,
-          "performance_score":"0.71",
-          "accessibility_score":"0.86",
-          "best_practices_score":"0.89",
-          "seo_score":"0.92"
-        },
-        {
-          "url":"https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/urslit-norak-2025",
-          "is_root_page":false,
-          "performance_score":"0.39",
-          "accessibility_score":"0.92",
-          "best_practices_score":"0.93",
-          "seo_score":"0.92"
-        }
-      ]
-    },
-    {
-      "canonical_domain":"stimplun.gardabaer.is",
-      "subnational":[],
-      "source_tabs":[
-        {
-          "sheet_id":"17q1p1BN0zg_9JIIVm7RJg9ldPymliQ-KaOk_SG8vb-Q",
-          "gid":"1056538025",
-          "url":"https://docs.google.com/spreadsheets/d/17q1p1BN0zg_9JIIVm7RJg9ldPymliQ-KaOk_SG8vb-Q/edit?gid=1056538025#gid=1056538025"
-        }
-      ],
-      "pages":[
-        {
-          "url":"https://stimplun.gardabaer.is/",
-          "is_root_page":true,
-          "performance_score":"0.73",
-          "accessibility_score":"0.75",
-          "best_practices_score":"0.96",
-          "seo_score":"0.9"
-        }
-      ]
-    },
-    {
       "canonical_domain":"stund.gardabaer.is",
       "subnational":[],
       "source_tabs":[
@@ -1467,27 +1380,6 @@
           "url":"https://thjonustugatt.landlaeknir.is/",
           "is_root_page":true,
           "performance_score":"0.55",
-          "accessibility_score":"1",
-          "best_practices_score":"0.96",
-          "seo_score":"0.91"
-        }
-      ]
-    },
-    {
-      "canonical_domain":"thjonustugatt2.akureyri.is",
-      "subnational":[],
-      "source_tabs":[
-        {
-          "sheet_id":"17q1p1BN0zg_9JIIVm7RJg9ldPymliQ-KaOk_SG8vb-Q",
-          "gid":"1056538025",
-          "url":"https://docs.google.com/spreadsheets/d/17q1p1BN0zg_9JIIVm7RJg9ldPymliQ-KaOk_SG8vb-Q/edit?gid=1056538025#gid=1056538025"
-        }
-      ],
-      "pages":[
-        {
-          "url":"https://thjonustugatt2.akureyri.is/",
-          "is_root_page":true,
-          "performance_score":"0.56",
           "accessibility_score":"1",
           "best_practices_score":"0.96",
           "seo_score":"0.91"
@@ -1745,6 +1637,10 @@
         },
         {
           "url":"https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd",
+          "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/thatttaka-og-lydraedi/fyrirspurnir-og-abendingar",
           "is_root_page":false
         }
       ]

@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "kind": "inventory_audit",
+  "review_status": "reviewed",
+  "country": "ICELAND",
+  "created_at": "2027-01-01T17:29:54.089799+00:00",
+  "reviewed_on": "2027-01-01",
+  "source_proposal": "https://github.com/mgifford/eu-plus-government-scans/pull/185",
+  "source_commit": "15b65b661d5bea8decb53968b762729b6f58e31d",
+  "seed_base": "378ec51c2b3bc3763c0b7cfc5c0870dc8eda8d84",
+  "method": "Maintainer's local deterministic audit; AI-assisted review using independent indexed public and institutional sources. No direct live browser checks, authenticated tests, submitted forms or accessibility tests. Indexed evidence does not establish HTTP permanence. Maintainer approval of PR required.",
+  "audit_scope": {
+    "inventory_urls": 180,
+    "matched_urls": 14,
+    "offset": 0,
+    "limit": 25,
+    "selected_urls": 14,
+    "inspected_urls": 14,
+    "skipped_unsafe_urls": 0,
+    "next_offset": null,
+    "selected_hosts": [
+      "gamli.akureyri.is",
+      "innri.reykjavik.is",
+      "minarsidur.hafnarfjordur.is",
+      "minarsidur.mos.is",
+      "minarsidur.reykjavik.is",
+      "starfsmenn.akureyri.is",
+      "stimplun.gardabaer.is",
+      "thjonustugatt2.akureyri.is"
+    ]
+  },
+  "audit_summary": {
+    "unavailable_or_blocked": 9,
+    "public_html_observed": 5,
+    "internal_audience_hint": 3,
+    "authentication_path_redirect": 1,
+    "redirect_observed": 1
+  },
+  "counts": {
+    "before_domains": 81,
+    "before_urls": 180,
+    "removed_domains": 4,
+    "removed_urls": 7,
+    "added_domains": 0,
+    "added_urls": 1,
+    "after_domains": 77,
+    "after_urls": 174
+  },
+  "removed_urls": [
+    "https://innri.reykjavik.is/",
+    "https://innri.reykjavik.is/is",
+    "https://starfsmenn.akureyri.is/",
+    "https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/brekkuskoli-og-siduskoli-bestir-a-landinu-i-hjolad-i-vinnuna",
+    "https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/urslit-norak-2025",
+    "https://stimplun.gardabaer.is/",
+    "https://thjonustugatt2.akureyri.is/"
+  ],
+  "replacement_urls": [
+    "https://www.akureyri.is/thatttaka-og-lydraedi/fyrirspurnir-og-abendingar"
+  ],
+  "host_decisions": [
+    {
+      "domain": "starfsmenn.akureyri.is",
+      "decision": "remove",
+      "reason": "All three URLs fetched and flagged internal_audience_hint. The municipal handbook's editorial policy explicitly targets municipality staff; the two news URLs are employee-handbook news. Remove from resident-facing scan inventory, not from government's institutional domain map. Public employee accessibility remains relevant in a separate staff scope.",
+      "evidence": [
+        {
+          "source_url": "https://starfsmenn.akureyri.is/starfsmannahandbok/ritstjorn",
+          "evidence_language": "is",
+          "evidence": "til starfsmanna Akureyrarbæjar",
+          "evidence_en": "for employees of the Municipality of Akureyri",
+          "translation_origin": "reviewer_translation",
+          "verification": "indexed official editorial policy; not official English"
+        }
+      ]
+    },
+    {
+      "domain": "innri.reykjavik.is",
+      "decision": "remove",
+      "reason": "Both locally selected URLs were robots-unavailable or disallowed; that alone is not proof of an intranet. Iceland's government HR guidance identifies this exact hostname as the city's internal website Fróði; a 2026 municipal internal audit references a staff incident-reporting route on the same host. Exclude from resident-facing scan inventory; retain institutional record. No direct unauthenticated target content verified.",
+      "evidence": [
+        {
+          "source_url": "https://island.is/adstod/mannaudstorg/vinnutimi-og-vidvera/betri-vinnutimi",
+          "evidence_language": "is",
+          "evidence": "innri vef borgarinnar, Fróða (innri.reykjavik.is)",
+          "evidence_en": "the city's internal website, Fróði (innri.reykjavik.is)",
+          "translation_origin": "reviewer_translation",
+          "verification": "indexed government HR guidance; full fetch unavailable; not official English"
+        },
+        {
+          "source_url": "https://fundur.reykjavik.is/sites/default/files/agenda-items/13.10.2026_F%C3%A9lagsleg%20heima%C3%BEj%C3%B3nusta%E2%80%93Vinnusk%C3%BDrsla%20um%20innra%20eftirlit_Eftirfylgni_0.pdf#page=16",
+          "verification": "indexed municipal internal audit report references a staff incident-reporting route on the same host"
+        }
+      ]
+    },
+    {
+      "domain": "stimplun.gardabaer.is",
+      "decision": "remove",
+      "reason": "Local robots check did not establish redirect. Independently indexed redirect leads to Vinnustund employee time-clock interface rather than resident services. Do not follow it into the seed inventory. Staff timekeeping handbook corroborates purpose. No live HTTP status or permanence inferred.",
+      "observed_external_destination": "https://webpunch.vinnustund.is/gb/stimplun/",
+      "evidence": [
+        {
+          "source_url": "https://stimplun.gardabaer.is/",
+          "indexed_destination": "https://webpunch.vinnustund.is/gb/stimplun/",
+          "verification": "indexed redirect to Vinnustund keypad/time-clock UI; not a local redirect observation"
+        },
+        {
+          "source_url": "https://sunnuhvoll.is/sunnuhvoll/2021-2022/starfsmannahandb%C3%B3k.pdf#page=15",
+          "evidence_language": "is",
+          "evidence": "Starfsmenn skrá sig inn og út úr vinnu í gegnum stimpilkerfi vinnustunda.",
+          "evidence_en": "Employees clock in and out of work using the Vinnustund clocking system.",
+          "translation_origin": "reviewer_translation",
+          "verification": "indexed preschool staff handbook; not official English"
+        }
+      ]
+    },
+    {
+      "domain": "thjonustugatt2.akureyri.is",
+      "decision": "replace_with_public_entry",
+      "reason": "Local 302 authentication-path redirect and independent indexed login page corroborate access boundary. The official municipality's inquiries and feedback page directly links the portal and explicitly requires electronic ID. Replace the standalone authenticated scan target with that publicly accessible guidance page on an existing seeded hostname. This is a semantic replacement, not the HTTP redirect destination. Retain the authenticated dependency as evidence; the underlying services remain important.",
+      "replacement_url": "https://www.akureyri.is/thatttaka-og-lydraedi/fyrirspurnir-og-abendingar",
+      "replacement_scope": "Cross-cutting service access, not a particular life event; no artificial coverage tag.",
+      "evidence": [
+        {
+          "source_url": "https://www.akureyri.is/thatttaka-og-lydraedi/fyrirspurnir-og-abendingar",
+          "evidence_language": "is",
+          "evidence": "Til að nýta þjónustugáttina þarf að skrá sig inn með rafrænum skilríkjum.",
+          "evidence_en": "To use the service portal, you must sign in with electronic identification.",
+          "translation_origin": "reviewer_translation",
+          "verification": "indexed official municipal public guidance including direct link to portal; not official English"
+        },
+        {
+          "source_url": "https://thjonustugatt2.akureyri.is/",
+          "verification": "indexed redirect to login; query omitted; local audit observed HTTP 302 authentication-path hint"
+        }
+      ]
+    },
+    {
+      "domain": "gamli.akureyri.is",
+      "decision": "retest",
+      "reason": "All three local URLs returned HTTP 401. Municipality announces its new website at www.akureyri.is; an old hostname is likely redundant, but this batch does not establish permanent retirement or equivalent paths. Retain pending second independent check; no rewrite to home page based on status alone.",
+      "evidence": [
+        {
+          "source_url": "https://www.akureyri.is/vefur-akureyrarbaejar-tilnefndur-sem-vefur-arsins",
+          "verification": "indexed municipality announcement identifies the new website, not a confirmed retirement notice for gamli.akureyri.is"
+        }
+      ]
+    },
+    {
+      "domain": "minarsidur.hafnarfjordur.is",
+      "decision": "retest",
+      "reason": "Local robots check blocked observation. Indexed redirect to a holiday closure notice on the public municipal website may be temporary. Do not replace a resident service portal with a seasonal announcement. Retest after the holiday and verify current public entry point.",
+      "observed_external_destination": "https://hafnarfjordur.is/lokanir/",
+      "evidence": [
+        {
+          "source_url": "https://minarsidur.hafnarfjordur.is/",
+          "indexed_destination": "https://hafnarfjordur.is/lokanir/",
+          "verification": "indexed redirect only; seasonal notice; no permanence or functional equivalence established"
+        }
+      ]
+    },
+    {
+      "domain": "minarsidur.mos.is",
+      "decision": "retest",
+      "reason": "Local robots check blocked observation. Municipal construction guidance requires electronic ID for specific transactions; that is not proof this entire host lacks pre-authentication public content. Retain until exact target/access scope is verified.",
+      "evidence": [
+        {
+          "source_url": "https://mos.is/ibuar/framkvaemdir-og-skipulag/byggingarmal/",
+          "verification": "indexed municipal public construction guidance describes electronic ID sign-in; exact host access not established"
+        }
+      ]
+    },
+    {
+      "domain": "minarsidur.reykjavik.is",
+      "decision": "retain",
+      "reason": "Both existing targets returned HTML. The public bug-report page exposes a resident-facing form without a sign-in wall in indexed content, and the same host has a public service catalogue. Do not remove the whole host based on authentication for transactions. Retain both targets; consider the public catalogue in future discovery. No form submitted.",
+      "evidence": [
+        {
+          "source_url": "https://minarsidur.reykjavik.is/bug-report",
+          "evidence_language": "is",
+          "evidence": "Tilkynna tæknilegt vandamál",
+          "evidence_en": "Report a technical problem",
+          "translation_origin": "reviewer_translation",
+          "verification": "indexed public form and local fetched HTML; not official English"
+        },
+        {
+          "source_url": "https://minarsidur.reykjavik.is/is/services",
+          "verification": "indexed public catalogue with search and application links; not added in this audit batch"
+        },
+        {
+          "source_url": "https://www.reykjavik.is/minar-sidur",
+          "verification": "indexed official guidance on electronic identification and multilingual assistance"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "country": "ICELAND",
+      "domain": "gamli.akureyri.is",
+      "url": "https://gamli.akureyri.is/",
+      "target": {
+        "status": "http_401",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://gamli.akureyri.is/"
+        ]
+      },
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "review_status": "reviewed",
+      "audit_decision": "retest"
+    },
+    {
+      "country": "ICELAND",
+      "domain": "gamli.akureyri.is",
+      "url": "https://gamli.akureyri.is/is",
+      "target": {
+        "status": "http_401",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://gamli.akureyri.is/is"
+        ]
+      },
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "review_status": "reviewed",
+      "audit_decision": "retest"
+    },
+    {
+      "country": "ICELAND",
+      "domain": "gamli.akureyri.is",
+      "url": "https://gamli.akureyri.is/is/frettir",
+      "target": {
+        "status": "http_401",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://gamli.akureyri.is/is/frettir"
+        ]
+      },
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "review_status": "reviewed",
+      "audit_decision": "retest"
+    },
+    {
+      "country": "ICELAND",
+      "domain": "innri.reykjavik.is",
+      "url": "https://innri.reykjavik.is/",
+      "target": {
+        "status": "robots_unavailable_or_disallowed",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://innri.reykjavik.is/"
+        ]
+      },
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "review_status": "reviewed",
+      "audit_decision": "remove"
+    },
+    {
+      "country": "ICELAND",
+      "domain": "innri.reykjavik.is",
+      "url": "https://innri.reykjavik.is/is",
+      "target": {
+        "status": "robots_unavailable_or_disallowed",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://innri.reykjavik.is/is"
+        ]
+      },
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "review_status": "reviewed",
+      "audit_decision": "remove"
+    },
+    {
+      "country": "ICELAND",
+      "domain": "minarsidur.hafnarfjordur.is",
+      "url": "https://minarsidur.hafnarfjordur.is/",
+      "target": {
+        "status": "robots_unavailable_or_disallowed",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://minarsidur.hafnarfjordur.is/"
+        ]
+      },
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "review_status": "reviewed",
+      "audit_decision": "retest"
+    },
+    {
+      "country": "ICELAND",
+      "domain": "minarsidur.mos.is",
+      "url": "https://minarsidur.mos.is/",
+      "target": {
+        "status": "robots_unavailable_or_disallowed",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://minarsidur.mos.is/"
+        ]
+      },
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "review_status": "reviewed",
+      "audit_decision": "retest"
+    },
+    {
+      "country": "ICELAND",
+      "domain": "minarsidur.reykjavik.is",
+      "url": "https://minarsidur.reykjavik.is/",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://minarsidur.reykjavik.is/",
+        "redirect_chain": [
+          "https://minarsidur.reykjavik.is/"
+        ],
+        "password_field": false
+      },
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "review_status": "reviewed",
+      "audit_decision": "retain"
+    },
+    {
+      "country": "ICELAND",
+      "domain": "minarsidur.reykjavik.is",
+      "url": "https://minarsidur.reykjavik.is/bug-report",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://minarsidur.reykjavik.is/bug-report",
+        "redirect_chain": [
+          "https://minarsidur.reykjavik.is/bug-report"
+        ],
+        "password_field": false
+      },
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "review_status": "reviewed",
+      "audit_decision": "retain"
+    },
+    {
+      "country": "ICELAND",
+      "domain": "starfsmenn.akureyri.is",
+      "url": "https://starfsmenn.akureyri.is/",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [
+          "google_translate_widget"
+        ],
+        "final_url": "https://starfsmenn.akureyri.is/",
+        "redirect_chain": [
+          "https://starfsmenn.akureyri.is/"
+        ],
+        "password_field": false
+      },
+      "audit_signals": [
+        "internal_audience_hint",
+        "public_html_observed"
+      ],
+      "review_status": "reviewed",
+      "audit_decision": "remove"
+    },
+    {
+      "country": "ICELAND",
+      "domain": "starfsmenn.akureyri.is",
+      "url": "https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/brekkuskoli-og-siduskoli-bestir-a-landinu-i-hjolad-i-vinnuna",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [
+          "google_translate_widget"
+        ],
+        "final_url": "https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/brekkuskoli-og-siduskoli-bestir-a-landinu-i-hjolad-i-vinnuna",
+        "redirect_chain": [
+          "https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/brekkuskoli-og-siduskoli-bestir-a-landinu-i-hjolad-i-vinnuna"
+        ],
+        "password_field": false
+      },
+      "audit_signals": [
+        "internal_audience_hint",
+        "public_html_observed"
+      ],
+      "review_status": "reviewed",
+      "audit_decision": "remove"
+    },
+    {
+      "country": "ICELAND",
+      "domain": "starfsmenn.akureyri.is",
+      "url": "https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/urslit-norak-2025",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [
+          "google_translate_widget"
+        ],
+        "final_url": "https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/urslit-norak-2025",
+        "redirect_chain": [
+          "https://starfsmenn.akureyri.is/starfsmannahandbok/moya/news/urslit-norak-2025"
+        ],
+        "password_field": false
+      },
+      "audit_signals": [
+        "internal_audience_hint",
+        "public_html_observed"
+      ],
+      "review_status": "reviewed",
+      "audit_decision": "remove"
+    },
+    {
+      "country": "ICELAND",
+      "domain": "stimplun.gardabaer.is",
+      "url": "https://stimplun.gardabaer.is/",
+      "target": {
+        "status": "robots_unavailable_or_disallowed",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://stimplun.gardabaer.is/"
+        ]
+      },
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "review_status": "reviewed",
+      "audit_decision": "remove"
+    },
+    {
+      "country": "ICELAND",
+      "domain": "thjonustugatt2.akureyri.is",
+      "url": "https://thjonustugatt2.akureyri.is/",
+      "target": {
+        "status": "http_302",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://thjonustugatt2.akureyri.is/"
+        ],
+        "redirect_host_hint": "thjonustugatt2.akureyri.is",
+        "redirect_codes": [
+          302
+        ],
+        "redirect_auth_path_hint": true
+      },
+      "audit_signals": [
+        "authentication_path_redirect",
+        "redirect_observed",
+        "unavailable_or_blocked"
+      ],
+      "review_status": "reviewed",
+      "audit_decision": "replace_with_public_entry"
+    }
+  ],
+  "historical_preservation": "Original URLs, safe target observations and reasons retained here; original records and scores remain in Git history. No historical scan data edited. No coverage classifications invented for the general guidance page."
+}
