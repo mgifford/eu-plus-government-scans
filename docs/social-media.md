@@ -41,11 +41,11 @@ layout: page
 <p style="text-align:center;font-size:0.75em;margin:0.3rem 0 0;color:#555;font-style:italic;">Social media tier distribution</p>
 </div>
 
-_Stats as of 2027-01-01 08:35 UTC — last scan: 2027-01-01_
+_Stats as of 2027-01-01 15:41 UTC — last scan: 2027-01-01_
 
 **559** scan batches run
 
-**87,690** of **87,696** available pages scanned (**100.0%** coverage)
+**87,690** of **87,713** available pages scanned (**100.0%** coverage)
 **82,791** of **87,690** scanned pages were reachable (**94.4%**)
 
 **Legacy social media** (older, centralised platforms):
@@ -134,7 +134,7 @@ Countries ranked by **Digital Sovereignty Score**: the percentage of reachable p
 | Germany | 6,599 | 6,599 | 6,509 | 65.2% | 4,206 | 2,007 | 1,094 | 209 | 1,643 | 651 | 151 | 1,058 | 39 | 257 | 141 | 0 | 0 | 230 | Aug 2026 – Jan 2027 |
 | Greece | 1,752 | 1,752 | 1,663 | 66.7% | 1,108 | 552 | 205 | 70 | 502 | 134 | 15 | 344 | 1 | 2 | 0 | 0 | 0 | 3 | Aug 2026 – Dec 2026 |
 | Hungary | 392 | 392 | 386 | 56.5% | 216 | 168 | 29 | 0 | 159 | 15 | 21 | 96 | 2 | 0 | 0 | 0 | 0 | 2 | Aug 2026 – Dec 2026 |
-| Iceland | 145 | 145 | 143 | 71.3% | 102 | 41 | 8 | 6 | 41 | 7 | 6 | 14 | 0 | 0 | 0 | 0 | 0 | 0 | Aug 2026 – Dec 2026 |
+| Iceland | 145 | 162 | 143 | 71.3% | 102 | 41 | 8 | 6 | 41 | 7 | 6 | 14 | 0 | 0 | 0 | 0 | 0 | 0 | Aug 2026 – Dec 2026 |
 | Ireland | 536 | 536 | 505 | 45.1% | 228 | 256 | 162 | 42 | 231 | 113 | 20 | 168 | 0 | 21 | 18 | 0 | 0 | 3 | Aug 2026 – Dec 2026 |
 | Italy | 5,351 | 5,351 | 4,923 | 43.7% | 2,148 | 2,754 | 2,006 | 159 | 2,566 | 597 | 47 | 1,994 | 5 | 16 | 0 | 0 | 0 | 21 | Aug 2026 – Dec 2026 |
 | Latvia | 803 | 803 | 768 | 38.3% | 294 | 463 | 276 | 63 | 451 | 187 | 34 | 311 | 0 | 11 | 5 | 0 | 0 | 6 | Aug 2026 – Dec 2026 |
@@ -153,7 +153,7 @@ Countries ranked by **Digital Sovereignty Score**: the percentage of reachable p
 | Sweden | 1,702 | 1,702 | 1,633 | 61.7% | 1,006 | 609 | 82 | 22 | 506 | 419 | 27 | 214 | 1 | 17 | 17 | 0 | 0 | 1 | Aug 2026 – Dec 2026 |
 | Switzerland | 2,123 | 2,123 | 2,087 | 62.5% | 1,295 | 705 | 188 | 238 | 229 | 559 | 12 | 428 | 9 | 78 | 57 | 0 | 0 | 32 | Aug 2026 – Dec 2026 |
 | United Kingdom | 19,511 | 19,511 | 18,776 | 61.6% | 11,554 | 7,075 | 3,693 | 1,056 | 6,359 | 2,546 | 248 | 1,728 | 7 | 140 | 142 | 0 | 0 | 5 | Aug 2026 – Dec 2026 |
-| **Total** | **87,696** | **87,696** | **82,797** | **58.4%** | **48,223** | **33,263** | **13,712** | **4,018** | **29,902** | **10,990** | **1,740** | **14,085** | **138** | **1,173** | **915** | **0** | **0** | **500** | — |
+| **Total** | **87,696** | **87,713** | **82,797** | **58.4%** | **48,223** | **33,263** | **13,712** | **4,018** | **29,902** | **10,990** | **1,740** | **14,085** | **138** | **1,173** | **915** | **0** | **0** | **500** | — |
 
 > Hover or focus any non-zero country-table count to preview matching pages. Activate the number to keep the preview open. Full machine-readable data is available as the [social-media-data.json artifact (machine-readable JSON)](https://github.com/mgifford/eu-plus-government-scans/actions/workflows/generate-scan-progress.yml).
 

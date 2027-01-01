@@ -6,7 +6,7 @@ permalink: /domains/iceland.html
 
 [← Back to all countries](../domains.html)
 
-**74 domains** · **145 pages**
+**79 domains** · **162 pages**
 
 | Domain | Pages |
 |--------|-------|
@@ -17,6 +17,7 @@ permalink: /domains/iceland.html
 | `bifreidatolur.samgongustofa.is` | [Visit bifreidatolur.samgongustofa.is homepage](https://bifreidatolur.samgongustofa.is/), [Visit bifreidatolur.samgongustofa.is/index.html](https://bifreidatolur.samgongustofa.is/index.html) |
 | `bilastaedasjodur.reykjavik.is` | [Visit bilastaedasjodur.reykjavik.is homepage](https://bilastaedasjodur.reykjavik.is/) |
 | `bokasafn.kopavogur.is` | [Visit bokasafn.kopavogur.is homepage](https://bokasafn.kopavogur.is/), [Visit bokasafn.kopavogur.is/2025/07/14/metadsokn-i-midri-viku-i-barnadeildinni/](https://bokasafn.kopavogur.is/2025/07/14/metadsokn-i-midri-viku-i-barnadeildinni/), [Visit bokasafn.kopavogur.is/ungmennastarf/](https://bokasafn.kopavogur.is/ungmennastarf/) |
+| `borgarbokasafn.is` | [Visit borgarbokasafn.is/en](https://borgarbokasafn.is/en) |
 | `borgarvefsja.reykjavik.is` | [Visit borgarvefsja.reykjavik.is homepage](https://borgarvefsja.reykjavik.is/) |
 | `breidagerdisskoli.reykjavik.is` | [Visit breidagerdisskoli.reykjavik.is homepage](https://breidagerdisskoli.reykjavik.is/), [Visit breidagerdisskoli.reykjavik.is/en/breidagerdisskoli](https://breidagerdisskoli.reykjavik.is/en/breidagerdisskoli), [Visit breidagerdisskoli.reykjavik.is/starfsfolk](https://breidagerdisskoli.reykjavik.is/starfsfolk) |
 | `customs.is` | [Visit customs.is homepage](https://customs.is/) |
@@ -35,8 +36,10 @@ permalink: /domains/iceland.html
 | `hagaskoli.reykjavik.is` | [Visit hagaskoli.reykjavik.is homepage](https://hagaskoli.reykjavik.is/), [Visit hagaskoli.reykjavik.is/en/hagaskoli](https://hagaskoli.reykjavik.is/en/hagaskoli), [Visit hagaskoli.reykjavik.is/frettir/2025/skoladagatal-2025-2026-samthykkt](https://hagaskoli.reykjavik.is/frettir/2025/skoladagatal-2025-2026-samthykkt) |
 | `hagstofa.is` | [Visit hagstofa.is homepage](https://hagstofa.is/), [Visit hagstofa.is/utgafur/frettasafn/laun-og-tekjur/tekjur-skattframtol-2024/](https://hagstofa.is/utgafur/frettasafn/laun-og-tekjur/tekjur-skattframtol-2024/) |
 | `heradsdomstolar.is` | [Visit heradsdomstolar.is homepage](https://heradsdomstolar.is/) |
+| `hms.is` | [Visit hms.is/gogn-og-maelabord/maelabordleiguskra](https://hms.is/gogn-og-maelabord/maelabordleiguskra) |
+| `info.reykjavik.is` | [Visit info.reykjavik.is/pl](https://info.reykjavik.is/pl) |
 | `innri.reykjavik.is` | [Visit innri.reykjavik.is homepage](https://innri.reykjavik.is/), [Visit innri.reykjavik.is/is](https://innri.reykjavik.is/is) |
-| `island.is` | [Visit island.is homepage](https://island.is/), [Visit island.is/innskraning-umbod-og-adgangsstyring-a-island-is](https://island.is/innskraning-umbod-og-adgangsstyring-a-island-is) |
+| `island.is` | [Visit island.is homepage](https://island.is/), [Visit island.is/innskraning-umbod-og-adgangsstyring-a-island-is](https://island.is/innskraning-umbod-og-adgangsstyring-a-island-is), [Visit island.is/en/apply-for-retirement-pension](https://island.is/en/apply-for-retirement-pension) _(+9 more)_ |
 | `knattspyrna.keflavik.is` | [Visit knattspyrna.keflavik.is homepage](https://knattspyrna.keflavik.is/) |
 | `langholtsskoli.reykjavik.is` | [Visit langholtsskoli.reykjavik.is homepage](https://langholtsskoli.reykjavik.is/), [Visit langholtsskoli.reykjavik.is/en/langholtsskoli](https://langholtsskoli.reykjavik.is/en/langholtsskoli), [Visit langholtsskoli.reykjavik.is/frettir/2025/regnbogavottun-0](https://langholtsskoli.reykjavik.is/frettir/2025/regnbogavottun-0) |
 | `lukrgatt.reykjavik.is` | [Visit lukrgatt.reykjavik.is homepage](https://lukrgatt.reykjavik.is/) |
@@ -55,7 +58,7 @@ permalink: /domains/iceland.html
 | `px.hagstofa.is` | [Visit px.hagstofa.is homepage](https://px.hagstofa.is/), [Visit px.hagstofa.is/pxen/](https://px.hagstofa.is/pxen/) |
 | `rannsokn.hagstofa.is` | [Visit rannsokn.hagstofa.is homepage](https://rannsokn.hagstofa.is/) |
 | `rannsoknir.hagstofa.is` | [Visit rannsoknir.hagstofa.is homepage](https://rannsoknir.hagstofa.is/) |
-| `reykjavik.is` | [Visit reykjavik.is homepage](https://reykjavik.is/), [Visit reykjavik.is/heimsendur-matur](https://reykjavik.is/heimsendur-matur), [Visit reykjavik.is/minar-sidur](https://reykjavik.is/minar-sidur) |
+| `reykjavik.is` | [Visit reykjavik.is homepage](https://reykjavik.is/), [Visit reykjavik.is/heimsendur-matur](https://reykjavik.is/heimsendur-matur), [Visit reykjavik.is/minar-sidur](https://reykjavik.is/minar-sidur) _(+1 more)_ |
 | `salurinn.kopavogur.is` | [Visit salurinn.kopavogur.is homepage](https://salurinn.kopavogur.is/), [Visit salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/](https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/) |
 | `skjalasafn.reykjavik.is` | [Visit skjalasafn.reykjavik.is homepage](https://skjalasafn.reykjavik.is/), [Visit skjalasafn.reykjavik.is/fotoweb/archives/5000-A%C3%B0aluppdr%C3%A6ttir/](https://skjalasafn.reykjavik.is/fotoweb/archives/5000-A%C3%B0aluppdr%C3%A6ttir/) |
 | `starf.gardabaer.is` | [Visit starf.gardabaer.is homepage](https://starf.gardabaer.is/), [Visit starf.gardabaer.is/rcf3/Login.aspx](https://starf.gardabaer.is/rcf3/Login.aspx?action=login) |
@@ -72,15 +75,17 @@ permalink: /domains/iceland.html
 | `vefgatt.domstolar.is` | [Visit vefgatt.domstolar.is homepage](https://vefgatt.domstolar.is/), [Visit vefgatt.domstolar.is/web/](https://vefgatt.domstolar.is/web/) |
 | `vefkerfi.landlaeknir.is` | [Visit vefkerfi.landlaeknir.is homepage](https://vefkerfi.landlaeknir.is/), [Visit vefkerfi.landlaeknir.is/apex/f](https://vefkerfi.landlaeknir.is/apex/f?p=4550:1:4415932463740), [Visit vefkerfi.landlaeknir.is/apex/f](https://vefkerfi.landlaeknir.is/apex/f?p=4550:1:8744524346867) |
 | `vegasja.vegagerdin.is` | [Visit vegasja.vegagerdin.is homepage](https://vegasja.vegagerdin.is/), [Visit vegasja.vegagerdin.is/eng/](https://vegasja.vegagerdin.is/eng/) |
+| `www.112.is` | [Visit www.112.is/en](https://www.112.is/en) |
 | `www.akureyri.is` | [Visit www.akureyri.is homepage](https://www.akureyri.is/), [Visit www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur](https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur), [Visit www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad](https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad) |
 | `www.althingi.is` | [Visit www.althingi.is homepage](https://www.althingi.is/), [Visit www.althingi.is/alyktanir-althingis/](https://www.althingi.is/alyktanir-althingis/), [Visit www.althingi.is/utsendingar/](https://www.althingi.is/utsendingar/) |
 | `www.domstolar.is` | [Visit www.domstolar.is homepage](https://www.domstolar.is/), [Visit www.domstolar.is/domstolasyslan/um-domstolasysluna/](https://www.domstolar.is/domstolasyslan/um-domstolasysluna/), [Visit www.domstolar.is/domstolasyslan/um-domstolasysluna/frettir/frett/2025/06/04/Arsskyrsla-2024-er-komin-ut/](https://www.domstolar.is/domstolasyslan/um-domstolasysluna/frettir/frett/2025/06/04/Arsskyrsla-2024-er-komin-ut/) |
 | `www.forseti.is` | [Visit www.forseti.is homepage](https://www.forseti.is/), [Visit www.forseti.is/fr%C3%A9ttir/2025-07-05-heims%C3%B3kn-%C3%AD-s%C3%B3lheima/](https://www.forseti.is/fr%C3%A9ttir/2025-07-05-heims%C3%B3kn-%C3%AD-s%C3%B3lheima/) |
 | `www.gardabaer.is` | [Visit www.gardabaer.is homepage](https://www.gardabaer.is/), [Visit www.gardabaer.is/hafa-samband](https://www.gardabaer.is/hafa-samband) |
 | `www.hagstofa.is` | [Visit www.hagstofa.is homepage](https://www.hagstofa.is/), [Visit www.hagstofa.is/utgafur/frettasafn/laun-og-tekjur/tekjur-skattframtol-2024/](https://www.hagstofa.is/utgafur/frettasafn/laun-og-tekjur/tekjur-skattframtol-2024/) |
+| `www.heilsuvera.is` | [Visit www.heilsuvera.is homepage](https://www.heilsuvera.is/) |
 | `www.keflavik.is` | [Visit www.keflavik.is homepage](https://www.keflavik.is/), [Visit www.keflavik.is/upplysingar/stefnur/stefna-i-kynferdismalum](https://www.keflavik.is/upplysingar/stefnur/stefna-i-kynferdismalum) |
 | `www.kopavogur.is` | [Visit www.kopavogur.is homepage](https://www.kopavogur.is/), [Visit www.kopavogur.is/is](https://www.kopavogur.is/is) |
 | `www.lystigardur.akureyri.is` | [Visit www.lystigardur.akureyri.is homepage](https://www.lystigardur.akureyri.is/), [Visit www.lystigardur.akureyri.is/en](https://www.lystigardur.akureyri.is/en), [Visit www.lystigardur.akureyri.is/is/moya/adverts/3](https://www.lystigardur.akureyri.is/is/moya/adverts/3) |
-| `www.skatturinn.is` | [Visit www.skatturinn.is homepage](https://www.skatturinn.is/), [Visit www.skatturinn.is/um-rsk/skattadagatal](https://www.skatturinn.is/um-rsk/skattadagatal), [Visit www.skatturinn.is/vefkokur](https://www.skatturinn.is/vefkokur) |
+| `www.skatturinn.is` | [Visit www.skatturinn.is homepage](https://www.skatturinn.is/), [Visit www.skatturinn.is/um-rsk/skattadagatal](https://www.skatturinn.is/um-rsk/skattadagatal), [Visit www.skatturinn.is/vefkokur](https://www.skatturinn.is/vefkokur) _(+1 more)_ |
 | `www.stjornarradid.is` | [Visit www.stjornarradid.is homepage](https://www.stjornarradid.is/), [Visit www.stjornarradid.is/rikisstjorn/skipan-rikisstjornar/](https://www.stjornarradid.is/rikisstjorn/skipan-rikisstjornar/) |
 | `www.vegagerdin.is` | [Visit www.vegagerdin.is homepage](https://www.vegagerdin.is/), [Visit www.vegagerdin.is/vegagerdin/starfsemi/frettir/hagabraut-byggd-upp-og-klaedd](https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/hagabraut-byggd-upp-og-klaedd), [Visit www.vegagerdin.is/vegagerdin/starfsemi/frettir/slitlag-a-sidasta-kafla-grafningsvegar](https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/slitlag-a-sidasta-kafla-grafningsvegar) |

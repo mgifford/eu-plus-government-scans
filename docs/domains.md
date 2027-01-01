@@ -3,11 +3,11 @@ title: Government Domains
 layout: page
 ---
 
-_Generated: 2027-01-01 08:35 UTC_
+_Generated: 2027-01-01 15:42 UTC_
 
 This page lists all government domains tracked in the dataset, grouped by country. Data is sourced from the [TOON seed files](https://github.com/mgifford/eu-plus-government-scans/tree/main/data/toon-seeds/countries) in the repository. Each country's full domain list is on its own page to keep page size manageable.
 
-**32 countries** · **39,439 domains** · **87,696 pages**
+**32 countries** · **39,444 domains** · **87,713 pages**
 
 ## Countries
 
@@ -26,7 +26,7 @@ This page lists all government domains tracked in the dataset, grouped by countr
 | [Germany](domains/germany.html) | 2,991 | 6,599 |
 | [Greece](domains/greece.html) | 826 | 1,752 |
 | [Hungary](domains/hungary.html) | 179 | 392 |
-| [Iceland](domains/iceland.html) | 74 | 145 |
+| [Iceland](domains/iceland.html) | 79 | 162 |
 | [Ireland](domains/ireland.html) | 242 | 536 |
 | [Italy](domains/italy.html) | 2,584 | 5,351 |
 | [Latvia](domains/latvia.html) | 342 | 803 |
