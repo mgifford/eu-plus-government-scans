@@ -1,8 +1,8 @@
 {
   "version":"0.1-seed",
   "country":"Iceland",
-  "domain_count":77,
-  "page_count":174,
+  "domain_count":78,
+  "page_count":193,
   "domains":[
     {
       "canonical_domain":"abendingar.hafnarfjordur.is",
@@ -22,14 +22,6 @@
           "accessibility_score":"1",
           "best_practices_score":"0.96",
           "seo_score":"1"
-        },
-        {
-          "url":"https://abendingar.hafnarfjordur.is/user/login",
-          "is_root_page":false,
-          "performance_score":"0.92",
-          "accessibility_score":"1",
-          "best_practices_score":"1",
-          "seo_score":"0.69"
         }
       ]
     },
@@ -74,12 +66,8 @@
           "seo_score":"1"
         },
         {
-          "url":"https://arbaejarskoli.reykjavik.is/en/arbaejarskoli",
-          "is_root_page":false,
-          "performance_score":"0.73",
-          "accessibility_score":"0.96",
-          "best_practices_score":"1",
-          "seo_score":"0.92"
+          "url":"https://arbaejarskoli.reykjavik.is/en",
+          "is_root_page":false
         }
       ]
     },
@@ -232,20 +220,16 @@
           "seo_score":"1"
         },
         {
-          "url":"https://breidagerdisskoli.reykjavik.is/en/breidagerdisskoli",
-          "is_root_page":false,
-          "performance_score":"0.63",
-          "accessibility_score":"0.96",
-          "best_practices_score":"1",
-          "seo_score":"0.92"
-        },
-        {
           "url":"https://breidagerdisskoli.reykjavik.is/starfsfolk",
           "is_root_page":false,
           "performance_score":"0.6",
           "accessibility_score":"0.96",
           "best_practices_score":"1",
           "seo_score":"0.92"
+        },
+        {
+          "url":"https://breidagerdisskoli.reykjavik.is/en",
+          "is_root_page":false
         }
       ]
     },
@@ -269,20 +253,12 @@
           "seo_score":"1"
         },
         {
-          "url":"https://dalskoli.reykjavik.is/en/dalskoli",
-          "is_root_page":false,
-          "performance_score":"0.64",
-          "accessibility_score":"0.96",
-          "best_practices_score":"1",
-          "seo_score":"0.92"
+          "url":"https://dalskoli.reykjavik.is/en",
+          "is_root_page":false
         },
         {
-          "url":"https://dalskoli.reykjavik.is/frettir/2025/skolasetning-dalskola-2025",
-          "is_root_page":false,
-          "performance_score":"0.64",
-          "accessibility_score":"0.94",
-          "best_practices_score":"1",
-          "seo_score":"0.92"
+          "url":"https://dalskoli.reykjavik.is/frettir/2025/skolasetning-1",
+          "is_root_page":false
         }
       ]
     },
@@ -361,27 +337,6 @@
       ]
     },
     {
-      "canonical_domain":"fjarhagsadstod.reykjavik.is",
-      "subnational":[],
-      "source_tabs":[
-        {
-          "sheet_id":"17q1p1BN0zg_9JIIVm7RJg9ldPymliQ-KaOk_SG8vb-Q",
-          "gid":"1056538025",
-          "url":"https://docs.google.com/spreadsheets/d/17q1p1BN0zg_9JIIVm7RJg9ldPymliQ-KaOk_SG8vb-Q/edit?gid=1056538025#gid=1056538025"
-        }
-      ],
-      "pages":[
-        {
-          "url":"https://fjarhagsadstod.reykjavik.is/",
-          "is_root_page":true,
-          "performance_score":"0.79",
-          "accessibility_score":"0.92",
-          "best_practices_score":"1",
-          "seo_score":"1"
-        }
-      ]
-    },
-    {
       "canonical_domain":"foldaskoli.reykjavik.is",
       "subnational":[],
       "source_tabs":[
@@ -401,20 +356,16 @@
           "seo_score":"1"
         },
         {
-          "url":"https://foldaskoli.reykjavik.is/en/foldaskoli",
-          "is_root_page":false,
-          "performance_score":"0.65",
-          "accessibility_score":"0.96",
-          "best_practices_score":"1",
-          "seo_score":"0.92"
-        },
-        {
           "url":"https://foldaskoli.reykjavik.is/frettir/2025/verum-klar-fyrir-sumarid-stay-smart-summer",
           "is_root_page":false,
           "performance_score":"0.62",
           "accessibility_score":"0.95",
           "best_practices_score":"1",
           "seo_score":"1"
+        },
+        {
+          "url":"https://foldaskoli.reykjavik.is/en",
+          "is_root_page":false
         }
       ]
     },
@@ -607,20 +558,16 @@
           "seo_score":"1"
         },
         {
-          "url":"https://hagaskoli.reykjavik.is/en/hagaskoli",
-          "is_root_page":false,
-          "performance_score":"0.69",
-          "accessibility_score":"0.96",
-          "best_practices_score":"1",
-          "seo_score":"0.92"
-        },
-        {
           "url":"https://hagaskoli.reykjavik.is/frettir/2025/skoladagatal-2025-2026-samthykkt",
           "is_root_page":false,
           "performance_score":"0.59",
           "accessibility_score":"0.95",
           "best_practices_score":"1",
           "seo_score":"1"
+        },
+        {
+          "url":"https://hagaskoli.reykjavik.is/en",
+          "is_root_page":false
         }
       ]
     },
@@ -673,14 +620,6 @@
           "seo_score":"1"
         },
         {
-          "url":"https://island.is/innskraning-umbod-og-adgangsstyring-a-island-is",
-          "is_root_page":false,
-          "performance_score":"0.6",
-          "accessibility_score":"1",
-          "best_practices_score":"0.96",
-          "seo_score":"1"
-        },
-        {
           "url":"https://island.is/en/apply-for-retirement-pension",
           "is_root_page":false
         },
@@ -713,10 +652,6 @@
           "is_root_page":false
         },
         {
-          "url":"https://island.is/en/o/hh/cancer-screening-coordination-center/breast-screening",
-          "is_root_page":false
-        },
-        {
           "url":"https://island.is/en/registration-and-change-of-healthcare-centre",
           "is_root_page":false
         },
@@ -730,6 +665,38 @@
         },
         {
           "url":"https://island.is/en/check-if-you-need-residence-permit",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/flokkur/innflytjendamal",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/housing-benefits",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/o/landspitali",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/o/transport-authority",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/unemployment-benefits-application/right-to-unemployment-benefits",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/s/vinnumalastofnun/minar-sidur",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/breast-cancer-screening",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/s/stafraent-island/adstod",
           "is_root_page":false
         }
       ]
@@ -775,20 +742,16 @@
           "seo_score":"1"
         },
         {
-          "url":"https://langholtsskoli.reykjavik.is/en/langholtsskoli",
-          "is_root_page":false,
-          "performance_score":"0.65",
-          "accessibility_score":"0.96",
-          "best_practices_score":"1",
-          "seo_score":"0.92"
-        },
-        {
           "url":"https://langholtsskoli.reykjavik.is/frettir/2025/regnbogavottun-0",
           "is_root_page":false,
           "performance_score":"0.63",
           "accessibility_score":"0.95",
           "best_practices_score":"1",
           "seo_score":"1"
+        },
+        {
+          "url":"https://langholtsskoli.reykjavik.is/en",
+          "is_root_page":false
         }
       ]
     },
@@ -883,20 +846,16 @@
           "seo_score":"1"
         },
         {
-          "url":"https://melaskoli.reykjavik.is/en/melaskoli",
-          "is_root_page":false,
-          "performance_score":"0.64",
-          "accessibility_score":"0.96",
-          "best_practices_score":"1",
-          "seo_score":"0.92"
-        },
-        {
           "url":"https://melaskoli.reykjavik.is/frettir/2025/skolasetning-22-agust",
           "is_root_page":false,
           "performance_score":"0.58",
           "accessibility_score":"0.95",
           "best_practices_score":"1",
           "seo_score":"1"
+        },
+        {
+          "url":"https://melaskoli.reykjavik.is/en",
+          "is_root_page":false
         }
       ]
     },
@@ -1096,27 +1055,6 @@
       ]
     },
     {
-      "canonical_domain":"nyr.minarsidur.vinnumalastofnun.is",
-      "subnational":[],
-      "source_tabs":[
-        {
-          "sheet_id":"17q1p1BN0zg_9JIIVm7RJg9ldPymliQ-KaOk_SG8vb-Q",
-          "gid":"1056538025",
-          "url":"https://docs.google.com/spreadsheets/d/17q1p1BN0zg_9JIIVm7RJg9ldPymliQ-KaOk_SG8vb-Q/edit?gid=1056538025#gid=1056538025"
-        }
-      ],
-      "pages":[
-        {
-          "url":"https://nyr.minarsidur.vinnumalastofnun.is/",
-          "is_root_page":true,
-          "performance_score":"0.6",
-          "accessibility_score":"0.76",
-          "best_practices_score":"0.82",
-          "seo_score":"0.91"
-        }
-      ]
-    },
-    {
       "canonical_domain":"px.hagstofa.is",
       "subnational":[],
       "source_tabs":[
@@ -1224,6 +1162,46 @@
         },
         {
           "url":"https://reykjavik.is/en/after-school-centers",
+          "is_root_page":false
+        },
+        {
+          "url":"https://reykjavik.is/einelti-i-skola-og-fristundastarfi",
+          "is_root_page":false
+        },
+        {
+          "url":"https://reykjavik.is/skolahljomsveitir",
+          "is_root_page":false
+        },
+        {
+          "url":"https://reykjavik.is/grunnskolar",
+          "is_root_page":false
+        },
+        {
+          "url":"https://reykjavik.is/tungumalaver",
+          "is_root_page":false
+        },
+        {
+          "url":"https://reykjavik.is/felagsmidstodvar",
+          "is_root_page":false
+        },
+        {
+          "url":"https://reykjavik.is/born-unglingar-og-ungt-folk",
+          "is_root_page":false
+        },
+        {
+          "url":"https://reykjavik.is/en/data-protection-in-school-and-after-school-activities",
+          "is_root_page":false
+        },
+        {
+          "url":"https://reykjavik.is/atvinna-og-mannaudur",
+          "is_root_page":false
+        },
+        {
+          "url":"https://reykjavik.is/husnaedi",
+          "is_root_page":false
+        },
+        {
+          "url":"https://reykjavik.is/fjarhagsadstod",
           "is_root_page":false
         }
       ]
@@ -1362,27 +1340,6 @@
           "accessibility_score":"0.72",
           "best_practices_score":"0.96",
           "seo_score":"0.82"
-        }
-      ]
-    },
-    {
-      "canonical_domain":"thjonustugatt.landlaeknir.is",
-      "subnational":[],
-      "source_tabs":[
-        {
-          "sheet_id":"17q1p1BN0zg_9JIIVm7RJg9ldPymliQ-KaOk_SG8vb-Q",
-          "gid":"1056538025",
-          "url":"https://docs.google.com/spreadsheets/d/17q1p1BN0zg_9JIIVm7RJg9ldPymliQ-KaOk_SG8vb-Q/edit?gid=1056538025#gid=1056538025"
-        }
-      ],
-      "pages":[
-        {
-          "url":"https://thjonustugatt.landlaeknir.is/",
-          "is_root_page":true,
-          "performance_score":"0.55",
-          "accessibility_score":"1",
-          "best_practices_score":"0.96",
-          "seo_score":"0.91"
         }
       ]
     },
@@ -1939,6 +1896,10 @@
         {
           "url":"https://www.skatturinn.is/english/individuals/",
           "is_root_page":false
+        },
+        {
+          "url":"https://www.skatturinn.is/english/individuals/personal-tax-credit/personal-tax-credit",
+          "is_root_page":false
         }
       ]
     },
@@ -2112,6 +2073,10 @@
         {
           "url":"https://info.reykjavik.is/pl",
           "is_root_page":false
+        },
+        {
+          "url":"https://info.reykjavik.is/pl/srodowisko-i-transport",
+          "is_root_page":false
         }
       ]
     },
@@ -2141,6 +2106,10 @@
         {
           "url":"https://borgarbokasafn.is/en",
           "is_root_page":false
+        },
+        {
+          "url":"https://borgarbokasafn.is/en/book-your-home",
+          "is_root_page":false
         }
       ]
     },
@@ -2165,6 +2134,64 @@
         {
           "url":"https://loftgaedi.is/",
           "is_root_page":true
+        }
+      ]
+    },
+    {
+      "canonical_domain":"www.shs.is",
+      "subnational":[
+        {
+          "code":"IS:capital-region",
+          "name":"Capital region"
+        }
+      ],
+      "source":"reviewed_service_discovery",
+      "source_url":"https://arbaejarskoli.reykjavik.is/",
+      "pages":[
+        {
+          "url":"https://www.shs.is/almannavarnir/hvad-get-eg-gert/roskun-a-skolastarfi/",
+          "is_root_page":false
+        }
+      ]
+    },
+    {
+      "canonical_domain":"sjolag.is",
+      "subnational":[],
+      "source":"reviewed_service_discovery",
+      "source_url":"https://www.vegagerdin.is/",
+      "pages":[
+        {
+          "url":"https://sjolag.is/",
+          "is_root_page":true
+        }
+      ]
+    },
+    {
+      "canonical_domain":"umferdin.is",
+      "subnational":[],
+      "source":"reviewed_service_discovery",
+      "source_url":"https://www.vegagerdin.is/",
+      "pages":[
+        {
+          "url":"https://umferdin.is/",
+          "is_root_page":true
+        }
+      ]
+    },
+    {
+      "canonical_domain":"www.heilsugaeslan.is",
+      "subnational":[
+        {
+          "code":"IS:capital-region",
+          "name":"Capital region"
+        }
+      ],
+      "source":"reviewed_service_discovery",
+      "source_url":"https://island.is/en/registration-and-change-of-healthcare-centre",
+      "pages":[
+        {
+          "url":"https://www.heilsugaeslan.is/heilsugaeslustodvar/",
+          "is_root_page":false
         }
       ]
     }
