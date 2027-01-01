@@ -32,6 +32,7 @@ from src.services.service_discovery import (
     review_summary,
     inventory_review_coverage,
     promote,
+    pending_export,
     read_json,
     safe_url,
     write_json,
@@ -124,7 +125,8 @@ def replay_candidates(path: Path, country: str, limit: int) -> list[dict[str, An
         row = {key: old[key] for key in ("country", "jurisdiction", "subnational",
                                         "source_url", "source_title", "anchor_text")}
         row.update(url=url, domain=hostname(url))
-        for key in ("source_root_url", "source_depth", "link_in_navigation"):
+        for key in ("source_root_url", "source_depth", "link_in_navigation",
+                    "source_language", "source_language_alternates", "source_machine_translation_signals"):
             if key in old:
                 row[key] = old[key]
         rows.append(row)
@@ -294,6 +296,9 @@ def parse_args() -> argparse.Namespace:
     review = commands.add_parser("promote", help="Preview or apply one reviewed batch")
     review.add_argument("--review", type=Path, required=True)
     review.add_argument("--apply", action="store_true", help="Write local TOON changes; never push")
+    export = commands.add_parser("export", help="Export bounded pending proposals for a draft PR")
+    export.add_argument("--review", type=Path, required=True)
+    export.add_argument("--output", type=Path, required=True)
     report = commands.add_parser("report", help="Summarize current review decisions and suggested coverage")
     report.add_argument("--review", type=Path, required=True)
     return parser.parse_args()
@@ -307,6 +312,11 @@ def main() -> int:
             stage(args)
         elif args.command == "promote":
             apply_review(args)
+        elif args.command == "export":
+            if args.output.exists() or args.output.suffix != ".json":
+                raise ValueError("Choose a new JSON export path")
+            write_json(args.output, pending_export(read_json(args.review)))
+            print(f"Pending proposals written to {args.output}. Inspect URL paths before publishing; no seed changes.")
         else:
             report_review(args.review)
     except (OSError, ValueError, KeyError, TypeError, AttributeError, httpx.HTTPError):
