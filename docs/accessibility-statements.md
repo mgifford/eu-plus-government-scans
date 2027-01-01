@@ -5,11 +5,11 @@ layout: page
 
 <!-- ACCESSIBILITY_STATS_START -->
 
-_Stats as of 2027-01-01 16:43 UTC — last scan: 2027-01-01_
+_Stats as of 2027-01-01 17:27 UTC — last scan: 2027-01-01_
 
 **718** scan batches run
 
-**87,690** of **87,728** available pages scanned (**100.0%** coverage)
+**87,690** of **87,731** available pages scanned (**100.0%** coverage)
 **82,836** of **87,690** scanned pages were reachable (**94.5%**)
 **43,392** of **82,836** reachable pages have an accessibility statement (**52.4%**)
 **38,379** pages have the statement link in the footer (**88.4%** of pages with a statement)
@@ -39,7 +39,7 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 | Germany | 6,599 | 6,599 | 6,508 | 4,730 | 4,012 | 72.7% | Aug 2026 – Dec 2026 |
 | Greece | 1,752 | 1,752 | 1,666 | 479 | 332 | 28.8% | Aug 2026 – Dec 2026 |
 | Hungary | 392 | 392 | 381 | 76 | 63 | 19.9% | Aug 2026 – Dec 2026 |
-| Iceland | 145 | 177 | 143 | 15 | 5 | 10.5% | Aug 2026 – Dec 2026 |
+| Iceland | 145 | 180 | 143 | 15 | 5 | 10.5% | Aug 2026 – Dec 2026 |
 | Ireland | 536 | 536 | 511 | 276 | 257 | 54.0% | Aug 2026 – Dec 2026 |
 | Italy | 5,351 | 5,351 | 4,942 | 2,746 | 2,663 | 55.6% | Aug 2026 – Dec 2026 |
 | Latvia | 803 | 803 | 768 | 495 | 454 | 64.5% | Aug 2026 – Jan 2027 |
@@ -58,7 +58,7 @@ Each country entry in the JSON file includes page-level evidence for pages with 
 | Sweden | 1,702 | 1,702 | 1,633 | 979 | 894 | 60.0% | Aug 2026 – Dec 2026 |
 | Switzerland | 2,123 | 2,123 | 2,087 | 1,044 | 1,043 | 50.0% | Aug 2026 – Dec 2026 |
 | United Kingdom | 19,511 | 19,511 | 18,785 | 11,909 | 11,264 | 63.4% | Aug 2026 – Dec 2026 |
-| **Total** | **87,696** | **87,728** | **82,842** | **43,398** | **38,385** | **52.4%** | — |
+| **Total** | **87,696** | **87,731** | **82,842** | **43,398** | **38,385** | **52.4%** | — |
 
 > **Statement %** is the percentage of *reachable* pages that contain at least one link to an accessibility statement.
 
