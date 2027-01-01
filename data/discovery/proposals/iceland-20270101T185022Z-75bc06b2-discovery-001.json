@@ -1,0 +1,1048 @@
+{
+  "schema_version": 1,
+  "kind": "pending_service_discovery",
+  "country": "ICELAND",
+  "candidate_count": 37,
+  "candidates": [
+    {
+      "country": "ICELAND",
+      "url": "https://opni.lhi.is/",
+      "domain": "opni.lhi.is",
+      "source_url": "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/",
+      "linked_url": "https://opni.lhi.is/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is-is",
+      "source_language_alternates": [
+        {
+          "language": "is",
+          "url": "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/"
+        }
+      ],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.wpta.info/iceland/",
+      "domain": "www.wpta.info",
+      "source_url": "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/",
+      "linked_url": "https://www.wpta.info/iceland/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is-is",
+      "source_language_alternates": [
+        {
+          "language": "is",
+          "url": "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/"
+        }
+      ],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is-is",
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.112.is/en/emergency-telecommunicator",
+      "domain": "www.112.is",
+      "source_url": "https://www.112.is/en",
+      "linked_url": "https://www.112.is/en/emergency-telecommunicator",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "en",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "en",
+      "site_type": "public_information",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/atvinna-og-mannaudur",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi",
+      "linked_url": "https://www.akureyri.is/atvinna-og-mannaudur",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [
+        "employment"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://jobs.50skills.com/akureyri/4975",
+      "domain": "jobs.50skills.com",
+      "source_url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi",
+      "linked_url": "https://jobs.50skills.com/akureyri/4975",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_transaction",
+      "service_kind": "transaction",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "important",
+      "life_events": [
+        "employment"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.heimiliogskoli.is/",
+      "domain": "www.heimiliogskoli.is",
+      "source_url": "https://www.akureyri.is/skola-og-fristundastarf/grunnskolar/ad-byrja-i-grunnskola",
+      "linked_url": "https://www.heimiliogskoli.is/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "education"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://akureyri-www.vercel.app/velferd-og-samfelag/born-og-ungmenni/barna-og-fjolskylduthjonusta/farsaeld-barna",
+      "domain": "akureyri-www.vercel.app",
+      "source_url": "https://www.akureyri.is/skola-og-fristundastarf/grunnskolar/ad-byrja-i-grunnskola",
+      "linked_url": "https://akureyri-www.vercel.app/velferd-og-samfelag/born-og-ungmenni/barna-og-fjolskylduthjonusta/farsaeld-barna",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "important",
+      "life_events": [
+        "birth_parenthood"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/skola-og-fristundastarf",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/skola-og-fristundastarf/leikskolar/skolaval-leikskola",
+      "linked_url": "https://www.akureyri.is/skola-og-fristundastarf",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "municipality",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "education"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/utgafa-og-auglysingar/reglur-og-samthykktir/mannauds-og-kjaramal/mannrettindastefna-akureyrarbaejar-2023-2027",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/thatttaka-og-lydraedi/fyrirspurnir-og-abendingar",
+      "linked_url": "https://www.akureyri.is/utgafa-og-auglysingar/reglur-og-samthykktir/mannauds-og-kjaramal/mannrettindastefna-akureyrarbaejar-2023-2027",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "municipality",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "disability_care"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.hsn.is/",
+      "domain": "www.hsn.is",
+      "source_url": "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
+      "linked_url": "https://www.hsn.is/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "health"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.vma.is/",
+      "domain": "www.vma.is",
+      "source_url": "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
+      "linked_url": "https://www.vma.is/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "municipality",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "education"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.easypark.com/is-is/fyrirtaeki",
+      "domain": "www.easypark.com",
+      "source_url": "https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur",
+      "linked_url": "https://www.easypark.com/is-is/fyrirtaeki",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://parka.app/fyrirtaeki",
+      "domain": "parka.app",
+      "source_url": "https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur",
+      "linked_url": "https://parka.app/fyrirtaeki",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi/straeto",
+      "linked_url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "municipality",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "employment",
+        "health",
+        "moving_home"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/sorpilat",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad",
+      "linked_url": "https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/sorpilat",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "municipality",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barna-og-fjolskylduthjonusta",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barna-og-fjolskylduthjonusta",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "municipality",
+      "public_access": "unknown",
+      "priority": "important",
+      "life_events": [
+        "birth_parenthood"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://island.is/s/hsn/thjonusta-hja-hsn",
+      "domain": "island.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni",
+      "linked_url": "https://island.is/s/hsn/thjonusta-hja-hsn",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://transfer.signet.is/is/authed/companyload/akureyrarbaer",
+      "domain": "transfer.signet.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd",
+      "linked_url": "https://transfer.signet.is/is/authed/companyload/akureyrarbaer",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_transaction",
+      "service_kind": "transaction",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/stjornskipulag/rad-og-nefndir/onnur-rad-og-nefndir",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd",
+      "linked_url": "https://www.akureyri.is/stjornskipulag/rad-og-nefndir/onnur-rad-og-nefndir",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "disability_care",
+        "health"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/thatttaka-og-lydraedi/barnvaent-sveitarfelag",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/barnavernd-upplysingar-fyrir-born",
+      "linked_url": "https://www.akureyri.is/thatttaka-og-lydraedi/barnvaent-sveitarfelag",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/velferd-og-samfelag",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/tilkynning-til-barnaverndar",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.hlid.is/ad-flytja-inn/heilsuvernd-hjukrunarheimili/",
+      "domain": "www.hlid.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar",
+      "linked_url": "https://www.hlid.is/ad-flytja-inn/heilsuvernd-hjukrunarheimili/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_transaction",
+      "service_kind": "transaction",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "health"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://island.is/s/hsn/oldrunarthjonusta",
+      "domain": "island.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar",
+      "linked_url": "https://island.is/s/hsn/oldrunarthjonusta",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "government",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "health"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk/styrkir-vegna-nams-og-taekjakaupa-fatladra",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk/styrkir-vegna-nams-og-taekjakaupa-fatladra",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "municipality",
+      "public_access": "unknown",
+      "priority": "important",
+      "life_events": [
+        "education"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://outlook.office365.com/book/Rgjfmlefnumfatlara@akureyri.is/",
+      "domain": "outlook.office365.com",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk",
+      "linked_url": "https://outlook.office365.com/book/Rgjfmlefnumfatlara@akureyri.is/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_transaction",
+      "service_kind": "transaction",
+      "operator": "municipality",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "disability_care"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://outlook.office365.com/book/Rgjfhsnisfulltra@akureyri.is/",
+      "domain": "outlook.office365.com",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi",
+      "linked_url": "https://outlook.office365.com/book/Rgjfhsnisfulltra@akureyri.is/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_transaction",
+      "service_kind": "transaction",
+      "operator": "municipality",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "moving_home"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk/husnaedi-fyrir-fatlad-folk",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk/husnaedi-fyrir-fatlad-folk",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "disability_care"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/fjarhagsadstod",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://korfubolti.keflavik.is/yngri-flokkar/skraning-idkenda",
+      "domain": "korfubolti.keflavik.is",
+      "source_url": "https://www.keflavik.is/upplysingar/stefnur/stefna-i-kynferdismalum",
+      "linked_url": "https://korfubolti.keflavik.is/yngri-flokkar/skraning-idkenda",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_transaction",
+      "service_kind": "transaction",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "supplementary",
+      "life_events": [],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.abler.io/shop/sundradirb/sund/",
+      "domain": "www.abler.io",
+      "source_url": "https://www.keflavik.is/upplysingar/stefnur/stefna-i-kynferdismalum",
+      "linked_url": "https://www.abler.io/shop/sundradirb/sund/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "unrelated",
+      "service_kind": "transaction",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.lystigardur.akureyri.is/en/moya/adverts/9",
+      "domain": "www.lystigardur.akureyri.is",
+      "source_url": "https://www.lystigardur.akureyri.is/en",
+      "linked_url": "https://www.lystigardur.akureyri.is/en/moya/adverts/9",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "en",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.stjornarradid.is/verkefni/almannatryggingar-og-lifeyrir/",
+      "domain": "www.stjornarradid.is",
+      "source_url": "https://www.stjornarradid.is/rikisstjorn/skipan-rikisstjornar/",
+      "linked_url": "https://www.stjornarradid.is/verkefni/almannatryggingar-og-lifeyrir/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "government",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "retirement"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://island.is/stjornartidindi/nr/dbbac2a5-d328-4bc8-81f6-b636b7ebbd29",
+      "domain": "island.is",
+      "source_url": "https://www.stjornarradid.is/rikisstjorn/skipan-rikisstjornar/",
+      "linked_url": "https://island.is/stjornartidindi/nr/dbbac2a5-d328-4bc8-81f6-b636b7ebbd29",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://minarsidur.vegagerdin.is/",
+      "domain": "minarsidur.vegagerdin.is",
+      "source_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/hagabraut-byggd-upp-og-klaedd",
+      "linked_url": "https://minarsidur.vegagerdin.is/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [
+        {
+          "language": "en",
+          "url": "https://www.vegagerdin.is/en"
+        }
+      ],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://skuffan.is/gattir/vegagerdin/",
+      "domain": "skuffan.is",
+      "source_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/hagabraut-byggd-upp-og-klaedd",
+      "linked_url": "https://skuffan.is/gattir/vegagerdin/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [
+        {
+          "language": "en",
+          "url": "https://www.vegagerdin.is/en"
+        }
+      ],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "transaction",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://graenskref.is/",
+      "domain": "graenskref.is",
+      "source_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/slitlag-a-sidasta-kafla-grafningsvegar",
+      "linked_url": "https://graenskref.is/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [
+        {
+          "language": "en",
+          "url": "https://www.vegagerdin.is/en"
+        }
+      ],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "unknown",
+      "operator": "government",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [
+        "disability_care"
+      ],
+      "jurisdiction": "unknown"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.vegagerdin.is/ferdaupplysingar/varudarradstafanir-vegna-vedurs",
+      "domain": "www.vegagerdin.is",
+      "source_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/slitlag-a-sidasta-kafla-grafningsvegar",
+      "linked_url": "https://www.vegagerdin.is/ferdaupplysingar/varudarradstafanir-vegna-vedurs",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [
+        {
+          "language": "en",
+          "url": "https://www.vegagerdin.is/en"
+        }
+      ],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_transaction",
+      "service_kind": "transaction",
+      "operator": "government",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "emergency"
+      ],
+      "jurisdiction": "unknown"
+    }
+  ],
+  "source_observations": {},
+  "created_at": "2027-01-01T18:50:22.496737+00:00",
+  "model": "small",
+  "model_revision": "gpt-oss-20b-Q4_K_M",
+  "prompt_version": "life-events-v4"
+}
