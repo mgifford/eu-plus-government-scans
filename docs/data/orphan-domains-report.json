@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:30:06.272096+00:00",
+  "generated_at": "2027-01-01T14:39:12.704146+00:00",
   "description": "Orphan domain detection report. Compares seed domain inventory against relationship scan data to find domains not linked from any scanned government site.",
   "countries": {
     "Albania": {
@@ -613,18 +613,19 @@
       ]
     },
     "Iceland": {
-      "seed_count": 93,
+      "seed_count": 100,
       "active_count": 0,
-      "orphan_count": 93,
+      "orphan_count": 100,
       "active_rate": 0.0,
       "active_domains": [],
       "orphan_breakdown": {
         "subdomains": 2,
         "staging_test": 1,
         "likely_dead": 0,
-        "other": 90
+        "other": 97
       },
       "orphan_sample": [
+        "112.is",
         "abendingar.hafnarfjordur.is",
         "abendingar.reykjavik.is",
         "akureyri.is",
@@ -633,8 +634,7 @@
         "bifreidastaedasjodur.akureyri.is",
         "bifreidatolur.samgongustofa.is",
         "bilastaedasjodur.reykjavik.is",
-        "bokasafn.kopavogur.is",
-        "borgarvefsja.reykjavik.is"
+        "bokasafn.kopavogur.is"
       ],
       "staging_sample": [
         "foldaskoli.reykjavik.is"
