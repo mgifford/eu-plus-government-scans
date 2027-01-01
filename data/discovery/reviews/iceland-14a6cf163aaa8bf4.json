@@ -1,0 +1,87 @@
+{
+  "schema_version": 2,
+  "country": "ICELAND",
+  "model": "small",
+  "model_revision": "gpt-oss-20b-Q4_K_M",
+  "prompt_version": "life-events-v2",
+  "created_at": "2027-01-01T12:54:51.172457+00:00",
+  "candidates": [
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS",
+      "domain": "island.is",
+      "url": "https://island.is/en/life-events/renting",
+      "source_url": "https://island.is/en/category/housing",
+      "subnational": [],
+      "site_type": "public_information",
+      "life_events": [
+        "moving_home",
+        "financial_hardship"
+      ],
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "Renting Renting residential housing involves both rights and obligations. Here you can find information for tenants and landlords, as well as details on tenancy agreements and registration in the HMS Rent register. You will also find information about housing benefits. Life events",
+      "evidence": "You will also find information about housing benefits.",
+      "review_note": "AI-assisted review 2027-01-01; local target not_allowlisted. Official indexed content corroborated; direct live fetch not confirmed. Public guidance on housing rights, leases, rent registration and benefits; complements existing transaction and dashboard URLs. Already cited as a source in the inventory, but not a scan page.",
+      "operator": "government",
+      "public_access": "public",
+      "priority": "important",
+      "linked_url": "https://island.is/en/life-events/renting",
+      "target_status": "not_allowlisted",
+      "target_title": "Renting | Ísland.is",
+      "target_headings": ""
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS",
+      "domain": "island.is",
+      "url": "https://island.is/en/life-events/working",
+      "source_url": "https://island.is/en/category/finances-and-taxes",
+      "subnational": [],
+      "site_type": "public_information",
+      "life_events": [
+        "employment"
+      ],
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "Working in Iceland Starting a new job is a big step, whether it’s your first time or at a new workplace. Many of us begin our career at the municipalities’ youth work programs during the summer, where teenagers can earn their first paychecks doing light gardening and beautification work for their mu",
+      "evidence": "Starting a new job is a big step, whether it’s your first time or at a new workplace.",
+      "review_note": "AI-assisted review 2027-01-01; local target not_allowlisted. Official indexed content corroborated; direct live fetch not confirmed. Public employment guidance covering agreements, wages, working hours and pension rights. No login or form submission tested.",
+      "operator": "government",
+      "public_access": "public",
+      "priority": "important",
+      "linked_url": "https://island.is/en/life-events/working",
+      "target_status": "not_allowlisted",
+      "target_title": "Working in Iceland | Ísland.is",
+      "target_headings": ""
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS",
+      "domain": "island.is",
+      "url": "https://island.is/en/check-if-you-need-residence-permit",
+      "source_url": "https://island.is/en/category/immigrating-to-iceland",
+      "subnational": [],
+      "site_type": "public_information",
+      "life_events": [
+        "immigration",
+        "moving_home"
+      ],
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "Residence permits for parents and children who applied for international protection in Iceland before 1 August 2021",
+      "evidence": "Check if you need a residence permit in Iceland",
+      "review_note": "AI-assisted review 2027-01-01; local target not_allowlisted. Official indexed content corroborated; direct live fetch not confirmed. Reviewer substitution, not a redirect or LLM-discovered link. Original first-application deadline was 5 July 2023; renewal remains relevant to existing holders. The replacement is the current public Directorate of Immigration eligibility guide. No answers submitted.",
+      "operator": "government",
+      "public_access": "public",
+      "priority": "essential",
+      "linked_url": "https://island.is/en/permit-for-parents-and-children",
+      "target_status": "independently_reviewed",
+      "target_title": "Check if you need a residence permit in Iceland | Ísland.is",
+      "target_headings": ""
+    }
+  ]
+}

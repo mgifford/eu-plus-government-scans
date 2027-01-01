@@ -2,7 +2,7 @@
   "version":"0.1-seed",
   "country":"Iceland",
   "domain_count":79,
-  "page_count":162,
+  "page_count":165,
   "domains":[
     {
       "canonical_domain":"abendingar.hafnarfjordur.is",
@@ -747,6 +747,18 @@
         },
         {
           "url":"https://island.is/en/registration-and-change-of-healthcare-centre",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/life-events/renting",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/life-events/working",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/check-if-you-need-residence-permit",
           "is_root_page":false
         }
       ]
