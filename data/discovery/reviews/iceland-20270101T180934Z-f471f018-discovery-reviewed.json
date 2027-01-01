@@ -1,8 +1,22 @@
 {
-  "schema_version": 1,
-  "kind": "pending_service_discovery",
+  "schema_version": 2,
+  "kind": "service_discovery_review",
   "country": "ICELAND",
-  "candidate_count": 100,
+  "review_status": "reviewed_with_deferred_candidates",
+  "created_at": "2027-01-01T18:09:34.936438+00:00",
+  "reviewed_on": "2027-01-01",
+  "source_proposal": "https://github.com/mgifford/eu-plus-government-scans/pull/191",
+  "source_commit": "c5bc539314e763848168cff36195388153899180",
+  "source_session": "20270101T180934Z-f471f018",
+  "model": "small",
+  "model_revision": "gpt-oss-20b-Q4_K_M",
+  "prompt_version": "life-events-v4",
+  "method": "ChatGPT-assisted evaluation of all 100 sanitized suggestions; independent indexed official-page verification for selected URLs. Source anchors were not exported; original evidence is a short independently corroborated title/heading with target URL. English translations of non-English text are reviewer suggestions pending maintainer review, not official publisher English. Official English counterparts independently identified where available. No live target HTTP, form submission, authenticated transaction or accessibility test. Pending proposals remain eligible for future verification. Approval for seed addition is subject to maintainer review of this PR.",
+  "candidate_counts": {
+    "pending": 37,
+    "approved": 21,
+    "rejected": 42
+  },
   "candidates": [
     {
       "country": "ICELAND",
@@ -37,22 +51,52 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Independently indexed Icelandic counterpart of the selected publisher English page. Do not duplicate the service seed in this batch; preserve language comparison opportunity. Original and official English titles are recorded.",
+      "verified_public_url": false,
+      "evidence": "Persónuvernd í skóla- og frístundastarfi",
+      "evidence_language": "is",
+      "evidence_en": "Data protection in school and recreational activities",
+      "translation_origin": "reviewer_translation",
+      "translation_status": "pending",
+      "evidence_source_url": "https://reykjavik.is/personuvernd-i-skola-og-fristundastarfi",
+      "official_english": {
+        "url": "https://reykjavik.is/en/data-protection-in-school-and-after-school-activities",
+        "evidence": "Data protection in school and recreational activities",
+        "review_note": "Independent indexed publisher English counterpart, not an AI translation."
+      }
     },
     {
       "country": "ICELAND",
-      "url": "https://www.shs.is/almannavarnir/hvad-get-eg-gert/roskun-a-skolastarfi/",
+      "jurisdiction": "IS:capital-region",
       "domain": "www.shs.is",
+      "url": "https://www.shs.is/almannavarnir/hvad-get-eg-gert/roskun-a-skolastarfi/",
       "source_url": "https://arbaejarskoli.reykjavik.is/",
       "linked_url": "https://www.shs.is/almannavarnir/hvad-get-eg-gert/roskun-a-skolastarfi/",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [
+        {
+          "code": "IS:capital-region",
+          "name": "Capital region"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "education",
+        "emergency"
+      ],
+      "operator": "government",
+      "public_access": "public",
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Röskun á skólastarfi",
+      "evidence_language": "is",
+      "evidence_en": "Disruption to school operations",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -65,16 +109,14 @@
         }
       ],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "is",
-      "site_type": "public_information",
-      "service_kind": "guidance",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "supplementary",
-      "life_events": [
-        "education"
-      ],
-      "jurisdiction": "unknown"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Röskun á skólastarfi",
+        "language": "is"
+      },
+      "evidence_source_url": "https://www.shs.is/almannavarnir/hvad-get-eg-gert/roskun-a-skolastarfi/",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Capital-area fire and rescue authority provides civil-protection guidance about school disruption. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading."
     },
     {
       "country": "ICELAND",
@@ -105,7 +147,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Public library catalogue may be a commissioned service; independently verify public search and operator before adding.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -136,22 +180,40 @@
       "public_access": "unknown",
       "priority": "supplementary",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "E-library vendor; retain for service-dependency research, not a general commercial domain seed.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
-      "url": "https://reykjavik.is/einelti-i-skola-og-fristundastarfi",
+      "jurisdiction": "IS:reykjavik",
       "domain": "reykjavik.is",
+      "url": "https://reykjavik.is/einelti-i-skola-og-fristundastarfi",
       "source_url": "https://breidagerdisskoli.reykjavik.is/",
       "linked_url": "https://reykjavik.is/einelti-i-skola-og-fristundastarfi",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "education"
+      ],
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Einelti í skóla- og frístundastarfi",
+      "evidence_language": "is",
+      "evidence_en": "Bullying in school and recreational activities",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -164,16 +226,29 @@
         }
       ],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "is",
-      "site_type": "public_information",
-      "service_kind": "guidance",
-      "operator": "municipality",
-      "public_access": "unknown",
-      "priority": "essential",
-      "life_events": [
-        "education"
-      ],
-      "jurisdiction": "unknown"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Einelti í skóla- og frístundastarfi",
+        "language": "is"
+      },
+      "evidence_source_url": "https://reykjavik.is/einelti-i-skola-og-fristundastarfi",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Official guidance for families on identifying and reporting bullying in school and recreation. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading.",
+      "official_english": {
+        "url": "https://www.reykjavik.is/en/bullying-in-school-and-recreational-activities",
+        "evidence": "Bullying in school and recreational activities",
+        "review_note": "Independently indexed publisher-provided English page; no authentication tested."
+      },
+      "language_versions": [
+        {
+          "language": "en",
+          "url": "https://www.reykjavik.is/en/bullying-in-school-and-recreational-activities",
+          "scope": "service",
+          "status": "verified",
+          "publication_type": "publisher_provided",
+          "review_note": "Independent indexed official English page, not an automated translation widget."
+        }
+      ]
     },
     {
       "country": "ICELAND",
@@ -188,7 +263,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -210,7 +285,9 @@
       "life_events": [
         "education"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Sports club, commercial ticketing, shop or room hire; not a priority public-government life-event entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -247,22 +324,40 @@
       "life_events": [
         "education"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Hosted Google form/site; verify actual municipal workflow and public access before considering a service-specific path.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
-      "url": "https://reykjavik.is/skolahljomsveitir",
+      "jurisdiction": "IS:reykjavik",
       "domain": "reykjavik.is",
+      "url": "https://reykjavik.is/skolahljomsveitir",
       "source_url": "https://dalskoli.reykjavik.is/",
       "linked_url": "https://reykjavik.is/skolahljomsveitir",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "education"
+      ],
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "supplementary",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Skólahljómsveitir",
+      "evidence_language": "is",
+      "evidence_en": "School bands",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -275,16 +370,14 @@
         }
       ],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "is",
-      "site_type": "public_information",
-      "service_kind": "guidance",
-      "operator": "municipality",
-      "public_access": "unknown",
-      "priority": "essential",
-      "life_events": [
-        "education"
-      ],
-      "jurisdiction": "unknown"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Skólahljómsveitir",
+        "language": "is"
+      },
+      "evidence_source_url": "https://reykjavik.is/skolahljomsveitir",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Durable municipal music education service with an application link and information on fee assistance. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading."
     },
     {
       "country": "ICELAND",
@@ -299,7 +392,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -319,7 +412,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Statistical or administrative policy content, awards or certification; not direct resident service guidance for the proposed life event.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -334,7 +429,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -354,7 +449,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "News, event, archive or dated school content; not a durable life-event service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -369,7 +466,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": null,
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -382,7 +479,9 @@
       "life_events": [
         "education"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Statistical or administrative policy content, awards or certification; not direct resident service guidance for the proposed life event.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -397,7 +496,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": null,
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -410,7 +509,9 @@
       "life_events": [
         "turning_18"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Statistical or administrative policy content, awards or certification; not direct resident service guidance for the proposed life event.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -425,7 +526,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is-is",
       "source_language_alternates": [
         {
@@ -445,7 +546,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Social media, map lookup, newsletter or other third-party navigation; not an authoritative public-service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -460,7 +563,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is-is",
       "source_language_alternates": [
         {
@@ -480,7 +583,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "News, event, archive or dated school content; not a durable life-event service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -495,7 +600,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": null,
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -506,22 +611,40 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "News, event, archive or dated school content; not a durable life-event service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
-      "url": "https://reykjavik.is/grunnskolar",
+      "jurisdiction": "IS:reykjavik",
       "domain": "reykjavik.is",
+      "url": "https://reykjavik.is/grunnskolar",
       "source_url": "https://hagaskoli.reykjavik.is/",
       "linked_url": "https://reykjavik.is/grunnskolar",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "education"
+      ],
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Grunnskólar",
+      "evidence_language": "is",
+      "evidence_en": "Primary schools",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -534,16 +657,29 @@
         }
       ],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "is",
-      "site_type": "public_information",
-      "service_kind": "guidance",
-      "operator": "municipality",
-      "public_access": "unknown",
-      "priority": "essential",
-      "life_events": [
-        "education"
-      ],
-      "jurisdiction": "unknown"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Grunnskólar",
+        "language": "is"
+      },
+      "evidence_source_url": "https://reykjavik.is/grunnskolar",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Public compulsory school enrollment and school selection guidance, including an enrollment link. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading.",
+      "official_english": {
+        "url": "https://reykjavik.is/en/primary-schools",
+        "evidence": "Primary schools",
+        "review_note": "Independently indexed publisher-provided English page; no authentication tested."
+      },
+      "language_versions": [
+        {
+          "language": "en",
+          "url": "https://reykjavik.is/en/primary-schools",
+          "scope": "service",
+          "status": "verified",
+          "publication_type": "publisher_provided",
+          "review_note": "Independent indexed official English page, not an automated translation widget."
+        }
+      ]
     },
     {
       "country": "ICELAND",
@@ -558,7 +694,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -578,35 +714,47 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "News, event, archive or dated school content; not a durable life-event service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
-      "url": "https://island.is/flokkur/innflytjendamal",
+      "jurisdiction": "IS",
       "domain": "island.is",
+      "url": "https://island.is/flokkur/innflytjendamal",
       "source_url": "https://island.is/",
       "linked_url": "https://island.is/flokkur/innflytjendamal",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "immigration",
+        "identity"
+      ],
+      "operator": "government",
+      "public_access": "public",
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Innflytjendamál og áritanir",
+      "evidence_language": "is",
+      "evidence_en": "Immigration and visas",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation",
       "source_language": "is",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "is",
-      "site_type": "public_information",
-      "service_kind": "guidance",
-      "operator": "government",
-      "public_access": "unknown",
-      "priority": "essential",
-      "life_events": [
-        "immigration"
-      ],
-      "jurisdiction": "unknown"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Innflytjendamál og áritanir",
+        "language": "is"
+      },
+      "evidence_source_url": "https://island.is/flokkur/innflytjendamal",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Official national service gateway for visas, residence and work permits, protection and registration. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading."
     },
     {
       "country": "ICELAND",
@@ -635,7 +783,9 @@
         "disability_care",
         "health"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Legacy social-insurance host not independently opened; agency services increasingly use island.is. Do not infer redirect or ownership from link alone.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -650,7 +800,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -661,7 +811,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Sports club, commercial ticketing, shop or room hire; not a priority public-government life-event entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -676,7 +828,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -689,22 +841,41 @@
       "life_events": [
         "business"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Sports club, commercial ticketing, shop or room hire; not a priority public-government life-event entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
-      "url": "https://reykjavik.is/tungumalaver",
+      "jurisdiction": "IS:reykjavik",
       "domain": "reykjavik.is",
+      "url": "https://reykjavik.is/tungumalaver",
       "source_url": "https://langholtsskoli.reykjavik.is/",
       "linked_url": "https://reykjavik.is/tungumalaver",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "education",
+        "immigration"
+      ],
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Tungumálaver",
+      "evidence_language": "is",
+      "evidence_en": "Language Center",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -717,16 +888,29 @@
         }
       ],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "is",
-      "site_type": "public_information",
-      "service_kind": "guidance",
-      "operator": "municipality",
-      "public_access": "unknown",
-      "priority": "important",
-      "life_events": [
-        "education"
-      ],
-      "jurisdiction": "unknown"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Tungumálaver",
+        "language": "is"
+      },
+      "evidence_source_url": "https://reykjavik.is/tungumalaver",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Municipal language instruction and counseling for school children, also serving other municipalities. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading.",
+      "official_english": {
+        "url": "https://reykjavik.is/en/language-center",
+        "evidence": "Language Center",
+        "review_note": "Independently indexed publisher-provided English page; no authentication tested."
+      },
+      "language_versions": [
+        {
+          "language": "en",
+          "url": "https://reykjavik.is/en/language-center",
+          "scope": "service",
+          "status": "verified",
+          "publication_type": "publisher_provided",
+          "review_note": "Independent indexed official English page, not an automated translation widget."
+        }
+      ]
     },
     {
       "country": "ICELAND",
@@ -741,7 +925,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -761,7 +945,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "News, event, archive or dated school content; not a durable life-event service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -787,7 +973,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Proposed gas pollution route could not be verified; official meteorological content exists at other paths. Verify current safety service, not a guessed redirect.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -813,22 +1001,41 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Possible volcanic forecasting provider; verify public authority commissioning and current utility.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
-      "url": "https://reykjavik.is/felagsmidstodvar",
+      "jurisdiction": "IS:reykjavik",
       "domain": "reykjavik.is",
+      "url": "https://reykjavik.is/felagsmidstodvar",
       "source_url": "https://melaskoli.reykjavik.is/",
       "linked_url": "https://reykjavik.is/felagsmidstodvar",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "education",
+        "disability_care"
+      ],
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Félagsmiðstöðvar",
+      "evidence_language": "is",
+      "evidence_en": "Youth centers",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -841,16 +1048,14 @@
         }
       ],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "is",
-      "site_type": "public_information",
-      "service_kind": "directory",
-      "operator": "municipality",
-      "public_access": "unknown",
-      "priority": "important",
-      "life_events": [
-        "education"
-      ],
-      "jurisdiction": "unknown"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Félagsmiðstöðvar",
+        "language": "is"
+      },
+      "evidence_source_url": "https://reykjavik.is/felagsmidstodvar",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Youth support and recreational services, including adapted provision for children and teenagers with disabilities. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading."
     },
     {
       "country": "ICELAND",
@@ -865,7 +1070,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -885,7 +1090,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "News, event, archive or dated school content; not a durable life-event service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -900,7 +1107,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is-is",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -911,7 +1118,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "General tourism, exhibition or cultural promotion rather than priority resident life-event access.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -937,22 +1146,41 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Municipal archive may be useful for records; deferred behind higher-impact entry points.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
-      "url": "https://reykjavik.is/born-unglingar-og-ungt-folk",
+      "jurisdiction": "IS:reykjavik",
       "domain": "reykjavik.is",
+      "url": "https://reykjavik.is/born-unglingar-og-ungt-folk",
       "source_url": "https://reykjavik.is/",
       "linked_url": "https://reykjavik.is/born-unglingar-og-ungt-folk",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "birth_parenthood",
+        "education"
+      ],
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Börn, unglingar og ungt fólk",
+      "evidence_language": "is",
+      "evidence_en": "Children, adolescents and young people",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -965,16 +1193,14 @@
         }
       ],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "is",
-      "site_type": "directory",
-      "service_kind": "directory",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "essential",
-      "life_events": [
-        "education"
-      ],
-      "jurisdiction": "unknown"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Börn, unglingar og ungt fólk",
+        "language": "is"
+      },
+      "evidence_source_url": "https://reykjavik.is/born-unglingar-og-ungt-folk",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Family service gateway with childcare, preschool, school, welfare and child-protection information. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading."
     },
     {
       "country": "ICELAND",
@@ -989,7 +1215,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -1009,7 +1235,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "General tourism, exhibition or cultural promotion rather than priority resident life-event access.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1024,7 +1252,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is-is",
       "source_language_alternates": [
         {
@@ -1040,7 +1268,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Sports club, commercial ticketing, shop or room hire; not a priority public-government life-event entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1055,7 +1285,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is-is",
       "source_language_alternates": [
         {
@@ -1071,7 +1301,9 @@
       "public_access": "unknown",
       "priority": "supplementary",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Sports club, commercial ticketing, shop or room hire; not a priority public-government life-event entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1086,7 +1318,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "en",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -1097,7 +1329,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Statistical or administrative policy content, awards or certification; not direct resident service guidance for the proposed life event.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1112,7 +1346,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "en",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -1123,7 +1357,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Social media, map lookup, newsletter or other third-party navigation; not an authoritative public-service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1138,7 +1374,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -1151,7 +1387,9 @@
       "life_events": [
         "employment"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Verified official staff information, not a resident job application entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1166,7 +1404,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -1177,7 +1415,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "General tourism, exhibition or cultural promotion rather than priority resident life-event access.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1192,7 +1432,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -1212,7 +1452,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "News, event, archive or dated school content; not a durable life-event service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1247,7 +1489,9 @@
       "public_access": "unknown",
       "priority": "supplementary",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Public recreation may be valuable but lower priority than the core life-event services in this batch.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1262,7 +1506,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -1273,7 +1517,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Sports club, commercial ticketing, shop or room hire; not a priority public-government life-event entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1288,7 +1534,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -1299,7 +1545,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Sports club, commercial ticketing, shop or room hire; not a priority public-government life-event entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1314,7 +1562,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -1330,7 +1578,9 @@
       "public_access": "unknown",
       "priority": "supplementary",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Statistical or administrative policy content, awards or certification; not direct resident service guidance for the proposed life event.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1361,7 +1611,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Municipal mapping vendor; retain as a possible commissioned dependency, not an unverified independent government domain.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1376,7 +1628,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -1387,7 +1639,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "News, event, archive or dated school content; not a durable life-event service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1402,7 +1656,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -1413,7 +1667,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "News, event, archive or dated school content; not a durable life-event service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1439,59 +1695,109 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Local permanent redirect points to this hostname but homepage could not be independently opened; retain old seed until actual destination verified.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
-      "url": "https://sjolag.is/",
+      "jurisdiction": "IS",
       "domain": "sjolag.is",
+      "url": "https://sjolag.is/",
       "source_url": "https://www.vegagerdin.is/",
       "linked_url": "https://sjolag.is/",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "driving_transport",
+        "emergency"
+      ],
+      "operator": "government",
+      "public_access": "public",
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Sjólag",
+      "evidence_language": "is",
+      "evidence_en": "Sea conditions",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation",
       "source_language": "is",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "is",
-      "site_type": "public_information",
-      "service_kind": "guidance",
-      "operator": "government",
-      "public_access": "unknown",
-      "priority": "essential",
-      "life_events": [],
-      "jurisdiction": "unknown"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Sjólag",
+        "language": "is"
+      },
+      "evidence_source_url": "https://sjolag.is/",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Road and Coastal Administration linked marine conditions, wave and tide information for safe travel; public interface indexed, live forecasts not tested. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading.",
+      "advertised_site_languages": [
+        "is",
+        "en"
+      ],
+      "language_advertisement_note": "Indexed site language selector displays Icelandic and English; individual alternate routes not verified."
     },
     {
       "country": "ICELAND",
-      "url": "https://umferdin.is/",
+      "jurisdiction": "IS",
       "domain": "umferdin.is",
+      "url": "https://umferdin.is/",
       "source_url": "https://www.vegagerdin.is/",
       "linked_url": "https://umferdin.is/",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "driving_transport",
+        "emergency"
+      ],
+      "operator": "government",
+      "public_access": "public",
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Umferðin",
+      "evidence_language": "is",
+      "evidence_en": "Traffic and road conditions",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation",
       "source_language": "is",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "is",
-      "site_type": "public_information",
-      "service_kind": "guidance",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "important",
-      "life_events": [],
-      "jurisdiction": "unknown"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Umferðin",
+        "language": "is"
+      },
+      "evidence_source_url": "https://umferdin.is/",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Road and Coastal Administration public traffic alerts, road and weather information; official agency also identifies the English version. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading.",
+      "advertised_site_languages": [
+        "is",
+        "en",
+        "pl"
+      ],
+      "language_versions": [
+        {
+          "language": "en",
+          "url": "https://umferdin.is/en",
+          "scope": "site",
+          "status": "advertised",
+          "publication_type": "publisher_provided",
+          "review_note": "Official road authority launch announcement names this English URL; not independently opened."
+        }
+      ],
+      "language_advertisement_note": "Indexed site language selector advertises Icelandic, English and Polish; Polish route not verified.",
+      "additional_evidence_urls": [
+        "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/irca-has-launched-a-new-website"
+      ]
     },
     {
       "country": "ICELAND",
@@ -1522,7 +1828,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Museum entry; ownership and public-service priority not independently established.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1537,7 +1845,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is-is",
       "source_language_alternates": [
         {
@@ -1553,7 +1861,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Social media, map lookup, newsletter or other third-party navigation; not an authoritative public-service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1584,7 +1894,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Library catalogue interface; verify functionality and operator before adding.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1599,7 +1911,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is-is",
       "source_language_alternates": [
         {
@@ -1617,36 +1929,52 @@
       "life_events": [
         "disability_care"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Cookie policy is not disability care; it does not belong in this life-event service expansion.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
-      "url": "https://borgarbokasafn.is/en/book-your-home",
+      "jurisdiction": "IS:reykjavik",
       "domain": "borgarbokasafn.is",
+      "url": "https://borgarbokasafn.is/en/book-your-home",
       "source_url": "https://borgarbokasafn.is/en",
       "linked_url": "https://borgarbokasafn.is/en/book-your-home",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "disability_care",
+        "retirement"
+      ],
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Book to Your Home",
+      "evidence_language": "en",
+      "evidence_en": "Book to Your Home",
+      "translation_status": "reviewed",
+      "translation_origin": "source_english",
       "source_language": "en",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "en",
-      "site_type": "public_transaction",
-      "service_kind": "transaction",
-      "operator": "municipality",
-      "public_access": "unknown",
-      "priority": "important",
-      "life_events": [
-        "disability_care",
-        "health"
-      ],
-      "jurisdiction": "IS:reykjavik"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Book to Your Home",
+        "language": "en"
+      },
+      "evidence_source_url": "https://borgarbokasafn.is/en/book-your-home",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "City library home delivery for people who have difficulty visiting, including older and disabled residents; public service guidance. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading."
     },
     {
       "country": "ICELAND",
@@ -1672,7 +2000,9 @@
       "public_access": "unknown",
       "priority": "important",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Library search/vendor dependency; verify exact public service scope before adding.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1707,7 +2037,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Potential local school/youth/cultural service or secondary navigation. Defer pending exact target and resident-impact verification; do not exclude automatically.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1744,7 +2076,9 @@
       "life_events": [
         "education"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Potential local school/youth/cultural service or secondary navigation. Defer pending exact target and resident-impact verification; do not exclude automatically.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1779,7 +2113,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Public health parenting article was retrieved; defer because it is a specific advice article rather than the main health service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1816,7 +2152,9 @@
       "life_events": [
         "disability_care"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Potential local school/youth/cultural service or secondary navigation. Defer pending exact target and resident-impact verification; do not exclude automatically.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1831,7 +2169,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": null,
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -1844,7 +2182,9 @@
       "life_events": [
         "education"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Statistical or administrative policy content, awards or certification; not direct resident service guidance for the proposed life event.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1859,7 +2199,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": null,
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -1870,7 +2210,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Statistical or administrative policy content, awards or certification; not direct resident service guidance for the proposed life event.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1885,7 +2227,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is-is",
       "source_language_alternates": [
         {
@@ -1901,7 +2243,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "General tourism, exhibition or cultural promotion rather than priority resident life-event access.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1916,7 +2260,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is-is",
       "source_language_alternates": [
         {
@@ -1932,7 +2276,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "News, event, archive or dated school content; not a durable life-event service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1947,7 +2293,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": null,
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -1958,7 +2304,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "News, event, archive or dated school content; not a durable life-event service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -1973,7 +2321,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -1995,7 +2343,9 @@
       "life_events": [
         "education"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "News, event, archive or dated school content; not a durable life-event service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2030,22 +2380,41 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Potential local school/youth/cultural service or secondary navigation. Defer pending exact target and resident-impact verification; do not exclude automatically.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
-      "url": "https://info.reykjavik.is/pl/srodowisko-i-transport",
+      "jurisdiction": "IS:reykjavik",
       "domain": "info.reykjavik.is",
+      "url": "https://info.reykjavik.is/pl/srodowisko-i-transport",
       "source_url": "https://info.reykjavik.is/pl",
       "linked_url": "https://info.reykjavik.is/pl/srodowisko-i-transport",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "driving_transport",
+        "moving_home"
+      ],
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Środowisko i transport",
+      "evidence_language": "pl",
+      "evidence_en": "Environment and transport",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation",
       "source_language": "pl",
       "source_language_alternates": [
         {
@@ -2054,14 +2423,20 @@
         }
       ],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "jurisdiction": "IS:reykjavik"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Środowisko i transport",
+        "language": "pl"
+      },
+      "evidence_source_url": "https://info.reykjavik.is/pl/srodowisko-i-transport",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Publisher-hosted Polish resident information about waste collection, transport, sanitation and practical municipal services. Distinct linguistic access, not an automatic translate button. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading.",
+      "advertised_site_languages": [
+        "pl",
+        "is",
+        "en"
+      ],
+      "language_advertisement_note": "Polish page is directly published; navigation links to the Icelandic and English municipal sites, not proof of equivalent service translations."
     },
     {
       "country": "ICELAND",
@@ -2076,7 +2451,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "pl",
       "source_language_alternates": [
         {
@@ -2092,7 +2467,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "General tourism, exhibition or cultural promotion rather than priority resident life-event access.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2120,7 +2497,9 @@
       "life_events": [
         "retirement"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Question found on existing retirement page; exact FAQ URL could not be independently verified.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2148,7 +2527,9 @@
       "life_events": [
         "retirement"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Legacy English social-insurance site not independently opened. Do not substitute status page or assume redirect.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2176,7 +2557,9 @@
       "life_events": [
         "immigration"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Legacy immigration site not independently opened; current official immigration gateway selected separately.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2191,7 +2574,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "en",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -2204,7 +2587,9 @@
       "life_events": [
         "immigration"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Social media, map lookup, newsletter or other third-party navigation; not an authoritative public-service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2232,7 +2617,9 @@
       "life_events": [
         "moving_home"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Tenant organization is a potentially useful non-government dependency, not verified public authority.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2260,7 +2647,9 @@
       "life_events": [
         "moving_home"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Housing/lease FAQ exact route unavailable; underlying housing benefit service verified and included.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2288,35 +2677,50 @@
       "life_events": [
         "moving_home"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Tenant organization; verify role as an external service dependency, not a public authority by default.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
-      "url": "https://island.is/en/housing-benefits",
+      "jurisdiction": "IS",
       "domain": "island.is",
+      "url": "https://island.is/en/housing-benefits",
       "source_url": "https://island.is/en/life-events/renting",
       "linked_url": "https://island.is/en/housing-benefits",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "moving_home",
+        "financial_hardship"
+      ],
+      "operator": "government",
+      "public_access": "public",
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Housing benefits",
+      "evidence_language": "en",
+      "evidence_en": "Housing benefits",
+      "translation_status": "reviewed",
+      "translation_origin": "source_english",
       "source_language": "en",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "en",
-      "site_type": "public_transaction",
-      "service_kind": "transaction",
-      "operator": "government",
-      "public_access": "unknown",
-      "priority": "essential",
-      "life_events": [
-        "financial_hardship"
-      ],
-      "jurisdiction": "unknown"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Housing benefits",
+        "language": "en"
+      },
+      "evidence_source_url": "https://island.is/en/housing-benefits",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Indexed official public eligibility and application information for monthly rental assistance; service migration to island.is independently announced. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading.",
+      "additional_evidence_urls": [
+        "https://island.is/en/news/new-application-process-for-housing-benefits-on-island-is"
+      ]
     },
     {
       "country": "ICELAND",
@@ -2344,7 +2748,9 @@
       "life_events": [
         "employment"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Legacy unemployment route not independently verified; direct current official eligibility page selected (candidate 88).",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2372,35 +2778,50 @@
       "life_events": [
         "retirement"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Pension information provider; verify ownership, statutory role and commissioning.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
-      "url": "https://island.is/en/o/landspitali",
+      "jurisdiction": "IS",
       "domain": "island.is",
+      "url": "https://island.is/en/o/landspitali",
       "source_url": "https://island.is/en/name-giving",
       "linked_url": "https://island.is/en/o/landspitali",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "health",
+        "emergency"
+      ],
+      "operator": "government",
+      "public_access": "public",
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Landspitali - University Hospital",
+      "evidence_language": "en",
+      "evidence_en": "Landspitali - University Hospital",
+      "translation_status": "reviewed",
+      "translation_origin": "source_english",
       "source_language": "en",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "en",
-      "site_type": "public_information",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [
-        "health"
-      ],
-      "jurisdiction": "unknown"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Landspitali - University Hospital",
+        "language": "en"
+      },
+      "evidence_source_url": "https://island.is/en/o/landspitali",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Indexed official national hospital entry point including emergency care and contact guidance; its move to island.is independently announced. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading.",
+      "additional_evidence_urls": [
+        "https://island.is/en/news/landspitali-now-on-island-is"
+      ]
     },
     {
       "country": "ICELAND",
@@ -2415,7 +2836,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "en",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -2426,7 +2847,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Statistical or administrative policy content, awards or certification; not direct resident service guidance for the proposed life event.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2454,7 +2877,9 @@
       "life_events": [
         "disability_care"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Specific disability-pension FAQ not independently located; already seeded national pension page corroborated.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2482,7 +2907,9 @@
       "life_events": [
         "disability_care"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Potential commissioned vocational rehabilitation service; verify operator and public access.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2497,7 +2924,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "en",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -2508,7 +2935,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "News, event, archive or dated school content; not a durable life-event service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2523,7 +2952,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "en",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -2536,7 +2965,9 @@
       "life_events": [
         "health"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Explicit authenticated personal health endpoint. Keep dependency relationship, not an active public scan seed.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2562,35 +2993,58 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Authenticated file transfer hints; do not contact or add without verified public service scope.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
-      "url": "https://www.heilsugaeslan.is/heilsugaeslustodvar/",
+      "jurisdiction": "IS:capital-region",
       "domain": "www.heilsugaeslan.is",
+      "url": "https://www.heilsugaeslan.is/heilsugaeslustodvar/",
       "source_url": "https://island.is/en/registration-and-change-of-healthcare-centre",
       "linked_url": "https://www.heilsugaeslan.is/heilsugaeslustodvar/",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [
+        {
+          "code": "IS:capital-region",
+          "name": "Capital region"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "health",
+        "moving_home"
+      ],
+      "operator": "government",
+      "public_access": "public",
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Heilsugæslustöðvar",
+      "evidence_language": "is",
+      "evidence_en": "Primary healthcare centers",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation",
       "source_language": "en",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "en",
-      "site_type": "public_transaction",
-      "service_kind": "transaction",
-      "operator": "government",
-      "public_access": "unknown",
-      "priority": "essential",
-      "life_events": [
-        "health"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Heilsugæslustöðvar",
+        "language": "is"
+      },
+      "evidence_source_url": "https://www.heilsugaeslan.is/heilsugaeslustodvar/",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Official primary care center directory and links to services, useful for finding local care after a move. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading.",
+      "advertised_site_languages": [
+        "is",
+        "en",
+        "pl"
       ],
-      "jurisdiction": "unknown"
+      "language_advertisement_note": "Official site navigation shows Icelandic, English and Polish; this is site scope, not verified equivalent service pages."
     },
     {
       "country": "ICELAND",
@@ -2618,33 +3072,46 @@
       "life_events": [
         "health"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Exact agency landing not independently retrieved; current publicly indexed health service guidance exists elsewhere.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
-      "url": "https://island.is/en/o/transport-authority",
+      "jurisdiction": "IS",
       "domain": "island.is",
+      "url": "https://island.is/en/o/transport-authority",
       "source_url": "https://island.is/en/search-in-icelandic-names",
       "linked_url": "https://island.is/en/o/transport-authority",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "driving_transport"
+      ],
+      "operator": "government",
+      "public_access": "public",
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Icelandic Transport Authority",
+      "evidence_language": "en",
+      "evidence_en": "Icelandic Transport Authority",
+      "translation_status": "reviewed",
+      "translation_origin": "source_english",
       "source_language": "en",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "en",
-      "site_type": "public_information",
-      "service_kind": "unknown",
-      "operator": "government",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "jurisdiction": "unknown"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Icelandic Transport Authority",
+        "language": "en"
+      },
+      "evidence_source_url": "https://island.is/en/o/transport-authority",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Indexed official transport service hub includes ownership changes, vehicle registration and inspection information. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading."
     },
     {
       "country": "ICELAND",
@@ -2670,63 +3137,86 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Indexed redirect to www.skra.is with insufficient landing content; confirm current resident service entry before adding.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
-      "url": "https://island.is/en/unemployment-benefits-application/right-to-unemployment-benefits",
+      "jurisdiction": "IS",
       "domain": "island.is",
+      "url": "https://island.is/en/unemployment-benefits-application/right-to-unemployment-benefits",
       "source_url": "https://island.is/en/unemployment-benefits-application",
       "linked_url": "https://island.is/en/unemployment-benefits-application/right-to-unemployment-benefits",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "employment",
+        "financial_hardship"
+      ],
+      "operator": "government",
+      "public_access": "public",
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Right to unemployment benefits",
+      "evidence_language": "en",
+      "evidence_en": "Right to unemployment benefits",
+      "translation_status": "reviewed",
+      "translation_origin": "source_english",
       "source_language": "en",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "en",
-      "site_type": "public_information",
-      "service_kind": "guidance",
-      "operator": "government",
-      "public_access": "unknown",
-      "priority": "essential",
-      "life_events": [
-        "employment"
-      ],
-      "jurisdiction": "unknown"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Right to unemployment benefits",
+        "language": "en"
+      },
+      "evidence_source_url": "https://island.is/en/unemployment-benefits-application/right-to-unemployment-benefits",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Indexed public eligibility and exclusions guidance linked from the existing unemployment application page. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading."
     },
     {
       "country": "ICELAND",
-      "url": "https://www.skatturinn.is/english/individuals/personal-tax-credit/",
+      "jurisdiction": "IS",
       "domain": "www.skatturinn.is",
+      "url": "https://www.skatturinn.is/english/individuals/personal-tax-credit/personal-tax-credit",
       "source_url": "https://island.is/en/unemployment-benefits-application",
       "linked_url": "https://www.skatturinn.is/english/individuals/personal-tax-credit/",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "taxation",
+        "employment",
+        "financial_hardship"
+      ],
+      "operator": "government",
+      "public_access": "public",
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Personal tax credit",
+      "evidence_language": "en",
+      "evidence_en": "Personal tax credit",
+      "translation_status": "reviewed",
+      "translation_origin": "source_english",
       "source_language": "en",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "is",
-      "site_type": "public_information",
-      "service_kind": "guidance",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "important",
-      "life_events": [
-        "financial_hardship"
-      ],
-      "jurisdiction": "unknown"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Personal tax credit",
+        "language": "en"
+      },
+      "evidence_source_url": "https://www.skatturinn.is/english/individuals/personal-tax-credit/personal-tax-credit",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction; selected alternate content URL, no HTTP redirect established",
+      "review_note": "Tax authority's independently indexed detailed tax-credit guide. Selected the verified content path rather than assuming the proposed parent path redirects. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading."
     },
     {
       "country": "ICELAND",
@@ -2761,7 +3251,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Potential local school/youth/cultural service or secondary navigation. Defer pending exact target and resident-impact verification; do not exclude automatically.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2796,7 +3288,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Potential local school/youth/cultural service or secondary navigation. Defer pending exact target and resident-impact verification; do not exclude automatically.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2811,7 +3305,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -2831,7 +3325,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "News, event, archive or dated school content; not a durable life-event service entry.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2866,7 +3362,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Potential local school/youth/cultural service or secondary navigation. Defer pending exact target and resident-impact verification; do not exclude automatically.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2881,7 +3379,7 @@
         "machine_translation_signals": [],
         "redirect_chain": []
       },
-      "review_status": "pending",
+      "review_status": "rejected",
       "source_language": "is-is",
       "source_language_alternates": [],
       "source_machine_translation_signals": [],
@@ -2892,7 +3390,9 @@
       "public_access": "unknown",
       "priority": "unknown",
       "life_events": [],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "General tourism, exhibition or cultural promotion rather than priority resident life-event access.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
@@ -2929,22 +3429,41 @@
       "life_events": [
         "education"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Municipal after-school service links to Vala. Indexed application shell does not demonstrate unauthenticated functionality; preserve as commissioned service candidate, not an active scan seed.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
-      "url": "https://reykjavik.is/en/data-protection-in-school-and-after-school-activities",
+      "jurisdiction": "IS:reykjavik",
       "domain": "reykjavik.is",
+      "url": "https://reykjavik.is/en/data-protection-in-school-and-after-school-activities",
       "source_url": "https://reykjavik.is/en/after-school-centers",
       "linked_url": "https://reykjavik.is/en/data-protection-in-school-and-after-school-activities",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "education",
+        "justice"
+      ],
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Data protection in school and recreational activities",
+      "evidence_language": "en",
+      "evidence_en": "Data protection in school and recreational activities",
+      "translation_status": "reviewed",
+      "translation_origin": "source_english",
       "source_language": "en",
       "source_language_alternates": [
         {
@@ -2957,29 +3476,60 @@
         }
       ],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "en",
-      "site_type": "public_information",
-      "service_kind": "guidance",
-      "operator": "government",
-      "public_access": "unknown",
-      "priority": "supplementary",
-      "life_events": [],
-      "jurisdiction": "unknown"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Data protection in school and recreational activities",
+        "language": "en"
+      },
+      "evidence_source_url": "https://reykjavik.is/en/data-protection-in-school-and-after-school-activities",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Publisher-provided English guide to child/student data protection and privacy obligations; one language entry rather than duplicating the Icelandic candidate. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading.",
+      "language_versions": [
+        {
+          "language": "is",
+          "url": "https://reykjavik.is/personuvernd-i-skola-og-fristundastarfi",
+          "scope": "service",
+          "status": "verified",
+          "publication_type": "publisher_provided",
+          "review_note": "Independently indexed Icelandic counterpart, same subject and service guidance."
+        }
+      ],
+      "original_language_counterpart": {
+        "url": "https://reykjavik.is/personuvernd-i-skola-og-fristundastarfi",
+        "language": "is",
+        "evidence": "Persónuvernd í skóla- og frístundastarfi"
+      }
     },
     {
       "country": "ICELAND",
-      "url": "https://reykjavik.is/atvinna-og-mannaudur",
+      "jurisdiction": "IS:reykjavik",
       "domain": "reykjavik.is",
+      "url": "https://reykjavik.is/atvinna-og-mannaudur",
       "source_url": "https://reykjavik.is/heimsendur-matur",
       "linked_url": "https://reykjavik.is/atvinna-og-mannaudur",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "employment"
+      ],
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Atvinna og mannauður",
+      "evidence_language": "is",
+      "evidence_en": "Employment and human resources",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -2992,16 +3542,14 @@
         }
       ],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "is",
-      "site_type": "public_information",
-      "service_kind": "unknown",
-      "operator": "government",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [
-        "employment"
-      ],
-      "jurisdiction": "unknown"
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Atvinna og mannauður",
+        "language": "is"
+      },
+      "evidence_source_url": "https://reykjavik.is/atvinna-og-mannaudur",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Public municipal job and preschool-job application links, not an internal staff portal. The model mistranslated mannauður as welfare. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading."
     },
     {
       "country": "ICELAND",
@@ -3038,22 +3586,40 @@
       "life_events": [
         "disability_care"
       ],
-      "jurisdiction": "unknown"
+      "jurisdiction": "unknown",
+      "review_note": "Municipal home-delivered meals link points to a vendor menu. Preserve as a service dependency candidate; no proof of government ownership or public accessibility. Original terminal evidence translates matseðill as menu, not voucher.",
+      "verified_public_url": false
     },
     {
       "country": "ICELAND",
-      "url": "https://reykjavik.is/husnaedi",
+      "jurisdiction": "IS:reykjavik",
       "domain": "reykjavik.is",
+      "url": "https://reykjavik.is/husnaedi",
       "source_url": "https://reykjavik.is/minar-sidur",
       "linked_url": "https://reykjavik.is/husnaedi",
-      "target": {
-        "status": "not_allowlisted",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": []
-      },
-      "review_status": "pending",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "moving_home"
+      ],
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Húsnæði",
+      "evidence_language": "is",
+      "evidence_en": "Housing",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation",
       "source_language": "is",
       "source_language_alternates": [
         {
@@ -3070,21 +3636,454 @@
         }
       ],
       "source_machine_translation_signals": [],
-      "evidence_language_suggestion": "is",
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Húsnæði",
+        "language": "is"
+      },
+      "evidence_source_url": "https://reykjavik.is/husnaedi",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Official housing policy and development information. A public information entry, not a housing benefit application; national housing-benefit guide is separately included. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading.",
+      "official_english": {
+        "url": "https://www.reykjavik.is/en/housing",
+        "evidence": "Housing",
+        "review_note": "Indexed publisher-provided English housing information, not an automatic translation."
+      },
+      "language_versions": [
+        {
+          "language": "en",
+          "url": "https://www.reykjavik.is/en/housing",
+          "scope": "service",
+          "status": "verified",
+          "publication_type": "publisher_provided",
+          "review_note": "Independent indexed English edition of municipal housing information."
+        }
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:reykjavik",
+      "domain": "reykjavik.is",
+      "url": "https://reykjavik.is/fjarhagsadstod",
+      "source_url": "https://fjarhagsadstod.reykjavik.is/",
+      "linked_url": "https://fjarhagsadstod.reykjavik.is/",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
       "site_type": "public_information",
       "service_kind": "guidance",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "essential",
       "life_events": [
-        "moving_home"
+        "financial_hardship"
       ],
-      "jurisdiction": "unknown"
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Fjárhagsaðstoð",
+      "evidence_language": "is",
+      "evidence_en": "Financial assistance",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Fjárhagsaðstoð",
+        "language": "is"
+      },
+      "evidence_source_url": "https://reykjavik.is/fjarhagsadstod",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "Replace the sign-in-centered financial assistance application landing with municipal public eligibility, application guidance and non-electronic assistance options. The authentication dependency remains recorded, and its pre-authentication privacy information is not denied. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading.",
+      "official_english": {
+        "url": "https://reykjavik.is/en/financial-aid",
+        "evidence": "Financial assistance",
+        "review_note": "Independently indexed publisher-provided English page; no authentication tested."
+      },
+      "language_versions": [
+        {
+          "language": "en",
+          "url": "https://reykjavik.is/en/financial-aid",
+          "scope": "service",
+          "status": "verified",
+          "publication_type": "publisher_provided",
+          "review_note": "Independent indexed official English page, not an automated translation widget."
+        }
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS",
+      "domain": "island.is",
+      "url": "https://island.is/s/vinnumalastofnun/minar-sidur",
+      "source_url": "https://nyr.minarsidur.vinnumalastofnun.is/",
+      "linked_url": "https://nyr.minarsidur.vinnumalastofnun.is/",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "employment",
+        "financial_hardship"
+      ],
+      "operator": "government",
+      "public_access": "public",
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "evidence": "Mínar síður Vinnumálastofnunar",
+      "evidence_language": "is",
+      "evidence_en": "Directorate of Labour My Pages",
+      "translation_status": "pending",
+      "translation_origin": "reviewer_translation",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Mínar síður Vinnumálastofnunar",
+        "language": "is"
+      },
+      "evidence_source_url": "https://island.is/s/vinnumalastofnun/minar-sidur",
+      "verification_method": "independent indexed public-page evidence; not a fresh HTTP fetch or completed transaction",
+      "review_note": "The official Directorate guidance explains personal benefits, electronic ID and alternatives for people without electronic identification. Replace the exact login redirect, not the underlying service. Source anchor omitted from sanitized export; the evidence is the independently verified destination title or heading."
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:reykjavik",
+      "domain": "arbaejarskoli.reykjavik.is",
+      "url": "https://arbaejarskoli.reykjavik.is/en",
+      "source_url": "https://arbaejarskoli.reykjavik.is/en/arbaejarskoli",
+      "linked_url": "https://arbaejarskoli.reykjavik.is/en/arbaejarskoli",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "education"
+      ],
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": null,
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Árbæjarskóli",
+        "language": "en"
+      },
+      "evidence": "Árbæjarskóli",
+      "evidence_source_url": "https://arbaejarskoli.reykjavik.is/en",
+      "evidence_language": "en",
+      "evidence_en": "Árbæjarskóli",
+      "translation_status": "reviewed",
+      "translation_origin": "source_english",
+      "verification_method": "local redirect observation plus independently indexed public destination",
+      "review_note": "Corrected existing URL, not a discovery addition. School homepage with practical enrollment and school-life information.",
+      "origin": "audit_redirect_classification"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:reykjavik",
+      "domain": "breidagerdisskoli.reykjavik.is",
+      "url": "https://breidagerdisskoli.reykjavik.is/en",
+      "source_url": "https://breidagerdisskoli.reykjavik.is/en/breidagerdisskoli",
+      "linked_url": "https://breidagerdisskoli.reykjavik.is/en/breidagerdisskoli",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "education"
+      ],
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": null,
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Breiðagerðisskóli",
+        "language": "en"
+      },
+      "evidence": "Breiðagerðisskóli",
+      "evidence_source_url": "https://breidagerdisskoli.reykjavik.is/en",
+      "evidence_language": "en",
+      "evidence_en": "Breiðagerðisskóli",
+      "translation_status": "reviewed",
+      "translation_origin": "source_english",
+      "verification_method": "local redirect observation plus independently indexed public destination",
+      "review_note": "Corrected existing URL, not a discovery addition. School homepage with practical enrollment and school-life information.",
+      "origin": "audit_redirect_classification"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:reykjavik",
+      "domain": "dalskoli.reykjavik.is",
+      "url": "https://dalskoli.reykjavik.is/en",
+      "source_url": "https://dalskoli.reykjavik.is/en/dalskoli",
+      "linked_url": "https://dalskoli.reykjavik.is/en/dalskoli",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "education"
+      ],
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": null,
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Dalskóli",
+        "language": "en"
+      },
+      "evidence": "Dalskóli",
+      "evidence_source_url": "https://dalskoli.reykjavik.is/en",
+      "evidence_language": "en",
+      "evidence_en": "Dalskóli",
+      "translation_status": "reviewed",
+      "translation_origin": "source_english",
+      "verification_method": "local redirect observation plus independently indexed public destination",
+      "review_note": "Corrected existing URL, not a discovery addition. School homepage with practical enrollment and school-life information.",
+      "origin": "audit_redirect_classification"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:reykjavik",
+      "domain": "foldaskoli.reykjavik.is",
+      "url": "https://foldaskoli.reykjavik.is/en",
+      "source_url": "https://foldaskoli.reykjavik.is/en/foldaskoli",
+      "linked_url": "https://foldaskoli.reykjavik.is/en/foldaskoli",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "education"
+      ],
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": null,
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Foldaskóli",
+        "language": "en"
+      },
+      "evidence": "Foldaskóli",
+      "evidence_source_url": "https://foldaskoli.reykjavik.is/en",
+      "evidence_language": "en",
+      "evidence_en": "Foldaskóli",
+      "translation_status": "reviewed",
+      "translation_origin": "source_english",
+      "verification_method": "local redirect observation plus independently indexed public destination",
+      "review_note": "Corrected existing URL, not a discovery addition. School homepage with practical enrollment and school-life information.",
+      "origin": "audit_redirect_classification"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:reykjavik",
+      "domain": "hagaskoli.reykjavik.is",
+      "url": "https://hagaskoli.reykjavik.is/en",
+      "source_url": "https://hagaskoli.reykjavik.is/en/hagaskoli",
+      "linked_url": "https://hagaskoli.reykjavik.is/en/hagaskoli",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "education"
+      ],
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": null,
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Hagaskóli",
+        "language": "en"
+      },
+      "evidence": "Hagaskóli",
+      "evidence_source_url": "https://hagaskoli.reykjavik.is/en",
+      "evidence_language": "en",
+      "evidence_en": "Hagaskóli",
+      "translation_status": "reviewed",
+      "translation_origin": "source_english",
+      "verification_method": "local redirect observation plus independently indexed public destination",
+      "review_note": "Corrected existing URL, not a discovery addition. School homepage with practical enrollment and school-life information.",
+      "origin": "audit_redirect_classification"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS",
+      "domain": "island.is",
+      "url": "https://island.is/en/breast-cancer-screening",
+      "source_url": "https://island.is/en/o/hh/cancer-screening-coordination-center/breast-screening",
+      "linked_url": "https://island.is/en/o/hh/cancer-screening-coordination-center/breast-screening",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "health"
+      ],
+      "operator": "government",
+      "public_access": "public",
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": null,
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Breast cancer screening",
+        "language": "en"
+      },
+      "evidence": "Breast cancer screening",
+      "evidence_source_url": "https://island.is/en/breast-cancer-screening",
+      "evidence_language": "en",
+      "evidence_en": "Breast cancer screening",
+      "translation_status": "reviewed",
+      "translation_origin": "source_english",
+      "verification_method": "local redirect observation plus independently indexed public destination",
+      "review_note": "Corrected existing URL, not a discovery addition. Current national breast screening guidance; the local redirect is HTTP 307, not permanent.",
+      "origin": "audit_redirect_classification"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:reykjavik",
+      "domain": "langholtsskoli.reykjavik.is",
+      "url": "https://langholtsskoli.reykjavik.is/en",
+      "source_url": "https://langholtsskoli.reykjavik.is/en/langholtsskoli",
+      "linked_url": "https://langholtsskoli.reykjavik.is/en/langholtsskoli",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "education"
+      ],
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": null,
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Langholtsskóli",
+        "language": "en"
+      },
+      "evidence": "Langholtsskóli",
+      "evidence_source_url": "https://langholtsskoli.reykjavik.is/en",
+      "evidence_language": "en",
+      "evidence_en": "Langholtsskóli",
+      "translation_status": "reviewed",
+      "translation_origin": "source_english",
+      "verification_method": "local redirect observation plus independently indexed public destination",
+      "review_note": "Corrected existing URL, not a discovery addition. School homepage with practical enrollment and school-life information.",
+      "origin": "audit_redirect_classification"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:reykjavik",
+      "domain": "melaskoli.reykjavik.is",
+      "url": "https://melaskoli.reykjavik.is/en",
+      "source_url": "https://melaskoli.reykjavik.is/en/melaskoli",
+      "linked_url": "https://melaskoli.reykjavik.is/en/melaskoli",
+      "subnational": [
+        {
+          "code": "IS:reykjavik",
+          "name": "Reykjavík"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "life_events": [
+        "education"
+      ],
+      "operator": "municipality",
+      "public_access": "public",
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": null,
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Melaskóli",
+        "language": "en"
+      },
+      "evidence": "Melaskóli",
+      "evidence_source_url": "https://melaskoli.reykjavik.is/en",
+      "evidence_language": "en",
+      "evidence_en": "Melaskóli",
+      "translation_status": "reviewed",
+      "translation_origin": "source_english",
+      "verification_method": "local redirect observation plus independently indexed public destination",
+      "review_note": "Corrected existing URL, not a discovery addition. School homepage with practical enrollment and school-life information.",
+      "origin": "audit_redirect_classification"
     }
   ],
-  "source_observations": {},
-  "created_at": "2027-01-01T18:09:34.936438+00:00",
-  "model": "small",
-  "model_revision": "gpt-oss-20b-Q4_K_M",
-  "prompt_version": "life-events-v4"
+  "language_note": "IS:capital-region is a descriptive reviewer-assigned jurisdiction label, not a claim of ISO subdivision coding. Source language fields reflect the original sanitized source observations where present. Site language selector evidence does not establish equivalent service translations.",
+  "candidate_counts_including_audit_replacements_and_redirect_classifications": {
+    "pending": 37,
+    "approved": 31,
+    "rejected": 42
+  },
+  "redirect_classification_count": 8
 }
