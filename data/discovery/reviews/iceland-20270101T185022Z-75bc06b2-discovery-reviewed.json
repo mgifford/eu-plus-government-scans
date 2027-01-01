@@ -1,0 +1,1898 @@
+{
+  "schema_version": 2,
+  "kind": "service_discovery_review",
+  "review_status": "reviewed_with_deferred_candidates",
+  "country": "ICELAND",
+  "created_at": "2027-01-01T18:50:22.496737+00:00",
+  "reviewed_on": "2027-01-01",
+  "source_proposal": "https://github.com/mgifford/eu-plus-government-scans/pull/192",
+  "source_commit": "13ca9b22d60947196875bcf0b7f7307e8012e9a8",
+  "source_session": "20270101T185022Z-75bc06b2",
+  "model": "small",
+  "model_revision": "gpt-oss-20b-Q4_K_M",
+  "prompt_version": "life-events-v4",
+  "method": "ChatGPT-assisted evaluation of all 37 sanitized proposals and separately identified seven targeted official coverage follow-ups. Independent indexed public-page and institutional evidence; no fresh HTTP, form submission, login or accessibility tests. Titles/short excerpts are independently checked original-language evidence, not absent raw local anchors. Non-English translations are reviewer suggestions pending maintainer review. Publisher-provided English counterparts recorded where independently located. Maintainer approval required.",
+  "candidate_counts": {
+    "rejected": 13,
+    "approved": 14,
+    "pending": 10
+  },
+  "targeted_gap_additions": 7,
+  "redirect_classifications": 1,
+  "candidate_counts_including_followups_and_redirect": {
+    "rejected": 13,
+    "approved": 22,
+    "pending": 10
+  },
+  "candidates": [
+    {
+      "country": "ICELAND",
+      "url": "https://opni.lhi.is/",
+      "domain": "opni.lhi.is",
+      "source_url": "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/",
+      "linked_url": "https://opni.lhi.is/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "rejected",
+      "source_language": "is-is",
+      "source_language_alternates": [
+        {
+          "language": "is",
+          "url": "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/"
+        }
+      ],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Concert/music competition affiliation; not a priority durable public resident service."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.wpta.info/iceland/",
+      "domain": "www.wpta.info",
+      "source_url": "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/",
+      "linked_url": "https://www.wpta.info/iceland/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "rejected",
+      "source_language": "is-is",
+      "source_language_alternates": [
+        {
+          "language": "is",
+          "url": "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/"
+        }
+      ],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is-is",
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Concert/music competition affiliation; not a priority durable public resident service."
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS",
+      "domain": "www.112.is",
+      "url": "https://www.112.is/en/calling-112",
+      "source_url": "https://www.112.is/en/emergency-telecommunicator",
+      "linked_url": "https://www.112.is/en/emergency-telecommunicator",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "government",
+      "public_access": "public",
+      "life_events": [
+        "emergency",
+        "disability_care"
+      ],
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "en",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Contacting 112",
+        "language": "en"
+      },
+      "evidence_source_url": "https://www.112.is/en/calling-112",
+      "evidence": "Contacting 112",
+      "evidence_language": "en",
+      "evidence_en": "Contacting 112",
+      "translation_origin": "source_english",
+      "translation_status": "reviewed",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction. Selected service-specific alternative; no HTTP redirect claimed.",
+      "review_note": "The proposed telecommunicator role page links this more useful public emergency-contact guide, with chat and app alternatives. Use the exact guide rather than the staff-role feature page.",
+      "origin": "local_sweep",
+      "discovery_source_url": "https://www.112.is/en"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/atvinna-og-mannaudur",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi",
+      "linked_url": "https://www.akureyri.is/atvinna-og-mannaudur",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [
+        "employment"
+      ],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "General municipal employment and HR hub not independently opened; current seeded job listing guide is more actionable."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://jobs.50skills.com/akureyri/4975",
+      "domain": "jobs.50skills.com",
+      "source_url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi",
+      "linked_url": "https://jobs.50skills.com/akureyri/4975",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "rejected",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_transaction",
+      "service_kind": "transaction",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "important",
+      "life_events": [
+        "employment"
+      ],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Specific commercial job posting is ephemeral; the municipal employment gateway already exists."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.heimiliogskoli.is/",
+      "domain": "www.heimiliogskoli.is",
+      "source_url": "https://www.akureyri.is/skola-og-fristundastarf/grunnskolar/ad-byrja-i-grunnskola",
+      "linked_url": "https://www.heimiliogskoli.is/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "education"
+      ],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Parent/school association may have useful support role; no independently verified public commissioning or resident transaction."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://akureyri-www.vercel.app/velferd-og-samfelag/born-og-ungmenni/barna-og-fjolskylduthjonusta/farsaeld-barna",
+      "domain": "akureyri-www.vercel.app",
+      "source_url": "https://www.akureyri.is/skola-og-fristundastarf/grunnskolar/ad-byrja-i-grunnskola",
+      "linked_url": "https://akureyri-www.vercel.app/velferd-og-samfelag/born-og-ungmenni/barna-og-fjolskylduthjonusta/farsaeld-barna",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "important",
+      "life_events": [
+        "birth_parenthood"
+      ],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Vercel-hosted preview-like URL; official municipal family-services entry selected instead. Do not add a separate unverified deployment hostname.",
+      "dependency_candidate": true
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/skola-og-fristundastarf",
+      "source_url": "https://www.akureyri.is/skola-og-fristundastarf/leikskolar/skolaval-leikskola",
+      "linked_url": "https://www.akureyri.is/skola-og-fristundastarf",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "municipality",
+      "public_access": "public",
+      "life_events": [
+        "birth_parenthood",
+        "education"
+      ],
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Skóla- og frístundastarf",
+        "language": "is"
+      },
+      "evidence_source_url": "https://www.akureyri.is/skola-og-fristundastarf",
+      "evidence": "Skóla- og frístundastarf",
+      "evidence_language": "is",
+      "evidence_en": "School and recreational activities",
+      "translation_origin": "reviewer_translation",
+      "translation_status": "pending",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction.",
+      "review_note": "Official municipal gateway covers childminders, home-care payments, preschools, school services and after-school activities, beyond the existing enrolment pages.",
+      "origin": "local_sweep"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/utgafa-og-auglysingar/reglur-og-samthykktir/mannauds-og-kjaramal/mannrettindastefna-akureyrarbaejar-2023-2027",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/thatttaka-og-lydraedi/fyrirspurnir-og-abendingar",
+      "linked_url": "https://www.akureyri.is/utgafa-og-auglysingar/reglur-og-samthykktir/mannauds-og-kjaramal/mannrettindastefna-akureyrarbaejar-2023-2027",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "rejected",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "municipality",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "disability_care"
+      ],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Municipal strategy or committee directory rather than a direct resident service entry."
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "island.is",
+      "url": "https://island.is/en/o/hsn/hsn-akureyri",
+      "source_url": "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
+      "linked_url": "https://www.hsn.is/",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "government",
+      "public_access": "public",
+      "life_events": [
+        "health",
+        "birth_parenthood",
+        "disability_care"
+      ],
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "HSN Akureyri",
+        "language": "en"
+      },
+      "evidence_source_url": "https://island.is/en/o/hsn/hsn-akureyri",
+      "evidence": "HSN Akureyri",
+      "evidence_language": "en",
+      "evidence_en": "HSN Akureyri",
+      "translation_origin": "source_english",
+      "translation_status": "reviewed",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction. Selected service-specific alternative; no HTTP redirect claimed.",
+      "review_note": "The old HSN hostname could not be independently opened. Select the current official Akureyri healthcare entry with appointments, primary, infant and home care services; not a verified redirect.",
+      "origin": "local_sweep"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.vma.is",
+      "url": "https://www.vma.is/",
+      "source_url": "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
+      "linked_url": "https://www.vma.is/",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "government",
+      "public_access": "public",
+      "life_events": [
+        "education",
+        "employment"
+      ],
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Verkmenntaskólinn á Akureyri",
+        "language": "is"
+      },
+      "evidence_source_url": "https://www.vma.is/",
+      "evidence": "Verkmenntaskólinn á Akureyri",
+      "evidence_language": "is",
+      "evidence_en": "Akureyri Vocational College",
+      "translation_origin": "reviewer_translation",
+      "translation_status": "pending",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction.",
+      "review_note": "Public vocational and upper-secondary education provider, with program and enrollment navigation. Ministry announcement corroborates the public institutional role.",
+      "origin": "local_sweep",
+      "additional_evidence_urls": [
+        "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025-06-10-Byggt-vid-fimm-verknamsskola/"
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.easypark.com/is-is/fyrirtaeki",
+      "domain": "www.easypark.com",
+      "source_url": "https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur",
+      "linked_url": "https://www.easypark.com/is-is/fyrirtaeki",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "rejected",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Generic commercial parking provider business page; preserve municipal parking source without treating commercial sales as government service."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://parka.app/fyrirtaeki",
+      "domain": "parka.app",
+      "source_url": "https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur",
+      "linked_url": "https://parka.app/fyrirtaeki",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "rejected",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Generic commercial parking provider business page; preserve municipal parking source without treating commercial sales as government service."
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi",
+      "source_url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi/straeto",
+      "linked_url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "municipality",
+      "public_access": "public",
+      "life_events": [
+        "driving_transport"
+      ],
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Samgöngur og bílastæði",
+        "language": "is"
+      },
+      "evidence_source_url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi",
+      "evidence": "Samgöngur og bílastæði",
+      "evidence_language": "is",
+      "evidence_en": "Transport and parking",
+      "translation_origin": "reviewer_translation",
+      "translation_status": "pending",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction.",
+      "review_note": "Municipal transport gateway links bus services, paid parking, snow clearing and other travel information; no automatic employment or health tag.",
+      "origin": "local_sweep"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/sorpilat",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad",
+      "linked_url": "https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/sorpilat",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "municipality",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Verified public bin size/specification page, but existing municipal waste-service FAQ is more broadly useful. Defer secondary navigation."
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barna-og-fjolskylduthjonusta",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barna-og-fjolskylduthjonusta",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "municipality",
+      "public_access": "public",
+      "life_events": [
+        "birth_parenthood",
+        "disability_care"
+      ],
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Barna- og fjölskylduþjónusta",
+        "language": "is"
+      },
+      "evidence_source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barna-og-fjolskylduthjonusta",
+      "evidence": "Barna- og fjölskylduþjónusta",
+      "evidence_language": "is",
+      "evidence_en": "Child and family services",
+      "translation_origin": "reviewer_translation",
+      "translation_status": "pending",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction.",
+      "review_note": "Indexed municipal service guidance includes specialized support for parents of disabled children, coordinated child services and respite/support families. Relationship tag not inferred merely from family name.",
+      "origin": "local_sweep"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://island.is/s/hsn/thjonusta-hja-hsn",
+      "domain": "island.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni",
+      "linked_url": "https://island.is/s/hsn/thjonusta-hja-hsn",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Exact HSN service URL could not be independently verified; official healthcare clinic and elderly-care entries selected separately."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://transfer.signet.is/is/authed/companyload/akureyrarbaer",
+      "domain": "transfer.signet.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd",
+      "linked_url": "https://transfer.signet.is/is/authed/companyload/akureyrarbaer",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_transaction",
+      "service_kind": "transaction",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "File transfer service linked from child protection; potentially authenticated service dependency. Do not fetch or promote without scope verification.",
+      "dependency_candidate": true
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/stjornskipulag/rad-og-nefndir/onnur-rad-og-nefndir",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd",
+      "linked_url": "https://www.akureyri.is/stjornskipulag/rad-og-nefndir/onnur-rad-og-nefndir",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "rejected",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "disability_care",
+        "health"
+      ],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Municipal strategy or committee directory rather than a direct resident service entry."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/thatttaka-og-lydraedi/barnvaent-sveitarfelag",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/barnavernd-upplysingar-fyrir-born",
+      "linked_url": "https://www.akureyri.is/thatttaka-og-lydraedi/barnvaent-sveitarfelag",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "rejected",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Municipal strategy or committee directory rather than a direct resident service entry."
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/velferd-og-samfelag",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/tilkynning-til-barnaverndar",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "municipality",
+      "public_access": "public",
+      "life_events": [
+        "financial_hardship",
+        "disability_care",
+        "retirement",
+        "moving_home"
+      ],
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Velferð og samfélag",
+        "language": "is"
+      },
+      "evidence_source_url": "https://www.akureyri.is/velferd-og-samfelag",
+      "evidence": "Velferð og samfélag",
+      "evidence_language": "is",
+      "evidence_en": "Welfare and society",
+      "translation_origin": "reviewer_translation",
+      "translation_status": "pending",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction.",
+      "review_note": "Public gateway for welfare, housing, disability, older people and support services, including social advice and home support.",
+      "origin": "local_sweep"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.hlid.is",
+      "url": "https://www.hlid.is/ad-flytja-inn/heilsuvernd-hjukrunarheimili/",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar",
+      "linked_url": "https://www.hlid.is/ad-flytja-inn/heilsuvernd-hjukrunarheimili/",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "commissioned_provider",
+      "public_access": "public",
+      "life_events": [
+        "retirement",
+        "health",
+        "disability_care"
+      ],
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Heilsuvernd Hjúkrunarheimili",
+        "language": "is"
+      },
+      "evidence_source_url": "https://www.hlid.is/ad-flytja-inn/heilsuvernd-hjukrunarheimili/",
+      "evidence": "Heilsuvernd Hjúkrunarheimili",
+      "evidence_language": "is",
+      "evidence_en": "Heilsuvernd nursing homes",
+      "translation_origin": "reviewer_translation",
+      "translation_status": "pending",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction.",
+      "review_note": "Exact service page describes residential, nursing and respite care at Hlíð and Lögmannshlíð; private operator reports specific state contract, municipality confirms public insurance commissioning. Include this service path only, not generic commercial offerings.",
+      "origin": "local_sweep",
+      "additional_evidence_urls": [
+        "https://www.akureyri.is/samid-vid-heilsuvernd-um-rekstur-hjukrunarheimila-a-akureyri",
+        "https://www.akureyri.is/stjornskipulag/fundargerdir/velferdarrad/INrIASPSd0CNU1anI_8xhg1"
+      ],
+      "commissioning_note": "State-commissioned public service delivered by a private operator. No claim that the whole domain is governmental; the exact public care guidance path is included."
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:north",
+      "domain": "island.is",
+      "url": "https://island.is/en/o/hsn/elderly-care",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar",
+      "linked_url": "https://island.is/s/hsn/oldrunarthjonusta",
+      "subnational": [
+        {
+          "code": "IS:north",
+          "name": "Northern Iceland"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "government",
+      "public_access": "public",
+      "life_events": [
+        "retirement",
+        "disability_care",
+        "health"
+      ],
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Elderly care",
+        "language": "en"
+      },
+      "evidence_source_url": "https://island.is/en/o/hsn/elderly-care",
+      "evidence": "Elderly care",
+      "evidence_language": "en",
+      "evidence_en": "Elderly care",
+      "translation_origin": "source_english",
+      "translation_status": "reviewed",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction. Selected service-specific alternative; no HTTP redirect claimed.",
+      "review_note": "Official English HSN elderly-care page gives residential, nursing and respite-care application guidance; original Icelandic proposed path could not be independently opened. Same service topic, not a verified redirect or exact language counterpart.",
+      "origin": "local_sweep"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk/styrkir-vegna-nams-og-taekjakaupa-fatladra",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk/styrkir-vegna-nams-og-taekjakaupa-fatladra",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "municipality",
+      "public_access": "public",
+      "life_events": [
+        "education",
+        "disability_care",
+        "financial_hardship",
+        "employment"
+      ],
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Styrkir vegna náms og tækjakaupa fatlaðra",
+        "language": "is"
+      },
+      "evidence_source_url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk/styrkir-vegna-nams-og-taekjakaupa-fatladra",
+      "evidence": "Styrkir vegna náms og tækjakaupa fatlaðra",
+      "evidence_language": "is",
+      "evidence_en": "Grants for education and equipment for disabled people",
+      "translation_origin": "reviewer_translation",
+      "translation_status": "pending",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction.",
+      "review_note": "Indexed municipal guidance on grants for education, tools, equipment and rehabilitation for disabled residents.",
+      "origin": "local_sweep"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://outlook.office365.com/book/Rgjfmlefnumfatlara@akureyri.is/",
+      "domain": "outlook.office365.com",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk",
+      "linked_url": "https://outlook.office365.com/book/Rgjfmlefnumfatlara@akureyri.is/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_transaction",
+      "service_kind": "transaction",
+      "operator": "municipality",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "disability_care"
+      ],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Microsoft-hosted appointment booking dependency; keep municipal disability service guidance, no vendor-host seed or appointment tested.",
+      "dependency_candidate": true
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://outlook.office365.com/book/Rgjfhsnisfulltra@akureyri.is/",
+      "domain": "outlook.office365.com",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi",
+      "linked_url": "https://outlook.office365.com/book/Rgjfhsnisfulltra@akureyri.is/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_transaction",
+      "service_kind": "transaction",
+      "operator": "municipality",
+      "public_access": "unknown",
+      "priority": "essential",
+      "life_events": [
+        "moving_home"
+      ],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Microsoft-hosted social housing booking dependency; keep official municipal housing guidance, no vendor-host seed or appointment tested.",
+      "dependency_candidate": true
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk/husnaedi-fyrir-fatlad-folk",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk/husnaedi-fyrir-fatlad-folk",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "municipality",
+      "public_access": "public",
+      "life_events": [
+        "moving_home",
+        "disability_care",
+        "financial_hardship"
+      ],
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Húsnæði fyrir fatlað fólk",
+        "language": "is"
+      },
+      "evidence_source_url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk/husnaedi-fyrir-fatlad-folk",
+      "evidence": "Húsnæði fyrir fatlað fólk",
+      "evidence_language": "is",
+      "evidence_en": "Housing for disabled people",
+      "translation_origin": "reviewer_translation",
+      "translation_status": "pending",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction.",
+      "review_note": "Official specialized housing guidance includes eligibility, applications and assessment criteria.",
+      "origin": "local_sweep"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS:akureyri",
+      "domain": "www.akureyri.is",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/fjarhagsadstod",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta",
+      "subnational": [
+        {
+          "code": "IS:akureyri",
+          "name": "Akureyri"
+        }
+      ],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "municipality",
+      "public_access": "public",
+      "life_events": [
+        "financial_hardship",
+        "immigration",
+        "disability_care"
+      ],
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Velferðarþjónusta",
+        "language": "is"
+      },
+      "evidence_source_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta",
+      "evidence": "Velferðarþjónusta",
+      "evidence_language": "is",
+      "evidence_en": "Welfare services",
+      "translation_origin": "reviewer_translation",
+      "translation_status": "pending",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction.",
+      "review_note": "Indexed official service group includes social advice, financial aid, refugee reception and accessible transport; more specific than general welfare gateway.",
+      "origin": "local_sweep"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://korfubolti.keflavik.is/yngri-flokkar/skraning-idkenda",
+      "domain": "korfubolti.keflavik.is",
+      "source_url": "https://www.keflavik.is/upplysingar/stefnur/stefna-i-kynferdismalum",
+      "linked_url": "https://korfubolti.keflavik.is/yngri-flokkar/skraning-idkenda",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "rejected",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_transaction",
+      "service_kind": "transaction",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "supplementary",
+      "life_events": [],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Sports club/commercial registration link; not priority public-government life-event entry."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.abler.io/shop/sundradirb/sund/",
+      "domain": "www.abler.io",
+      "source_url": "https://www.keflavik.is/upplysingar/stefnur/stefna-i-kynferdismalum",
+      "linked_url": "https://www.abler.io/shop/sundradirb/sund/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "rejected",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "unrelated",
+      "service_kind": "transaction",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Sports club/commercial registration link; not priority public-government life-event entry."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.lystigardur.akureyri.is/en/moya/adverts/9",
+      "domain": "www.lystigardur.akureyri.is",
+      "source_url": "https://www.lystigardur.akureyri.is/en",
+      "linked_url": "https://www.lystigardur.akureyri.is/en/moya/adverts/9",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "rejected",
+      "source_language": "en",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Botanical garden advertisement not a priority life-event service."
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS",
+      "domain": "www.stjornarradid.is",
+      "url": "https://www.stjornarradid.is/verkefni/almannatryggingar-og-lifeyrir/",
+      "source_url": "https://www.stjornarradid.is/rikisstjorn/skipan-rikisstjornar/",
+      "linked_url": "https://www.stjornarradid.is/verkefni/almannatryggingar-og-lifeyrir/",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "government",
+      "public_access": "public",
+      "life_events": [
+        "retirement"
+      ],
+      "priority": "important",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Almannatryggingar og lífeyrir",
+        "language": "is"
+      },
+      "evidence_source_url": "https://www.stjornarradid.is/verkefni/almannatryggingar-og-lifeyrir/",
+      "evidence": "Almannatryggingar og lífeyrir",
+      "evidence_language": "is",
+      "evidence_en": "Social insurance and pensions",
+      "translation_origin": "reviewer_translation",
+      "translation_status": "pending",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction.",
+      "review_note": "National ministry explains the pension and social insurance system. Guidance, not a pension application.",
+      "origin": "local_sweep"
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://island.is/stjornartidindi/nr/dbbac2a5-d328-4bc8-81f6-b636b7ebbd29",
+      "domain": "island.is",
+      "source_url": "https://www.stjornarradid.is/rikisstjorn/skipan-rikisstjornar/",
+      "linked_url": "https://island.is/stjornartidindi/nr/dbbac2a5-d328-4bc8-81f6-b636b7ebbd29",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "rejected",
+      "source_language": "is",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Specific gazette publication has no verified resident journey; not a general service entry."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://minarsidur.vegagerdin.is/",
+      "domain": "minarsidur.vegagerdin.is",
+      "source_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/hagabraut-byggd-upp-og-klaedd",
+      "linked_url": "https://minarsidur.vegagerdin.is/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [
+        {
+          "language": "en",
+          "url": "https://www.vegagerdin.is/en"
+        }
+      ],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Road authority My Pages may require authentication; public scope not independently confirmed.",
+      "dependency_candidate": true
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://skuffan.is/gattir/vegagerdin/",
+      "domain": "skuffan.is",
+      "source_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/hagabraut-byggd-upp-og-klaedd",
+      "linked_url": "https://skuffan.is/gattir/vegagerdin/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "pending",
+      "source_language": "is",
+      "source_language_alternates": [
+        {
+          "language": "en",
+          "url": "https://www.vegagerdin.is/en"
+        }
+      ],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "transaction",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "External portal potentially useful for access/sovereignty inventory; ownership and public-service scope not verified.",
+      "dependency_candidate": true
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://graenskref.is/",
+      "domain": "graenskref.is",
+      "source_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/slitlag-a-sidasta-kafla-grafningsvegar",
+      "linked_url": "https://graenskref.is/",
+      "target": {
+        "status": "not_allowlisted",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": []
+      },
+      "review_status": "rejected",
+      "source_language": "is",
+      "source_language_alternates": [
+        {
+          "language": "en",
+          "url": "https://www.vegagerdin.is/en"
+        }
+      ],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": "is",
+      "site_type": "public_information",
+      "service_kind": "unknown",
+      "operator": "government",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [
+        "disability_care"
+      ],
+      "jurisdiction": "unknown",
+      "verified_public_url": false,
+      "review_note": "Environmental sustainability initiative misclassified as disability care; no verified disability service."
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS",
+      "domain": "www.vegagerdin.is",
+      "url": "https://www.vegagerdin.is/ferdaupplysingar/varudarradstafanir-vegna-vedurs",
+      "source_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/slitlag-a-sidasta-kafla-grafningsvegar",
+      "linked_url": "https://www.vegagerdin.is/ferdaupplysingar/varudarradstafanir-vegna-vedurs",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "government",
+      "public_access": "public",
+      "life_events": [
+        "emergency",
+        "driving_transport"
+      ],
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "is",
+      "source_language_alternates": [
+        {
+          "language": "en",
+          "url": "https://www.vegagerdin.is/en"
+        }
+      ],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Varúðarráðstafanir vegna veðurs",
+        "language": "is"
+      },
+      "evidence_source_url": "https://www.vegagerdin.is/ferdaupplysingar/varudarradstafanir-vegna-vedurs",
+      "evidence": "Varúðarráðstafanir vegna veðurs",
+      "evidence_language": "is",
+      "evidence_en": "Weather precautions",
+      "translation_origin": "reviewer_translation",
+      "translation_status": "pending",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction.",
+      "review_note": "Road administration public weather safety guidance, with independently indexed publisher English counterpart; not a transaction.",
+      "origin": "local_sweep",
+      "official_english": {
+        "url": "https://www.vegagerdin.is/en/weather-warnings-and-precautions",
+        "evidence": "Weather warnings and precautions",
+        "review_note": "Independently indexed publisher English version; not automated translation."
+      },
+      "language_versions": [
+        {
+          "language": "en",
+          "url": "https://www.vegagerdin.is/en/weather-warnings-and-precautions",
+          "scope": "service",
+          "status": "verified",
+          "publication_type": "publisher_provided",
+          "review_note": "Independently indexed official English page."
+        }
+      ],
+      "advertised_site_languages": [
+        "is",
+        "en"
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS",
+      "domain": "island.is",
+      "url": "https://island.is/en/information-for-foster-children",
+      "source_url": "https://island.is/en/information-for-foster-children",
+      "linked_url": "https://island.is/en/information-for-foster-children",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "government",
+      "public_access": "public",
+      "life_events": [
+        "turning_18",
+        "moving_home",
+        "birth_parenthood"
+      ],
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "en",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Information for foster children",
+        "language": "en"
+      },
+      "evidence_source_url": "https://island.is/en/information-for-foster-children",
+      "evidence": "Information for foster children",
+      "evidence_language": "en",
+      "evidence_en": "Information for foster children",
+      "translation_origin": "source_english",
+      "translation_status": "reviewed",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction.",
+      "review_note": "Specific transition to legal adulthood for young people in foster care, including accommodation and continued-support choices.",
+      "origin": "targeted_coverage_followup"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS",
+      "domain": "island.is",
+      "url": "https://island.is/en/apply-for-a-work-permit",
+      "source_url": "https://island.is/en/apply-for-a-work-permit",
+      "linked_url": "https://island.is/en/apply-for-a-work-permit",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "government",
+      "public_access": "public",
+      "life_events": [
+        "turning_18",
+        "immigration",
+        "employment"
+      ],
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "en",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Apply for a work permit",
+        "language": "en"
+      },
+      "evidence_source_url": "https://island.is/en/apply-for-a-work-permit",
+      "evidence": "Apply for a work permit",
+      "evidence_language": "en",
+      "evidence_en": "Apply for a work permit",
+      "translation_origin": "source_english",
+      "translation_status": "reviewed",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction.",
+      "review_note": "Official work-permit application guidance explicitly addresses young residents who need permission when turning 18.",
+      "origin": "targeted_coverage_followup"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS",
+      "domain": "island.is",
+      "url": "https://island.is/en/starting-a-business",
+      "source_url": "https://island.is/en/starting-a-business",
+      "linked_url": "https://island.is/en/starting-a-business",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "government",
+      "public_access": "public",
+      "life_events": [
+        "business"
+      ],
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "en",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Starting a Business - Establishing a Company",
+        "language": "en"
+      },
+      "evidence_source_url": "https://island.is/en/starting-a-business",
+      "evidence": "Starting a Business - Establishing a Company",
+      "evidence_language": "en",
+      "evidence_en": "Starting a Business - Establishing a Company",
+      "translation_origin": "source_english",
+      "translation_status": "reviewed",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction.",
+      "review_note": "Official business formation guidance, including legal forms, registration and permissions.",
+      "origin": "targeted_coverage_followup"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS",
+      "domain": "island.is",
+      "url": "https://island.is/en/about-marriage",
+      "source_url": "https://island.is/en/about-marriage",
+      "linked_url": "https://island.is/en/about-marriage",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "government",
+      "public_access": "public",
+      "life_events": [
+        "relationships"
+      ],
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "en",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Marriage",
+        "language": "en"
+      },
+      "evidence_source_url": "https://island.is/en/about-marriage",
+      "evidence": "Marriage",
+      "evidence_language": "en",
+      "evidence_en": "Marriage",
+      "translation_origin": "source_english",
+      "translation_status": "reviewed",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction.",
+      "review_note": "Official marriage guidance and rights, not a news or legal citation-only page.",
+      "origin": "targeted_coverage_followup"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS",
+      "domain": "island.is",
+      "url": "https://island.is/en/legal-separation-and-divorce",
+      "source_url": "https://island.is/en/legal-separation-and-divorce",
+      "linked_url": "https://island.is/en/legal-separation-and-divorce",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "government",
+      "public_access": "public",
+      "life_events": [
+        "relationships",
+        "justice"
+      ],
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "en",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Legal separation and divorce",
+        "language": "en"
+      },
+      "evidence_source_url": "https://island.is/en/legal-separation-and-divorce",
+      "evidence": "Legal separation and divorce",
+      "evidence_language": "en",
+      "evidence_en": "Legal separation and divorce",
+      "translation_origin": "source_english",
+      "translation_status": "reviewed",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction.",
+      "review_note": "District Commissioner public guidance and request route, with the court option explained.",
+      "origin": "targeted_coverage_followup"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS",
+      "domain": "island.is",
+      "url": "https://island.is/en/life-events/losing-loved-one",
+      "source_url": "https://island.is/en/life-events/losing-loved-one",
+      "linked_url": "https://island.is/en/life-events/losing-loved-one",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "government",
+      "public_access": "public",
+      "life_events": [
+        "bereavement"
+      ],
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "en",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Losing a loved one",
+        "language": "en"
+      },
+      "evidence_source_url": "https://island.is/en/life-events/losing-loved-one",
+      "evidence": "Losing a loved one",
+      "evidence_language": "en",
+      "evidence_en": "Losing a loved one",
+      "translation_origin": "source_english",
+      "translation_status": "reviewed",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction.",
+      "review_note": "Official life-event guide links death registration, death certificate, inheritance and estates.",
+      "origin": "targeted_coverage_followup"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS",
+      "domain": "island.is",
+      "url": "https://island.is/en/eligibility-to-vote",
+      "source_url": "https://island.is/en/eligibility-to-vote",
+      "linked_url": "https://island.is/en/eligibility-to-vote",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "government",
+      "public_access": "public",
+      "life_events": [
+        "voting"
+      ],
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": "en",
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Who can vote? Eligibility to vote",
+        "language": "en"
+      },
+      "evidence_source_url": "https://island.is/en/eligibility-to-vote",
+      "evidence": "Who can vote? Eligibility to vote",
+      "evidence_language": "en",
+      "evidence_en": "Who can vote? Eligibility to vote",
+      "translation_origin": "source_english",
+      "translation_status": "reviewed",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction.",
+      "review_note": "Official eligibility guide covers multiple kinds of elections, including municipal domicile rules. Not an expired election announcement.",
+      "origin": "targeted_coverage_followup"
+    },
+    {
+      "country": "ICELAND",
+      "jurisdiction": "IS",
+      "domain": "www.straeto.is",
+      "url": "https://www.straeto.is/skipuleggja-ferd/akstursleidir",
+      "source_url": "https://www.straeto.is/skipuleggja-ferd/timatoflur/landsbyggdin",
+      "linked_url": "https://www.straeto.is/skipuleggja-ferd/timatoflur/landsbyggdin",
+      "subnational": [],
+      "site_type": "public_information",
+      "service_kind": "guidance",
+      "operator": "government",
+      "public_access": "public",
+      "life_events": [
+        "driving_transport"
+      ],
+      "priority": "essential",
+      "review_status": "approved",
+      "verified_public_url": true,
+      "source_title": "",
+      "anchor_text": "",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "target": {
+        "status": "indexed_public_evidence",
+        "title": "Akstursleiðir",
+        "language": "is"
+      },
+      "evidence_source_url": "https://www.straeto.is/skipuleggja-ferd/akstursleidir",
+      "evidence": "Akstursleiðir",
+      "evidence_language": "is",
+      "evidence_en": "Bus routes",
+      "translation_origin": "reviewer_translation",
+      "translation_status": "pending",
+      "verification_method": "Indexed official public-page evidence; not a fresh HTTP request or tested transaction. Selected service-specific alternative; no HTTP redirect claimed.",
+      "review_note": "Local 308 to indexed actual public transit routes, including regional services. Existing seed corrected, not a new discovery.",
+      "origin": "audit_redirect_classification"
+    }
+  ],
+  "coverage_assessment": {
+    "before_batch_2": {
+      "jurisdiction": null,
+      "country_seed_urls": 193,
+      "reviewed_seed_urls_in_scope": 65,
+      "unmapped_country_seed_urls": 128,
+      "reviewed_urls_by_life_event": {
+        "birth_parenthood": 12,
+        "education": 20,
+        "turning_18": 0,
+        "moving_home": 13,
+        "employment": 8,
+        "health": 9,
+        "disability_care": 11,
+        "financial_hardship": 13,
+        "immigration": 7,
+        "business": 0,
+        "relationships": 0,
+        "driving_transport": 6,
+        "retirement": 4,
+        "bereavement": 0,
+        "emergency": 6,
+        "taxation": 2,
+        "identity": 3,
+        "voting": 0,
+        "justice": 5
+      },
+      "reviewed_essential_urls_by_life_event": {
+        "birth_parenthood": 8,
+        "education": 6,
+        "turning_18": 0,
+        "moving_home": 7,
+        "employment": 4,
+        "health": 8,
+        "disability_care": 7,
+        "financial_hardship": 10,
+        "immigration": 3,
+        "business": 0,
+        "relationships": 0,
+        "driving_transport": 3,
+        "retirement": 3,
+        "bereavement": 0,
+        "emergency": 4,
+        "taxation": 1,
+        "identity": 2,
+        "voting": 0,
+        "justice": 4
+      },
+      "life_events_without_reviewed_seed_evidence": [
+        "turning_18",
+        "business",
+        "relationships",
+        "bereavement",
+        "voting"
+      ]
+    },
+    "after_sweep_candidates_and_redirects_before_targeted_followups": {
+      "jurisdiction": null,
+      "country_seed_urls": 206,
+      "reviewed_seed_urls_in_scope": 79,
+      "unmapped_country_seed_urls": 127,
+      "reviewed_urls_by_life_event": {
+        "birth_parenthood": 15,
+        "education": 23,
+        "turning_18": 0,
+        "moving_home": 15,
+        "employment": 10,
+        "health": 12,
+        "disability_care": 20,
+        "financial_hardship": 17,
+        "immigration": 8,
+        "business": 0,
+        "relationships": 0,
+        "driving_transport": 8,
+        "retirement": 8,
+        "bereavement": 0,
+        "emergency": 8,
+        "taxation": 2,
+        "identity": 3,
+        "voting": 0,
+        "justice": 5
+      },
+      "reviewed_essential_urls_by_life_event": {
+        "birth_parenthood": 10,
+        "education": 7,
+        "turning_18": 0,
+        "moving_home": 8,
+        "employment": 5,
+        "health": 10,
+        "disability_care": 13,
+        "financial_hardship": 12,
+        "immigration": 3,
+        "business": 0,
+        "relationships": 0,
+        "driving_transport": 5,
+        "retirement": 4,
+        "bereavement": 0,
+        "emergency": 6,
+        "taxation": 1,
+        "identity": 2,
+        "voting": 0,
+        "justice": 4
+      },
+      "life_events_without_reviewed_seed_evidence": [
+        "turning_18",
+        "business",
+        "relationships",
+        "bereavement",
+        "voting"
+      ]
+    },
+    "after_batch_2_including_targeted_followups": {
+      "jurisdiction": null,
+      "country_seed_urls": 213,
+      "reviewed_seed_urls_in_scope": 86,
+      "unmapped_country_seed_urls": 127,
+      "reviewed_urls_by_life_event": {
+        "birth_parenthood": 16,
+        "education": 23,
+        "turning_18": 2,
+        "moving_home": 16,
+        "employment": 11,
+        "health": 12,
+        "disability_care": 20,
+        "financial_hardship": 17,
+        "immigration": 9,
+        "business": 1,
+        "relationships": 2,
+        "driving_transport": 8,
+        "retirement": 8,
+        "bereavement": 1,
+        "emergency": 8,
+        "taxation": 2,
+        "identity": 3,
+        "voting": 1,
+        "justice": 6
+      },
+      "reviewed_essential_urls_by_life_event": {
+        "birth_parenthood": 11,
+        "education": 7,
+        "turning_18": 2,
+        "moving_home": 9,
+        "employment": 6,
+        "health": 10,
+        "disability_care": 13,
+        "financial_hardship": 12,
+        "immigration": 4,
+        "business": 1,
+        "relationships": 2,
+        "driving_transport": 5,
+        "retirement": 4,
+        "bereavement": 1,
+        "emergency": 6,
+        "taxation": 1,
+        "identity": 2,
+        "voting": 1,
+        "justice": 5
+      },
+      "life_events_without_reviewed_seed_evidence": []
+    },
+    "reviewed_urls_by_jurisdiction": {
+      "IS": 36,
+      "IS:akureyri": 23,
+      "IS:capital-region": 2,
+      "IS:north": 1,
+      "IS:reykjavik": 22,
+      "IS:west-iceland-health-district": 1,
+      "IS:westfjords-health-district": 1
+    },
+    "interpretation": "Counts are unique reviewed seeded public entry URLs by event, not coverage of every service, measured resident usage, accessibility conformance, or proof of end-to-end completion. Multi-tagged URLs count in multiple events; older inventory lacks review labels. IS:north is a descriptive service-geography label, not an ISO subdivision.",
+    "remaining_gaps": [
+      {
+        "life_events": [
+          "turning_18"
+        ],
+        "gap": "Broader transition to adult healthcare, independent living, disability support, legal capacity, identification and benefits beyond the two focused foster-care/work-permit entries."
+      },
+      {
+        "life_events": [
+          "business"
+        ],
+        "gap": "Company registration transaction, licenses, self-employment and tax/employer obligations beyond the first business-formation guide."
+      },
+      {
+        "life_events": [
+          "relationships"
+        ],
+        "gap": "Marriage registration, family mediation, separation involving children, custody and maintenance; two national guides do not cover the whole journey."
+      },
+      {
+        "life_events": [
+          "bereavement"
+        ],
+        "gap": "Death certificate, notifying authorities, estate administration, funeral arrangements and survivor benefits beyond the life-event overview.",
+        "candidate_source": "https://island.is/en/benefit-after-the-death-of-a-partner"
+      },
+      {
+        "life_events": [
+          "voting"
+        ],
+        "gap": "Registration, polling place, municipal election eligibility for non-citizens, accessible and advance/absentee voting procedures; retain durable official guide rather than past election news.",
+        "candidate_source": "https://island.is/en/o/landskjorstjorn/parliamentary-elections"
+      },
+      {
+        "life_events": [
+          "birth_parenthood"
+        ],
+        "gap": "Check national parental leave application workflow and links to birth registration alongside municipal services.",
+        "candidate_source": "https://island.is/en/apply-for-maternity-and-paternity-leave"
+      },
+      {
+        "life_events": [
+          "health",
+          "disability_care",
+          "retirement",
+          "emergency"
+        ],
+        "gap": "Service depth, accessible contact methods, local clinics and rural access; no authenticated tests or completed service journey measured."
+      },
+      {
+        "life_events": [],
+        "gap": "Geographic imbalance: national portal, Reykjavík and Akureyri dominate reviewed evidence. Systematic Kópavogur, Hafnarfjörður, Garðabær and other regional/municipal resident services still need coverage. Verify publisher-provided languages, especially Icelandic/English/Polish, at service level."
+      }
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "version":"0.1-seed",
   "country":"Iceland",
-  "domain_count":78,
-  "page_count":193,
+  "domain_count":80,
+  "page_count":213,
   "domains":[
     {
       "canonical_domain":"abendingar.hafnarfjordur.is",
@@ -697,6 +697,42 @@
         },
         {
           "url":"https://island.is/s/stafraent-island/adstod",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/o/hsn/hsn-akureyri",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/o/hsn/elderly-care",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/information-for-foster-children",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/apply-for-a-work-permit",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/starting-a-business",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/about-marriage",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/legal-separation-and-divorce",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/life-events/losing-loved-one",
+          "is_root_page":false
+        },
+        {
+          "url":"https://island.is/en/eligibility-to-vote",
           "is_root_page":false
         }
       ]
@@ -1599,6 +1635,34 @@
         {
           "url":"https://www.akureyri.is/thatttaka-og-lydraedi/fyrirspurnir-og-abendingar",
           "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/skola-og-fristundastarf",
+          "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi",
+          "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barna-og-fjolskylduthjonusta",
+          "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/velferd-og-samfelag",
+          "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/velferd-og-samfelag/fatlad-folk/styrkir-vegna-nams-og-taekjakaupa-fatladra",
+          "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/velferd-og-samfelag/fatlad-folk/husnaedi-fyrir-fatlad-folk",
+          "is_root_page":false
+        },
+        {
+          "url":"https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta",
+          "is_root_page":false
         }
       ]
     },
@@ -1725,12 +1789,8 @@
           "seo_score":"0.92"
         },
         {
-          "url":"https://www.gardabaer.is/hafa-samband",
-          "is_root_page":false,
-          "performance_score":"0.89",
-          "accessibility_score":"0.92",
-          "best_practices_score":"0.96",
-          "seo_score":"0.92"
+          "url":"https://www.gardabaer.is/thjonustuver",
+          "is_root_page":false
         }
       ]
     },
@@ -1810,14 +1870,6 @@
           "accessibility_score":"0.93",
           "best_practices_score":"0.75",
           "seo_score":"1"
-        },
-        {
-          "url":"https://www.kopavogur.is/is",
-          "is_root_page":false,
-          "performance_score":"0.75",
-          "accessibility_score":"0.93",
-          "best_practices_score":"0.75",
-          "seo_score":"1"
         }
       ]
     },
@@ -1849,12 +1901,8 @@
           "seo_score":"0.83"
         },
         {
-          "url":"https://www.lystigardur.akureyri.is/is/moya/adverts/3",
-          "is_root_page":false,
-          "performance_score":"0.89",
-          "accessibility_score":"0.89",
-          "best_practices_score":"1",
-          "seo_score":"0.92"
+          "url":"https://www.lystigardur.akureyri.is/is/plontur/gardaflora",
+          "is_root_page":false
         }
       ]
     },
@@ -1929,6 +1977,10 @@
           "accessibility_score":"1",
           "best_practices_score":"0.79",
           "seo_score":"0.92"
+        },
+        {
+          "url":"https://www.stjornarradid.is/verkefni/almannatryggingar-og-lifeyrir/",
+          "is_root_page":false
         }
       ]
     },
@@ -1966,6 +2018,10 @@
           "accessibility_score":"1",
           "best_practices_score":"1",
           "seo_score":"0.82"
+        },
+        {
+          "url":"https://www.vegagerdin.is/ferdaupplysingar/varudarradstafanir-vegna-vedurs",
+          "is_root_page":false
         }
       ]
     },
@@ -2044,6 +2100,10 @@
         {
           "url":"https://www.112.is/en",
           "is_root_page":false
+        },
+        {
+          "url":"https://www.112.is/en/calling-112",
+          "is_root_page":false
         }
       ]
     },
@@ -2120,7 +2180,7 @@
       "source_url":"https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
       "pages":[
         {
-          "url":"https://www.straeto.is/skipuleggja-ferd/timatoflur/landsbyggdin",
+          "url":"https://www.straeto.is/skipuleggja-ferd/akstursleidir",
           "is_root_page":false
         }
       ]
@@ -2191,6 +2251,40 @@
       "pages":[
         {
           "url":"https://www.heilsugaeslan.is/heilsugaeslustodvar/",
+          "is_root_page":false
+        }
+      ]
+    },
+    {
+      "canonical_domain":"www.vma.is",
+      "subnational":[
+        {
+          "code":"IS:akureyri",
+          "name":"Akureyri"
+        }
+      ],
+      "source":"reviewed_service_discovery",
+      "source_url":"https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
+      "pages":[
+        {
+          "url":"https://www.vma.is/",
+          "is_root_page":true
+        }
+      ]
+    },
+    {
+      "canonical_domain":"www.hlid.is",
+      "subnational":[
+        {
+          "code":"IS:akureyri",
+          "name":"Akureyri"
+        }
+      ],
+      "source":"reviewed_service_discovery",
+      "source_url":"https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar",
+      "pages":[
+        {
+          "url":"https://www.hlid.is/ad-flytja-inn/heilsuvernd-hjukrunarheimili/",
           "is_root_page":false
         }
       ]

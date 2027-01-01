@@ -1,1331 +1,14 @@
 {
   "schema_version": 1,
-  "kind": "pending_inventory_audit",
+  "kind": "inventory_audit",
+  "review_status": "reviewed",
   "country": "ICELAND",
-  "candidate_count": 41,
-  "candidates": [
-    {
-      "country": "ICELAND",
-      "url": "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/",
-      "domain": "salurinn.kopavogur.is",
-      "source_url": "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/",
-      "linked_url": "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/",
-      "target": {
-        "status": "fetched",
-        "language": "is-is",
-        "language_alternates": [
-          {
-            "language": "is",
-            "url": "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/"
-          }
-        ],
-        "machine_translation_signals": [],
-        "final_url": "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/",
-        "redirect_chain": [
-          "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://skjalasafn.reykjavik.is/fotoweb/archives/5000-A%C3%B0aluppdr%C3%A6ttir/",
-      "domain": "skjalasafn.reykjavik.is",
-      "source_url": "https://skjalasafn.reykjavik.is/fotoweb/archives/5000-A%C3%B0aluppdr%C3%A6ttir/",
-      "linked_url": "https://skjalasafn.reykjavik.is/fotoweb/archives/5000-A%C3%B0aluppdr%C3%A6ttir/",
-      "target": {
-        "status": "robots_unavailable_or_disallowed",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": [
-          "https://skjalasafn.reykjavik.is/fotoweb/archives/5000-A%C3%B0aluppdr%C3%A6ttir/"
-        ]
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "unavailable_or_blocked"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://stund.gardabaer.is/Vinnustund/",
-      "domain": "stund.gardabaer.is",
-      "source_url": "https://stund.gardabaer.is/Vinnustund/",
-      "linked_url": "https://stund.gardabaer.is/Vinnustund/",
-      "target": {
-        "status": "robots_unavailable_or_disallowed",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": [
-          "https://stund.gardabaer.is/Vinnustund/"
-        ]
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "unavailable_or_blocked"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://utbod.reykjavik.is/aspx/Registration",
-      "domain": "utbod.reykjavik.is",
-      "source_url": "https://utbod.reykjavik.is/aspx/Registration",
-      "linked_url": "https://utbod.reykjavik.is/aspx/Registration",
-      "target": {
-        "status": "fetched",
-        "language": "en",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://utbod.reykjavik.is/aspx/Registration",
-        "redirect_chain": [
-          "https://utbod.reykjavik.is/aspx/Registration"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://vefgatt.domstolar.is/web/",
-      "domain": "vefgatt.domstolar.is",
-      "source_url": "https://vefgatt.domstolar.is/web/",
-      "linked_url": "https://vefgatt.domstolar.is/web/",
-      "target": {
-        "status": "http_302",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_target": "https://vefgatt.domstolar.is/web/index.html",
-        "redirect_chain": [
-          "https://vefgatt.domstolar.is/web/"
-        ],
-        "redirect_codes": [
-          302
-        ]
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "redirect_observed",
-        "unavailable_or_blocked"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://vegasja.vegagerdin.is/eng/",
-      "domain": "vegasja.vegagerdin.is",
-      "source_url": "https://vegasja.vegagerdin.is/eng/",
-      "linked_url": "https://vegasja.vegagerdin.is/eng/",
-      "target": {
-        "status": "fetched",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://vegasja.vegagerdin.is/eng/",
-        "redirect_chain": [
-          "https://vegasja.vegagerdin.is/eng/"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.112.is/en",
-      "domain": "www.112.is",
-      "source_url": "https://www.112.is/en",
-      "linked_url": "https://www.112.is/en",
-      "target": {
-        "status": "fetched",
-        "language": "en",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.112.is/en",
-        "redirect_chain": [
-          "https://www.112.is/en"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi",
-      "domain": "www.akureyri.is",
-      "source_url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi",
-      "linked_url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi",
-        "redirect_chain": [
-          "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.akureyri.is/skola-og-fristundastarf/grunnskolar/ad-byrja-i-grunnskola",
-      "domain": "www.akureyri.is",
-      "source_url": "https://www.akureyri.is/skola-og-fristundastarf/grunnskolar/ad-byrja-i-grunnskola",
-      "linked_url": "https://www.akureyri.is/skola-og-fristundastarf/grunnskolar/ad-byrja-i-grunnskola",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.akureyri.is/skola-og-fristundastarf/grunnskolar/ad-byrja-i-grunnskola",
-        "redirect_chain": [
-          "https://www.akureyri.is/skola-og-fristundastarf/grunnskolar/ad-byrja-i-grunnskola"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.akureyri.is/skola-og-fristundastarf/leikskolar/skolaval-leikskola",
-      "domain": "www.akureyri.is",
-      "source_url": "https://www.akureyri.is/skola-og-fristundastarf/leikskolar/skolaval-leikskola",
-      "linked_url": "https://www.akureyri.is/skola-og-fristundastarf/leikskolar/skolaval-leikskola",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.akureyri.is/skola-og-fristundastarf/leikskolar/skolaval-leikskola",
-        "redirect_chain": [
-          "https://www.akureyri.is/skola-og-fristundastarf/leikskolar/skolaval-leikskola"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.akureyri.is/thatttaka-og-lydraedi/fyrirspurnir-og-abendingar",
-      "domain": "www.akureyri.is",
-      "source_url": "https://www.akureyri.is/thatttaka-og-lydraedi/fyrirspurnir-og-abendingar",
-      "linked_url": "https://www.akureyri.is/thatttaka-og-lydraedi/fyrirspurnir-og-abendingar",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.akureyri.is/thatttaka-og-lydraedi/fyrirspurnir-og-abendingar",
-        "redirect_chain": [
-          "https://www.akureyri.is/thatttaka-og-lydraedi/fyrirspurnir-og-abendingar"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
-      "domain": "www.akureyri.is",
-      "source_url": "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
-      "linked_url": "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
-        "redirect_chain": [
-          "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur",
-      "domain": "www.akureyri.is",
-      "source_url": "https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur",
-      "linked_url": "https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur",
-        "redirect_chain": [
-          "https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi/straeto",
-      "domain": "www.akureyri.is",
-      "source_url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi/straeto",
-      "linked_url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi/straeto",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi/straeto",
-        "redirect_chain": [
-          "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi/straeto"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad",
-      "domain": "www.akureyri.is",
-      "source_url": "https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad",
-      "linked_url": "https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad",
-        "redirect_chain": [
-          "https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni",
-      "domain": "www.akureyri.is",
-      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni",
-      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni",
-        "redirect_chain": [
-          "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd",
-      "domain": "www.akureyri.is",
-      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd",
-      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd",
-        "redirect_chain": [
-          "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/barnavernd-upplysingar-fyrir-born",
-      "domain": "www.akureyri.is",
-      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/barnavernd-upplysingar-fyrir-born",
-      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/barnavernd-upplysingar-fyrir-born",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/barnavernd-upplysingar-fyrir-born",
-        "redirect_chain": [
-          "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/barnavernd-upplysingar-fyrir-born"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/tilkynning-til-barnaverndar",
-      "domain": "www.akureyri.is",
-      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/tilkynning-til-barnaverndar",
-      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/tilkynning-til-barnaverndar",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/tilkynning-til-barnaverndar",
-        "redirect_chain": [
-          "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/tilkynning-til-barnaverndar"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar",
-      "domain": "www.akureyri.is",
-      "source_url": "https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar",
-      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar",
-        "redirect_chain": [
-          "https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk",
-      "domain": "www.akureyri.is",
-      "source_url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk",
-      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk",
-        "redirect_chain": [
-          "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi",
-      "domain": "www.akureyri.is",
-      "source_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi",
-      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi",
-        "redirect_chain": [
-          "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/fjarhagsadstod",
-      "domain": "www.akureyri.is",
-      "source_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/fjarhagsadstod",
-      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/fjarhagsadstod",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/fjarhagsadstod",
-        "redirect_chain": [
-          "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/fjarhagsadstod"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.althingi.is/alyktanir-althingis/",
-      "domain": "www.althingi.is",
-      "source_url": "https://www.althingi.is/alyktanir-althingis/",
-      "linked_url": "https://www.althingi.is/alyktanir-althingis/",
-      "target": {
-        "status": "http_403",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": [
-          "https://www.althingi.is/alyktanir-althingis/"
-        ]
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "unavailable_or_blocked"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.althingi.is/utsendingar/",
-      "domain": "www.althingi.is",
-      "source_url": "https://www.althingi.is/utsendingar/",
-      "linked_url": "https://www.althingi.is/utsendingar/",
-      "target": {
-        "status": "http_403",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": [
-          "https://www.althingi.is/utsendingar/"
-        ]
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "unavailable_or_blocked"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.domstolar.is/domstolasyslan/um-domstolasysluna/",
-      "domain": "www.domstolar.is",
-      "source_url": "https://www.domstolar.is/domstolasyslan/um-domstolasysluna/",
-      "linked_url": "https://www.domstolar.is/domstolasyslan/um-domstolasysluna/",
-      "target": {
-        "status": "robots_unavailable_or_disallowed",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": [
-          "https://www.domstolar.is/domstolasyslan/um-domstolasysluna/"
-        ]
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "unavailable_or_blocked"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.domstolar.is/domstolasyslan/um-domstolasysluna/frettir/frett/2025/06/04/Arsskyrsla-2024-er-komin-ut/",
-      "domain": "www.domstolar.is",
-      "source_url": "https://www.domstolar.is/domstolasyslan/um-domstolasysluna/frettir/frett/2025/06/04/Arsskyrsla-2024-er-komin-ut/",
-      "linked_url": "https://www.domstolar.is/domstolasyslan/um-domstolasysluna/frettir/frett/2025/06/04/Arsskyrsla-2024-er-komin-ut/",
-      "target": {
-        "status": "robots_unavailable_or_disallowed",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": [
-          "https://www.domstolar.is/domstolasyslan/um-domstolasysluna/frettir/frett/2025/06/04/Arsskyrsla-2024-er-komin-ut/"
-        ]
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "unavailable_or_blocked"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.forseti.is/fr%C3%A9ttir/2025-07-05-heims%C3%B3kn-%C3%AD-s%C3%B3lheima/",
-      "domain": "www.forseti.is",
-      "source_url": "https://www.forseti.is/fr%C3%A9ttir/2025-07-05-heims%C3%B3kn-%C3%AD-s%C3%B3lheima/",
-      "linked_url": "https://www.forseti.is/fr%C3%A9ttir/2025-07-05-heims%C3%B3kn-%C3%AD-s%C3%B3lheima/",
-      "target": {
-        "status": "http_308",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_target": "https://www.forseti.is/fr%C3%A9ttir/2025-07-05-heims%C3%B3kn-%C3%AD-s%C3%B3lheima",
-        "redirect_chain": [
-          "https://www.forseti.is/fr%C3%A9ttir/2025-07-05-heims%C3%B3kn-%C3%AD-s%C3%B3lheima/"
-        ],
-        "redirect_codes": [
-          308
-        ]
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "redirect_observed",
-        "unavailable_or_blocked"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.gardabaer.is/hafa-samband",
-      "domain": "www.gardabaer.is",
-      "source_url": "https://www.gardabaer.is/hafa-samband",
-      "linked_url": "https://www.gardabaer.is/hafa-samband",
-      "target": {
-        "status": "http_404",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": [
-          "https://www.gardabaer.is/hafa-samband"
-        ]
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "unavailable_or_blocked"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.hagstofa.is/utgafur/frettasafn/laun-og-tekjur/tekjur-skattframtol-2024/",
-      "domain": "www.hagstofa.is",
-      "source_url": "https://www.hagstofa.is/utgafur/frettasafn/laun-og-tekjur/tekjur-skattframtol-2024/",
-      "linked_url": "https://www.hagstofa.is/utgafur/frettasafn/laun-og-tekjur/tekjur-skattframtol-2024/",
-      "target": {
-        "status": "robots_unavailable_or_disallowed",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": [
-          "https://www.hagstofa.is/utgafur/frettasafn/laun-og-tekjur/tekjur-skattframtol-2024/"
-        ]
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "unavailable_or_blocked"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.keflavik.is/upplysingar/stefnur/stefna-i-kynferdismalum",
-      "domain": "www.keflavik.is",
-      "source_url": "https://www.keflavik.is/upplysingar/stefnur/stefna-i-kynferdismalum",
-      "linked_url": "https://www.keflavik.is/upplysingar/stefnur/stefna-i-kynferdismalum",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.keflavik.is/upplysingar/stefnur/stefna-i-kynferdismalum",
-        "redirect_chain": [
-          "https://www.keflavik.is/upplysingar/stefnur/stefna-i-kynferdismalum"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.kopavogur.is/is",
-      "domain": "www.kopavogur.is",
-      "source_url": "https://www.kopavogur.is/is",
-      "linked_url": "https://www.kopavogur.is/is",
-      "target": {
-        "status": "http_307",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_target": "https://www.kopavogur.is/",
-        "redirect_chain": [
-          "https://www.kopavogur.is/is"
-        ],
-        "redirect_codes": [
-          307
-        ]
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "redirect_observed",
-        "redirect_to_known_url",
-        "unavailable_or_blocked"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.lystigardur.akureyri.is/en",
-      "domain": "www.lystigardur.akureyri.is",
-      "source_url": "https://www.lystigardur.akureyri.is/en",
-      "linked_url": "https://www.lystigardur.akureyri.is/en",
-      "target": {
-        "status": "fetched",
-        "language": "en",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.lystigardur.akureyri.is/en",
-        "redirect_chain": [
-          "https://www.lystigardur.akureyri.is/en"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.lystigardur.akureyri.is/is/moya/adverts/3",
-      "domain": "www.lystigardur.akureyri.is",
-      "source_url": "https://www.lystigardur.akureyri.is/is/moya/adverts/3",
-      "linked_url": "https://www.lystigardur.akureyri.is/is/moya/adverts/3",
-      "target": {
-        "status": "http_301",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_target": "https://www.lystigardur.akureyri.is/is/plontur/gardaflora",
-        "redirect_chain": [
-          "https://www.lystigardur.akureyri.is/is/moya/adverts/3"
-        ],
-        "redirect_codes": [
-          301
-        ]
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "redirect_observed",
-        "unavailable_or_blocked"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.skatturinn.is/english/individuals/",
-      "domain": "www.skatturinn.is",
-      "source_url": "https://www.skatturinn.is/english/individuals/",
-      "linked_url": "https://www.skatturinn.is/english/individuals/",
-      "target": {
-        "status": "robots_unavailable_or_disallowed",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": [
-          "https://www.skatturinn.is/english/individuals/"
-        ]
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "unavailable_or_blocked"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.skatturinn.is/um-rsk/skattadagatal",
-      "domain": "www.skatturinn.is",
-      "source_url": "https://www.skatturinn.is/um-rsk/skattadagatal",
-      "linked_url": "https://www.skatturinn.is/um-rsk/skattadagatal",
-      "target": {
-        "status": "robots_unavailable_or_disallowed",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": [
-          "https://www.skatturinn.is/um-rsk/skattadagatal"
-        ]
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "unavailable_or_blocked"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.skatturinn.is/vefkokur",
-      "domain": "www.skatturinn.is",
-      "source_url": "https://www.skatturinn.is/vefkokur",
-      "linked_url": "https://www.skatturinn.is/vefkokur",
-      "target": {
-        "status": "robots_unavailable_or_disallowed",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_chain": [
-          "https://www.skatturinn.is/vefkokur"
-        ]
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "unavailable_or_blocked"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.stjornarradid.is/rikisstjorn/skipan-rikisstjornar/",
-      "domain": "www.stjornarradid.is",
-      "source_url": "https://www.stjornarradid.is/rikisstjorn/skipan-rikisstjornar/",
-      "linked_url": "https://www.stjornarradid.is/rikisstjorn/skipan-rikisstjornar/",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "final_url": "https://www.stjornarradid.is/rikisstjorn/skipan-rikisstjornar/",
-        "redirect_chain": [
-          "https://www.stjornarradid.is/rikisstjorn/skipan-rikisstjornar/"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.straeto.is/skipuleggja-ferd/timatoflur/landsbyggdin",
-      "domain": "www.straeto.is",
-      "source_url": "https://www.straeto.is/skipuleggja-ferd/timatoflur/landsbyggdin",
-      "linked_url": "https://www.straeto.is/skipuleggja-ferd/timatoflur/landsbyggdin",
-      "target": {
-        "status": "http_308",
-        "language": null,
-        "language_alternates": [],
-        "machine_translation_signals": [],
-        "redirect_target": "https://www.straeto.is/skipuleggja-ferd/akstursleidir",
-        "redirect_chain": [
-          "https://www.straeto.is/skipuleggja-ferd/timatoflur/landsbyggdin"
-        ],
-        "redirect_codes": [
-          308
-        ]
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "redirect_observed",
-        "unavailable_or_blocked"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/hagabraut-byggd-upp-og-klaedd",
-      "domain": "www.vegagerdin.is",
-      "source_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/hagabraut-byggd-upp-og-klaedd",
-      "linked_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/hagabraut-byggd-upp-og-klaedd",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [
-          {
-            "language": "en",
-            "url": "https://www.vegagerdin.is/en"
-          }
-        ],
-        "machine_translation_signals": [],
-        "final_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/hagabraut-byggd-upp-og-klaedd",
-        "redirect_chain": [
-          "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/hagabraut-byggd-upp-og-klaedd"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    },
-    {
-      "country": "ICELAND",
-      "url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/slitlag-a-sidasta-kafla-grafningsvegar",
-      "domain": "www.vegagerdin.is",
-      "source_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/slitlag-a-sidasta-kafla-grafningsvegar",
-      "linked_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/slitlag-a-sidasta-kafla-grafningsvegar",
-      "target": {
-        "status": "fetched",
-        "language": "is",
-        "language_alternates": [
-          {
-            "language": "en",
-            "url": "https://www.vegagerdin.is/en"
-          }
-        ],
-        "machine_translation_signals": [],
-        "final_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/slitlag-a-sidasta-kafla-grafningsvegar",
-        "redirect_chain": [
-          "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/slitlag-a-sidasta-kafla-grafningsvegar"
-        ],
-        "password_field": false
-      },
-      "review_status": "pending",
-      "source_language": null,
-      "source_language_alternates": [],
-      "source_machine_translation_signals": [],
-      "evidence_language_suggestion": null,
-      "site_type": "unknown",
-      "service_kind": "unknown",
-      "operator": "unknown",
-      "public_access": "unknown",
-      "priority": "unknown",
-      "life_events": [],
-      "audit_signals": [
-        "public_html_observed"
-      ]
-    }
-  ],
+  "created_at": "2027-01-01T18:50:22.496737+00:00",
+  "reviewed_on": "2027-01-01",
+  "source_proposal": "https://github.com/mgifford/eu-plus-government-scans/pull/192",
+  "source_commit": "13ca9b22d60947196875bcf0b7f7307e8012e9a8",
+  "source_session": "20270101T185022Z-75bc06b2",
+  "method": "Local deterministic audit and independently indexed corroboration. 44 attempted, 41 exported observations and 3 unsafe URLs omitted; source inventory predates batch 1 merge. No fresh HTTP or authenticated checks. No removals solely from failure.",
   "audit_scope": {
     "inventory_urls": 174,
     "limit": 100,
@@ -1361,6 +44,1507 @@
     "redirect_observed": 5,
     "redirect_to_known_url": 1
   },
-  "source_observations": {},
-  "created_at": "2027-01-01T18:50:22.496737+00:00"
+  "counts": {
+    "before_domains": 78,
+    "before_urls": 193,
+    "after_domains": 80,
+    "after_urls": 213,
+    "discovery_additions": 14,
+    "targeted_gap_additions": 7,
+    "permanent_redirect_corrections": 2,
+    "temporary_duplicate_removed": 1,
+    "semantic_service_contact_replacement": 1,
+    "removed_urls": 4,
+    "added_urls": 24
+  },
+  "removed_urls": [
+    "https://www.gardabaer.is/hafa-samband",
+    "https://www.kopavogur.is/is",
+    "https://www.lystigardur.akureyri.is/is/moya/adverts/3",
+    "https://www.straeto.is/skipuleggja-ferd/timatoflur/landsbyggdin"
+  ],
+  "replacement_urls": [
+    "https://www.gardabaer.is/thjonustuver",
+    "https://www.kopavogur.is/",
+    "https://www.lystigardur.akureyri.is/is/plontur/gardaflora",
+    "https://www.straeto.is/skipuleggja-ferd/akstursleidir"
+  ],
+  "changes": [
+    {
+      "old_url": "https://www.gardabaer.is/hafa-samband",
+      "replacement_url": "https://www.gardabaer.is/thjonustuver",
+      "decision": "replace_with_public_entry",
+      "reason": "Local 404. Current municipality homepage's Hafa samband contact link leads to the independently indexed service centre, which offers general resident assistance. Semantic replacement, not a claimed HTTP redirect."
+    },
+    {
+      "old_url": "https://www.kopavogur.is/is",
+      "replacement_url": "https://www.kopavogur.is/",
+      "decision": "remove_duplicate_redirect",
+      "reason": "Local 307 to the exact already-seeded municipal homepage; indexed public root corroborates the current service gateway. Remove the redundant Icelandic alias, not the whole domain. No permanence inferred."
+    },
+    {
+      "old_url": "https://www.lystigardur.akureyri.is/is/moya/adverts/3",
+      "replacement_url": "https://www.lystigardur.akureyri.is/is/plontur/gardaflora",
+      "decision": "replace_redirect",
+      "reason": "Local 301 and independently indexed botanical database identify the current garden-flora content. Correct existing seed only; do not add an artificial life-event classification."
+    },
+    {
+      "old_url": "https://www.straeto.is/skipuleggja-ferd/timatoflur/landsbyggdin",
+      "replacement_url": "https://www.straeto.is/skipuleggja-ferd/akstursleidir",
+      "decision": "replace_redirect",
+      "reason": "Local 308 and independently indexed route page includes the original regional bus routes as well as capital-area routes. Correct the transit entry; do not copy historic accessibility scores."
+    }
+  ],
+  "candidates": [
+    {
+      "country": "ICELAND",
+      "url": "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/",
+      "domain": "salurinn.kopavogur.is",
+      "source_url": "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/",
+      "linked_url": "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/",
+      "target": {
+        "status": "fetched",
+        "language": "is-is",
+        "language_alternates": [
+          {
+            "language": "is",
+            "url": "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/"
+          }
+        ],
+        "machine_translation_signals": [],
+        "final_url": "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/",
+        "redirect_chain": [
+          "https://salurinn.kopavogur.is/event/althjodleg-piano-keppni-wpta-2025/"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://skjalasafn.reykjavik.is/fotoweb/archives/5000-A%C3%B0aluppdr%C3%A6ttir/",
+      "domain": "skjalasafn.reykjavik.is",
+      "source_url": "https://skjalasafn.reykjavik.is/fotoweb/archives/5000-A%C3%B0aluppdr%C3%A6ttir/",
+      "linked_url": "https://skjalasafn.reykjavik.is/fotoweb/archives/5000-A%C3%B0aluppdr%C3%A6ttir/",
+      "target": {
+        "status": "robots_unavailable_or_disallowed",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://skjalasafn.reykjavik.is/fotoweb/archives/5000-A%C3%B0aluppdr%C3%A6ttir/"
+        ]
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://stund.gardabaer.is/Vinnustund/",
+      "domain": "stund.gardabaer.is",
+      "source_url": "https://stund.gardabaer.is/Vinnustund/",
+      "linked_url": "https://stund.gardabaer.is/Vinnustund/",
+      "target": {
+        "status": "robots_unavailable_or_disallowed",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://stund.gardabaer.is/Vinnustund/"
+        ]
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Blocked by robots. The named route is consistent with timekeeping infrastructure, but exact audience and public availability were not independently confirmed. Retain pending verification; do not infer removal."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://utbod.reykjavik.is/aspx/Registration",
+      "domain": "utbod.reykjavik.is",
+      "source_url": "https://utbod.reykjavik.is/aspx/Registration",
+      "linked_url": "https://utbod.reykjavik.is/aspx/Registration",
+      "target": {
+        "status": "fetched",
+        "language": "en",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://utbod.reykjavik.is/aspx/Registration",
+        "redirect_chain": [
+          "https://utbod.reykjavik.is/aspx/Registration"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://vefgatt.domstolar.is/web/",
+      "domain": "vefgatt.domstolar.is",
+      "source_url": "https://vefgatt.domstolar.is/web/",
+      "linked_url": "https://vefgatt.domstolar.is/web/",
+      "target": {
+        "status": "http_302",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_target": "https://vefgatt.domstolar.is/web/index.html",
+        "redirect_chain": [
+          "https://vefgatt.domstolar.is/web/"
+        ],
+        "redirect_codes": [
+          302
+        ]
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "redirect_observed",
+        "unavailable_or_blocked"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Local 302 to indexed court document exchange landing. It contains sign-in and contact guidance; root's indexed content is insufficient to establish equivalence. Retain pending better public service entry, not a permanent redirect.",
+      "independent_evidence": [
+        {
+          "source_url": "https://vefgatt.domstolar.is/web/index.html",
+          "verification": "Indexed court portal describes data exchange and sign-in; not tested."
+        }
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://vegasja.vegagerdin.is/eng/",
+      "domain": "vegasja.vegagerdin.is",
+      "source_url": "https://vegasja.vegagerdin.is/eng/",
+      "linked_url": "https://vegasja.vegagerdin.is/eng/",
+      "target": {
+        "status": "fetched",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://vegasja.vegagerdin.is/eng/",
+        "redirect_chain": [
+          "https://vegasja.vegagerdin.is/eng/"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.112.is/en",
+      "domain": "www.112.is",
+      "source_url": "https://www.112.is/en",
+      "linked_url": "https://www.112.is/en",
+      "target": {
+        "status": "fetched",
+        "language": "en",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.112.is/en",
+        "redirect_chain": [
+          "https://www.112.is/en"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retain",
+      "review_note": "Retain previously approved service entry; current local audit returned public HTML. This is not an accessibility test."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi",
+      "linked_url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi",
+        "redirect_chain": [
+          "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retain",
+      "review_note": "Retain previously approved service entry; current local audit returned public HTML. This is not an accessibility test."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/skola-og-fristundastarf/grunnskolar/ad-byrja-i-grunnskola",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/skola-og-fristundastarf/grunnskolar/ad-byrja-i-grunnskola",
+      "linked_url": "https://www.akureyri.is/skola-og-fristundastarf/grunnskolar/ad-byrja-i-grunnskola",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.akureyri.is/skola-og-fristundastarf/grunnskolar/ad-byrja-i-grunnskola",
+        "redirect_chain": [
+          "https://www.akureyri.is/skola-og-fristundastarf/grunnskolar/ad-byrja-i-grunnskola"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retain",
+      "review_note": "Retain previously approved service entry; current local audit returned public HTML. This is not an accessibility test."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/skola-og-fristundastarf/leikskolar/skolaval-leikskola",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/skola-og-fristundastarf/leikskolar/skolaval-leikskola",
+      "linked_url": "https://www.akureyri.is/skola-og-fristundastarf/leikskolar/skolaval-leikskola",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.akureyri.is/skola-og-fristundastarf/leikskolar/skolaval-leikskola",
+        "redirect_chain": [
+          "https://www.akureyri.is/skola-og-fristundastarf/leikskolar/skolaval-leikskola"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retain",
+      "review_note": "Retain previously approved service entry; current local audit returned public HTML. This is not an accessibility test."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/thatttaka-og-lydraedi/fyrirspurnir-og-abendingar",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/thatttaka-og-lydraedi/fyrirspurnir-og-abendingar",
+      "linked_url": "https://www.akureyri.is/thatttaka-og-lydraedi/fyrirspurnir-og-abendingar",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.akureyri.is/thatttaka-og-lydraedi/fyrirspurnir-og-abendingar",
+        "redirect_chain": [
+          "https://www.akureyri.is/thatttaka-og-lydraedi/fyrirspurnir-og-abendingar"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
+      "linked_url": "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn",
+        "redirect_chain": [
+          "https://www.akureyri.is/um-akureyri/ertu-ad-flytja-i-baeinn"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retain",
+      "review_note": "Retain previously approved service entry; current local audit returned public HTML. This is not an accessibility test."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur",
+      "linked_url": "https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur",
+        "redirect_chain": [
+          "https://www.akureyri.is/umhverfi-og-samgongur/bifreidastaedasjodur"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi/straeto",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi/straeto",
+      "linked_url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi/straeto",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi/straeto",
+        "redirect_chain": [
+          "https://www.akureyri.is/umhverfi-og-samgongur/samgongur-og-bilastaedi/straeto"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retain",
+      "review_note": "Retain previously approved service entry; current local audit returned public HTML. This is not an accessibility test."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad",
+      "linked_url": "https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad",
+        "redirect_chain": [
+          "https://www.akureyri.is/umhverfi-og-samgongur/sorphirda-og-flokkun/spurt-og-svarad"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni",
+        "redirect_chain": [
+          "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retain",
+      "review_note": "Retain previously approved service entry; current local audit returned public HTML. This is not an accessibility test."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd",
+        "redirect_chain": [
+          "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retain",
+      "review_note": "Retain previously approved service entry; current local audit returned public HTML. This is not an accessibility test."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/barnavernd-upplysingar-fyrir-born",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/barnavernd-upplysingar-fyrir-born",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/barnavernd-upplysingar-fyrir-born",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/barnavernd-upplysingar-fyrir-born",
+        "redirect_chain": [
+          "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/barnavernd-upplysingar-fyrir-born"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retain",
+      "review_note": "Retain previously approved service entry; current local audit returned public HTML. This is not an accessibility test."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/tilkynning-til-barnaverndar",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/tilkynning-til-barnaverndar",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/tilkynning-til-barnaverndar",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/tilkynning-til-barnaverndar",
+        "redirect_chain": [
+          "https://www.akureyri.is/velferd-og-samfelag/born-og-ungmenni/barnavernd/tilkynning-til-barnaverndar"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retain",
+      "review_note": "Retain previously approved service entry; current local audit returned public HTML. This is not an accessibility test."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar",
+        "redirect_chain": [
+          "https://www.akureyri.is/velferd-og-samfelag/eldri-borgarar"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retain",
+      "review_note": "Retain previously approved service entry; current local audit returned public HTML. This is not an accessibility test."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk",
+        "redirect_chain": [
+          "https://www.akureyri.is/velferd-og-samfelag/fatlad-folk"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retain",
+      "review_note": "Retain previously approved service entry; current local audit returned public HTML. This is not an accessibility test."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi",
+        "redirect_chain": [
+          "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/felagslegt-leiguhusnaedi"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retain",
+      "review_note": "Retain previously approved service entry; current local audit returned public HTML. This is not an accessibility test."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/fjarhagsadstod",
+      "domain": "www.akureyri.is",
+      "source_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/fjarhagsadstod",
+      "linked_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/fjarhagsadstod",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/fjarhagsadstod",
+        "redirect_chain": [
+          "https://www.akureyri.is/velferd-og-samfelag/velferdarthjonusta/fjarhagsadstod"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retain",
+      "review_note": "Retain previously approved service entry; current local audit returned public HTML. This is not an accessibility test."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.althingi.is/alyktanir-althingis/",
+      "domain": "www.althingi.is",
+      "source_url": "https://www.althingi.is/alyktanir-althingis/",
+      "linked_url": "https://www.althingi.is/alyktanir-althingis/",
+      "target": {
+        "status": "http_403",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://www.althingi.is/alyktanir-althingis/"
+        ]
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.althingi.is/utsendingar/",
+      "domain": "www.althingi.is",
+      "source_url": "https://www.althingi.is/utsendingar/",
+      "linked_url": "https://www.althingi.is/utsendingar/",
+      "target": {
+        "status": "http_403",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://www.althingi.is/utsendingar/"
+        ]
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.domstolar.is/domstolasyslan/um-domstolasysluna/",
+      "domain": "www.domstolar.is",
+      "source_url": "https://www.domstolar.is/domstolasyslan/um-domstolasysluna/",
+      "linked_url": "https://www.domstolar.is/domstolasyslan/um-domstolasysluna/",
+      "target": {
+        "status": "robots_unavailable_or_disallowed",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://www.domstolar.is/domstolasyslan/um-domstolasysluna/"
+        ]
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.domstolar.is/domstolasyslan/um-domstolasysluna/frettir/frett/2025/06/04/Arsskyrsla-2024-er-komin-ut/",
+      "domain": "www.domstolar.is",
+      "source_url": "https://www.domstolar.is/domstolasyslan/um-domstolasysluna/frettir/frett/2025/06/04/Arsskyrsla-2024-er-komin-ut/",
+      "linked_url": "https://www.domstolar.is/domstolasyslan/um-domstolasysluna/frettir/frett/2025/06/04/Arsskyrsla-2024-er-komin-ut/",
+      "target": {
+        "status": "robots_unavailable_or_disallowed",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://www.domstolar.is/domstolasyslan/um-domstolasysluna/frettir/frett/2025/06/04/Arsskyrsla-2024-er-komin-ut/"
+        ]
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.forseti.is/fr%C3%A9ttir/2025-07-05-heims%C3%B3kn-%C3%AD-s%C3%B3lheima/",
+      "domain": "www.forseti.is",
+      "source_url": "https://www.forseti.is/fr%C3%A9ttir/2025-07-05-heims%C3%B3kn-%C3%AD-s%C3%B3lheima/",
+      "linked_url": "https://www.forseti.is/fr%C3%A9ttir/2025-07-05-heims%C3%B3kn-%C3%AD-s%C3%B3lheima/",
+      "target": {
+        "status": "http_308",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_target": "https://www.forseti.is/fr%C3%A9ttir/2025-07-05-heims%C3%B3kn-%C3%AD-s%C3%B3lheima",
+        "redirect_chain": [
+          "https://www.forseti.is/fr%C3%A9ttir/2025-07-05-heims%C3%B3kn-%C3%AD-s%C3%B3lheima/"
+        ],
+        "redirect_codes": [
+          308
+        ]
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "redirect_observed",
+        "unavailable_or_blocked"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Local 308 to same-domain URL without trailing slash; independently indexed destination could not be obtained. Retain original archived news item until verified."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.gardabaer.is/hafa-samband",
+      "domain": "www.gardabaer.is",
+      "source_url": "https://www.gardabaer.is/hafa-samband",
+      "linked_url": "https://www.gardabaer.is/hafa-samband",
+      "target": {
+        "status": "http_404",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://www.gardabaer.is/hafa-samband"
+        ]
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "audit_decision": "replace_with_public_entry",
+      "review_note": "Local 404. Current municipality homepage's Hafa samband contact link leads to the independently indexed service centre, which offers general resident assistance. Semantic replacement, not a claimed HTTP redirect.",
+      "replacement_url": "https://www.gardabaer.is/thjonustuver",
+      "independent_evidence": [
+        {
+          "source_url": "https://www.gardabaer.is/thjonustuver",
+          "evidence": "Þjónustuver",
+          "evidence_language": "is",
+          "verification": "indexed official destination; local HTTP observation preserved separately"
+        },
+        {
+          "source_url": "https://www.gardabaer.is/",
+          "verification": "Official homepage Hafa samband link leads to replacement service centre."
+        }
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.hagstofa.is/utgafur/frettasafn/laun-og-tekjur/tekjur-skattframtol-2024/",
+      "domain": "www.hagstofa.is",
+      "source_url": "https://www.hagstofa.is/utgafur/frettasafn/laun-og-tekjur/tekjur-skattframtol-2024/",
+      "linked_url": "https://www.hagstofa.is/utgafur/frettasafn/laun-og-tekjur/tekjur-skattframtol-2024/",
+      "target": {
+        "status": "robots_unavailable_or_disallowed",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://www.hagstofa.is/utgafur/frettasafn/laun-og-tekjur/tekjur-skattframtol-2024/"
+        ]
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.keflavik.is/upplysingar/stefnur/stefna-i-kynferdismalum",
+      "domain": "www.keflavik.is",
+      "source_url": "https://www.keflavik.is/upplysingar/stefnur/stefna-i-kynferdismalum",
+      "linked_url": "https://www.keflavik.is/upplysingar/stefnur/stefna-i-kynferdismalum",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.keflavik.is/upplysingar/stefnur/stefna-i-kynferdismalum",
+        "redirect_chain": [
+          "https://www.keflavik.is/upplysingar/stefnur/stefna-i-kynferdismalum"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.kopavogur.is/is",
+      "domain": "www.kopavogur.is",
+      "source_url": "https://www.kopavogur.is/is",
+      "linked_url": "https://www.kopavogur.is/is",
+      "target": {
+        "status": "http_307",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_target": "https://www.kopavogur.is/",
+        "redirect_chain": [
+          "https://www.kopavogur.is/is"
+        ],
+        "redirect_codes": [
+          307
+        ]
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "redirect_observed",
+        "redirect_to_known_url",
+        "unavailable_or_blocked"
+      ],
+      "audit_decision": "remove_duplicate_redirect",
+      "review_note": "Local 307 to the exact already-seeded municipal homepage; indexed public root corroborates the current service gateway. Remove the redundant Icelandic alias, not the whole domain. No permanence inferred.",
+      "replacement_url": "https://www.kopavogur.is/",
+      "independent_evidence": [
+        {
+          "source_url": "https://www.kopavogur.is/",
+          "evidence": "Það er gott að búa í Jóla­vogi",
+          "evidence_language": "is",
+          "verification": "indexed official destination; local HTTP observation preserved separately"
+        }
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.lystigardur.akureyri.is/en",
+      "domain": "www.lystigardur.akureyri.is",
+      "source_url": "https://www.lystigardur.akureyri.is/en",
+      "linked_url": "https://www.lystigardur.akureyri.is/en",
+      "target": {
+        "status": "fetched",
+        "language": "en",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.lystigardur.akureyri.is/en",
+        "redirect_chain": [
+          "https://www.lystigardur.akureyri.is/en"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.lystigardur.akureyri.is/is/moya/adverts/3",
+      "domain": "www.lystigardur.akureyri.is",
+      "source_url": "https://www.lystigardur.akureyri.is/is/moya/adverts/3",
+      "linked_url": "https://www.lystigardur.akureyri.is/is/moya/adverts/3",
+      "target": {
+        "status": "http_301",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_target": "https://www.lystigardur.akureyri.is/is/plontur/gardaflora",
+        "redirect_chain": [
+          "https://www.lystigardur.akureyri.is/is/moya/adverts/3"
+        ],
+        "redirect_codes": [
+          301
+        ]
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "redirect_observed",
+        "unavailable_or_blocked"
+      ],
+      "audit_decision": "replace_redirect",
+      "review_note": "Local 301 and independently indexed botanical database identify the current garden-flora content. Correct existing seed only; do not add an artificial life-event classification.",
+      "replacement_url": "https://www.lystigardur.akureyri.is/is/plontur/gardaflora",
+      "independent_evidence": [
+        {
+          "source_url": "https://www.lystigardur.akureyri.is/is/plontur/gardaflora",
+          "evidence": "Garðaflóra",
+          "evidence_language": "is",
+          "verification": "indexed official destination; local HTTP observation preserved separately"
+        }
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.skatturinn.is/english/individuals/",
+      "domain": "www.skatturinn.is",
+      "source_url": "https://www.skatturinn.is/english/individuals/",
+      "linked_url": "https://www.skatturinn.is/english/individuals/",
+      "target": {
+        "status": "robots_unavailable_or_disallowed",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://www.skatturinn.is/english/individuals/"
+        ]
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.skatturinn.is/um-rsk/skattadagatal",
+      "domain": "www.skatturinn.is",
+      "source_url": "https://www.skatturinn.is/um-rsk/skattadagatal",
+      "linked_url": "https://www.skatturinn.is/um-rsk/skattadagatal",
+      "target": {
+        "status": "robots_unavailable_or_disallowed",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://www.skatturinn.is/um-rsk/skattadagatal"
+        ]
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.skatturinn.is/vefkokur",
+      "domain": "www.skatturinn.is",
+      "source_url": "https://www.skatturinn.is/vefkokur",
+      "linked_url": "https://www.skatturinn.is/vefkokur",
+      "target": {
+        "status": "robots_unavailable_or_disallowed",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_chain": [
+          "https://www.skatturinn.is/vefkokur"
+        ]
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "unavailable_or_blocked"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.stjornarradid.is/rikisstjorn/skipan-rikisstjornar/",
+      "domain": "www.stjornarradid.is",
+      "source_url": "https://www.stjornarradid.is/rikisstjorn/skipan-rikisstjornar/",
+      "linked_url": "https://www.stjornarradid.is/rikisstjorn/skipan-rikisstjornar/",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "final_url": "https://www.stjornarradid.is/rikisstjorn/skipan-rikisstjornar/",
+        "redirect_chain": [
+          "https://www.stjornarradid.is/rikisstjorn/skipan-rikisstjornar/"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.straeto.is/skipuleggja-ferd/timatoflur/landsbyggdin",
+      "domain": "www.straeto.is",
+      "source_url": "https://www.straeto.is/skipuleggja-ferd/timatoflur/landsbyggdin",
+      "linked_url": "https://www.straeto.is/skipuleggja-ferd/timatoflur/landsbyggdin",
+      "target": {
+        "status": "http_308",
+        "language": null,
+        "language_alternates": [],
+        "machine_translation_signals": [],
+        "redirect_target": "https://www.straeto.is/skipuleggja-ferd/akstursleidir",
+        "redirect_chain": [
+          "https://www.straeto.is/skipuleggja-ferd/timatoflur/landsbyggdin"
+        ],
+        "redirect_codes": [
+          308
+        ]
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "redirect_observed",
+        "unavailable_or_blocked"
+      ],
+      "audit_decision": "replace_redirect",
+      "review_note": "Local 308 and independently indexed route page includes the original regional bus routes as well as capital-area routes. Correct the transit entry; do not copy historic accessibility scores.",
+      "replacement_url": "https://www.straeto.is/skipuleggja-ferd/akstursleidir",
+      "independent_evidence": [
+        {
+          "source_url": "https://www.straeto.is/skipuleggja-ferd/akstursleidir",
+          "evidence": "Akstursleiðir",
+          "evidence_language": "is",
+          "verification": "indexed official destination; local HTTP observation preserved separately"
+        }
+      ]
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/hagabraut-byggd-upp-og-klaedd",
+      "domain": "www.vegagerdin.is",
+      "source_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/hagabraut-byggd-upp-og-klaedd",
+      "linked_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/hagabraut-byggd-upp-og-klaedd",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [
+          {
+            "language": "en",
+            "url": "https://www.vegagerdin.is/en"
+          }
+        ],
+        "machine_translation_signals": [],
+        "final_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/hagabraut-byggd-upp-og-klaedd",
+        "redirect_chain": [
+          "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/hagabraut-byggd-upp-og-klaedd"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    },
+    {
+      "country": "ICELAND",
+      "url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/slitlag-a-sidasta-kafla-grafningsvegar",
+      "domain": "www.vegagerdin.is",
+      "source_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/slitlag-a-sidasta-kafla-grafningsvegar",
+      "linked_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/slitlag-a-sidasta-kafla-grafningsvegar",
+      "target": {
+        "status": "fetched",
+        "language": "is",
+        "language_alternates": [
+          {
+            "language": "en",
+            "url": "https://www.vegagerdin.is/en"
+          }
+        ],
+        "machine_translation_signals": [],
+        "final_url": "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/slitlag-a-sidasta-kafla-grafningsvegar",
+        "redirect_chain": [
+          "https://www.vegagerdin.is/vegagerdin/starfsemi/frettir/slitlag-a-sidasta-kafla-grafningsvegar"
+        ],
+        "password_field": false
+      },
+      "review_status": "reviewed",
+      "source_language": null,
+      "source_language_alternates": [],
+      "source_machine_translation_signals": [],
+      "evidence_language_suggestion": null,
+      "site_type": "unknown",
+      "service_kind": "unknown",
+      "operator": "unknown",
+      "public_access": "unknown",
+      "priority": "unknown",
+      "life_events": [],
+      "audit_signals": [
+        "public_html_observed"
+      ],
+      "audit_decision": "retest",
+      "review_note": "Retain the seed unchanged; an HTTP/robots observation alone is not evidence of permanent retirement or private access."
+    }
+  ],
+  "historical_preservation": "Previous seed URLs, scores and proposal observations remain in Git history. No historic scores copied to replacements. Unresolved targets unchanged."
 }
