@@ -122,7 +122,26 @@ Omit the target flags if you have not checked destination terms; source-only evi
 
 ## Language metadata and original evidence
 
-The v4 prompt preserves the exact original-language `evidence` excerpt. The
+The v5 prompt preserves the exact original-language `evidence` excerpt.
+It permits explicit abstention when the supplied link evidence is insufficient.
+Each new model suggestion has a separate `classification_outcome`: a valid
+classification (`classified`), a legitimate abstention (`insufficient_evidence`),
+a timeout, request error, empty response, invalid JSON, invalid schema,
+evidence mismatch, or a sweep deadline that prevented calling the model
+(`deadline_not_attempted`). Unknown ownership, access or other individual fields
+do not themselves imply a failed inference. Actual calls record elapsed
+milliseconds; stage cache hits are marked separately, not timed as fresh calls.
+The sweep reports outcome counts at the end of every session; stage/report
+also summarize outcomes. Sanitized exports retain only enumerated diagnostics
+and bounded nonnegative timing, never exception messages or raw model output.
+Historical unknown suggestions are reported as `legacy_unknown` when pending;
+other records without diagnostics are `legacy_untracked`. No past cause can be
+reconstructed from the old collapsed value. Existing checkpoints and
+review packets remain usable; the changed prompt version intentionally
+invalidates old stage cache keys, not the checkpoint. A valid abstention
+does not cause an automatic retry or approval.
+
+The
 model can suggest `evidence_language` (a language tag) and `evidence_en`
 (an English translation), with `translation_status: pending`. This is a
 translation for review, not a quote from the government. Do not replace the

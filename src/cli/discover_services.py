@@ -28,6 +28,7 @@ from src.services.service_discovery import (
     cache_key,
     candidates_from_sources,
     classify,
+    classification_outcome,
     hostname,
     inspect_candidate,
     review_summary,
@@ -155,11 +156,15 @@ def classify_candidates(rows: list[dict[str, Any]], args: argparse.Namespace,
         key = cache_key(f"{args.model}:{args.model_revision}", row)
         if key not in cache:
             suggestion = classify(client, ENDPOINT, args.model, row)
-            if suggestion["site_type"] != "unknown":
+            if classification_outcome(suggestion) == "classified":
                 cache[key] = suggestion
                 write_json(cache_file, cache)
         else:
-            suggestion = cache[key]
+            suggestion = dict(cache[key])
+            # An old duration was not a new inference measurement.
+            suggestion.pop("classification_elapsed_ms", None)
+            suggestion["classification_cache_hit"] = True
+            suggestion["classification_outcome"] = classification_outcome(suggestion)
         row.update(suggestion)
         if row["target"]["status"] != "fetched":
             row["public_access"] = "unknown"

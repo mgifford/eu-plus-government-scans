@@ -29,7 +29,7 @@ USER_AGENT = "eu-plus-government-scans-service-discovery"
 DEFAULT_HTML_KIB = 2048
 MAX_HTML_KIB = 4096
 DEFAULT_PATHS_PER_HOST = 12
-PROMPT_VERSION = "life-events-v4"
+PROMPT_VERSION = "life-events-v5"
 LIFE_EVENTS = (
     "birth_parenthood", "education", "turning_18", "moving_home",
     "employment", "health", "disability_care", "financial_hardship",
@@ -516,6 +516,9 @@ def review_summary(rows: list[dict[str, Any]]) -> dict[str, Any]:
     fields = ("site_type", "service_kind", "operator", "public_access", "priority", "inventory_match")
     result = {field: dict(Counter(row.get(field, "unknown") for row in rows)) for field in fields}
     result["target_status"] = dict(Counter(row.get("target", {}).get("status", "not_checked") for row in rows))
+    result["classification_outcomes"] = dict(
+        Counter(classification_outcome(row) for row in rows)
+    )
     result["life_events"] = {event: events[event] for event in LIFE_EVENTS}
     result["unique_candidate_urls"] = len({row["url"] for row in rows})
     result["untagged_candidates"] = sum(not row.get("life_events") for row in rows)
@@ -803,42 +806,83 @@ def evidence_text(row: dict[str, Any]) -> str:
     return "\n".join((row["anchor_text"], target.get("title", ""), target.get("headings", "")))
 
 
+CLASSIFICATION_OUTCOMES = (
+    "classified", "insufficient_evidence", "timeout", "request_error",
+    "empty_response", "invalid_json", "invalid_schema", "evidence_mismatch",
+    "deadline_not_attempted", "legacy_unknown", "legacy_untracked",
+)
+
+
+def classification_outcome(row: dict[str, Any]) -> str:
+    """Use recorded diagnostics; never infer a historical model failure."""
+    outcome = row.get("classification_outcome")
+    if isinstance(outcome, str) and outcome in CLASSIFICATION_OUTCOMES:
+        return outcome
+    if row.get("review_status", "pending") == "pending" and row.get("site_type", "unknown") == "unknown":
+        return "legacy_unknown"
+    return "legacy_untracked"
+
+
+def unknown_suggestion(outcome: str) -> dict[str, Any]:
+    """Return safe unknown fields with a machine-readable outcome."""
+    if outcome not in CLASSIFICATION_OUTCOMES:
+        raise ValueError("Invalid classification outcome")
+    return {
+        "site_type": "unknown", "life_events": [], "evidence": "",
+        "operator": "unknown", "public_access": "unknown", "priority": "unknown",
+        "service_kind": "unknown", "evidence_language": None, "evidence_en": "",
+        "translation_status": "unknown", "translation_origin": None,
+        "classification_outcome": outcome,
+    }
+
+
 def review_suggestion(raw: str, row: dict[str, Any]) -> dict[str, Any]:
-    """Accept only known types, taxonomy codes and exact source evidence."""
-    unknown = {"site_type": "unknown", "life_events": [], "evidence": "",
-               "operator": "unknown", "public_access": "unknown", "priority": "unknown",
-               "service_kind": "unknown", "evidence_language": None, "evidence_en": "",
-               "translation_status": "unknown", "translation_origin": None}
+    """Distinguish valid abstention from parsing, schema and evidence failures."""
+    if not isinstance(raw, str):
+        return unknown_suggestion("invalid_schema")
+    if not raw.strip():
+        return unknown_suggestion("empty_response")
     try:
         parsed = json.loads(raw)
-        if not isinstance(parsed, dict) or parsed.get("site_type") not in SITE_TYPES:
-            return unknown
-        events = parsed.get("life_events")
-        evidence = parsed.get("evidence")
-        if not isinstance(events, list) or not all(isinstance(v, str) and v in LIFE_EVENTS for v in events):
-            return unknown
-        if not isinstance(evidence, str) or not evidence or evidence not in evidence_text(row):
-            return unknown
-        lang = language_tag(parsed.get("evidence_language"))
-        english = parsed.get("evidence_en")
-        english = clean_text(english, 500) if isinstance(english, str) and lang else ""
-        if lang and lang.split("-")[0] == "en":
-            english = evidence
-        return {
-            "evidence_language": lang,
-            "evidence_en": english,
-            "translation_status": "pending" if english else "unknown",
-            "translation_origin": ("source_english" if lang.split("-")[0] == "en" else "model_translation")
-            if lang and english else None,
-            "site_type": parsed["site_type"], "life_events": sorted(set(events)),
-            "evidence": evidence,
-            "operator": parsed.get("operator") if parsed.get("operator") in OPERATORS else "unknown",
-            "public_access": parsed.get("public_access") if parsed.get("public_access") in ACCESS_TYPES else "unknown",
-            "priority": parsed.get("priority") if parsed.get("priority") in PRIORITIES else "unknown",
-            "service_kind": parsed.get("service_kind") if parsed.get("service_kind") in SERVICE_KINDS else "unknown",
-        }
     except (ValueError, TypeError):
-        return unknown
+        return unknown_suggestion("invalid_json")
+    if not isinstance(parsed, dict) or parsed.get("site_type") not in SITE_TYPES:
+        return unknown_suggestion("invalid_schema")
+    events = parsed.get("life_events")
+    evidence = parsed.get("evidence")
+    if not isinstance(events, list) or not all(
+        isinstance(value, str) and value in LIFE_EVENTS for value in events
+    ):
+        return unknown_suggestion("invalid_schema")
+    # Explicit abstention may have no supporting excerpt; it must not make
+    # unsupported positive claims. Do not punish appropriate uncertainty.
+    abstained = parsed["site_type"] == "unknown"
+    if abstained and not events and (evidence is None or evidence == ""):
+        return unknown_suggestion("insufficient_evidence")
+    if not isinstance(evidence, str) or not evidence:
+        return unknown_suggestion("invalid_schema")
+    if evidence not in evidence_text(row):
+        return unknown_suggestion("evidence_mismatch")
+    lang = language_tag(parsed.get("evidence_language"))
+    english = parsed.get("evidence_en")
+    english = clean_text(english, 500) if isinstance(english, str) and lang else ""
+    if lang and lang.split("-")[0] == "en":
+        english = evidence
+    return {
+        "evidence_language": lang,
+        "evidence_en": english,
+        "translation_status": "pending" if english else "unknown",
+        "translation_origin": (
+            "source_english" if lang.split("-")[0] == "en" else "model_translation"
+        ) if lang and english else None,
+        "site_type": parsed["site_type"], "life_events": sorted(set(events)),
+        "evidence": evidence,
+        "operator": parsed.get("operator") if parsed.get("operator") in OPERATORS else "unknown",
+        "public_access": parsed.get("public_access") if parsed.get("public_access") in ACCESS_TYPES else "unknown",
+        "priority": parsed.get("priority") if parsed.get("priority") in PRIORITIES else "unknown",
+        "service_kind": parsed.get("service_kind") if parsed.get("service_kind") in SERVICE_KINDS else "unknown",
+        "classification_outcome": "insufficient_evidence" if abstained else "classified",
+    }
 
 
 def classify(client: httpx.Client, endpoint: str, model: str, row: dict[str, Any]) -> dict[str, Any]:
@@ -850,6 +894,8 @@ def classify(client: httpx.Client, endpoint: str, model: str, row: dict[str, Any
         "priority, service_kind, evidence_language (language tag of the quoted evidence, null if unclear), "
         "evidence_en (literal English translation of evidence, not a paraphrase or official English claim), "
         "and evidence (exact original-language substring of anchor_text, target title or target headings). "
+        "If the supplied evidence is insufficient to classify the link, use site_type unknown, "
+        "an empty life_events array and empty evidence; do not invent support. "
         "Do not infer operator from a government link or domain suffix. Use unknown if unclear; "
         "a public link does not establish government ownership. An essential service can have a public "
         "entry point and authenticated transaction; a bare login is login_only, not public_transaction. "
@@ -868,6 +914,19 @@ def classify(client: httpx.Client, endpoint: str, model: str, row: dict[str, Any
         f"Allowed priorities: {', '.join(PRIORITIES)}. "
         f"Allowed service_kind: {', '.join(SERVICE_KINDS)}."
     )
+    started = time.monotonic()
+    suggestion = _request_suggestion(client, endpoint, model, row, prompt)
+    suggestion["classification_elapsed_ms"] = max(
+        0, round((time.monotonic() - started) * 1000)
+    )
+    return suggestion
+
+
+def _request_suggestion(
+    client: httpx.Client, endpoint: str, model: str,
+    row: dict[str, Any], prompt: str,
+) -> dict[str, Any]:
+    """Report fixed diagnostics without persisting response or exception text."""
     try:
         response = client.post(
             f"{endpoint}/chat/completions",
@@ -880,11 +939,20 @@ def classify(client: httpx.Client, endpoint: str, model: str, row: dict[str, Any
             },
         )
         response.raise_for_status()
-        raw = response.json()["choices"][0]["message"]["content"]
-        if not isinstance(raw, str):
-            raw = ""
-    except (httpx.HTTPError, ValueError, KeyError, IndexError, TypeError):
-        raw = ""
+    except httpx.TimeoutException:
+        return unknown_suggestion("timeout")
+    except httpx.HTTPError:
+        return unknown_suggestion("request_error")
+    try:
+        payload = response.json()
+    except ValueError:
+        return unknown_suggestion("invalid_json")
+    try:
+        raw = payload["choices"][0]["message"]["content"]
+    except (KeyError, IndexError, TypeError):
+        return unknown_suggestion("invalid_schema")
+    if raw is None:
+        return unknown_suggestion("empty_response")
     return review_suggestion(raw, row)
 
 
@@ -1059,6 +1127,13 @@ def pending_export(review: dict[str, Any]) -> dict[str, Any]:
             "source_machine_translation_signals": translation_signals(row.get("source_machine_translation_signals")),
             "evidence_language_suggestion": language_tag(row.get("evidence_language")),
         }
+        if not is_audit:
+            clean["classification_outcome"] = classification_outcome(row)
+            elapsed = row.get("classification_elapsed_ms")
+            if type(elapsed) is int and 0 <= elapsed <= 86_400_000:
+                clean["classification_elapsed_ms"] = elapsed
+            if row.get("classification_cache_hit") is True:
+                clean["classification_cache_hit"] = True
         for key, allowed in (("site_type", SITE_TYPES), ("service_kind", SERVICE_KINDS),
                              ("operator", OPERATORS), ("public_access", ACCESS_TYPES),
                              ("priority", PRIORITIES)):
