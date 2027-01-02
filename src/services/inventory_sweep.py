@@ -300,24 +300,48 @@ def discover_links(source: Source, page: LinkParser, known: dict[str, set[str]],
         previous = unique.get(url)
         if previous is None or candidate_score(row) > candidate_score(previous):
             unique[url] = row
-    ranked = sorted(unique.values(), key=lambda row: (
-        candidate_score(row)[:2], row["domain"] not in known, candidate_score(row)[2:], row["url"]), reverse=True)
-    chosen = []
-    chosen_hosts = set()
-    for row in ranked:
-        # Sample distinct destinations first; an enormous navigation menu must
-        # not monopolize the local model on a single page.
-        if row["domain"] in chosen_hosts:
-            continue
+    chosen = _sample_ranked_links(source.url, list(unique.values()), known, limit)
+    for row in chosen:
         if row["domain"] != hostname(source.url):
             row.update(source_jurisdiction=row["jurisdiction"], jurisdiction="unknown", subnational=[])
         row.update(linked_url=row["url"], target={"status": "not_allowlisted"},
                    inventory_match=inventory_match(row, known))
-        chosen.append(row)
-        chosen_hosts.add(row["domain"])
-        if len(chosen) >= limit:
-            break
     return chosen
+
+
+def _sample_ranked_links(
+    source_url: str, rows: list[dict[str, Any]],
+    known: dict[str, set[str]], limit: int,
+) -> list[dict[str, Any]]:
+    """Prefer substantive services, sampling a small stable share of unknown links.
+
+    Host novelty breaks relevance ties; distinct paths on the same portal
+    can both be valuable. One exploratory slot on limit/5 of source pages
+    approximates a 20% share for limits of 2–5, if eligible links exist.
+    """
+    scored = [(candidate_score(row), row) for row in rows]
+    ranked = sorted(
+        scored,
+        key=lambda item: (item[0][:-1], item[1]["domain"] not in known,
+                          item[0][-1], item[1]["url"]),
+        reverse=True,
+    )
+    picked = ranked[:limit]
+    for _, row in picked:
+        row["ranking_selection"] = "ranked"
+    # Never replace the first choice, or add another exploratory slot when a
+    # substantive unmatched link is already among the highest-ranked choices.
+    slot = int.from_bytes(hashlib.sha256(source_url.encode()).digest()[:4], "big") % 5
+    if len(picked) < 2 or slot >= limit or any(
+        score[0] and not score[1] and score[2] for score, _ in picked
+    ):
+        return [row for _, row in picked]
+    for score, row in ranked[limit:]:
+        if score[0] and not score[1] and score[2]:
+            row["ranking_selection"] = "exploration"
+            picked[-1] = (score, row)
+            break
+    return [row for _, row in picked]
 
 
 def line(value: str, limit: int = 200) -> str:
