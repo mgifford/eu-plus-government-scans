@@ -1,6 +1,6 @@
 {
   "country_code": "LUXEMBOURG",
-  "total_relationships": 2124,
+  "total_relationships": 2125,
   "total_source_domains": 39,
   "top_source_domains": [
     {
@@ -72,16 +72,16 @@
       "count": 304
     },
     {
+      "domain": "cfl.lu",
+      "count": 265
+    },
+    {
       "domain": "schifflange.lu",
       "count": 253
     },
     {
       "domain": "bettembourg.lu",
       "count": 249
-    },
-    {
-      "domain": "cfl.lu",
-      "count": 248
     },
     {
       "domain": "chem.lu",
@@ -167,15 +167,15 @@
     },
     {
       "domain": "gouvernement.lu",
-      "count": 5760
+      "count": 5762
     },
     {
       "domain": "facebook.com",
-      "count": 1444
+      "count": 1445
     },
     {
       "domain": "linkedin.com",
-      "count": 1323
+      "count": 1324
     },
     {
       "domain": "uni.lu",
@@ -195,7 +195,7 @@
     },
     {
       "domain": "instagram.com",
-      "count": 779
+      "count": 780
     },
     {
       "domain": "etat.lu",
@@ -203,7 +203,7 @@
     },
     {
       "domain": "youtube.com",
-      "count": 527
+      "count": 528
     },
     {
       "domain": "europa.eu",
@@ -227,7 +227,7 @@
     },
     {
       "domain": "vdl.lu",
-      "count": 254
+      "count": 255
     },
     {
       "domain": "remich.lu",
@@ -274,6 +274,10 @@
       "count": 114
     },
     {
+      "domain": "cfl.lu",
+      "count": 111
+    },
+    {
       "domain": "bettembourg.lu",
       "count": 108
     },
@@ -282,16 +286,12 @@
       "count": 108
     },
     {
-      "domain": "cfl.lu",
-      "count": 105
-    },
-    {
       "domain": "cloudflare.com",
       "count": 105
     },
     {
       "domain": "fontawesome.com",
-      "count": 101
+      "count": 102
     },
     {
       "domain": "unpkg.com",
@@ -363,12 +363,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 1195,
+    "editorial_link": 1196,
     "form_destination": 167,
     "image_or_media_dependency": 205,
     "script_dependency": 282,
     "stylesheet_dependency": 247,
     "font_or_preload_dependency": 28
   },
-  "generated_at": "2026-12-30T14:32:34.460166+00:00"
+  "generated_at": "2027-01-02T00:06:21.046153+00:00"
 }

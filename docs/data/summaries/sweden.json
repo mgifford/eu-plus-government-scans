@@ -1,7 +1,7 @@
 {
   "country_code": "SWEDEN",
-  "total_relationships": 6175,
-  "total_source_domains": 245,
+  "total_relationships": 6155,
+  "total_source_domains": 244,
   "top_source_domains": [
     {
       "domain": "uppsala.se",
@@ -21,7 +21,7 @@
     },
     {
       "domain": "regionorebrolan.se",
-      "count": 2424
+      "count": 2459
     },
     {
       "domain": "norrkoping.se",
@@ -41,7 +41,7 @@
     },
     {
       "domain": "goteborg.se",
-      "count": 1650
+      "count": 1660
     },
     {
       "domain": "gotland.se",
@@ -49,7 +49,7 @@
     },
     {
       "domain": "umea.se",
-      "count": 1352
+      "count": 1354
     },
     {
       "domain": "socialstyrelsen.se",
@@ -65,7 +65,7 @@
     },
     {
       "domain": "jonkoping.se",
-      "count": 1071
+      "count": 1077
     },
     {
       "domain": "regionjh.se",
@@ -73,6 +73,10 @@
     },
     {
       "domain": "huddinge.se",
+      "count": 795
+    },
+    {
+      "domain": "skolinspektionen.se",
       "count": 794
     },
     {
@@ -88,20 +92,16 @@
       "count": 750
     },
     {
-      "domain": "skolinspektionen.se",
-      "count": 736
-    },
-    {
       "domain": "vasteras.se",
-      "count": 723
+      "count": 729
     },
     {
       "domain": "malmo.se",
-      "count": 654
+      "count": 670
     },
     {
       "domain": "riksarkivet.se",
-      "count": 648
+      "count": 656
     },
     {
       "domain": "forsvarsmakten.se",
@@ -109,7 +109,7 @@
     },
     {
       "domain": "lulea.se",
-      "count": 628
+      "count": 642
     },
     {
       "domain": "regionvarmland.se",
@@ -117,7 +117,7 @@
     },
     {
       "domain": "kronofogden.se",
-      "count": 616
+      "count": 617
     },
     {
       "domain": "kalmar.se",
@@ -136,11 +136,11 @@
       "count": 583
     },
     {
-      "domain": "boras.se",
-      "count": 546
+      "domain": "skelleftea.se",
+      "count": 574
     },
     {
-      "domain": "skelleftea.se",
+      "domain": "boras.se",
       "count": 546
     },
     {
@@ -180,16 +180,20 @@
       "count": 497
     },
     {
+      "domain": "scb.se",
+      "count": 492
+    },
+    {
       "domain": "sodertalje.se",
-      "count": 476
+      "count": 477
     },
     {
       "domain": "regiondalarna.se",
       "count": 470
     },
     {
-      "domain": "scb.se",
-      "count": 468
+      "domain": "gavle.se",
+      "count": 465
     },
     {
       "domain": "skane.se",
@@ -198,10 +202,6 @@
     {
       "domain": "smhi.se",
       "count": 449
-    },
-    {
-      "domain": "1177.se",
-      "count": 444
     }
   ],
   "top_target_domains": [
@@ -211,15 +211,15 @@
     },
     {
       "domain": "facebook.com",
-      "count": 2806
+      "count": 2817
     },
     {
       "domain": "linkedin.com",
-      "count": 2439
+      "count": 2459
     },
     {
       "domain": "instagram.com",
-      "count": 2306
+      "count": 2320
     },
     {
       "domain": "regionstockholm.se",
@@ -235,11 +235,11 @@
     },
     {
       "domain": "1177.se",
-      "count": 1314
+      "count": 1317
     },
     {
       "domain": "regionorebrolan.se",
-      "count": 1272
+      "count": 1284
     },
     {
       "domain": "norrkoping.se",
@@ -250,28 +250,28 @@
       "count": 1138
     },
     {
+      "domain": "youtube.com",
+      "count": 1136
+    },
+    {
       "domain": "vgregion.se",
       "count": 1135
     },
     {
-      "domain": "youtube.com",
-      "count": 1130
-    },
-    {
       "domain": "goteborg.se",
-      "count": 1108
+      "count": 1114
     },
     {
       "domain": "googleapis.com",
-      "count": 1039
+      "count": 1056
     },
     {
       "domain": "readspeaker.com",
-      "count": 946
+      "count": 955
     },
     {
       "domain": "google.com",
-      "count": 931
+      "count": 927
     },
     {
       "domain": "stockholm.se",
@@ -287,7 +287,7 @@
     },
     {
       "domain": "umea.se",
-      "count": 869
+      "count": 870
     },
     {
       "domain": "gotland.se",
@@ -295,11 +295,11 @@
     },
     {
       "domain": "orebro.se",
-      "count": 725
+      "count": 727
     },
     {
       "domain": "jonkoping.se",
-      "count": 706
+      "count": 711
     },
     {
       "domain": "regionhalland.se",
@@ -307,7 +307,7 @@
     },
     {
       "domain": "huddinge.se",
-      "count": 544
+      "count": 545
     },
     {
       "domain": "regionjh.se",
@@ -319,11 +319,11 @@
     },
     {
       "domain": "rekai.se",
-      "count": 508
+      "count": 511
     },
     {
       "domain": "vasteras.se",
-      "count": 504
+      "count": 509
     },
     {
       "domain": "lantmateriet.se",
@@ -335,19 +335,27 @@
     },
     {
       "domain": "kronofogden.se",
-      "count": 450
+      "count": 451
+    },
+    {
+      "domain": "scb.se",
+      "count": 446
     },
     {
       "domain": "konsumentverket.se",
       "count": 443
     },
     {
+      "domain": "malmo.se",
+      "count": 442
+    },
+    {
       "domain": "skolverket.se",
-      "count": 441
+      "count": 440
     },
     {
       "domain": "twitter.com",
-      "count": 435
+      "count": 439
     },
     {
       "domain": "boverket.se",
@@ -358,14 +366,6 @@
       "count": 432
     },
     {
-      "domain": "malmo.se",
-      "count": 428
-    },
-    {
-      "domain": "scb.se",
-      "count": 419
-    },
-    {
       "domain": "kalmar.se",
       "count": 419
     },
@@ -374,16 +374,16 @@
       "count": 391
     },
     {
+      "domain": "cloudflare.com",
+      "count": 382
+    },
+    {
       "domain": "ostersund.se",
       "count": 379
     },
     {
-      "domain": "cloudflare.com",
-      "count": 375
-    },
-    {
       "domain": "riksarkivet.se",
-      "count": 368
+      "count": 374
     },
     {
       "domain": "rjl.se",
@@ -394,25 +394,25 @@
       "count": 361
     },
     {
+      "domain": "lulea.se",
+      "count": 355
+    },
+    {
+      "domain": "skolinspektionen.se",
+      "count": 351
+    },
+    {
       "domain": "lu.se",
       "count": 348
-    },
-    {
-      "domain": "lulea.se",
-      "count": 344
-    },
-    {
-      "domain": "norrbotten.se",
-      "count": 333
     }
   ],
   "relationship_types": {
-    "editorial_link": 2698,
-    "script_dependency": 1129,
+    "editorial_link": 2682,
+    "script_dependency": 1127,
     "stylesheet_dependency": 863,
-    "form_destination": 491,
+    "form_destination": 490,
     "image_or_media_dependency": 675,
-    "font_or_preload_dependency": 319
+    "font_or_preload_dependency": 318
   },
-  "generated_at": "2026-12-29T02:17:21.147157+00:00"
+  "generated_at": "2027-01-01T06:21:26.871331+00:00"
 }

@@ -5,7 +5,7 @@
   "top_source_domains": [
     {
       "domain": "gov.si",
-      "count": 6666
+      "count": 6674
     },
     {
       "domain": "ptuj.si",
@@ -75,7 +75,7 @@
   "top_target_domains": [
     {
       "domain": "gov.si",
-      "count": 4572
+      "count": 4578
     },
     {
       "domain": "facebook.com",
@@ -282,5 +282,5 @@
     "stylesheet_dependency": 98,
     "form_destination": 45
   },
-  "generated_at": "2026-12-23T05:41:31.172260+00:00"
+  "generated_at": "2027-01-01T06:21:27.007486+00:00"
 }

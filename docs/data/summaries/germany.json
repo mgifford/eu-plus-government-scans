@@ -1,6 +1,6 @@
 {
   "country_code": "GERMANY",
-  "total_relationships": 21961,
+  "total_relationships": 21962,
   "total_source_domains": 232,
   "top_source_domains": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "domain": "rlp.de",
-      "count": 62717
+      "count": 63390
     },
     {
       "domain": "bayern.de",
@@ -41,7 +41,7 @@
     },
     {
       "domain": "bund.de",
-      "count": 10528
+      "count": 10533
     },
     {
       "domain": "thueringen.de",
@@ -211,7 +211,7 @@
     },
     {
       "domain": "rlp.de",
-      "count": 49763
+      "count": 50376
     },
     {
       "domain": "niedersachsen.de",
@@ -243,15 +243,15 @@
     },
     {
       "domain": "facebook.com",
-      "count": 8850
+      "count": 8855
     },
     {
       "domain": "instagram.com",
-      "count": 8540
+      "count": 8545
     },
     {
       "domain": "bund.de",
-      "count": 7212
+      "count": 7216
     },
     {
       "domain": "thueringen.de",
@@ -271,7 +271,7 @@
     },
     {
       "domain": "linkedin.com",
-      "count": 4523
+      "count": 4524
     },
     {
       "domain": "baden-wuerttemberg.de",
@@ -363,7 +363,7 @@
     },
     {
       "domain": "justiz.de",
-      "count": 1050
+      "count": 1051
     },
     {
       "domain": "dwd.de",
@@ -407,12 +407,12 @@
     }
   ],
   "relationship_types": {
-    "editorial_link": 11120,
+    "editorial_link": 11121,
     "font_or_preload_dependency": 381,
     "image_or_media_dependency": 2751,
     "script_dependency": 2867,
     "stylesheet_dependency": 2706,
     "form_destination": 2136
   },
-  "generated_at": "2026-12-30T05:52:06.505526+00:00"
+  "generated_at": "2027-01-01T06:21:27.156647+00:00"
 }
