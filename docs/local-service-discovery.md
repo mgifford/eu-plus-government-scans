@@ -242,8 +242,26 @@ The existing DNS verification is not a DNS-pinning guarantee.
 The terminal streams one line per seed URL, its status, page language/title
 when available, safe redirect observations, candidate classification and
 English evidence suggestions, plus a session summary. Unclassified suggestions
-are not approvals. Sources may be in any language; current ranking hints are
-incomplete. The local model only sees bounded source-link evidence, not new
+are not approvals. Sources may be in any language. Ranking uses the
+provisional, extensible [multilingual starter glossary](../src/glossary/life_event_terms.json):
+all 24 official EU languages plus Icelandic, Norwegian (including nb/nn
+aliases), Luxembourgish, Catalan and Welsh. Danish/Dutch service compounds
+are included; further native-speaker validation and regional language packs
+are tracked in issue #196. It prefers whole-word/phrase matches in the
+declared source language, falls back to all packs for mixed/unknown language,
+and never requires a lexical match. Diacritics and punctuation are normalized,
+but inflections and compound variants require explicit terms. The glossary
+is a ranking hint, not evidence of ownership, eligibility, public access,
+or actual service coverage.
+
+The sweep favors relevant paths even on the same host; host novelty is only
+a relevance tie-breaker. When there are at least two slots, a deterministic
+source-URL sample reserves one slot on approximately limit/5 of pages for
+a meaningful unmatched link if available (roughly 20% of slots, not a
+guaranteed share). The first ranked link is protected; generic navigation
+and explicit sign-in hints do not qualify for exploration. Candidate rows
+record ranking version and, for the sweep, ranked/exploration selection.
+Older rows have no ranking version. The local model only sees bounded source-link evidence, not new
 pages or raw HTML. Cross-host candidate jurisdiction and ownership remain
 unverified. New link destinations are **not fetched**. The reviewer must
 independently corroborate government affiliation, public access, life-event
@@ -290,7 +308,12 @@ Completed attempts, including unavailable or deliberately skipped seed URLs,
 and their suggestions are checkpointed together in
 `.local-discovery/sweep.sqlite3`. The checkpoint uses exact URL identity rather
 than offsets, so new seed URLs added during data PRs become eligible without
-starting over. Existing checkpoint files and session exports are compatible
+starting over. Completed source pages are not automatically re-ranked after
+a vocabulary update because the older checkpoint did not keep unselected
+links. For selective retests use a separate `--state` file and deduplicate
+against existing proposals/reviews; do not discard the original. Offline
+re-ranking of bounded future snapshots is tracked in issue #195.
+Existing checkpoint files and session exports are compatible
 with the new limits and optional metadata fields. Previously collected
 suggestions are unchanged; the new filter applies to subsequent attempts.
 Committed review records suppress previously reviewed removals

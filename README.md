@@ -518,6 +518,8 @@ See [AGENTS.md](AGENTS.md) for contributor requirements.
 
 The existing detailed history of AI-assisted contributions should be preserved in separate documentation.
 
+- **2027-01-02 (discovery multilingual ranking):** ChatGPT assisted with provisional life-event/action/navigation vocabulary for 29 language packs, accent/phrase matching, multilingual fallback, bounded exploration, same-host service-path selection, provenance, tests and documentation. No new inference provider, HTTP scope, scheduled scans or seed changes. Vocabulary requires native-speaker validation; rankings are not classifications.
+
 - **2027-01-01 (sweep session and metadata improvements):** ChatGPT assisted with separating session suggestion limits from the 100-row review packet cap, conservative multilingual statement/policy link metadata with a per-host and type allowance across sessions, backward-compatible checkpoint behavior, sanitized exports, documentation and offline regression tests. The existing opt-in local model is unchanged; no extra network requests, hosted inference, scheduled scan changes or automatic seed changes.
 
 - **2027-01-01 (Iceland sweep batch 2):** ChatGPT assisted with review of 37 local-model suggestions and 41 exportable audit observations, indexed official evidence, original-language metadata, reviewer translations, two verified permanent redirects, a redundant redirect removal, a public contact replacement, and seven independently researched life-event gap entries. Documented commissioned-service and vendor distinctions and measurable reviewed coverage. No runtime AI or scheduled scan change, no authenticated transactions or accessibility tests; maintainer review required.

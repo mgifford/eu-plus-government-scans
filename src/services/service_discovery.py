@@ -20,6 +20,7 @@ from urllib.robotparser import RobotFileParser
 import httpx
 
 from src.glossary.accessibility_terms import ACCESSIBILITY_STATEMENT_TERMS
+from src.glossary.life_event_ranking import RANKING_VERSION, ranking_hints
 from src.lib.country_utils import country_code_to_filename
 from src.lib.secret_redaction import redact_url
 
@@ -43,33 +44,6 @@ OPERATORS = ("government", "municipality", "commissioned_provider", "nonprofit",
 ACCESS_TYPES = ("public", "partly_authenticated", "login_only", "unavailable", "unknown")
 SERVICE_KINDS = ("guidance", "eligibility_checker", "transaction", "directory",
                  "authentication", "unknown")
-# Ranking hints, not classifications. English and Icelandic pilot vocabulary;
-# unmatched languages and ambiguous links remain eligible.
-TOPIC_HINTS = {
-    "birth_parenthood": ("birth", "baby", "parent", "parental", "fæðing", "foreldra"),
-    "education": ("school", "education", "student", "preschool", "skóli", "skóla", "menntun"),
-    "turning_18": ("youth", "turning 18", "ungmenni"),
-    "moving_home": ("housing", "rent", "renting", "moving", "address", "húsnæði", "leiga"),
-    "employment": ("employment", "work", "working", "job", "atvinna", "starf"),
-    "health": ("health", "doctor", "hospital", "heilsu", "heilsa"),
-    "disability_care": ("disability", "care", "disabled", "fötlun", "fatlaðra"),
-    "financial_hardship": ("benefits", "financial assistance", "hardship", "bætur", "styrkur"),
-    "immigration": ("immigration", "immigrating", "residence", "visa", "citizenship",
-                    "refugee", "international protection", "dvalarleyfi", "innflytjendur"),
-    "business": ("business", "company", "enterprise", "fyrirtæki"),
-    "relationships": ("marriage", "divorce", "relationship", "hjónaband", "skilnaður"),
-    "driving_transport": ("driving", "vehicle", "transport", "bus", "ökuskírteini", "strætó"),
-    "retirement": ("retirement", "pension", "lífeyrir", "lífeyris"),
-    "bereavement": ("death", "bereavement", "funeral", "andlát"),
-    "emergency": ("emergency", "rescue", "neyð"),
-    "taxation": ("tax", "taxes", "skattur", "skattar"),
-    "identity": ("identity", "passport", "registration", "vegabréf", "kennitala"),
-    "voting": ("voting", "election", "kosningar"),
-    "justice": ("court", "justice", "legal", "complaint", "dómstóll", "kvörtun"),
-}
-ALL_TOPIC_HINTS = tuple(dict.fromkeys(hint for hints in TOPIC_HINTS.values() for hint in hints))
-ACTION_HINTS = ("apply", "application", "register", "renew", "eligibility", "book",
-                "benefit", "service", "umsókn", "sækja", "skráning")
 PRIORITIES = ("essential", "important", "supplementary", "unknown")
 SOCIAL_HOSTS = {"facebook.com", "instagram.com", "linkedin.com", "youtube.com", "x.com", "twitter.com"}
 
@@ -582,29 +556,15 @@ class Source:
     subnational: tuple[dict[str, str], ...] = ()
 
 
-def _has_hint(text: str, hints: tuple[str, ...]) -> bool:
-    """Match whole words or phrases in a label and decoded URL path."""
-    normalized = " ".join(re.findall(r"[^\W_]+", text.casefold()))
-    return any(f" {hint} " in f" {normalized} " for hint in hints)
-
-
-def _candidate_text(row: dict[str, Any]) -> str:
-    """Use link-specific evidence, not the source page topic."""
-    return f'{row["anchor_text"]} {unquote(urlsplit(row["url"]).path)}'
-
-
 def candidate_score(row: dict[str, Any], life_event: str | None = None
-                    ) -> tuple[bool, bool, bool, bool, bool, int, int]:
-    """Rank topical, substantive links first without excluding other languages."""
-    label = row["anchor_text"].casefold()
-    text = _candidate_text(row)
-    boilerplate = label in {"home", "read more", "more", "click here", "contact",
-                            "english", "forsíða", "fréttir", "news"}
-    hints = TOPIC_HINTS[life_event] if life_event else ALL_TOPIC_HINTS
-    topical = _has_hint(text, hints)
-    service = _has_hint(text, ACTION_HINTS)
-    sign_in = _has_hint(text, ("login", "sign in", "innskráning"))
-    return (not sign_in, topical, not boilerplate, service,
+                    ) -> tuple[bool, int, bool, bool, bool, int, int]:
+    """Rank multilingual link-specific evidence without excluding languages."""
+    label = row["anchor_text"]
+    topic, action, boilerplate, sign_in = ranking_hints(
+        label, unquote(urlsplit(row["url"]).path),
+        language_tag(row.get("source_language")), life_event,
+    )
+    return (not sign_in, topic, not boilerplate, action,
             not row.get("link_in_navigation", False),
             -row.get("source_depth", 0), min(len(label), 100))
 
@@ -627,6 +587,7 @@ def _source_entries(source: Source, url: str, page: LinkParser,
             "source_url": url, "source_title": clean_text(page.title),
             "anchor_text": label, "source_root_url": source.url,
             "source_depth": depth, "link_in_navigation": (href, label) not in page.content_links,
+            "ranking_version": RANKING_VERSION,
             "source_language": page.language, "source_language_alternates": page.alternates(url),
             "source_machine_translation_signals": sorted(page.translation_signals),
         })
@@ -1069,6 +1030,11 @@ def pending_export(review: dict[str, Any]) -> dict[str, Any]:
         jurisdiction = row.get("jurisdiction")
         if isinstance(jurisdiction, str) and re.fullmatch(r"[A-Za-z0-9:_-]{1,64}", jurisdiction):
             clean["jurisdiction"] = jurisdiction
+        version = row.get("ranking_version")
+        if isinstance(version, str) and re.fullmatch(r"life-event-ranking-v[1-9][0-9]{0,2}", version):
+            clean["ranking_version"] = version
+        if row.get("ranking_selection") in ("ranked", "exploration"):
+            clean["ranking_selection"] = row["ranking_selection"]
         if is_audit:
             if "metadata_links" in row:
                 clean["metadata_links"] = _sanitized_metadata_links(
