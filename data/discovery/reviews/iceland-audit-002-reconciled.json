@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "kind": "audit_reconciliation",
+  "country": "ICELAND",
+  "review_status": "reconciled",
+  "reconciled_on": "2027-01-02",
+  "source_proposal": "https://github.com/mgifford/eu-plus-government-scans/pull/186",
+  "source_commit": "3f975f3d550a2818c3bbbce25d27568211ebf7f5",
+  "source_path": "data/discovery/proposals/iceland-audit-002.json",
+  "method": "Exact URL correspondence with already reviewed audit observations from Iceland sweep batches 1 and 2 (#191 and #192). Checked current Iceland TOON membership, not the websites. This historical record is not an actionable audit or promotion packet. Retest means the existing entry stays active pending further evidence, not that the site passed a test.",
+  "counts": {
+    "total": 19,
+    "remove": 2,
+    "replace_with_public_entry": 2,
+    "retest": 15
+  },
+  "reconciled_rows": [
+    {
+      "url": "https://abendingar.hafnarfjordur.is/",
+      "original_target_status": "http_403",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T180934Z-f471f018-audit-reviewed.json",
+      "decision": "retest",
+      "in_seed_at_reconciliation": true
+    },
+    {
+      "url": "https://abendingar.hafnarfjordur.is/user/login",
+      "original_target_status": "http_403",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T180934Z-f471f018-audit-reviewed.json",
+      "decision": "remove",
+      "in_seed_at_reconciliation": false
+    },
+    {
+      "url": "https://abendingar.reykjavik.is/",
+      "original_target_status": "robots_unavailable_or_disallowed",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T180934Z-f471f018-audit-reviewed.json",
+      "decision": "retest",
+      "in_seed_at_reconciliation": true
+    },
+    {
+      "url": "https://fjarhagsadstod.reykjavik.is/",
+      "original_target_status": "fetched",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T180934Z-f471f018-audit-reviewed.json",
+      "decision": "replace_with_public_entry",
+      "in_seed_at_reconciliation": false
+    },
+    {
+      "url": "https://lukrgatt.reykjavik.is/",
+      "original_target_status": "fetched",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T180934Z-f471f018-audit-reviewed.json",
+      "decision": "retest",
+      "in_seed_at_reconciliation": true
+    },
+    {
+      "url": "https://lyfsedlar.landlaeknir.is/",
+      "original_target_status": "robots_unavailable_or_disallowed",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T180934Z-f471f018-audit-reviewed.json",
+      "decision": "retest",
+      "in_seed_at_reconciliation": true
+    },
+    {
+      "url": "https://mitt.samgongustofa.is/",
+      "original_target_status": "robots_unavailable_or_disallowed",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T180934Z-f471f018-audit-reviewed.json",
+      "decision": "retest",
+      "in_seed_at_reconciliation": true
+    },
+    {
+      "url": "https://nyr.minarsidur.vinnumalastofnun.is/",
+      "original_target_status": "http_302",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T180934Z-f471f018-audit-reviewed.json",
+      "decision": "replace_with_public_entry",
+      "in_seed_at_reconciliation": false
+    },
+    {
+      "url": "https://rannsokn.hagstofa.is/",
+      "original_target_status": "http_403",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T180934Z-f471f018-audit-reviewed.json",
+      "decision": "retest",
+      "in_seed_at_reconciliation": true
+    },
+    {
+      "url": "https://rannsoknir.hagstofa.is/",
+      "original_target_status": "fetched",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T180934Z-f471f018-audit-reviewed.json",
+      "decision": "retest",
+      "in_seed_at_reconciliation": true
+    },
+    {
+      "url": "https://stund.gardabaer.is/",
+      "original_target_status": "robots_unavailable_or_disallowed",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T180934Z-f471f018-audit-reviewed.json",
+      "decision": "retest",
+      "in_seed_at_reconciliation": true
+    },
+    {
+      "url": "https://stund.gardabaer.is/Vinnustund/",
+      "original_target_status": "robots_unavailable_or_disallowed",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T185022Z-75bc06b2-audit-reviewed.json",
+      "decision": "retest",
+      "in_seed_at_reconciliation": true
+    },
+    {
+      "url": "https://thjonustugatt.kopavogur.is/",
+      "original_target_status": "robots_unavailable_or_disallowed",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T180934Z-f471f018-audit-reviewed.json",
+      "decision": "retest",
+      "in_seed_at_reconciliation": true
+    },
+    {
+      "url": "https://thjonustugatt.landlaeknir.is/",
+      "original_target_status": "http_302",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T180934Z-f471f018-audit-reviewed.json",
+      "decision": "remove",
+      "in_seed_at_reconciliation": false
+    },
+    {
+      "url": "https://thjonustugattin.gardabaer.is/",
+      "original_target_status": "robots_unavailable_or_disallowed",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T180934Z-f471f018-audit-reviewed.json",
+      "decision": "retest",
+      "in_seed_at_reconciliation": true
+    },
+    {
+      "url": "https://thjonustugattin.kopavogur.is/",
+      "original_target_status": "robots_unavailable_or_disallowed",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T180934Z-f471f018-audit-reviewed.json",
+      "decision": "retest",
+      "in_seed_at_reconciliation": true
+    },
+    {
+      "url": "https://vefgatt.domstolar.is/",
+      "original_target_status": "fetched",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T180934Z-f471f018-audit-reviewed.json",
+      "decision": "retest",
+      "in_seed_at_reconciliation": true
+    },
+    {
+      "url": "https://vefgatt.domstolar.is/web/",
+      "original_target_status": "fetched",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T185022Z-75bc06b2-audit-reviewed.json",
+      "decision": "retest",
+      "in_seed_at_reconciliation": true
+    },
+    {
+      "url": "https://vefkerfi.landlaeknir.is/",
+      "original_target_status": "robots_unavailable_or_disallowed",
+      "later_review_path": "data/discovery/reviews/iceland-20270101T180934Z-f471f018-audit-reviewed.json",
+      "decision": "retest",
+      "in_seed_at_reconciliation": true
+    }
+  ]
+}
