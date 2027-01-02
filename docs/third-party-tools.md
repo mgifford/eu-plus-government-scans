@@ -5,14 +5,14 @@ layout: page
 
 <!-- THIRD_PARTY_JS_STATS_START -->
 
-_Stats as of 2027-01-02 07:27 UTC — last scan: 2027-01-01_
+_Stats as of 2027-01-02 08:00 UTC — last scan: 2027-01-02_
 
-**697** scan batches run
+**698** scan batches run
 
 **87,690** of **87,764** available pages scanned (**99.9%** coverage)
-**82,630** of **87,690** scanned pages were reachable (**94.2%**)
-**40,540** reachable pages loaded at least one third-party script (**49.1%** of reachable)
-**45,416** known third-party service loads identified
+**82,636** of **87,690** scanned pages were reachable (**94.2%**)
+**40,544** reachable pages loaded at least one third-party script (**49.1%** of reachable)
+**45,418** known third-party service loads identified
 **26** unique known services across **17** categories
 
 ---
@@ -43,7 +43,7 @@ _Stats as of 2027-01-02 07:27 UTC — last scan: 2027-01-01_
 | Malta | 610 | 610 | 595 | 467 | 117 | 78.5 | 19.7 | 2026-12-29 |
 | Netherlands | 945 | 945 | 916 | 381 | 222 | 41.6 | 24.2 | 2026-12-30 |
 | Norway | 249 | 249 | 244 | 137 | 102 | 56.1 | 41.8 | 2026-12-29 |
-| Poland | 14,951 | 14,951 | 13,779 | 7,344 | 9,713 | 53.3 | 70.5 | 2026-12-27 |
+| Poland | 14,951 | 14,951 | 13,785 | 7,348 | 9,715 | 53.3 | 70.5 | 2027-01-02 |
 | Portugal | 3,508 | 3,508 | 3,259 | 1,381 | 2,114 | 42.4 | 64.9 | 2026-12-31 |
 | Cyprus | 29 | 29 | 29 | 20 | 16 | 69.0 | 55.2 | 2026-12-29 |
 | Romania | 807 | 807 | 352 | 256 | 255 | 72.7 | 72.4 | 2026-12-31 |
@@ -72,12 +72,12 @@ _Stats as of 2027-01-02 07:27 UTC — last scan: 2027-01-01_
 | 8 | jQuery | **2,285** |
 | 9 | Font Awesome | **2,005** |
 | 10 | Bootstrap | **897** |
-| 11 | Cookiebot | **788** |
+| 11 | Cookiebot | **789** |
 | 12 | Adobe Dynamic Tag Management / Launch | **509** |
 | 13 | Facebook Pixel | **432** |
 | 14 | CookieInformation | **400** |
 | 15 | OneTrust | **306** |
-| 16 | Cloudflare Turnstile / Challenge | **257** |
+| 16 | Cloudflare Turnstile / Challenge | **258** |
 | 17 | Sentry | **225** |
 | 18 | Google Analytics (Universal) | **85** |
 | 19 | Usercentrics | **58** |
@@ -97,11 +97,11 @@ _Stats as of 2027-01-02 07:27 UTC — last scan: 2027-01-01_
 | 8 | jQuery | **1,923** | **10.3%** |
 | 9 | Font Awesome | **1,631** | **8.7%** |
 | 10 | Bootstrap | **890** | **4.7%** |
-| 11 | Cookiebot | **773** | **4.1%** |
+| 11 | Cookiebot | **774** | **4.1%** |
 | 12 | Adobe Dynamic Tag Management / Launch | **509** | **2.7%** |
 | 13 | Facebook Pixel | **418** | **2.2%** |
 | 14 | CookieInformation | **400** | **2.1%** |
-| 15 | Cloudflare Turnstile / Challenge | **254** | **1.4%** |
+| 15 | Cloudflare Turnstile / Challenge | **255** | **1.4%** |
 | 16 | Sentry | **210** | **1.1%** |
 | 17 | OneTrust | **208** | **1.1%** |
 | 18 | Google Analytics (Universal) | **84** | **0.4%** |
@@ -115,11 +115,11 @@ _Stats as of 2027-01-02 07:27 UTC — last scan: 2027-01-01_
 | 1 | CDN | **19,593** |
 | 2 | Analytics | **9,480** |
 | 3 | JavaScript Library | **5,447** |
-| 4 | Security | **5,094** |
+| 4 | Security | **5,095** |
 | 5 | CAPTCHA | **4,837** |
 | 6 | Tag Manager | **4,711** |
 | 7 | Icon Library | **2,005** |
-| 8 | Cookie Consent | **1,552** |
+| 8 | Cookie Consent | **1,553** |
 | 9 | UI Framework | **897** |
 | 10 | Advertising | **432** |
 | 11 | Error Tracking | **225** |
@@ -144,10 +144,10 @@ Policy-relevant categories (tracking, consent, support, and security tooling):
 | # | Policy-Relevant Category | Loads |
 |--:|--------------------------|------:|
 | 1 | Analytics | **9,480** |
-| 2 | Security | **5,094** |
+| 2 | Security | **5,095** |
 | 3 | CAPTCHA | **4,837** |
 | 4 | Tag Manager | **4,711** |
-| 5 | Cookie Consent | **1,552** |
+| 5 | Cookie Consent | **1,553** |
 | 6 | Advertising | **432** |
 | 7 | Error Tracking | **225** |
 | 8 | Payments | **43** |
