@@ -22,6 +22,7 @@ from src.services.service_discovery import (
     PublicFetcher,
     Source,
     candidate_score,
+    classification_outcome,
     hostname,
     inventory_audit_signals,
     inventory_match,
@@ -31,6 +32,7 @@ from src.services.service_discovery import (
     read_json,
     safe_url,
     sign_in_path,
+    unknown_suggestion,
     write_json,
 )
 
@@ -369,6 +371,7 @@ def sweep(country: str, seeds: list[Seed], pending: list[Seed], known: dict[str,
     seen = store.seen_candidates(country)
     seen_metadata = store.seen_metadata(country)
     counts: Counter[str] = Counter()
+    outcomes: Counter[str] = Counter()
     submitted = 0
     metadata_count = 0
     reason = "error; last complete URL saved"
@@ -388,6 +391,7 @@ def sweep(country: str, seeds: list[Seed], pending: list[Seed], known: dict[str,
             store.record(country, seed, run_id, status, row, proposals)
             seen.update(candidate["url"] for candidate in proposals)
             submitted += len(proposals)
+            outcomes.update(classification_outcome(candidate) for candidate in proposals)
             if row:
                 seen_metadata.update(metadata_keys(row))
                 metadata_count += len(row.get("metadata_links", []))
@@ -403,6 +407,10 @@ def sweep(country: str, seeds: list[Seed], pending: list[Seed], known: dict[str,
     emit(f"  Metadata link observations (not fetched): {metadata_count}")
     for status, count in sorted(counts.items()):
         emit(f"  {status.replace('_', ' ')}: {count}")
+    if outcomes:
+        emit("  Classification outcomes:")
+        for outcome, count in sorted(outcomes.items()):
+            emit(f"    {outcome.replace('_', ' ')}: {count}")
     return reason
 
 
@@ -454,7 +462,7 @@ def process_seed(country: str, seed: Seed, known: dict[str, set[str]], known_url
         if time.monotonic() >= stop_at:
             # Keep unclassified link evidence rather than lose the last page's
             # opportunities when the soft deadline arrives mid-page.
-            suggestion = {"site_type": "unknown", "life_events": [], "priority": "unknown"}
+            suggestion = unknown_suggestion("deadline_not_attempted")
         else:
             emit(f"  Assessing link: {line(candidate['url'])} ({line(candidate['anchor_text'], 100)})")
             suggestion = classify(candidate)
@@ -464,6 +472,7 @@ def process_seed(country: str, seed: Seed, known: dict[str, set[str]], known_url
         events = ", ".join(candidate.get("life_events", [])) or "unclassified"
         emit(f"    Suggestion: {line(candidate.get('site_type', 'unknown'))}; {line(events)}; "
              f"{line(candidate.get('priority', 'unknown'))}; destination not fetched")
+        emit(f"    Classification outcome: {classification_outcome(candidate)}")
         if candidate.get("evidence_en"):
             emit(f"    English evidence suggestion: {line(candidate['evidence_en'])}")
     return row, proposals, target["status"]
