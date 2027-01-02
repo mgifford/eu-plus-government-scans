@@ -8,11 +8,15 @@ from unittest.mock import patch
 import httpx
 import pytest
 
+from src.cli.sweep_inventory import parse_args
 from src.services.inventory_sweep import (
     Limits, Reviewed, Seed, SweepStore, audit_row, discover_links, export_run,
     load_seed, pending_seeds, process_seed, select_country, sweep,
 )
-from src.services.service_discovery import LinkParser, PublicFetcher, Source, read_json, write_json
+from src.services.service_discovery import (
+    LinkParser, PublicFetcher, Source, metadata_link_kind, pending_export,
+    read_json, write_json,
+)
 
 COUNTRY = "ICELAND"
 ROOT = "https://public.example.gov/"
@@ -250,3 +254,292 @@ def test_max_candidates_and_time_limit_stop_before_next_url(tmp_path: Path) -> N
             store.check_mode(True)
     finally:
         store.close()
+
+
+@pytest.mark.parametrize("limit", [100, 101, 500, 1000])
+def test_cli_independent_session_candidate_limit(limit: int) -> None:
+    """The CLI accepts sessions larger than the public packet size."""
+    with patch("sys.argv", ["sweep_inventory", "run", "--max-candidates", str(limit)]):
+        assert parse_args().max_candidates == limit
+
+
+@pytest.mark.parametrize("limit", [0, 1001])
+def test_cli_rejects_out_of_range_session_limit(limit: int) -> None:
+    """Session expansion remains explicitly bounded."""
+    with patch("sys.argv", ["sweep_inventory", "run", "--max-candidates", str(limit)]):
+        with pytest.raises(SystemExit) as error:
+            parse_args()
+    assert error.value.code == 2
+
+
+def test_cli_default_candidate_budget() -> None:
+    """The default no longer cuts a normal session short at 100 suggestions."""
+    with patch("sys.argv", ["sweep_inventory", "run"]):
+        args = parse_args()
+    assert args.max_candidates == 1000
+    assert args.minutes == 90
+
+
+@pytest.mark.parametrize(("label", "path", "kind"), [
+    ("Tilgængelighedserklæring", "/byk-kk-dk", "accessibility_statement"),
+    ("Toegankelijkheidsverklaring", "/beleid", "accessibility_statement"),
+    ("Accessibility declaration", "/statement", "accessibility_statement"),
+    ("Déclaration d’accessibilité", "/declaration", "accessibility_statement"),
+    ("Read more", "/tilgaengelighedserklaering.html", "accessibility_statement"),
+    ("Privatlivspolitik", "/privatlivspolitik-for-sundhed", "privacy_policy"),
+    ("Read more", "/privacy-policy", "privacy_policy"),
+    ("Cookiebeleid", "/cookies", "cookie_policy"),
+    ("Tilgængelighed", "/tilgaengelighed", None),
+    ("Accessible transport", "/accessibility/transport", None),
+    ("Apply for disability support", "/disability-benefits", None),
+    ("Request access to personal data", "/privacy/rights", None),
+    ("Accessibility statement complaints", "/complaints", None),
+])
+def test_metadata_matching_is_narrow_and_multilingual(
+    label: str, path: str, kind: str | None,
+) -> None:
+    """Distinguish explicit declarations from actual accessibility services."""
+    assert metadata_link_kind(label, ROOT.rstrip("/") + path) == kind
+
+
+@pytest.mark.parametrize("audit_only", [False, True])
+def test_statement_and_privacy_links_are_audit_metadata(
+    tmp_path: Path, audit_only: bool,
+) -> None:
+    """Preserve hints without fetching or classifying them, even in audit-only mode."""
+    statement = "https://www.was.example.gov/byk-kk-dk"
+    privacy = ROOT + "privatlivspolitik-for-sundhed"
+    cookie = ROOT + "cookiebeleid"
+    service = ROOT + "accessible-transport"
+    requests = []
+
+    def respond(request: httpx.Request) -> httpx.Response:
+        requests.append(str(request.url))
+        if request.url.path == "/robots.txt":
+            return httpx.Response(404)
+        assert str(request.url) == ROOT
+        return httpx.Response(200, headers={"content-type": "text/html"}, text=(
+            '<html lang="da"><title>Public services</title><footer>'
+            f'<a href="{statement}">Tilgængelighedserklæring</a>'
+            f'<a href="{statement}">Read more</a>'
+            f'<a href="{privacy}">Privatlivspolitik</a>'
+            f'<a href="{cookie}">Cookiebeleid</a>'
+            '<a href="/privacy-policy?token=private">Privacy policy</a>'
+            f'</footer><a href="{service}">Accessible transport</a></html>'
+        ))
+
+    store = SweepStore(tmp_path / "state.db")
+    seeds = [Seed(ROOT)]
+    run = store.start(COUNTRY, 1, None if audit_only else "small", "test")
+    classified = []
+    logs = []
+
+    def classify(row: dict) -> dict:
+        classified.append(row["url"])
+        return suggestion(row)
+
+    try:
+        with httpx.Client(transport=httpx.MockTransport(respond)) as client, patch(
+            "src.services.service_discovery.public_dns", return_value=True
+        ), patch("src.services.service_discovery.time.sleep"):
+            sweep(
+                COUNTRY, seeds, seeds, {"public.example.gov": {ROOT, privacy}},
+                no_decisions(), store, PublicFetcher(client, set()),
+                None if audit_only else classify, run, Limits(90, 10, 1, 2),
+                logs.append,
+            )
+        assert requests == [ROOT + "robots.txt", ROOT]
+        assert classified == ([] if audit_only else [service])
+        assert store.seen_candidates(COUNTRY) == (
+            set() if audit_only else {service}
+        )
+        assert any("3 statement/policy link(s)" in log for log in logs)
+        assert "  Metadata link observations (not fetched): 3" in logs
+        files = export_run(store, run, tmp_path / "public")
+        audit = next(read_json(file) for file in files if "-audit-" in file.name)
+        metadata = audit["candidates"][0]["metadata_links"]
+        assert {m["url"]: m["kind"] for m in metadata} == {
+            statement: "accessibility_statement",
+            privacy: "privacy_policy",
+            cookie: "cookie_policy",
+        }
+        assert all(m["status"] == "not_fetched" for m in metadata)
+        assert all(m["source_language"] == "da" for m in metadata)
+        assert "Tilgængelighedserklæring" not in json.dumps(audit, ensure_ascii=False)
+        assert "private" not in json.dumps(audit)
+        full = export_run(store, run, tmp_path / "local", sanitized=False)
+        full_audit = next(read_json(file) for file in full if "-audit-" in file.name)
+        assert full_audit["candidates"][0]["metadata_links"][0]["anchor_text"] == (
+            "Tilgængelighedserklæring"
+        )
+    finally:
+        store.close()
+
+
+def test_metadata_export_is_bounded_and_sanitized() -> None:
+    """Untrusted metadata cannot deliver arbitrary strings in a public packet."""
+    row = audit_row(COUNTRY, ROOT, {"status": "fetched"}, [])
+    row["metadata_links"] = [
+        {"url": ROOT + "statement", "kind": "accessibility_statement",
+         "anchor_text": "private text", "status": "verified",
+         "source_language": "da"},
+        {"url": ROOT + "policy?token=private", "kind": "privacy_policy"},
+        {"url": ROOT + "other", "kind": "malicious kind"},
+        {"url": ROOT + "statement", "kind": "accessibility_statement",
+         "source_language": "da"},
+        {"url": ROOT + "bad", "kind": []},
+    ] + [
+        {"url": ROOT + f"policy-{i}", "kind": "privacy_policy"}
+        for i in range(100)
+    ]
+    result = pending_export({
+        "kind": "inventory_audit", "country": COUNTRY, "candidates": [row],
+    })
+    links = result["candidates"][0]["metadata_links"]
+    assert len(links) == 2  # only the first valid link of each permitted kind
+    assert links[0] == {
+        "url": ROOT + "statement", "kind": "accessibility_statement",
+        "status": "not_fetched", "source_language": "da",
+    }
+    assert "private" not in json.dumps(result)
+    assert "malicious kind" not in json.dumps(result)
+
+
+def test_large_session_resumes_legacy_checkpoint_and_splits_packets(
+    tmp_path: Path,
+) -> None:
+    """More than 100 new suggestions survive and are exported in 100-row chunks."""
+    state = tmp_path / "state.db"
+    seeds = [Seed(ROOT + f"seed-{i}") for i in range(208)]
+    known = {"public.example.gov": {seed.url for seed in seeds}}
+    # A prior session, with an audit row in the old format (no metadata links).
+    store = SweepStore(state)
+    old_run = store.start(COUNTRY, len(seeds), "small", "test")
+    old = audit_row(COUNTRY, seeds[0].url, {"status": "fetched"}, [])
+    legacy_link = "https://new.example.gov/legacy-service"
+    legacy_proposal = audit_row(
+        COUNTRY, legacy_link, {"status": "not_allowlisted"}, [],
+    )
+    legacy_proposal["source_url"] = seeds[0].url
+    store.record(COUNTRY, seeds[0], old_run, "fetched", old, [legacy_proposal])
+    store.finish(old_run, "candidate limit")
+    store.close()
+
+    def observed(url: str) -> tuple[dict, LinkParser]:
+        page = LinkParser()
+        page.feed(
+            f'<a href="https://new.example.gov/{url.rsplit("/", 1)[-1]}">'
+            'Register a birth</a>'
+            f'<a href="{legacy_link}">Register a birth</a>'
+        )
+        return {"status": "fetched"}, page
+
+    store = SweepStore(state)
+    try:
+        pending = pending_seeds(seeds, COUNTRY, store, no_decisions())
+        assert pending == seeds[1:]
+        run = store.start(COUNTRY, len(seeds), "small", "test")
+        with httpx.Client() as client:
+            fetcher = PublicFetcher(client, set())
+            with patch.object(fetcher, "observe_once", side_effect=observed) as observe:
+                reason = sweep(
+                    COUNTRY, seeds, pending, known, no_decisions(), store,
+                    fetcher, suggestion, run, Limits(90, 500, 205, 2),
+                    lambda _: None,
+                )
+            assert observe.call_count == 205
+        assert reason == "candidate limit"
+        assert pending_seeds(seeds, COUNTRY, store, no_decisions()) == seeds[206:]
+        paths = export_run(store, run, tmp_path / "public")
+        for kind in ("audit", "discovery"):
+            packets = [read_json(path) for path in paths if f"-{kind}-" in path.name]
+            assert [packet["candidate_count"] for packet in packets] == [100, 100, 5]
+        older_paths = export_run(store, old_run, tmp_path / "old")
+        assert len(older_paths) == 2
+        older = read_json(older_paths[0])
+        assert "metadata_links" not in older["candidates"][0]
+        assert read_json(older_paths[1])["candidates"][0]["url"] == legacy_link
+        assert len(store.completed(COUNTRY)) == 206
+        assert len(store.seen_candidates(COUNTRY)) == 206
+    finally:
+        store.close()
+
+
+def test_metadata_allowance_is_per_source_host_and_persists_on_resume(
+    tmp_path: Path,
+) -> None:
+    """Repeated policy links never displace services or exceed host/type quotas."""
+    seeds = [
+        Seed(ROOT, is_root=True),
+        Seed(ROOT + "second-page"),
+        Seed("https://other.public.example.gov/", is_root=True),
+    ]
+    known = {
+        "public.example.gov": {seed.url for seed in seeds[:2]},
+        "other.public.example.gov": {seeds[2].url},
+    }
+    statement = "https://statements.example.gov/accessibility-statement"
+    state = tmp_path / "state.db"
+    classified = []
+
+    def observed(url: str) -> tuple[dict, LinkParser]:
+        page = LinkParser()
+        page.feed(
+            f'<a href="{statement}">Tilgængelighedserklæring</a>'
+            '<a href="/other-statement">Tilgængelighedserklæring</a>'
+            '<a href="/privacy-policy">Privatlivspolitik</a>'
+            '<a href="/other-privacy">Privatlivspolitik</a>'
+            f'<a href="{url.rstrip("/")}/real-service">Disability services</a>'
+        )
+        if url == seeds[1].url:
+            page.feed('<a href="/cookie-policy">Cookie policy</a>')
+        return {"status": "fetched"}, page
+
+    def classify(row: dict) -> dict:
+        classified.append(row["url"])
+        return suggestion(row)
+
+    store = SweepStore(state)
+    first = store.start(COUNTRY, len(seeds), "small", "test")
+    with httpx.Client() as client:
+        fetcher = PublicFetcher(client, set())
+        with patch.object(fetcher, "observe_once", side_effect=observed):
+            assert sweep(
+                COUNTRY, seeds, seeds, known, no_decisions(), store, fetcher,
+                classify, first, Limits(90, 1, 1000, 2), lambda _: None,
+            ) == "URL limit"
+        store.close()
+        store = SweepStore(state)
+        try:
+            assert store.seen_metadata(COUNTRY) == {
+                ("public.example.gov", "accessibility_statement"),
+                ("public.example.gov", "privacy_policy"),
+            }
+            second = store.start(COUNTRY, len(seeds), "small", "test")
+            pending = pending_seeds(seeds, COUNTRY, store, no_decisions())
+            with patch.object(fetcher, "observe_once", side_effect=observed):
+                sweep(
+                    COUNTRY, seeds, pending, known, no_decisions(), store,
+                    fetcher, classify, second, Limits(90, 10, 1000, 2),
+                    lambda _: None,
+                )
+            first_audit = read_json(export_run(store, first, tmp_path / "a")[0])
+            first_links = first_audit["candidates"][0]["metadata_links"]
+            assert [link["url"] for link in first_links] == [
+                statement, ROOT + "privacy-policy",
+            ]
+            second_audit = read_json(export_run(store, second, tmp_path / "b")[0])
+            assert [
+                [link["kind"] for link in row["metadata_links"]]
+                for row in second_audit["candidates"]
+            ] == [
+                ["cookie_policy"],
+                ["accessibility_statement", "privacy_policy"],
+            ]
+            assert len(store.seen_metadata(COUNTRY)) == 5
+            assert not store.seen_metadata("DENMARK")
+            assert classified == [
+                seed.url.rstrip("/") + "/real-service" for seed in seeds
+            ]
+        finally:
+            store.close()

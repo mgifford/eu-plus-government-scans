@@ -8,6 +8,7 @@ import json
 import re
 import socket
 import time
+import unicodedata
 from collections import Counter, deque
 from dataclasses import dataclass
 from html.parser import HTMLParser
@@ -18,6 +19,7 @@ from urllib.robotparser import RobotFileParser
 
 import httpx
 
+from src.glossary.accessibility_terms import ACCESSIBILITY_STATEMENT_TERMS
 from src.lib.country_utils import country_code_to_filename
 from src.lib.secret_redaction import redact_url
 
@@ -636,6 +638,87 @@ def links_from_observed_page(source: Source, page: LinkParser) -> list[dict[str,
     return _source_entries(source, source.url, page, 0)
 
 
+def _metadata_label(text: str) -> str:
+    """Normalize explicit labels and path slugs without matching substrings."""
+    folded = unicodedata.normalize("NFKD", text.casefold())
+    plain = "".join(char for char in folded if not unicodedata.combining(char))
+    return " ".join(re.findall(r"[^\W_]+", plain))
+
+
+_METADATA_TERMS = {
+    "accessibility_statement": ACCESSIBILITY_STATEMENT_TERMS,
+    "privacy_policy": frozenset({
+        "privacy policy", "privacy statement", "privatlivspolitik",
+        "persondatapolitik", "privacyverklaring", "privacybeleid",
+        "persónuverndarstefna", "politique de confidentialité",
+        "datenschutzerklärung", "datenschutzerklaerung",
+    }),
+    "cookie_policy": frozenset({
+        "cookie policy", "cookie statement", "cookiepolitik",
+        "cookiebeleid", "cookieverklaring",
+    }),
+}
+_METADATA_LABELS = {
+    _metadata_label(term): kind
+    for kind, terms in _METADATA_TERMS.items()
+    for term in terms
+}
+
+
+def metadata_link_kind(label: str, url: str) -> str | None:
+    """Recognize a narrow policy/statement label or exact final URL segment.
+
+    A generic accessibility, privacy or disability service is not a statement.
+    This is an observed-link hint, never a claim about the destination content.
+    """
+    segment = unquote(urlsplit(url).path.rstrip("/").rsplit("/", 1)[-1])
+    segment = re.sub(r"\.(?:html?|aspx|php|pdf)$", "", segment, flags=re.I)
+    return (_METADATA_LABELS.get(_metadata_label(label))
+            or _METADATA_LABELS.get(_metadata_label(segment)))
+
+
+def observed_metadata_links(source: Source, page: LinkParser) -> list[dict[str, Any]]:
+    """Collect safe statement/policy links from already fetched HTML.
+
+    Retain local original anchor text, do not request any destination, and
+    include links even if the destination is already in the seed inventory.
+    """
+    links = {}
+    for href, label in page.links:
+        url = safe_url(href, source.url)
+        if not url or url == source.url:
+            continue
+        kind = metadata_link_kind(label, url)
+        if kind and (url, kind) not in links:
+            links[url, kind] = {
+                "url": url, "kind": kind, "status": "not_fetched",
+                "anchor_text": label, "source_language": page.language,
+            }
+    return list(links.values())
+
+
+def _sanitized_metadata_links(value: Any) -> list[dict[str, Any]]:
+    """Keep only safe observed URLs and fixed metadata kinds for publication."""
+    if not isinstance(value, list):
+        return []
+    links = {}
+    for item in value[:MAX_BATCH]:
+        if not isinstance(item, dict):
+            continue
+        url, kind = item.get("url"), item.get("kind")
+        if not isinstance(url, str) or safe_url(url) != url:
+            continue
+        if not isinstance(kind, str) or kind not in _METADATA_TERMS or kind in links:
+            continue
+        links[kind] = {
+            "url": url, "kind": kind, "status": "not_fetched",
+            "source_language": language_tag(item.get("source_language")),
+        }
+        if len(links) == len(_METADATA_TERMS):
+            break
+    return list(links.values())
+
+
 def _source_page(fetcher: PublicFetcher, url: str) -> tuple[str, LinkParser | None]:
     """Follow at most three exact same-host redirects for a source."""
     page = fetcher.get(url)
@@ -987,6 +1070,10 @@ def pending_export(review: dict[str, Any]) -> dict[str, Any]:
         if isinstance(jurisdiction, str) and re.fullmatch(r"[A-Za-z0-9:_-]{1,64}", jurisdiction):
             clean["jurisdiction"] = jurisdiction
         if is_audit:
+            if "metadata_links" in row:
+                clean["metadata_links"] = _sanitized_metadata_links(
+                    row["metadata_links"]
+                )
             signals = row.get("audit_signals", [])
             clean["audit_signals"] = sorted({signal for signal in signals if isinstance(signal, str) and signal in AUDIT_SIGNALS}) if isinstance(signals, list) else []
         rows.append(clean)
