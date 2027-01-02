@@ -11,6 +11,7 @@ import httpx
 
 from src.cli.discover_services import ENDPOINT, LOCAL_DIR, TOON_DIR, api_headers, verify_model
 from src.services.inventory_sweep import (
+    MAX_SESSION_CANDIDATES,
     Limits,
     SweepStore,
     export_run,
@@ -49,7 +50,11 @@ def parse_args() -> argparse.Namespace:
     run.add_argument("--country", help="Country code; omit to select the next incomplete country")
     run.add_argument("--minutes", type=integer_range(1, 120), default=90)
     run.add_argument("--max-urls", type=integer_range(1, 1000), default=500)
-    run.add_argument("--max-candidates", type=integer_range(1, 100), default=100)
+    run.add_argument(
+        "--max-candidates", type=integer_range(1, MAX_SESSION_CANDIDATES),
+        default=MAX_SESSION_CANDIDATES,
+        help="Session suggestion cap; exported packets still contain at most 100 rows",
+    )
     run.add_argument("--links-per-page", type=integer_range(1, 5), default=2)
     run.add_argument("--model", choices=("small", "large"), default="small")
     run.add_argument("--model-revision", help="Required for local model suggestions")

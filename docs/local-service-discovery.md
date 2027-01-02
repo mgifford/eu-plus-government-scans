@@ -252,18 +252,48 @@ Do not publish raw terminal logs or local evidence without inspection.
 
 Each session chooses one country, roots first, then other existing paths. It
 stops at the first of a soft 90-minute budget (configurable `--minutes 1..120`),
-500 attempted URLs (`--max-urls 1..1000`), 100 pending link suggestions
-(`--max-candidates 1..100`), completion of that country, or Ctrl-C. The small
+500 attempted URLs (`--max-urls 1..1000`), 1,000 pending link suggestions
+(`--max-candidates 1..1000`), completion of that country, or Ctrl-C. The small
 link sample per fetched page defaults to two (`--links-per-page 1..5`), ranked
 without fetching destinations. The time limit is checked between URLs and
 model calls; an in-flight request, DNS lookup or model completion may finish
 after the deadline. This is a bounded sample, not exhaustive link discovery.
+The session suggestion cap is deliberately separate from the 100-row limit
+per exported review packet. For a longer session, use for example:
+
+```bash
+python -m src.cli.sweep_inventory run \
+  --country DENMARK --minutes 90 --max-urls 1000 --max-candidates 500 \
+  --model small --model-revision gpt-oss-20b-Q4_K_M \
+  --confirm-inventory-terms
+```
+
+Explicit accessibility statements, privacy policies and cookie policies
+observed on a fetched public page are recorded as audit-row
+`metadata_links` with a kind and `not_fetched` status. They do not compete
+for service-link ranking, trigger model calls, or count against the session
+candidate cap. This uses conservative multilingual exact label and final
+path-segment matching, not a blanket exclusion of accessibility, disability
+or privacy-rights services. A separate metadata allowance retains the first
+observed link of each kind per exact source hostname and country across
+resumed sessions (up to three links per host). The root-first schedule favors
+the site-wide declarations. Separate subdomains can have separate declarations.
+Additional recognized links are still excluded from service suggestions.
+This is a bounded sample: distinct policy pages within one host may be missed.
+An observed link is not proof of statement validity or conformance.
+No additional destination is requested. Sanitized exports retain only safe
+URLs, fixed kinds and source language; local full exports retain the original
+anchor text. The separate metadata observation count is reported at the end
+of each session. Other uncertain links remain pending for review.
 
 Completed attempts, including unavailable or deliberately skipped seed URLs,
 and their suggestions are checkpointed together in
 `.local-discovery/sweep.sqlite3`. The checkpoint uses exact URL identity rather
 than offsets, so new seed URLs added during data PRs become eligible without
-starting over. Committed review records suppress previously reviewed removals
+starting over. Existing checkpoint files and session exports are compatible
+with the new limits and optional metadata fields. Previously collected
+suggestions are unchanged; the new filter applies to subsequent attempts.
+Committed review records suppress previously reviewed removals
 and exact retained audit URLs; unresolved retests remain eligible. Previous
 review decisions are trusted only as recorded, not automatically overridden.
 The checkpoint means **attempted**, not verified useful or accessible. To
@@ -289,7 +319,9 @@ python -m src.cli.sweep_inventory status
 At session completion, sanitized review packets are written to
 `.local-discovery/sweep-runs/<session-id>/proposals/`. Each contains at most 100
 rows of a single country, with separate packets for audits and new links;
-these are compatible with the existing review/export conventions. If the
+these are compatible with the existing review/export conventions. Larger
+sessions produce multiple 100-row packets, not larger individual packets.
+The reviewed-data PR cap is unchanged. If the
 process is interrupted or killed, previously committed rows can be exported
 again from SQLite, even if the session never finished. For a full local review
 preserving source text and model translation suggestions, export separately:

@@ -26,12 +26,17 @@ from src.services.service_discovery import (
     inventory_audit_signals,
     inventory_match,
     links_from_observed_page,
+    observed_metadata_links,
     pending_export,
     read_json,
     safe_url,
     sign_in_path,
     write_json,
 )
+
+
+# Session processing and public review packet size are independent budgets.
+MAX_SESSION_CANDIDATES = 1000
 
 
 @dataclass(frozen=True)
@@ -157,6 +162,19 @@ class SweepStore:
         """Avoid repeatedly classifying the same linked URL across runs."""
         return {row[0] for row in self.db.execute("SELECT url FROM discoveries WHERE country=?", (country,))}
 
+    def seen_metadata(self, country: str) -> set[tuple[str, str]]:
+        """Restore host/type allowances from prior completed audit rows.
+
+        Older checkpoints have no metadata field and require no migration.
+        """
+        seen = set()
+        for (raw,) in self.db.execute(
+            "SELECT row_json FROM visits WHERE country=? AND row_json IS NOT NULL",
+            (country,),
+        ):
+            seen.update(metadata_keys(json.loads(raw)))
+        return seen
+
     def start(self, country: str, inventory_count: int, model: str | None, revision: str | None) -> str:
         """Create a recoverable session with a unique, path-safe identifier."""
         now = datetime.now(timezone.utc)
@@ -244,14 +262,40 @@ def audit_row(country: str, url: str, target: dict[str, Any],
             "review_status": "pending", "verified_public_url": False}
 
 
+def metadata_keys(row: dict[str, Any]) -> set[tuple[str, str]]:
+    """Identify recorded metadata allowances by exact source host and kind."""
+    host = hostname(row["url"])
+    return {
+        (host, link["kind"])
+        for link in row.get("metadata_links", [])
+    }
+
+
+def select_metadata_links(
+    source_url: str, links: list[dict[str, Any]],
+    seen: set[tuple[str, str]],
+) -> list[dict[str, Any]]:
+    """Record at most one link per kind on a source host over all sessions."""
+    host = hostname(source_url)
+    selected = {}
+    for link in links:
+        kind = link["kind"]
+        if (host, kind) not in seen and kind not in selected:
+            selected[kind] = link
+    return list(selected.values())
+
+
 def discover_links(source: Source, page: LinkParser, known: dict[str, set[str]], known_urls: set[str],
-                   seen: set[str], decisions: Reviewed, limit: int) -> list[dict[str, Any]]:
-    """Rank bounded, link-specific suggestions excluding known or rejected URLs."""
+                   seen: set[str], decisions: Reviewed, limit: int,
+                   *, metadata_urls: set[str] | None = None) -> list[dict[str, Any]]:
+    """Rank link-specific suggestions, excluding known and metadata URLs."""
+    if metadata_urls is None:
+        metadata_urls = {link["url"] for link in observed_metadata_links(source, page)}
     unique = {}
     for row in links_from_observed_page(source, page):
         url = row["url"]
-        if (url in known_urls or url in seen or is_excluded(url, decisions)
-                or explicit_authentication(url)):
+        if (url in known_urls or url in seen or url in metadata_urls
+                or is_excluded(url, decisions) or explicit_authentication(url)):
             continue
         previous = unique.get(url)
         if previous is None or candidate_score(row) > candidate_score(previous):
@@ -299,8 +343,10 @@ def sweep(country: str, seeds: list[Seed], pending: list[Seed], known: dict[str,
     stop_at = time.monotonic() + limits.minutes * 60
     known_urls = {seed.url for seed in seeds}
     seen = store.seen_candidates(country)
+    seen_metadata = store.seen_metadata(country)
     counts: Counter[str] = Counter()
     submitted = 0
+    metadata_count = 0
     reason = "error; last complete URL saved"
     try:
         for index, seed in enumerate(pending, 1):
@@ -314,10 +360,13 @@ def sweep(country: str, seeds: list[Seed], pending: list[Seed], known: dict[str,
             emit(f"{prefix} Checking {line(seed.url) if safe_url(seed.url) == seed.url else '(unsafe URL omitted)'}")
             row, proposals, status = process_seed(country, seed, known, known_urls, seen, decisions,
                                                   fetcher, classify, min(limits.per_page, limits.max_candidates - submitted),
-                                                  stop_at, emit)
+                                                  stop_at, emit, seen_metadata=seen_metadata)
             store.record(country, seed, run_id, status, row, proposals)
             seen.update(candidate["url"] for candidate in proposals)
             submitted += len(proposals)
+            if row:
+                seen_metadata.update(metadata_keys(row))
+                metadata_count += len(row.get("metadata_links", []))
             counts[status] += 1
             emit(f"  {status.replace('_', ' ')}; {len(proposals)} candidate(s); checkpoint saved")
         else:
@@ -327,6 +376,7 @@ def sweep(country: str, seeds: list[Seed], pending: list[Seed], known: dict[str,
     finally:
         store.finish(run_id, reason)
     emit(f"Stopped: {reason}. {sum(counts.values())} URLs checkpointed, {submitted} suggestions.")
+    emit(f"  Metadata link observations (not fetched): {metadata_count}")
     for status, count in sorted(counts.items()):
         emit(f"  {status.replace('_', ' ')}: {count}")
     return reason
@@ -335,7 +385,9 @@ def sweep(country: str, seeds: list[Seed], pending: list[Seed], known: dict[str,
 def process_seed(country: str, seed: Seed, known: dict[str, set[str]], known_urls: set[str],
                  seen: set[str], decisions: Reviewed, fetcher: PublicFetcher,
                  classify: Callable[[dict[str, Any]], dict[str, Any]] | None, candidate_limit: int,
-                 stop_at: float, emit: Callable[[str], None]) -> tuple[dict[str, Any] | None, list[dict[str, Any]], str]:
+                 stop_at: float, emit: Callable[[str], None], *,
+                 seen_metadata: set[tuple[str, str]] | None = None,
+                 ) -> tuple[dict[str, Any] | None, list[dict[str, Any]], str]:
     """Check precisely one safe seed, then classify link evidence without extra fetches."""
     url = seed.url
     if safe_url(url) != url:
@@ -356,11 +408,25 @@ def process_seed(country: str, seed: Seed, known: dict[str, set[str]], known_url
     if redirect:
         emit(f"  Redirect (not followed): {line(redirect)}")
     risky = {"password_field_observed", "sign_in_title_hint", "internal_audience_hint", "possible_parked_page"}
-    if not classify or page is None or risky.intersection(signals) or candidate_limit <= 0:
+    if page is None or risky.intersection(signals):
         return row, [], target["status"]
     source = Source(url, country, seed.jurisdiction, seed.subnational)
+    metadata = observed_metadata_links(source, page)
+    row["metadata_links"] = select_metadata_links(url, metadata, seen_metadata or set())
+    if metadata:
+        emit(f"  Metadata: {len(metadata)} statement/policy link(s); not fetched or classified")
+        for link in row["metadata_links"]:
+            emit(f"    {link['kind'].replace('_', ' ')}: {line(link['url'])}")
+        skipped = len(metadata) - len(row["metadata_links"])
+        if skipped:
+            emit(f"    {skipped} additional link(s) outside the host/type allowance")
+    if not classify or candidate_limit <= 0:
+        return row, [], target["status"]
     proposals = []
-    for candidate in discover_links(source, page, known, known_urls, seen, decisions, candidate_limit):
+    for candidate in discover_links(
+        source, page, known, known_urls, seen, decisions, candidate_limit,
+        metadata_urls={link["url"] for link in metadata},
+    ):
         if time.monotonic() >= stop_at:
             # Keep unclassified link evidence rather than lose the last page's
             # opportunities when the soft deadline arrives mid-page.

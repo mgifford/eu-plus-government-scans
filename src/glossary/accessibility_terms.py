@@ -12,8 +12,8 @@ from __future__ import annotations
 # ACCESSIBILITY_TERMS
 # Maps ISO 639-1 language code → list of term variants (lower-case) that
 # appear in the visible link text or href of an accessibility statement link.
-# Each language includes both the full phrase and common abbreviations or
-# alternative phrasings found in the wild.
+# Each language starts with a statement-specific term, followed by common
+# alternative phrasings and generic accessibility terms found in the wild.
 # ---------------------------------------------------------------------------
 
 ACCESSIBILITY_TERMS: dict[str, list[str]] = {
@@ -152,6 +152,22 @@ ACCESSIBILITY_TERMS: dict[str, list[str]] = {
         "tillgänglighet",
     ],
 }
+
+# Explicit statement labels for uses that must distinguish compliance metadata
+# from resident services (for example, accessible transport). Unlike ALL_TERMS,
+# this intentionally omits standalone words meaning "accessibility".
+ACCESSIBILITY_STATEMENT_TERMS: frozenset[str] = frozenset(
+    terms[0] for terms in ACCESSIBILITY_TERMS.values()
+) | frozenset({
+    "juurdepääsetavuse deklaratsioon",
+    "barrierefreiheitserklärung",
+    "tillgänglighetsutlåtande",
+    "accessibility declaration",
+    # Common ASCII spellings in URL paths.
+    "tilgaengelighedserklaering",
+    "barrierefreiheitserklaerung",
+    "adgengisyfirlysing",
+})
 
 # Flat list of all terms (lower-case) for quick membership tests.
 ALL_TERMS: frozenset[str] = frozenset(
